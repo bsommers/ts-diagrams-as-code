@@ -1,0 +1,95 @@
+{
+ "title": "Central dogma of molecular biology",
+ "total_components": 3,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "shape_62",
+   "label": "Met",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_63",
+   "label": "Ala",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_65",
+   "label": "Trp",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "point_34",
+   "source_label": "point_34",
+   "target": "point_35",
+   "target_label": "point_35",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_37",
+   "source_label": "point_37",
+   "target": "point_38",
+   "target_label": "point_38",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_40",
+   "source_label": "point_40",
+   "target": "point_41",
+   "target_label": "point_41",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_58",
+   "source_label": "point_58",
+   "target": "point_59",
+   "target_label": "point_59",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

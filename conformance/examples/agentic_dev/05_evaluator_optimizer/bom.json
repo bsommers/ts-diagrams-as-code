@@ -1,0 +1,148 @@
+{
+ "title": "Evaluator-Optimizer Loop",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Task +\nacceptance criteria",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Generator LLM\nproduce or revise",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Evaluator LLM\nscore vs criteria",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Accepted?",
+   "kind": "diamond",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Final Answer",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Iteration cap\nreturn best so far",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "Task +\nacceptance criteria",
+   "target": "shape_2",
+   "target_label": "Generator LLM\nproduce or revise",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Generator LLM\nproduce or revise",
+   "target": "shape_3",
+   "target_label": "Evaluator LLM\nscore vs criteria",
+   "protocol": "candidate",
+   "label": "candidate",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Evaluator LLM\nscore vs criteria",
+   "target": "shape_4",
+   "target_label": "Accepted?",
+   "protocol": "score + critique",
+   "label": "score + critique",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Accepted?",
+   "target": "shape_5",
+   "target_label": "Final Answer",
+   "protocol": "yes",
+   "label": "yes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Accepted?",
+   "target": "shape_2",
+   "target_label": "Generator LLM\nproduce or revise",
+   "protocol": "no: feedback",
+   "label": "no: feedback",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Accepted?",
+   "target": "shape_6",
+   "target_label": "Iteration cap\nreturn best so far",
+   "protocol": "max rounds",
+   "label": "max rounds",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

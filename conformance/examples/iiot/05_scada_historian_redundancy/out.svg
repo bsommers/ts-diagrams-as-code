@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 395" width="1185" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0066CC"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#0066CC"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="76" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Control Network</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="235" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="326" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">SCADA Server Pair</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="235" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="576" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Historian Archive</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 170 L 270 170 L 270 260 L 335 260" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 395 200 L 395 230" fill="none" stroke="#0066CC" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 645 200 L 645 230" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="228.93" y="161" width="82.14" height="18" rx="9" fill="#FFFFFF" />
+  <text x="270" y="173.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">OPC UA :4840</text>
+</g>
+  <g class="badge">
+  <rect x="352.54" y="206" width="84.93" height="18" rx="9" fill="#FFFFFF" />
+  <text x="395" y="218.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Heartbeat Sync</text>
+</g>
+  <g class="badge">
+  <rect x="488.37" y="161" width="63.25" height="18" rx="9" fill="#FFFFFF" />
+  <text x="520" y="173.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Tag Ingest</text>
+</g>
+  <g class="badge">
+  <rect x="603.93" y="206" width="82.14" height="18" rx="9" fill="#FFFFFF" />
+  <text x="645" y="218.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">DB Replication</text>
+</g>
+  <g id="plc_main">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-plc" transform="translate(133.6, 149.8) scale(0.95)">
+  <rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="4" y1="9" x2="20" y2="9" stroke="#0066CC" stroke-width="2"/>
+  <line x1="8" y1="4" x2="8" y2="9" stroke="#0066CC" stroke-width="2"/>
+  <line x1="12" y1="4" x2="12" y2="9" stroke="#0066CC" stroke-width="2"/>
+  <line x1="16" y1="4" x2="16" y2="9" stroke="#0066CC" stroke-width="2"/>
+  <circle cx="8" cy="15" r="1.5" fill="#0066CC"/>
+  <circle cx="12" cy="15" r="1.5" fill="#0066CC"/>
+  <circle cx="16" cy="15" r="1.5" fill="#0066CC"/>
+</g>
+    <text x="145" y="186.87" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Plant Main PLC</text>
+  </g>
+  <g id="scada_pri">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-scada" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="2" y="3" width="20" height="14" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="8" y1="21" x2="16" y2="21" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="17" x2="12" y2="21" stroke="#0066CC" stroke-width="2"/>
+  <polyline points="5 11 8 8 12 12 16 7 19 10" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Primary</tspan> <tspan x="395" dy="14.4">SCADA Server</tspan></text>
+  </g>
+  <g id="scada_sec">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-scada" transform="translate(383.6, 233.2) scale(0.95)">
+  <rect x="2" y="3" width="20" height="14" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="8" y1="21" x2="16" y2="21" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="17" x2="12" y2="21" stroke="#0066CC" stroke-width="2"/>
+  <polyline points="5 11 8 8 12 12 16 7 19 10" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="269.33" text-anchor="middle" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Standby</tspan> <tspan x="395" dy="14.4">SCADA Server</tspan></text>
+  </g>
+  <g id="hist_pri">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-historian" transform="translate(633.6, 149.8) scale(0.95)">
+  <ellipse cx="12" cy="5" rx="8" ry="3" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <path d="M 4 5 V 12 C 4 14 20 14 20 12 V 5" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <path d="M 4 12 V 19 C 4 21 20 21 20 19 V 12" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <circle cx="16" cy="16" r="4" fill="none" stroke="#0066CC" stroke-width="1.5"/>
+  <polyline points="16 14 16 16 18 16" fill="none" stroke="#0066CC" stroke-width="2"/>
+</g>
+    <text x="645" y="186.87" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Primary Historian</text>
+  </g>
+  <g id="hist_sec">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-historian" transform="translate(633.6, 239.8) scale(0.95)">
+  <ellipse cx="12" cy="5" rx="8" ry="3" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <path d="M 4 5 V 12 C 4 14 20 14 20 12 V 5" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <path d="M 4 12 V 19 C 4 21 20 21 20 19 V 12" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <circle cx="16" cy="16" r="4" fill="none" stroke="#0066CC" stroke-width="1.5"/>
+  <polyline points="16 14 16 16 18 16" fill="none" stroke="#0066CC" stroke-width="2"/>
+</g>
+    <text x="645" y="276.87" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Replica Historian</text>
+  </g>
+</svg>

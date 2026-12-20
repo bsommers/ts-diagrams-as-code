@@ -1,0 +1,146 @@
+{
+ "title": "Cold Chain Environmental Monitoring",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "temp_probe1",
+   "label": "Freezer Probe (-30C)",
+   "kind": "box",
+   "group": "Refrigerated Zones",
+   "metadata": {
+    "accuracy": "+-0.1C"
+   }
+  },
+  {
+   "id": "temp_probe2",
+   "label": "Chiller Probe (+4C)",
+   "kind": "box",
+   "group": "Refrigerated Zones",
+   "metadata": {
+    "accuracy": "+-0.2C"
+   }
+  },
+  {
+   "id": "hum_probe",
+   "label": "Humidity Sensor",
+   "kind": "box",
+   "group": "Refrigerated Zones",
+   "metadata": {
+    "range": "10-90% RH"
+   }
+  },
+  {
+   "id": "lora_gw",
+   "label": "LoRaWAN Gateway",
+   "kind": "box",
+   "group": "Telemetry Gateway",
+   "metadata": {
+    "freq": "915 MHz"
+   }
+  },
+  {
+   "id": "audit_db",
+   "label": "21 CFR Part 11 Audit DB",
+   "kind": "box",
+   "group": "Cold Chain Compliance",
+   "metadata": {
+    "audit": "Immutable Log"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "temp_probe1",
+   "source_label": "Freezer Probe (-30C)",
+   "target": "lora_gw",
+   "target_label": "LoRaWAN Gateway",
+   "protocol": "LoRa Wireless",
+   "label": "LoRa Wireless",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "temp_probe2",
+   "source_label": "Chiller Probe (+4C)",
+   "target": "lora_gw",
+   "target_label": "LoRaWAN Gateway",
+   "protocol": "LoRa Wireless",
+   "label": "LoRa Wireless",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hum_probe",
+   "source_label": "Humidity Sensor",
+   "target": "lora_gw",
+   "target_label": "LoRaWAN Gateway",
+   "protocol": "LoRa Wireless",
+   "label": "LoRa Wireless",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "lora_gw",
+   "source_label": "LoRaWAN Gateway",
+   "target": "audit_db",
+   "target_label": "21 CFR Part 11 Audit DB",
+   "protocol": "HTTPS Ingest",
+   "label": "HTTPS Ingest",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Refrigerated Zones",
+   "children": [
+    "temp_probe1",
+    "temp_probe2",
+    "hum_probe"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Telemetry Gateway",
+   "children": [
+    "lora_gw"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Cold Chain Compliance",
+   "children": [
+    "audit_db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

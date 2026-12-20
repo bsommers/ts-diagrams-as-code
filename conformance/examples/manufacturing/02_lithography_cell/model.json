@@ -1,0 +1,363 @@
+{
+ "title": "Lithography Cell with Overlay & CD Feedback",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 1152.0,
+  "height": 685.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 51.52099609375,
+   "y": 80.0,
+   "width": 196.9580078125,
+   "height": 525.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 330.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 520.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 370.0,
+   "y": 80.0,
+   "width": 180.0,
+   "height": 335.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 395.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 395.0,
+   "y": 330.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_8",
+   "type": "Group",
+   "x": 680.0,
+   "y": 80.0,
+   "width": 380.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 705.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_8"
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 905.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_8"
+  },
+  {
+   "id": "group_11",
+   "type": "Group",
+   "x": 680.0,
+   "y": 270.0,
+   "width": 420.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 705.0,
+   "y": 330.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_11"
+  },
+  {
+   "id": "shape_13",
+   "type": "Shape",
+   "x": 945.0,
+   "y": 330.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_11"
+  },
+  {
+   "id": "group_14",
+   "type": "Group",
+   "x": 680.0,
+   "y": 460.0,
+   "width": 380.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 705.0,
+   "y": 520.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_14"
+  },
+  {
+   "id": "shape_16",
+   "type": "Shape",
+   "x": 905.0,
+   "y": 520.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_14"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     150.0,
+     200.0
+    ],
+    [
+     150.0,
+     330.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_7",
+   "label": "interface",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     360.0
+    ],
+    [
+     395.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_4",
+   "label": "exposed",
+   "kind": "polyline",
+   "points": [
+    [
+     460.0,
+     390.0
+    ],
+    [
+     460.0,
+     535.0
+    ],
+    [
+     215.0,
+     535.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_9",
+   "label": "pod",
+   "kind": "polyline",
+   "points": [
+    [
+     905.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_6",
+   "label": "load",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     525.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_15",
+   "label": "developed lot",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     565.0
+    ],
+    [
+     705.0,
+     565.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_15",
+   "target": "shape_16",
+   "label": "sampled wafers",
+   "kind": "polyline",
+   "points": [
+    [
+     835.0,
+     550.0
+    ],
+    [
+     905.0,
+     550.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_15",
+   "target": "shape_12",
+   "label": "CD",
+   "kind": "polyline",
+   "points": [
+    [
+     806.4,
+     520.0
+    ],
+    [
+     806.4,
+     455.0
+    ],
+    [
+     807.0,
+     455.0
+    ],
+    [
+     807.0,
+     390.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_16",
+   "target": "shape_12",
+   "label": "overlay",
+   "kind": "polyline",
+   "points": [
+    [
+     931.0,
+     520.0
+    ],
+    [
+     931.0,
+     455.0
+    ],
+    [
+     858.0,
+     455.0
+    ],
+    [
+     858.0,
+     390.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_7",
+   "label": "dose, focus, alignment",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     360.0
+    ],
+    [
+     525.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_13",
+   "target": "shape_12",
+   "label": "lot context",
+   "kind": "polyline",
+   "points": [
+    [
+     945.0,
+     360.0
+    ],
+    [
+     875.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

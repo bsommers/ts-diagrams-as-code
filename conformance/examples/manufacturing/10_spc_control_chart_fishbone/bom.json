@@ -1,0 +1,33 @@
+{
+ "title": "SPC X-bar Chart and Ishikawa Root-Cause Diagram",
+ "total_components": 1,
+ "total_connections": 1,
+ "items": [
+  {
+   "id": "shape_69",
+   "label": "**Bore diameter**\n**oversize**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "point_70",
+   "source_label": "point_70",
+   "target": "shape_69",
+   "target_label": "**Bore diameter**\n**oversize**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

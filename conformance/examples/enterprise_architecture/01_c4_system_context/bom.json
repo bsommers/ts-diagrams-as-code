@@ -1,0 +1,187 @@
+{
+ "title": "C4 System Context: Retail Internet Banking",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "customer",
+   "label": "**Personal Customer**\n[Person]\nHolds current and savings accounts",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "c4": "Person",
+    "scope": "External"
+   }
+  },
+  {
+   "id": "banking",
+   "label": "**Internet Banking System**\n[Software System]\nView balances, make payments",
+   "kind": "box",
+   "group": "Big Bank plc: Enterprise Boundary",
+   "metadata": {
+    "c4": "Software System",
+    "owner": "Digital Channels"
+   }
+  },
+  {
+   "id": "mainframe",
+   "label": "**Core Banking Mainframe**\n[Software System]\nAccounts, ledger, transactions",
+   "kind": "box",
+   "group": "Big Bank plc: Enterprise Boundary",
+   "metadata": {
+    "c4": "Software System",
+    "owner": "Core Platforms"
+   }
+  },
+  {
+   "id": "staff",
+   "label": "**Customer Service Staff**\n[Person]\nAnswers customer queries",
+   "kind": "box",
+   "group": "Big Bank plc: Enterprise Boundary",
+   "metadata": {
+    "c4": "Person",
+    "scope": "Internal"
+   }
+  },
+  {
+   "id": "idp",
+   "label": "**Open Banking Directory**\n[External System]\nThird-party provider registry",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "c4": "External System",
+    "provider": "OBIE"
+   }
+  },
+  {
+   "id": "email",
+   "label": "**E-mail Service**\n[External System]\nTransactional e-mail (SaaS)",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "c4": "External System",
+    "provider": "SendGrid"
+   }
+  },
+  {
+   "id": "credit",
+   "label": "**Credit Bureau**\n[External System]\nCredit scores and checks",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "c4": "External System",
+    "provider": "Experian"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "customer",
+   "source_label": "**Personal Customer**\n[Person]\nHolds current and savings accounts",
+   "target": "banking",
+   "target_label": "**Internet Banking System**\n[Software System]\nView balances, make payments",
+   "protocol": "views accounts, pays [HTTPS]",
+   "label": "views accounts, pays [HTTPS]",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "banking",
+   "source_label": "**Internet Banking System**\n[Software System]\nView balances, make payments",
+   "target": "mainframe",
+   "target_label": "**Core Banking Mainframe**\n[Software System]\nAccounts, ledger, transactions",
+   "protocol": "reads / posts [XML over MQ]",
+   "label": "reads / posts [XML over MQ]",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "banking",
+   "source_label": "**Internet Banking System**\n[Software System]\nView balances, make payments",
+   "target": "email",
+   "target_label": "**E-mail Service**\n[External System]\nTransactional e-mail (SaaS)",
+   "protocol": "sends statements [SMTP]",
+   "label": "sends statements [SMTP]",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "banking",
+   "source_label": "**Internet Banking System**\n[Software System]\nView balances, make payments",
+   "target": "idp",
+   "target_label": "**Open Banking Directory**\n[External System]\nThird-party provider registry",
+   "protocol": "verifies TPPs [mTLS]",
+   "label": "verifies TPPs [mTLS]",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "staff",
+   "source_label": "**Customer Service Staff**\n[Person]\nAnswers customer queries",
+   "target": "mainframe",
+   "target_label": "**Core Banking Mainframe**\n[Software System]\nAccounts, ledger, transactions",
+   "protocol": "uses [3270]",
+   "label": "uses [3270]",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "mainframe",
+   "source_label": "**Core Banking Mainframe**\n[Software System]\nAccounts, ledger, transactions",
+   "target": "credit",
+   "target_label": "**Credit Bureau**\n[External System]\nCredit scores and checks",
+   "protocol": "checks credit [REST]",
+   "label": "checks credit [REST]",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_2",
+   "label": "Big Bank plc: Enterprise Boundary",
+   "children": [
+    "banking",
+    "mainframe",
+    "staff"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "title": "Architecture Overview: Curves & Fillets",
+ "theme": "iiot_dark_gold",
+ "canvas": {
+  "width": 950.0,
+  "height": 680.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 80.0,
+   "y": 220.0,
+   "width": 130.0,
+   "height": 88.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 340.0,
+   "y": 360.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 640.0,
+   "y": 360.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 340.0,
+   "y": 520.0,
+   "width": 130.0,
+   "height": 74.43478260869566,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "HTTPS",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     264.0
+    ],
+    [
+     275.0,
+     264.0
+    ],
+    [
+     275.0,
+     390.0
+    ],
+    [
+     340.0,
+     390.0
+    ]
+   ],
+   "corner_radius": 16.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_1",
+   "label": "Async Event",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     705.0,
+     360.0
+    ],
+    [
+     705.0,
+     80.0
+    ],
+    [
+     145.0,
+     -60.0
+    ],
+    [
+     145.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_4",
+   "label": "SQL Sync",
+   "kind": "polyline",
+   "points": [
+    [
+     405.0,
+     420.0
+    ],
+    [
+     405.0,
+     505.0
+    ],
+    [
+     485.0,
+     505.0
+    ],
+    [
+     485.0,
+     557.2173913043479
+    ],
+    [
+     470.0,
+     557.2173913043479
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

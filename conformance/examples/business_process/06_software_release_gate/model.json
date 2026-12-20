@@ -1,0 +1,195 @@
+{
+ "title": "Continuous Deployment & Release Gating",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 1040.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "developer",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "pr_merge",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "ci_runner",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "sast_gate",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "canary",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "prod_fleet",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "developer",
+   "target": "pr_merge",
+   "label": "Open Pull Request",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     200.0
+    ],
+    [
+     145.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "pr_merge",
+   "target": "ci_runner",
+   "label": "Trigger CI Test Suite",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     270.0,
+     260.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ci_runner",
+   "target": "sast_gate",
+   "label": "Scan Dependencies & Code",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "sast_gate",
+   "target": "canary",
+   "label": "Deploy to Canary",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "canary",
+   "target": "prod_fleet",
+   "label": "Promote Release",
+   "kind": "polyline",
+   "points": [
+    [
+     895.0,
+     200.0
+    ],
+    [
+     895.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

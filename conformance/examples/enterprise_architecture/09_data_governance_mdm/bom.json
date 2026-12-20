@@ -1,0 +1,420 @@
+{
+ "title": "Enterprise Data Governance and Master Data Management",
+ "total_components": 15,
+ "total_connections": 14,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**Chief Data Officer**\naccountable executive",
+   "kind": "box",
+   "group": "Governance Organisation",
+   "metadata": {
+    "raci": "Accountable"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "**Data Governance Council**\nmonthly, cross-BU",
+   "kind": "box",
+   "group": "Governance Organisation",
+   "metadata": {
+    "raci": "Decides"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "**Domain Data Stewards**\ncustomer, product, supplier",
+   "kind": "box",
+   "group": "Governance Organisation",
+   "metadata": {
+    "raci": "Responsible"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "**Salesforce CRM**",
+   "kind": "box",
+   "group": "Source Systems",
+   "metadata": {
+    "domain": "Customer"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "**SAP S/4HANA**",
+   "kind": "box",
+   "group": "Source Systems",
+   "metadata": {
+    "domain": "Product, Supplier"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "**E-commerce Platform**",
+   "kind": "box",
+   "group": "Source Systems",
+   "metadata": {
+    "domain": "Customer"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "**Supplier Portal**",
+   "kind": "box",
+   "group": "Source Systems",
+   "metadata": {
+    "domain": "Supplier"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "**Data Quality Rules**\n312 active rules",
+   "kind": "box",
+   "group": "MDM Hub (Informatica)",
+   "metadata": {
+    "component": "DQ engine"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "**Match & Merge**\nfuzzy + deterministic",
+   "kind": "box",
+   "group": "MDM Hub (Informatica)",
+   "metadata": {
+    "component": "Matching"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "**Golden Records**\n4.1M parties, 220k SKUs",
+   "kind": "cylinder",
+   "group": "MDM Hub (Informatica)",
+   "metadata": {
+    "component": "Hub store"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "**Stewardship Workbench**\nmerge exceptions",
+   "kind": "box",
+   "group": "MDM Hub (Informatica)",
+   "metadata": {
+    "component": "Data stewardship UI"
+   }
+  },
+  {
+   "id": "shape_16",
+   "label": "**Enterprise Data Warehouse**",
+   "kind": "box",
+   "group": "Consumers",
+   "metadata": {
+    "access": "CDC"
+   }
+  },
+  {
+   "id": "shape_17",
+   "label": "**Operational Apps**\nREST lookup",
+   "kind": "box",
+   "group": "Consumers",
+   "metadata": {
+    "access": "API"
+   }
+  },
+  {
+   "id": "shape_19",
+   "label": "**Data Catalogue**\nglossary and lineage",
+   "kind": "box",
+   "group": "Metadata & Policy",
+   "metadata": {
+    "product": "Collibra"
+   }
+  },
+  {
+   "id": "shape_20",
+   "label": "**Classification & Access**\nPII tags, masking",
+   "kind": "box",
+   "group": "Metadata & Policy",
+   "metadata": {
+    "product": "Immuta"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "**Chief Data Officer**\naccountable executive",
+   "target": "shape_3",
+   "target_label": "**Data Governance Council**\nmonthly, cross-BU",
+   "protocol": "chairs",
+   "label": "chairs",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Data Governance Council**\nmonthly, cross-BU",
+   "target": "shape_4",
+   "target_label": "**Domain Data Stewards**\ncustomer, product, supplier",
+   "protocol": "delegates",
+   "label": "delegates",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Domain Data Stewards**\ncustomer, product, supplier",
+   "target": "shape_11",
+   "target_label": "**Data Quality Rules**\n312 active rules",
+   "protocol": "define",
+   "label": "define",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**Salesforce CRM**",
+   "target": "shape_12",
+   "target_label": "**Match & Merge**\nfuzzy + deterministic",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**SAP S/4HANA**",
+   "target": "shape_12",
+   "target_label": "**Match & Merge**\nfuzzy + deterministic",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "**E-commerce Platform**",
+   "target": "shape_12",
+   "target_label": "**Match & Merge**\nfuzzy + deterministic",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "**Supplier Portal**",
+   "target": "shape_12",
+   "target_label": "**Match & Merge**\nfuzzy + deterministic",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "**Match & Merge**\nfuzzy + deterministic",
+   "target": "shape_13",
+   "target_label": "**Golden Records**\n4.1M parties, 220k SKUs",
+   "protocol": "survivorship",
+   "label": "survivorship",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "**Data Quality Rules**\n312 active rules",
+   "target": "shape_13",
+   "target_label": "**Golden Records**\n4.1M parties, 220k SKUs",
+   "protocol": "validate",
+   "label": "validate",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "**Match & Merge**\nfuzzy + deterministic",
+   "target": "shape_14",
+   "target_label": "**Stewardship Workbench**\nmerge exceptions",
+   "protocol": "exceptions",
+   "label": "exceptions",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "**Golden Records**\n4.1M parties, 220k SKUs",
+   "target": "shape_17",
+   "target_label": "**Operational Apps**\nREST lookup",
+   "protocol": "publish",
+   "label": "publish",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "**Golden Records**\n4.1M parties, 220k SKUs",
+   "target": "shape_16",
+   "target_label": "**Enterprise Data Warehouse**",
+   "protocol": "CDC",
+   "label": "CDC",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "**Golden Records**\n4.1M parties, 220k SKUs",
+   "target": "shape_19",
+   "target_label": "**Data Catalogue**\nglossary and lineage",
+   "protocol": "lineage",
+   "label": "lineage",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_19",
+   "source_label": "**Data Catalogue**\nglossary and lineage",
+   "target": "shape_20",
+   "target_label": "**Classification & Access**\nPII tags, masking",
+   "protocol": "tags",
+   "label": "tags",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Governance Organisation",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Source Systems",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8",
+    "shape_9"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_10",
+   "label": "MDM Hub (Informatica)",
+   "children": [
+    "shape_11",
+    "shape_12",
+    "shape_13",
+    "shape_14"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_15",
+   "label": "Consumers",
+   "children": [
+    "shape_16",
+    "shape_17"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_18",
+   "label": "Metadata & Policy",
+   "children": [
+    "shape_19",
+    "shape_20"
+   ],
+   "metadata": {}
+  }
+ ]
+}

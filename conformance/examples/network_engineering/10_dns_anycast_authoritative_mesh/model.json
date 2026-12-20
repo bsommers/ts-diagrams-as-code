@@ -1,0 +1,244 @@
+{
+ "title": "Global Anycast Authoritative DNS Network",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 1017.0,
+  "height": 404.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 36.810546875,
+   "y": 80.0,
+   "width": 216.37890625,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "client_query",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "rtr_us",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "dns_us",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "rtr_eu",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "dns_eu",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "master_db",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "client_query",
+   "target": "rtr_us",
+   "label": "Lowest Latency Route",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "client_query",
+   "target": "rtr_eu",
+   "label": "Lowest Latency Route",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     295.0,
+     170.0
+    ],
+    [
+     295.0,
+     65.0
+    ],
+    [
+     570.0,
+     65.0
+    ],
+    [
+     570.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "rtr_us",
+   "target": "dns_us",
+   "label": "Local Forward",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "rtr_eu",
+   "target": "dns_eu",
+   "label": "Local Forward",
+   "kind": "polyline",
+   "points": [
+    [
+     645.0,
+     200.0
+    ],
+    [
+     645.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "master_db",
+   "target": "dns_us",
+   "label": "Zone Replication",
+   "kind": "polyline",
+   "points": [
+    [
+     835.0,
+     170.0
+    ],
+    [
+     745.0,
+     170.0
+    ],
+    [
+     745.0,
+     330.0
+    ],
+    [
+     470.0,
+     330.0
+    ],
+    [
+     470.0,
+     260.0
+    ],
+    [
+     455.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "master_db",
+   "target": "dns_eu",
+   "label": "Zone Replication",
+   "kind": "polyline",
+   "points": [
+    [
+     835.0,
+     170.0
+    ],
+    [
+     770.0,
+     170.0
+    ],
+    [
+     770.0,
+     260.0
+    ],
+    [
+     705.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

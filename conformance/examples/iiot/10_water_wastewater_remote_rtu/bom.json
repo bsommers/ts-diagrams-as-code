@@ -1,0 +1,146 @@
+{
+ "title": "Water & Wastewater Remote RTU Mesh",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "pump_sens",
+   "label": "Well Level & Flow Sensor",
+   "kind": "box",
+   "group": "Remote Lift Stations",
+   "metadata": {
+    "sensor": "Submersible 4-20mA"
+   }
+  },
+  {
+   "id": "solar_rtu",
+   "label": "Solar Powered RTU",
+   "kind": "box",
+   "group": "Remote Lift Stations",
+   "metadata": {
+    "power": "Solar / 24V Batt"
+   }
+  },
+  {
+   "id": "cell_tower",
+   "label": "Cellular LTE-M Tower",
+   "kind": "box",
+   "group": "Cellular Network",
+   "metadata": {
+    "apn": "Private Utility APN"
+   }
+  },
+  {
+   "id": "scada_hub",
+   "label": "Central Utility SCADA",
+   "kind": "box",
+   "group": "Central Utility SCADA",
+   "metadata": {
+    "protocol": "DNP3 over IP"
+   }
+  },
+  {
+   "id": "alert_sys",
+   "label": "Emergency Dialout System",
+   "kind": "box",
+   "group": "Central Utility SCADA",
+   "metadata": {
+    "sms": "SMS / Voice Alert"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "pump_sens",
+   "source_label": "Well Level & Flow Sensor",
+   "target": "solar_rtu",
+   "target_label": "Solar Powered RTU",
+   "protocol": "Analog Input",
+   "label": "Analog Input",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "solar_rtu",
+   "source_label": "Solar Powered RTU",
+   "target": "cell_tower",
+   "target_label": "Cellular LTE-M Tower",
+   "protocol": "DNP3 LTE-M",
+   "label": "DNP3 LTE-M",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cell_tower",
+   "source_label": "Cellular LTE-M Tower",
+   "target": "scada_hub",
+   "target_label": "Central Utility SCADA",
+   "protocol": "IPSec VPN Tunnel",
+   "label": "IPSec VPN Tunnel",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "scada_hub",
+   "source_label": "Central Utility SCADA",
+   "target": "alert_sys",
+   "target_label": "Emergency Dialout System",
+   "protocol": "High Alarm Trigger",
+   "label": "High Alarm Trigger",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Remote Lift Stations",
+   "children": [
+    "pump_sens",
+    "solar_rtu"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Cellular Network",
+   "children": [
+    "cell_tower"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Central Utility SCADA",
+   "children": [
+    "scada_hub",
+    "alert_sys"
+   ],
+   "metadata": {}
+  }
+ ]
+}

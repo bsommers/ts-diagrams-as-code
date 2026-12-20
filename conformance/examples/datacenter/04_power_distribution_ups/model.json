@@ -1,0 +1,321 @@
+{
+ "title": "Datacenter Power Distribution & 2N UPS",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 1790.0,
+  "height": 343.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "utility",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "gen_ats",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "ups_a",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "ups_b",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1060.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "pdu_a",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 1310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "pdu_b",
+   "type": "Shape",
+   "x": 1335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 1560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "rack_feed",
+   "type": "Shape",
+   "x": 1585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "source": "utility",
+   "target": "gen_ats",
+   "label": "Normal Power Feed",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gen_ats",
+   "target": "ups_a",
+   "label": "Conditioned Power",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gen_ats",
+   "target": "ups_b",
+   "label": "Conditioned Power",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     545.0,
+     170.0
+    ],
+    [
+     545.0,
+     254.0
+    ],
+    [
+     820.0,
+     254.0
+    ],
+    [
+     820.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ups_a",
+   "target": "pdu_a",
+   "label": "Isolated Feed A",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     795.0,
+     170.0
+    ],
+    [
+     795.0,
+     226.0
+    ],
+    [
+     1070.0,
+     226.0
+    ],
+    [
+     1070.0,
+     170.0
+    ],
+    [
+     1085.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ups_b",
+   "target": "pdu_b",
+   "label": "Isolated Feed B",
+   "kind": "polyline",
+   "points": [
+    [
+     955.0,
+     170.0
+    ],
+    [
+     1045.0,
+     170.0
+    ],
+    [
+     1045.0,
+     254.0
+    ],
+    [
+     1320.0,
+     254.0
+    ],
+    [
+     1320.0,
+     170.0
+    ],
+    [
+     1335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "pdu_a",
+   "target": "rack_feed",
+   "label": "PDU Whip A",
+   "kind": "polyline",
+   "points": [
+    [
+     1205.0,
+     170.0
+    ],
+    [
+     1295.0,
+     170.0
+    ],
+    [
+     1295.0,
+     240.0
+    ],
+    [
+     1570.0,
+     240.0
+    ],
+    [
+     1570.0,
+     170.0
+    ],
+    [
+     1585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "pdu_b",
+   "target": "rack_feed",
+   "label": "PDU Whip B",
+   "kind": "polyline",
+   "points": [
+    [
+     1455.0,
+     170.0
+    ],
+    [
+     1585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

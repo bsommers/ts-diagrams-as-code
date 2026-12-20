@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1720 431" width="2580" height="646.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arrow-1F1F1F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F1F1F"/>
+    </marker>
+    <marker id="arrow-1F1F1F-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#1F1F1F"/>
+    </marker>
+    <marker id="arrow-6B6B6B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6B6B6B"/>
+    </marker>
+    <marker id="arrow-6B6B6B-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#6B6B6B"/>
+    </marker>
+    <marker id="arrow-444444" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#444444"/>
+    </marker>
+    <marker id="arrow-444444-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#444444"/>
+    </marker>
+    <marker id="arrow-8A8A8A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8A8A8A"/>
+    </marker>
+    <marker id="arrow-8A8A8A-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#8A8A8A"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FAFAFA"/>
+  <path d="M 745 210 C 725 210, 725 151, 705 151" fill="none" stroke="#1F1F1F" stroke-width="4" />
+  <path d="M 555 151 C 510 151, 510 85, 465 85" fill="none" stroke="#1F1F1F" stroke-width="2" />
+  <path d="M 315 85 C 295 85, 300 85, 280 85" fill="none" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 555 151 C 510 151, 510 129, 465 129" fill="none" stroke="#1F1F1F" stroke-width="2" />
+  <path d="M 315 129 C 295 129, 300 129, 280 129" fill="none" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 555 151 C 510 151, 510 173, 465 173" fill="none" stroke="#1F1F1F" stroke-width="2" />
+  <path d="M 315 173 C 295 173, 300 173, 280 173" fill="none" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 555 151 C 510 151, 510 217, 465 217" fill="none" stroke="#1F1F1F" stroke-width="2" />
+  <path d="M 315 217 C 295 217, 300 217, 280 217" fill="none" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 745 210 C 719.25 210, 730.75 313, 705 313" fill="none" stroke="#6B6B6B" stroke-width="4" />
+  <path d="M 555 313 C 510 313, 510 291, 465 291" fill="none" stroke="#6B6B6B" stroke-width="2" />
+  <path d="M 315 291 C 295 291, 300 291, 280 291" fill="none" stroke="#6B6B6B" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 555 313 C 510 313, 510 335, 465 335" fill="none" stroke="#6B6B6B" stroke-width="2" />
+  <path d="M 315 335 C 295 335, 300 335, 280 335" fill="none" stroke="#6B6B6B" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 975 210 C 995 210, 995 173, 1015 173" fill="none" stroke="#444444" stroke-width="4" />
+  <path d="M 1165 173 C 1210 173, 1210 85, 1255 85" fill="none" stroke="#444444" stroke-width="2" />
+  <path d="M 1405 85 C 1425 85, 1420 85, 1440 85" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 1165 173 C 1210 173, 1210 129, 1255 129" fill="none" stroke="#444444" stroke-width="2" />
+  <path d="M 1405 129 C 1425 129, 1420 129, 1440 129" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 1165 173 C 1210 173, 1210 173, 1255 173" fill="none" stroke="#444444" stroke-width="2" />
+  <path d="M 1405 173 C 1425 173, 1420 173, 1440 173" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 1165 173 C 1210 173, 1210 217, 1255 217" fill="none" stroke="#444444" stroke-width="2" />
+  <path d="M 1405 217 C 1425 217, 1420 217, 1440 217" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 1165 173 C 1210 173, 1210 261, 1255 261" fill="none" stroke="#444444" stroke-width="2" />
+  <path d="M 1405 261 C 1425 261, 1420 261, 1440 261" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5,5" />
+  <path d="M 975 210 C 1006.25 210, 983.75 335, 1015 335" fill="none" stroke="#8A8A8A" stroke-width="4" />
+  <path d="M 1165 335 C 1210 335, 1210 335, 1255 335" fill="none" stroke="#8A8A8A" stroke-width="2" />
+  <path d="M 1405 335 C 1425 335, 1420 335, 1440 335" fill="none" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="5,5" />
+  <g id="shape_1">
+    <rect x="745" y="164" width="230" height="92" rx="30" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+    <rect x="749" y="168" width="222" height="84" rx="26" fill="none" stroke="#000000" stroke-width="3" />
+    <text x="860" y="196.3" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Designing Data-Intensive</text>
+    <text x="860" y="215.5" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Applications</text>
+    <text x="860" y="234.7" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="500" font-style="italic" text-anchor="middle">M. Kleppmann</text>
+  </g>
+  <g id="shape_2">
+    <rect x="555" y="124" width="150" height="54" rx="27" fill="#1F1F1F" stroke="#1F1F1F" stroke-width="2" />
+    <text x="630" y="147.42" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Part I</text>
+    <text x="630" y="164.22" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Foundations</text>
+  </g>
+  <g id="shape_3">
+    <rect x="315" y="69" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#1F1F1F" stroke-width="1.6" />
+    <text x="390" y="89.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Reliability</text>
+  </g>
+  <g id="shape_4">
+    <rect x="60" y="71" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="170" y="89.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Faults are not failures</text>
+  </g>
+  <g id="shape_5">
+    <rect x="315" y="113" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#1F1F1F" stroke-width="1.6" />
+    <text x="390" y="133.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Scalability</text>
+  </g>
+  <g id="shape_6">
+    <rect x="60" y="115" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="170" y="133.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Describe load, then percentiles</text>
+  </g>
+  <g id="shape_7">
+    <rect x="315" y="157" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#1F1F1F" stroke-width="1.6" />
+    <text x="390" y="177.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Data Models</text>
+  </g>
+  <g id="shape_8">
+    <rect x="60" y="159" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="170" y="177.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Relational vs document vs graph</text>
+  </g>
+  <g id="shape_9">
+    <rect x="315" y="201" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#1F1F1F" stroke-width="1.6" />
+    <text x="390" y="221.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Storage Engines</text>
+  </g>
+  <g id="shape_10">
+    <rect x="60" y="203" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="170" y="221.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">LSM-trees vs B-trees</text>
+  </g>
+  <g id="shape_11">
+    <rect x="555" y="286" width="150" height="54" rx="27" fill="#6B6B6B" stroke="#6B6B6B" stroke-width="2" />
+    <text x="630" y="309.42" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Part III</text>
+    <text x="630" y="326.22" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Derived Data</text>
+  </g>
+  <g id="shape_12">
+    <rect x="315" y="275" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#6B6B6B" stroke-width="1.6" />
+    <text x="390" y="295.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Batch Processing</text>
+  </g>
+  <g id="shape_13">
+    <rect x="60" y="277" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="170" y="295.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Immutable inputs, rerunnable</text>
+  </g>
+  <g id="shape_14">
+    <rect x="315" y="319" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#6B6B6B" stroke-width="1.6" />
+    <text x="390" y="339.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Stream Processing</text>
+  </g>
+  <g id="shape_15">
+    <rect x="60" y="321" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="170" y="339.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Logs as the source of truth</text>
+  </g>
+  <g id="shape_16">
+    <rect x="1015" y="146" width="150" height="54" rx="27" fill="#444444" stroke="#444444" stroke-width="2" />
+    <text x="1090" y="169.42" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Part II</text>
+    <text x="1090" y="186.22" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Distributed Data</text>
+  </g>
+  <g id="shape_17">
+    <rect x="1255" y="69" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#444444" stroke-width="1.6" />
+    <text x="1330" y="89.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Replication</text>
+  </g>
+  <g id="shape_18">
+    <rect x="1440" y="71" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#444444" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="1550" y="89.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Leader, multi-leader, leaderless</text>
+  </g>
+  <g id="shape_19">
+    <rect x="1255" y="113" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#444444" stroke-width="1.6" />
+    <text x="1330" y="133.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Partitioning</text>
+  </g>
+  <g id="shape_20">
+    <rect x="1440" y="115" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#444444" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="1550" y="133.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Key range vs hash</text>
+  </g>
+  <g id="shape_21">
+    <rect x="1255" y="157" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#444444" stroke-width="1.6" />
+    <text x="1330" y="177.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Transactions</text>
+  </g>
+  <g id="shape_22">
+    <rect x="1440" y="159" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#444444" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="1550" y="177.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Isolation levels differ</text>
+  </g>
+  <g id="shape_23">
+    <rect x="1255" y="201" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#444444" stroke-width="1.6" />
+    <text x="1330" y="221.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Consistency</text>
+  </g>
+  <g id="shape_24">
+    <rect x="1440" y="203" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#444444" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="1550" y="221.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Linearizability costs latency</text>
+  </g>
+  <g id="shape_25">
+    <rect x="1255" y="245" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#444444" stroke-width="1.6" />
+    <text x="1330" y="265.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Consensus</text>
+  </g>
+  <g id="shape_26">
+    <rect x="1440" y="247" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#444444" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="1550" y="265.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">Total order broadcast</text>
+  </g>
+  <g id="shape_27">
+    <rect x="1015" y="308" width="150" height="54" rx="27" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="2" />
+    <text x="1090" y="339.82" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Takeaways</text>
+  </g>
+  <g id="shape_28">
+    <rect x="1255" y="319" width="150" height="32" rx="16" fill="#F2F2F2" stroke="#8A8A8A" stroke-width="1.6" />
+    <text x="1330" y="339.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Trade-offs</text>
+  </g>
+  <g id="shape_29">
+    <rect x="1440" y="321" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1" stroke-dasharray="4,3" />
+    <text x="1550" y="339.13" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" font-style="italic" text-anchor="middle">No one-size database</text>
+  </g>
+</svg>

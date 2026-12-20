@@ -1,0 +1,177 @@
+{
+ "title": "Training pipeline",
+ "theme": "paper",
+ "canvas": {
+  "width": 1252.0,
+  "height": 350.0
+ },
+ "elements": [
+  {
+   "id": "band_1",
+   "type": "Band",
+   "x": 50.0,
+   "y": 46.0,
+   "width": 1152.0,
+   "height": 211.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 70.0,
+   "y": 100.0,
+   "width": 146.0,
+   "height": 70.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 264.0,
+   "y": 100.0,
+   "width": 146.0,
+   "height": 70.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 458.0,
+   "y": 100.0,
+   "width": 146.0,
+   "height": 70.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 652.0,
+   "y": 100.0,
+   "width": 146.0,
+   "height": 70.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 846.0,
+   "y": 100.0,
+   "width": 146.0,
+   "height": 70.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "text_7",
+   "type": "Text",
+   "x": 476.5255546875,
+   "y": 222.0,
+   "width": 108.94889062499999,
+   "height": 15.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "caption_8",
+   "type": "Caption",
+   "x": 324.061279296875,
+   "y": 285.0,
+   "width": 603.87744140625,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "$x_i$",
+   "kind": "polyline",
+   "points": [
+    [
+     216.0,
+     135.0
+    ],
+    [
+     264.0,
+     135.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "$p_i$",
+   "kind": "polyline",
+   "points": [
+    [
+     410.0,
+     135.0
+    ],
+    [
+     458.0,
+     135.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "$L$",
+   "kind": "polyline",
+   "points": [
+    [
+     604.0,
+     135.0
+    ],
+    [
+     652.0,
+     135.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "$g$",
+   "kind": "polyline",
+   "points": [
+    [
+     798.0,
+     135.0
+    ],
+    [
+     846.0,
+     135.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     919.0,
+     170.0
+    ],
+    [
+     919.0,
+     216.0
+    ],
+    [
+     143.0,
+     216.0
+    ],
+    [
+     143.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

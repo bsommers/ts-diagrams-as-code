@@ -1,0 +1,187 @@
+{
+ "title": "Chiplet SoC floorplan with UCIe links (schematic, not to scale)",
+ "total_components": 7,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_3",
+   "label": "HBM",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "HBM",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "HBM",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "HBM",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Compute chiplet A\nCPU cores + cache\n(leading-edge node)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Compute chiplet B\nCPU cores + cache\n(leading-edge node)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "I/O chiplet\nPCIe / CXL, DDR, Ethernet\n(mature node)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_3",
+   "source_label": "HBM",
+   "target": "shape_7",
+   "target_label": "Compute chiplet A\nCPU cores + cache\n(leading-edge node)",
+   "protocol": "HBM PHY",
+   "label": "HBM PHY",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "HBM",
+   "target": "shape_7",
+   "target_label": "Compute chiplet A\nCPU cores + cache\n(leading-edge node)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Compute chiplet B\nCPU cores + cache\n(leading-edge node)",
+   "target": "shape_5",
+   "target_label": "HBM",
+   "protocol": "HBM PHY",
+   "label": "HBM PHY",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Compute chiplet B\nCPU cores + cache\n(leading-edge node)",
+   "target": "shape_6",
+   "target_label": "HBM",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Compute chiplet A\nCPU cores + cache\n(leading-edge node)",
+   "target": "shape_8",
+   "target_label": "Compute chiplet B\nCPU cores + cache\n(leading-edge node)",
+   "protocol": "UCIe",
+   "label": "UCIe",
+   "style": "solid",
+   "color": "#B03060",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Compute chiplet A\nCPU cores + cache\n(leading-edge node)",
+   "target": "shape_9",
+   "target_label": "I/O chiplet\nPCIe / CXL, DDR, Ethernet\n(mature node)",
+   "protocol": "UCIe",
+   "label": "UCIe",
+   "style": "solid",
+   "color": "#B03060",
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Compute chiplet B\nCPU cores + cache\n(leading-edge node)",
+   "target": "shape_9",
+   "target_label": "I/O chiplet\nPCIe / CXL, DDR, Ethernet\n(mature node)",
+   "protocol": "UCIe",
+   "label": "UCIe",
+   "style": "solid",
+   "color": "#B03060",
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "I/O chiplet\nPCIe / CXL, DDR, Ethernet\n(mature node)",
+   "target": "point_10",
+   "target_label": "point_10",
+   "protocol": "PCIe / CXL / DDR / Ethernet",
+   "label": "PCIe / CXL / DDR / Ethernet",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

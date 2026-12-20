@@ -1,0 +1,188 @@
+{
+ "title": "EVPN-VXLAN Datacenter Spine-Leaf Fabric",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "spine1",
+   "label": "Spine Switch 01",
+   "kind": "box",
+   "group": "Spine Layer (Underlay)",
+   "metadata": {
+    "speed": "400GbE QSFP-DD"
+   }
+  },
+  {
+   "id": "spine2",
+   "label": "Spine Switch 02",
+   "kind": "box",
+   "group": "Spine Layer (Underlay)",
+   "metadata": {
+    "speed": "400GbE QSFP-DD"
+   }
+  },
+  {
+   "id": "leaf1",
+   "label": "Leaf 01 (VTEP A)",
+   "kind": "box",
+   "group": "Leaf Layer (Overlay VTEPs)",
+   "metadata": {
+    "vni": "VXLAN 10010"
+   }
+  },
+  {
+   "id": "leaf2",
+   "label": "Leaf 02 (VTEP B)",
+   "kind": "box",
+   "group": "Leaf Layer (Overlay VTEPs)",
+   "metadata": {
+    "vni": "VXLAN 10020"
+   }
+  },
+  {
+   "id": "host1",
+   "label": "Compute Host 01",
+   "kind": "box",
+   "group": "Compute Workloads",
+   "metadata": {
+    "lacp": "Bond0 Active/Active"
+   }
+  },
+  {
+   "id": "host2",
+   "label": "Compute Host 02",
+   "kind": "box",
+   "group": "Compute Workloads",
+   "metadata": {
+    "lacp": "Bond0 Active/Active"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "spine1",
+   "source_label": "Spine Switch 01",
+   "target": "leaf1",
+   "target_label": "Leaf 01 (VTEP A)",
+   "protocol": "100G Underlay",
+   "label": "100G Underlay",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "spine1",
+   "source_label": "Spine Switch 01",
+   "target": "leaf2",
+   "target_label": "Leaf 02 (VTEP B)",
+   "protocol": "100G Underlay",
+   "label": "100G Underlay",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "spine2",
+   "source_label": "Spine Switch 02",
+   "target": "leaf1",
+   "target_label": "Leaf 01 (VTEP A)",
+   "protocol": "100G Underlay",
+   "label": "100G Underlay",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "spine2",
+   "source_label": "Spine Switch 02",
+   "target": "leaf2",
+   "target_label": "Leaf 02 (VTEP B)",
+   "protocol": "100G Underlay",
+   "label": "100G Underlay",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "leaf1",
+   "source_label": "Leaf 01 (VTEP A)",
+   "target": "host1",
+   "target_label": "Compute Host 01",
+   "protocol": "25G MLAG",
+   "label": "25G MLAG",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "leaf2",
+   "source_label": "Leaf 02 (VTEP B)",
+   "target": "host2",
+   "target_label": "Compute Host 02",
+   "protocol": "25G MLAG",
+   "label": "25G MLAG",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Spine Layer (Underlay)",
+   "children": [
+    "spine1",
+    "spine2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Leaf Layer (Overlay VTEPs)",
+   "children": [
+    "leaf1",
+    "leaf2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Compute Workloads",
+   "children": [
+    "host1",
+    "host2"
+   ],
+   "metadata": {}
+  }
+ ]
+}

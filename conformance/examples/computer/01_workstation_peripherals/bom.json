@@ -1,0 +1,187 @@
+{
+ "title": "Professional Workstation Hardware Topology",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "pc_host",
+   "label": "Workstation Host Tower",
+   "kind": "box",
+   "group": "Compute Core",
+   "metadata": {
+    "cpu": "AMD Ryzen 9 7950X",
+    "ram": "64GB DDR5"
+   }
+  },
+  {
+   "id": "display1",
+   "label": "Primary 4K Monitor",
+   "kind": "box",
+   "group": "Display Peripherals",
+   "metadata": {
+    "resolution": "3840x2160 @ 144Hz"
+   }
+  },
+  {
+   "id": "display2",
+   "label": "Secondary Vertical Display",
+   "kind": "box",
+   "group": "Display Peripherals",
+   "metadata": {
+    "resolution": "2160x3840 @ 60Hz"
+   }
+  },
+  {
+   "id": "keyboard",
+   "label": "Custom Mechanical Keyboard",
+   "kind": "box",
+   "group": "Input Devices",
+   "metadata": {
+    "switch": "Hot-Swap Mechanical"
+   }
+  },
+  {
+   "id": "dac",
+   "label": "USB High-Res DAC Audio",
+   "kind": "box",
+   "group": "Audio Hardware",
+   "metadata": {
+    "sample": "32-bit / 384kHz"
+   }
+  },
+  {
+   "id": "backup_ssd",
+   "label": "External NVMe RAID SSD",
+   "kind": "box",
+   "group": "Storage Expansion",
+   "metadata": {
+    "interface": "Thunderbolt 4 40Gbps"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "pc_host",
+   "source_label": "Workstation Host Tower",
+   "target": "display1",
+   "target_label": "Primary 4K Monitor",
+   "protocol": "DisplayPort 2.1",
+   "label": "DisplayPort 2.1",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pc_host",
+   "source_label": "Workstation Host Tower",
+   "target": "display2",
+   "target_label": "Secondary Vertical Display",
+   "protocol": "DisplayPort 1.4",
+   "label": "DisplayPort 1.4",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "keyboard",
+   "source_label": "Custom Mechanical Keyboard",
+   "target": "pc_host",
+   "target_label": "Workstation Host Tower",
+   "protocol": "USB-C 2.0",
+   "label": "USB-C 2.0",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pc_host",
+   "source_label": "Workstation Host Tower",
+   "target": "dac",
+   "target_label": "USB High-Res DAC Audio",
+   "protocol": "USB Audio Class 2",
+   "label": "USB Audio Class 2",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pc_host",
+   "source_label": "Workstation Host Tower",
+   "target": "backup_ssd",
+   "target_label": "External NVMe RAID SSD",
+   "protocol": "Thunderbolt 4",
+   "label": "Thunderbolt 4",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Compute Core",
+   "children": [
+    "pc_host"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Display Peripherals",
+   "children": [
+    "display1",
+    "display2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Input Devices",
+   "children": [
+    "keyboard"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Audio Hardware",
+   "children": [
+    "dac"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Storage Expansion",
+   "children": [
+    "backup_ssd"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "title": "300 mm Fab Automation: MES to AMHS to Tool",
+ "total_components": 10,
+ "total_connections": 11,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Material Control\nSystem (MCS)",
+   "kind": "box",
+   "group": "Fab Host Systems (CIM)",
+   "metadata": {
+    "role": "transport orchestration"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "MES + Real-Time\nDispatcher",
+   "kind": "box",
+   "group": "Fab Host Systems (CIM)",
+   "metadata": {
+    "role": "lot tracking, what-next"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "Equipment Automation\nProgram (EAP)",
+   "kind": "box",
+   "group": "Fab Host Systems (CIM)",
+   "metadata": {
+    "role": "tool host"
+   }
+  },
+  {
+   "id": "shape_5",
+   "label": "FDC / Trace\nData Collector",
+   "kind": "box",
+   "group": "Fab Host Systems (CIM)",
+   "metadata": {
+    "role": "fault detection"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "FOUP Stocker",
+   "kind": "box",
+   "group": "AMHS",
+   "metadata": {
+    "capacity": "hundreds of FOUPs"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "OHT Vehicle\n(ceiling rail)",
+   "kind": "box",
+   "group": "AMHS",
+   "metadata": {
+    "payload": "1 FOUP, 25 wafers"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "Load Port",
+   "kind": "box",
+   "group": "Process Tool",
+   "metadata": {
+    "standard": "SEMI E15.1 / E87"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "Equipment\nController",
+   "kind": "box",
+   "group": "Process Tool",
+   "metadata": {
+    "interfaces": "HSMS, EDA"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "EFEM\nWafer Robot",
+   "kind": "box",
+   "group": "Process Tool",
+   "metadata": {
+    "environment": "mini-environment"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "Process\nChambers",
+   "kind": "box",
+   "group": "Process Tool",
+   "metadata": {
+    "example": "etch or CVD"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_3",
+   "source_label": "MES + Real-Time\nDispatcher",
+   "target": "shape_2",
+   "target_label": "Material Control\nSystem (MCS)",
+   "protocol": "move request",
+   "label": "move request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "MES + Real-Time\nDispatcher",
+   "target": "shape_4",
+   "target_label": "Equipment Automation\nProgram (EAP)",
+   "protocol": "lot start, recipe",
+   "label": "lot start, recipe",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Material Control\nSystem (MCS)",
+   "target": "shape_7",
+   "target_label": "FOUP Stocker",
+   "protocol": "store / retrieve",
+   "label": "store / retrieve",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Material Control\nSystem (MCS)",
+   "target": "shape_8",
+   "target_label": "OHT Vehicle\n(ceiling rail)",
+   "protocol": "transport job",
+   "label": "transport job",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "FOUP Stocker",
+   "target": "shape_8",
+   "target_label": "OHT Vehicle\n(ceiling rail)",
+   "protocol": "FOUP",
+   "label": "FOUP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "OHT Vehicle\n(ceiling rail)",
+   "target": "shape_10",
+   "target_label": "Load Port",
+   "protocol": "E84 hand-off",
+   "label": "E84 hand-off",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Load Port",
+   "target": "shape_12",
+   "target_label": "EFEM\nWafer Robot",
+   "protocol": "E87 dock, open FOUP",
+   "label": "E87 dock, open FOUP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "EFEM\nWafer Robot",
+   "target": "shape_13",
+   "target_label": "Process\nChambers",
+   "protocol": "E90 wafer moves",
+   "label": "E90 wafer moves",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Equipment Automation\nProgram (EAP)",
+   "target": "shape_11",
+   "target_label": "Equipment\nController",
+   "protocol": "SECS/GEM (HSMS)",
+   "label": "SECS/GEM (HSMS)",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "Equipment\nController",
+   "target": "shape_13",
+   "target_label": "Process\nChambers",
+   "protocol": "E40 / E94 jobs",
+   "label": "E40 / E94 jobs",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "Equipment\nController",
+   "target": "shape_5",
+   "target_label": "FDC / Trace\nData Collector",
+   "protocol": "EDA / Interface A",
+   "label": "EDA / Interface A",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Fab Host Systems (CIM)",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "shape_5"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "AMHS",
+   "children": [
+    "shape_7",
+    "shape_8"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_9",
+   "label": "Process Tool",
+   "children": [
+    "shape_10",
+    "shape_11",
+    "shape_12",
+    "shape_13"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "title": "Modern Developer Terminal Toolchain",
+ "theme": "nord",
+ "canvas": {
+  "width": 794.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "terminal",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "tmux",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "neovim",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "git_daemon",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 556.2724609375,
+   "y": 80.0,
+   "width": 177.455078125,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "docker_sock",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "local_db",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "terminal",
+   "target": "tmux",
+   "label": "Launch Terminal",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     200.0
+    ],
+    [
+     145.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tmux",
+   "target": "neovim",
+   "label": "Active Pane",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     270.0,
+     260.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "neovim",
+   "target": "git_daemon",
+   "label": "Git Blame / Commit",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "neovim",
+   "target": "docker_sock",
+   "label": "Test Containers",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "docker_sock",
+   "target": "local_db",
+   "label": "Spin Up DB",
+   "kind": "polyline",
+   "points": [
+    [
+     645.0,
+     200.0
+    ],
+    [
+     645.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "title": "Enterprise SD-WAN Hub-and-Spoke Topology",
+ "theme": "emerald",
+ "canvas": {
+  "width": 785.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 52.779296875,
+   "y": 80.0,
+   "width": 184.44140625,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "vmanage",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "vsmart",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "hub",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 558.58984375,
+   "y": 80.0,
+   "width": 172.8203125,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "branch1",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "branch2",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "vsmart",
+   "target": "hub",
+   "label": "OMP Routing",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     270.0,
+     260.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "vsmart",
+   "target": "branch1",
+   "label": "OMP Policy",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     570.0,
+     260.0
+    ],
+    [
+     570.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "vsmart",
+   "target": "branch2",
+   "label": "OMP Policy",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     585.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "hub",
+   "target": "branch1",
+   "label": "IPsec Tunnel",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "hub",
+   "target": "branch2",
+   "label": "IPsec Tunnel",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     520.0,
+     170.0
+    ],
+    [
+     520.0,
+     260.0
+    ],
+    [
+     585.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

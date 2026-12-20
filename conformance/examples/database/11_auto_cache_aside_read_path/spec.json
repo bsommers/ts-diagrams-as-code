@@ -1,0 +1,101 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Cache-Aside Read and Write Path",
+ "theme": "pastel_light",
+ "direction": "TB",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "Client"
+  },
+  {
+   "id": "shape_2",
+   "label": "Product API",
+   "icon": "api_gateway"
+  },
+  {
+   "id": "shape_3",
+   "label": "In Redis?",
+   "kind": "diamond"
+  },
+  {
+   "id": "shape_4",
+   "label": "Serve Cached Row",
+   "icon": "queue"
+  },
+  {
+   "id": "shape_5",
+   "label": "Read Replica",
+   "kind": "cylinder"
+  },
+  {
+   "id": "shape_6",
+   "label": "SET key, TTL 5 min",
+   "icon": "queue"
+  },
+  {
+   "id": "shape_7",
+   "label": "Admin Service",
+   "icon": "server"
+  },
+  {
+   "id": "shape_8",
+   "label": "Primary DB",
+   "kind": "cylinder"
+  },
+  {
+   "id": "shape_9",
+   "label": "CDC Invalidator",
+   "icon": "serverless"
+  },
+  {
+   "id": "shape_10",
+   "label": "DEL key"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_2",
+   "label": "GET /product"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_3"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_4",
+   "label": "hit"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_5",
+   "label": "miss"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_6",
+   "label": "row"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_8",
+   "label": "UPDATE"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_5",
+   "label": "WAL stream"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_9",
+   "label": "change events"
+  },
+  {
+   "from": "shape_9",
+   "to": "shape_10"
+  }
+ ]
+}

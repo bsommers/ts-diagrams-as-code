@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "title": "Orchestrator-Workers",
+ "theme": "emerald",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "Task\n\"rename API across repo\"",
+   "icon": "user"
+  },
+  {
+   "id": "shape_2",
+   "label": "Orchestrator LLM\ndecides subtasks at run time",
+   "width": 190.0,
+   "height": 80.0,
+   "icon": "agent"
+  },
+  {
+   "id": "shape_3",
+   "label": "Worker 1\nedit file A",
+   "icon": "model"
+  },
+  {
+   "id": "shape_4",
+   "label": "Worker 2\nedit file B",
+   "icon": "model"
+  },
+  {
+   "id": "shape_5",
+   "label": "Worker N\nedit file ...",
+   "icon": "model"
+  },
+  {
+   "id": "shape_6",
+   "label": "Synthesizer\nmerge results",
+   "icon": "workflow"
+  },
+  {
+   "id": "shape_7",
+   "label": "Combined Result",
+   "icon": "document"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_2"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_3",
+   "label": "subtask"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_4",
+   "label": "subtask"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_5",
+   "label": "subtask"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_6",
+   "label": "result"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_6",
+   "label": "result"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_6",
+   "label": "result"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_7"
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "title": "Airflow DAG with Task States and Retries",
+ "theme": "paper",
+ "canvas": {
+  "width": 1757.0,
+  "height": 364.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 122.0,
+   "width": 160.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 301.1376953125,
+   "y": 80.0,
+   "width": 160.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 301.1376953125,
+   "y": 164.0,
+   "width": 160.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 557.275390625,
+   "y": 164.0,
+   "width": 160.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 813.4130859375,
+   "y": 80.0,
+   "width": 160.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 813.4130859375,
+   "y": 164.0,
+   "width": 160.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 1054.55078125,
+   "y": 122.0,
+   "width": 160.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 1295.6884765625,
+   "y": 122.0,
+   "width": 160.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 1536.826171875,
+   "y": 122.0,
+   "width": 160.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 542.275390625,
+   "y": 80.0,
+   "width": 190.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "caption_11",
+   "type": "Caption",
+   "x": 422.3486328125,
+   "y": 246.0,
+   "width": 912.12890625,
+   "height": 37.5,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     220.0,
+     149.0
+    ],
+    [
+     260.56884765625,
+     149.0
+    ],
+    [
+     260.56884765625,
+     107.0
+    ],
+    [
+     301.1376953125,
+     107.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_1",
+   "target": "shape_3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     220.0,
+     149.0
+    ],
+    [
+     260.56884765625,
+     149.0
+    ],
+    [
+     260.56884765625,
+     191.0
+    ],
+    [
+     301.1376953125,
+     191.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     461.1376953125,
+     107.0
+    ],
+    [
+     509.20654296875,
+     107.0
+    ],
+    [
+     509.20654296875,
+     191.0
+    ],
+    [
+     557.275390625,
+     191.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     461.1376953125,
+     191.0
+    ],
+    [
+     557.275390625,
+     191.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_6",
+   "label": "yes",
+   "kind": "polyline",
+   "points": [
+    [
+     717.275390625,
+     191.0
+    ],
+    [
+     813.4130859375,
+     191.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "no",
+   "kind": "polyline",
+   "points": [
+    [
+     717.275390625,
+     191.0
+    ],
+    [
+     765.34423828125,
+     191.0
+    ],
+    [
+     765.34423828125,
+     107.0
+    ],
+    [
+     813.4130859375,
+     107.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     973.4130859375,
+     107.0
+    ],
+    [
+     1013.98193359375,
+     107.0
+    ],
+    [
+     1013.98193359375,
+     149.0
+    ],
+    [
+     1054.55078125,
+     149.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     973.4130859375,
+     191.0
+    ],
+    [
+     1013.98193359375,
+     191.0
+    ],
+    [
+     1013.98193359375,
+     149.0
+    ],
+    [
+     1054.55078125,
+     149.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1214.55078125,
+     149.0
+    ],
+    [
+     1295.6884765625,
+     149.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_9",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1455.6884765625,
+     149.0
+    ],
+    [
+     1536.826171875,
+     149.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_10",
+   "label": "on failure",
+   "kind": "polyline",
+   "points": [
+    [
+     461.1376953125,
+     107.0
+    ],
+    [
+     542.275390625,
+     107.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

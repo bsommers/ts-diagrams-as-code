@@ -1,0 +1,160 @@
+{
+ "title": "Predictive Maintenance Vibration Analysis",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 790.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "sensor_x",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "temp_sensor",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "edge_dsp",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "historian",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "cloud_ml",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "sensor_x",
+   "target": "edge_dsp",
+   "label": "Analog 4-20mA",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "temp_sensor",
+   "target": "edge_dsp",
+   "label": "Modbus RS-485",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     270.0,
+     260.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "edge_dsp",
+   "target": "historian",
+   "label": "OPC UA Stream",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "edge_dsp",
+   "target": "cloud_ml",
+   "label": "MQTT TLS",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

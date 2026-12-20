@@ -1,0 +1,214 @@
+{
+ "title": "Multi-Cloud Active-Passive Disaster Recovery",
+ "total_components": 7,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "dns_mgr",
+   "label": "Global Traffic Manager",
+   "kind": "box",
+   "group": "Traffic Routing",
+   "metadata": {
+    "check": "5s Probe"
+   }
+  },
+  {
+   "id": "aws_alb",
+   "label": "Primary AWS Ingress",
+   "kind": "box",
+   "group": "AWS Primary (Active)",
+   "metadata": {
+    "region": "us-east-1"
+   }
+  },
+  {
+   "id": "aws_app",
+   "label": "AWS ECS Application",
+   "kind": "box",
+   "group": "AWS Primary (Active)",
+   "metadata": {
+    "platform": "Fargate"
+   }
+  },
+  {
+   "id": "aws_db",
+   "label": "AWS Aurora Master",
+   "kind": "box",
+   "group": "AWS Primary (Active)",
+   "metadata": {
+    "ha": "Multi-AZ"
+   }
+  },
+  {
+   "id": "azure_agw",
+   "label": "Secondary Azure Gateway",
+   "kind": "box",
+   "group": "Azure Disaster Recovery",
+   "metadata": {
+    "region": "eastus2"
+   }
+  },
+  {
+   "id": "azure_app",
+   "label": "Azure Container App",
+   "kind": "box",
+   "group": "Azure Disaster Recovery",
+   "metadata": {
+    "platform": "Warm Standby"
+   }
+  },
+  {
+   "id": "azure_db",
+   "label": "Azure Postgres Replica",
+   "kind": "box",
+   "group": "Azure Disaster Recovery",
+   "metadata": {
+    "role": "Read Standby"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "dns_mgr",
+   "source_label": "Global Traffic Manager",
+   "target": "aws_alb",
+   "target_label": "Primary AWS Ingress",
+   "protocol": "Active (Weight 100)",
+   "label": "Active (Weight 100)",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dns_mgr",
+   "source_label": "Global Traffic Manager",
+   "target": "azure_agw",
+   "target_label": "Secondary Azure Gateway",
+   "protocol": "Standby (Weight 0)",
+   "label": "Standby (Weight 0)",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "aws_alb",
+   "source_label": "Primary AWS Ingress",
+   "target": "aws_app",
+   "target_label": "AWS ECS Application",
+   "protocol": "Proxy Route",
+   "label": "Proxy Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "aws_app",
+   "source_label": "AWS ECS Application",
+   "target": "aws_db",
+   "target_label": "AWS Aurora Master",
+   "protocol": "SQL R/W",
+   "label": "SQL R/W",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "azure_agw",
+   "source_label": "Secondary Azure Gateway",
+   "target": "azure_app",
+   "target_label": "Azure Container App",
+   "protocol": "Failover Traffic",
+   "label": "Failover Traffic",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "azure_app",
+   "source_label": "Azure Container App",
+   "target": "azure_db",
+   "target_label": "Azure Postgres Replica",
+   "protocol": "Read Query",
+   "label": "Read Query",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "aws_db",
+   "source_label": "AWS Aurora Master",
+   "target": "azure_db",
+   "target_label": "Azure Postgres Replica",
+   "protocol": "Cross-Cloud Replication",
+   "label": "Cross-Cloud Replication",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Traffic Routing",
+   "children": [
+    "dns_mgr"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "AWS Primary (Active)",
+   "children": [
+    "aws_alb",
+    "aws_app",
+    "aws_db"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Azure Disaster Recovery",
+   "children": [
+    "azure_agw",
+    "azure_app",
+    "azure_db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

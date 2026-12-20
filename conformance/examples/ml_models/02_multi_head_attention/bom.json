@@ -1,0 +1,414 @@
+{
+ "title": "Multi-head scaled dot-product attention",
+ "total_components": 28,
+ "total_connections": 13,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Input** $X$\n$(B, n, d_{model})$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "$Q = X W^Q$\n$(B, h, n, d_k)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "$K = X W^K$\n$(B, h, n, d_k)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "$V = X W^V$\n$(B, h, n, d_k)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**MatMul**\n$S = QK^T$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**Scale**\n$S / \\sqrt{d_k}$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "**Mask**\n$S + M$ (optional)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "**Softmax**\n$\\mathrm{softmax}_j$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "**MatMul**\n$A V$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "**Concat** heads\n$(B, n, h \\cdot d_k)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "**Linear** $W^O$\n$(d_{model}, d_{model})$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "**Output**\n$(B, n, d_{model})$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_19",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_21",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_22",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_23",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_24",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_25",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_26",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_27",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_28",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_29",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_30",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_31",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**Input** $X$\n$(B, n, d_{model})$",
+   "target": "shape_2",
+   "target_label": "$Q = X W^Q$\n$(B, h, n, d_k)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_1",
+   "source_label": "**Input** $X$\n$(B, n, d_{model})$",
+   "target": "shape_3",
+   "target_label": "$K = X W^K$\n$(B, h, n, d_k)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_1",
+   "source_label": "**Input** $X$\n$(B, n, d_{model})$",
+   "target": "shape_4",
+   "target_label": "$V = X W^V$\n$(B, h, n, d_k)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "$Q = X W^Q$\n$(B, h, n, d_k)$",
+   "target": "shape_5",
+   "target_label": "**MatMul**\n$S = QK^T$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "$K = X W^K$\n$(B, h, n, d_k)$",
+   "target": "shape_5",
+   "target_label": "**MatMul**\n$S = QK^T$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**MatMul**\n$S = QK^T$",
+   "target": "shape_6",
+   "target_label": "**Scale**\n$S / \\sqrt{d_k}$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**Scale**\n$S / \\sqrt{d_k}$",
+   "target": "shape_7",
+   "target_label": "**Mask**\n$S + M$ (optional)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Mask**\n$S + M$ (optional)",
+   "target": "shape_8",
+   "target_label": "**Softmax**\n$\\mathrm{softmax}_j$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "**Softmax**\n$\\mathrm{softmax}_j$",
+   "target": "shape_9",
+   "target_label": "**MatMul**\n$A V$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "$V = X W^V$\n$(B, h, n, d_k)$",
+   "target": "shape_9",
+   "target_label": "**MatMul**\n$A V$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "**MatMul**\n$A V$",
+   "target": "shape_10",
+   "target_label": "**Concat** heads\n$(B, n, h \\cdot d_k)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "**Concat** heads\n$(B, n, h \\cdot d_k)$",
+   "target": "shape_11",
+   "target_label": "**Linear** $W^O$\n$(d_{model}, d_{model})$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "**Linear** $W^O$\n$(d_{model}, d_{model})$",
+   "target": "shape_12",
+   "target_label": "**Output**\n$(B, n, d_{model})$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

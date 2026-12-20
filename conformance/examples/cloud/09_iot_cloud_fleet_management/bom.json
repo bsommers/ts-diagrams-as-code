@@ -1,0 +1,226 @@
+{
+ "title": "Cloud IoT Fleet Telemetry & Management",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "fleet",
+   "label": "Connected Vehicle Fleet",
+   "kind": "box",
+   "group": "Edge Devices",
+   "metadata": {
+    "units": "100k Vehicles"
+   }
+  },
+  {
+   "id": "iot_core",
+   "label": "AWS IoT Core Broker",
+   "kind": "box",
+   "group": "IoT Ingest Tier",
+   "metadata": {
+    "protocol": "MQTT v5"
+   }
+  },
+  {
+   "id": "rules",
+   "label": "IoT Rules Engine",
+   "kind": "box",
+   "group": "Processing Tier",
+   "metadata": {
+    "filter": "SQL Evaluation"
+   }
+  },
+  {
+   "id": "shadow",
+   "label": "Device Shadow Store",
+   "kind": "box",
+   "group": "Device State Tier",
+   "metadata": {
+    "format": "JSON Delta"
+   }
+  },
+  {
+   "id": "kinesis",
+   "label": "Kinesis Analytics",
+   "kind": "box",
+   "group": "Streaming Tier",
+   "metadata": {
+    "window": "10s Tumbling"
+   }
+  },
+  {
+   "id": "timescale",
+   "label": "TimescaleDB Cluster",
+   "kind": "box",
+   "group": "Telemetry Storage",
+   "metadata": {
+    "hypertables": "Compressed"
+   }
+  },
+  {
+   "id": "dash",
+   "label": "Grafana Live Telemetry",
+   "kind": "box",
+   "group": "Visualization",
+   "metadata": {
+    "refresh": "1s Stream"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "fleet",
+   "source_label": "Connected Vehicle Fleet",
+   "target": "iot_core",
+   "target_label": "AWS IoT Core Broker",
+   "protocol": "MQTT :8883",
+   "label": "MQTT :8883",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "iot_core",
+   "source_label": "AWS IoT Core Broker",
+   "target": "rules",
+   "target_label": "IoT Rules Engine",
+   "protocol": "Filter Topic",
+   "label": "Filter Topic",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rules",
+   "source_label": "IoT Rules Engine",
+   "target": "shadow",
+   "target_label": "Device Shadow Store",
+   "protocol": "Sync State",
+   "label": "Sync State",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rules",
+   "source_label": "IoT Rules Engine",
+   "target": "kinesis",
+   "target_label": "Kinesis Analytics",
+   "protocol": "High Frequency Stream",
+   "label": "High Frequency Stream",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "kinesis",
+   "source_label": "Kinesis Analytics",
+   "target": "timescale",
+   "target_label": "TimescaleDB Cluster",
+   "protocol": "Batch Insert",
+   "label": "Batch Insert",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "timescale",
+   "source_label": "TimescaleDB Cluster",
+   "target": "dash",
+   "target_label": "Grafana Live Telemetry",
+   "protocol": "SQL Query",
+   "label": "SQL Query",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Edge Devices",
+   "children": [
+    "fleet"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "IoT Ingest Tier",
+   "children": [
+    "iot_core"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Processing Tier",
+   "children": [
+    "rules"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Device State Tier",
+   "children": [
+    "shadow"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Streaming Tier",
+   "children": [
+    "kinesis"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Telemetry Storage",
+   "children": [
+    "timescale"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Visualization",
+   "children": [
+    "dash"
+   ],
+   "metadata": {}
+  }
+ ]
+}

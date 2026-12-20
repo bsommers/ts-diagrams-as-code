@@ -1,0 +1,146 @@
+{
+ "title": "AGV Fleet Telemetry & Traffic Management",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "agv_1",
+   "label": "AGV Unit 01 (Forklift)",
+   "kind": "box",
+   "group": "AGV Vehicles",
+   "metadata": {
+    "battery": "LiFePO4 48V"
+   }
+  },
+  {
+   "id": "agv_2",
+   "label": "AGV Unit 02 (Tugger)",
+   "kind": "box",
+   "group": "AGV Vehicles",
+   "metadata": {
+    "payload": "1000kg"
+   }
+  },
+  {
+   "id": "ap_mesh",
+   "label": "Industrial Wi-Fi 6 APs",
+   "kind": "box",
+   "group": "Facility Mesh",
+   "metadata": {
+    "coverage": "Plant-wide"
+   }
+  },
+  {
+   "id": "fleet_srv",
+   "label": "Fleet Traffic Manager",
+   "kind": "box",
+   "group": "Fleet Control",
+   "metadata": {
+    "algo": "Dynamic Routing"
+   }
+  },
+  {
+   "id": "hmi_disp",
+   "label": "Dispatcher Console",
+   "kind": "box",
+   "group": "Fleet Control",
+   "metadata": {
+    "view": "Realtime Floor Map"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "agv_1",
+   "source_label": "AGV Unit 01 (Forklift)",
+   "target": "ap_mesh",
+   "target_label": "Industrial Wi-Fi 6 APs",
+   "protocol": "Wi-Fi Telemetry",
+   "label": "Wi-Fi Telemetry",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "agv_2",
+   "source_label": "AGV Unit 02 (Tugger)",
+   "target": "ap_mesh",
+   "target_label": "Industrial Wi-Fi 6 APs",
+   "protocol": "Wi-Fi Telemetry",
+   "label": "Wi-Fi Telemetry",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ap_mesh",
+   "source_label": "Industrial Wi-Fi 6 APs",
+   "target": "fleet_srv",
+   "target_label": "Fleet Traffic Manager",
+   "protocol": "MQTT / UDP",
+   "label": "MQTT / UDP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fleet_srv",
+   "source_label": "Fleet Traffic Manager",
+   "target": "hmi_disp",
+   "target_label": "Dispatcher Console",
+   "protocol": "WebSocket UI",
+   "label": "WebSocket UI",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "AGV Vehicles",
+   "children": [
+    "agv_1",
+    "agv_2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Facility Mesh",
+   "children": [
+    "ap_mesh"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Fleet Control",
+   "children": [
+    "fleet_srv",
+    "hmi_disp"
+   ],
+   "metadata": {}
+  }
+ ]
+}

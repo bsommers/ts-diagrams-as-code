@@ -1,0 +1,166 @@
+{
+ "version": 1,
+ "title": "dbt Model Lineage DAG",
+ "theme": "paper",
+ "caption": "**Legend:** grey = sources, blue = staging (view), amber = intermediate (ephemeral/view), green = marts (table/incremental), red = exposures.\ndbt build --select +fct_orders+ runs every upstream and downstream node of one model.",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "raw.orders",
+   "kind": "cylinder",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_2",
+   "label": "raw.customers",
+   "kind": "cylinder",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_3",
+   "label": "raw.payments",
+   "kind": "cylinder",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_4",
+   "label": "raw.web_sessions",
+   "kind": "cylinder",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_5",
+   "label": "stg_orders",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_6",
+   "label": "stg_customers",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_7",
+   "label": "stg_payments",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_8",
+   "label": "stg_sessions",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_9",
+   "label": "int_order_payments",
+   "width": 170.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_10",
+   "label": "int_customer_sessions",
+   "width": 170.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_11",
+   "label": "fct_orders",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_12",
+   "label": "dim_customers",
+   "width": 150.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_13",
+   "label": "fct_daily_revenue",
+   "width": 160.0,
+   "height": 46.0
+  },
+  {
+   "id": "shape_14",
+   "label": "Revenue dashboard",
+   "width": 160.0,
+   "height": 46.0,
+   "icon": "dashboard"
+  },
+  {
+   "id": "shape_15",
+   "label": "Churn model features",
+   "width": 160.0,
+   "height": 46.0,
+   "icon": "model"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_5"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_6"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_7"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_8"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_9"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_9"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_10"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_10"
+  },
+  {
+   "from": "shape_9",
+   "to": "shape_11"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_12"
+  },
+  {
+   "from": "shape_10",
+   "to": "shape_12"
+  },
+  {
+   "from": "shape_11",
+   "to": "shape_13"
+  },
+  {
+   "from": "shape_13",
+   "to": "shape_14"
+  },
+  {
+   "from": "shape_12",
+   "to": "shape_15"
+  },
+  {
+   "from": "shape_11",
+   "to": "shape_15"
+  }
+ ]
+}

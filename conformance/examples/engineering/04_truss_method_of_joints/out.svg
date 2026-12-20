@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 726 665" width="1089" height="997.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-9C2F2F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9C2F2F"/>
+    </marker>
+    <marker id="arrow-9C2F2F-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#9C2F2F"/>
+    </marker>
+    <marker id="arrow-2E6B3F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2E6B3F"/>
+    </marker>
+    <marker id="arrow-2E6B3F-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#2E6B3F"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <path d="M 244 87.23 L 244 168.65" fill="none" stroke="#9C2F2F" stroke-width="2.6" />
+  <path d="M 244 177.23 L 237.76 161.63 L 244 167.09 L 250.24 161.63 Z" fill="#9C2F2F" />
+  <path d="M 492 147.23 L 492 168.65" fill="none" stroke="#9C2F2F" stroke-width="2.6" />
+  <path d="M 492 177.23 L 485.76 161.63 L 492 167.09 L 498.24 161.63 Z" fill="#9C2F2F" />
+  <path d="M 120 480 L 120 452.58" fill="none" stroke="#2E6B3F" stroke-width="2.6" />
+  <path d="M 120 444 L 126.24 459.6 L 120 454.14 L 113.76 459.6 Z" fill="#2E6B3F" />
+  <path d="M 616 480 L 616 452.58" fill="none" stroke="#2E6B3F" stroke-width="2.6" />
+  <path d="M 616 444 L 622.24 459.6 L 616 454.14 L 609.76 459.6 Z" fill="#2E6B3F" />
+  <g id="polyline_1">
+    <path d="M 120 400 L 368 400" fill="none" stroke="#1F2F57" stroke-width="4" stroke-linejoin="round" />
+  </g>
+  <g id="text_2">
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(212.9 424.6) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <path d="M481 158V227H379V645H318L13 221V158H290V0H379V158ZM290 227H68V231L286 536H290Z" transform="translate(219.33 424.6) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(225.77 424.6) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <path d="M481 158V227H379V645H318L13 221V158H290V0H379V158ZM290 227H68V231L286 536H290Z" transform="translate(228.95 424.6) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <text x="235.39" y="424.6" xml:space="preserve" fill="#1F2F57" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="39.71" lengthAdjust="spacingAndGlyphs"> kN (T)</text>
+  </g>
+  <g id="polyline_3">
+    <path d="M 368 400 L 616 400" fill="none" stroke="#1F2F57" stroke-width="4" stroke-linejoin="round" />
+  </g>
+  <g id="text_4">
+    <path d="M448 150C448 230 412 278 295 349V352C388 403 424 436 424 509C424 588 348 647 249 647C139 647 59 590 59 499C59 431 81 390 183 319V316C90 254 46 222 46 142C46 40 130 -12 246 -12C365 -12 448 45 448 150ZM213 300C334 222 364 185 364 121C364 53 312 19 250 19C174 19 124 60 124 150C124 219 156 254 213 300ZM350 511C350 447 330 408 264 368C175 422 137 458 137 517C137 578 179 614 247 614C311 614 350 577 350 511Z" transform="translate(464.12 424.6) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(470.55 424.6) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <path d="M464 599V630H82L42 477L73 474C100 539 108 549 164 549H387L151 -8H230Z" transform="translate(473.74 424.6) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <text x="480.17" y="424.6" xml:space="preserve" fill="#1F2F57" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="39.71" lengthAdjust="spacingAndGlyphs"> kN (T)</text>
+  </g>
+  <g id="polyline_5">
+    <path d="M 120 400 L 244 185.23" fill="none" stroke="#9C2F2F" stroke-width="4" stroke-linejoin="round" />
+  </g>
+  <g id="text_6">
+    <path d="M464 160H435C412 100 399 79 346 79H207L137 76V81L269 206C375 313 432 382 432 471C432 576 353 644 240 644C143 644 75 588 44 491L68 481C105 556 149 579 214 579C291 579 339 531 339 456C339 351 289 288 190 186L38 34V0H432Z" transform="translate(102.35 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M448 150C448 230 412 278 295 349V352C388 403 424 436 424 509C424 588 348 647 249 647C139 647 59 590 59 499C59 431 81 390 183 319V316C90 254 46 222 46 142C46 40 130 -12 246 -12C365 -12 448 45 448 150ZM213 300C334 222 364 185 364 121C364 53 312 19 250 19C174 19 124 60 124 150C124 219 156 254 213 300ZM350 511C350 447 330 408 264 368C175 422 137 458 137 517C137 578 179 614 247 614C311 614 350 577 350 511Z" transform="translate(108.79 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(115.22 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M85 -13C306 -11 450 116 450 374C450 522 389 646 240 646C114 646 39 567 39 432C39 300 110 222 219 222C269 222 305 243 350 284L356 283C334 121 221 32 83 16ZM126 438C126 566 171 612 236 612C324 612 360 523 360 398C360 312 307 281 249 281C166 281 126 345 126 438Z" transform="translate(118.41 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <text x="124.84" y="297.08" xml:space="preserve" fill="#9C2F2F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="41.16" lengthAdjust="spacingAndGlyphs"> kN (C)</text>
+  </g>
+  <g id="polyline_7">
+    <path d="M 244 185.23 L 368 400" fill="none" stroke="#9C2F2F" stroke-width="4" stroke-linejoin="round" />
+  </g>
+  <g id="text_8">
+    <path d="M417 549 433 630H159L97 369L109 354C123 354 128 354 154 352C292 345 370 304 370 179C370 75 307 37 236 37C172 37 139 86 99 86C74 86 59 66 59 43C59 6 97 -13 174 -13C333 -13 443 65 443 219C443 376 320 423 202 432L155 435L182 549Z" transform="translate(322 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(328.44 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M448 150C448 230 412 278 295 349V352C388 403 424 436 424 509C424 588 348 647 249 647C139 647 59 590 59 499C59 431 81 390 183 319V316C90 254 46 222 46 142C46 40 130 -12 246 -12C365 -12 448 45 448 150ZM213 300C334 222 364 185 364 121C364 53 312 19 250 19C174 19 124 60 124 150C124 219 156 254 213 300ZM350 511C350 447 330 408 264 368C175 422 137 458 137 517C137 578 179 614 247 614C311 614 350 577 350 511Z" transform="translate(331.62 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <text x="338.06" y="297.08" xml:space="preserve" fill="#9C2F2F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="41.16" lengthAdjust="spacingAndGlyphs"> kN (C)</text>
+  </g>
+  <g id="polyline_9">
+    <path d="M 368 400 L 492 185.23" fill="none" stroke="#1F2F57" stroke-width="4" stroke-linejoin="round" />
+  </g>
+  <g id="text_10">
+    <path d="M417 549 433 630H159L97 369L109 354C123 354 128 354 154 352C292 345 370 304 370 179C370 75 307 37 236 37C172 37 139 86 99 86C74 86 59 66 59 43C59 6 97 -13 174 -13C333 -13 443 65 443 219C443 376 320 423 202 432L155 435L182 549Z" transform="translate(446 297.08) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(452.44 297.08) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <path d="M448 150C448 230 412 278 295 349V352C388 403 424 436 424 509C424 588 348 647 249 647C139 647 59 590 59 499C59 431 81 390 183 319V316C90 254 46 222 46 142C46 40 130 -12 246 -12C365 -12 448 45 448 150ZM213 300C334 222 364 185 364 121C364 53 312 19 250 19C174 19 124 60 124 150C124 219 156 254 213 300ZM350 511C350 447 330 408 264 368C175 422 137 458 137 517C137 578 179 614 247 614C311 614 350 577 350 511Z" transform="translate(455.62 297.08) scale(0.013 -0.013)" fill="#1F2F57"/>
+    <text x="462.06" y="297.08" xml:space="preserve" fill="#1F2F57" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="39.71" lengthAdjust="spacingAndGlyphs"> kN (T)</text>
+  </g>
+  <g id="polyline_11">
+    <path d="M 492 185.23 L 616 400" fill="none" stroke="#9C2F2F" stroke-width="4" stroke-linejoin="round" />
+  </g>
+  <g id="text_12">
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(570 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M464 599V630H82L42 477L73 474C100 539 108 549 164 549H387L151 -8H230Z" transform="translate(576.43 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(582.87 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M86 498C120 551 157 579 217 579C279 579 319 545 319 486C319 405 248 350 180 350H161V312H181C277 312 362 253 362 164C362 66 301 37 238 37C214 37 200 41 157 63C122 81 114 86 98 86C72 86 59 63 59 42C59 16 81 -13 171 -13C317 -13 444 57 444 194C444 283 377 336 297 361V364C360 404 405 441 405 510C405 586 346 644 244 644C162 644 100 598 63 511Z" transform="translate(586.05 297.08) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <text x="592.49" y="297.08" xml:space="preserve" fill="#9C2F2F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="41.16" lengthAdjust="spacingAndGlyphs"> kN (C)</text>
+  </g>
+  <g id="polyline_13">
+    <path d="M 244 185.23 L 492 185.23" fill="none" stroke="#9C2F2F" stroke-width="4" stroke-linejoin="round" />
+  </g>
+  <g id="text_14">
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(336.18 209.82) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(342.61 209.82) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(349.05 209.82) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M417 549 433 630H159L97 369L109 354C123 354 128 354 154 352C292 345 370 304 370 179C370 75 307 37 236 37C172 37 139 86 99 86C74 86 59 66 59 43C59 6 97 -13 174 -13C333 -13 443 65 443 219C443 376 320 423 202 432L155 435L182 549Z" transform="translate(352.23 209.82) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <text x="358.67" y="209.82" xml:space="preserve" fill="#9C2F2F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="41.16" lengthAdjust="spacingAndGlyphs"> kN (C)</text>
+  </g>
+  <g id="text_16">
+    <text x="96.58" y="391.16" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">A</text>
+  </g>
+  <g id="text_18">
+    <text x="362.58" y="425.16" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">B</text>
+  </g>
+  <g id="text_20">
+    <text x="628.58" y="391.16" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">C</text>
+  </g>
+  <g id="text_22">
+    <text x="218.58" y="186.39" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">D</text>
+  </g>
+  <g id="text_24">
+    <text x="507" y="186.39" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">E</text>
+  </g>
+  <g id="path_26">
+    <path d="M 96 430 L 144 430" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="path_28">
+    <path d="M 592 436 L 640 436" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_31">
+    <path d="M86 498C120 551 157 579 217 579C279 579 319 545 319 486C319 405 248 350 180 350H161V312H181C277 312 362 253 362 164C362 66 301 37 238 37C214 37 200 41 157 63C122 81 114 86 98 86C72 86 59 63 59 42C59 16 81 -13 171 -13C317 -13 444 57 444 194C444 283 377 336 297 361V364C360 404 405 441 405 510C405 586 346 644 244 644C162 644 100 598 63 511Z" transform="translate(254 91.7) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M468 317C468 523 378 642 249 642C104 642 27 510 27 320C27 143 86 -11 247 -11C404 -11 468 146 468 317ZM371 311C371 119 326 25 247 25C167 25 123 121 123 315C123 513 167 608 246 608C328 608 371 514 371 311Z" transform="translate(260.44 91.7) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <text x="266.87" y="91.7" xml:space="preserve" fill="#9C2F2F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="19.5" lengthAdjust="spacingAndGlyphs"> kN</text>
+  </g>
+  <g id="text_34">
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(502 151.7) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <path d="M468 317C468 523 378 642 249 642C104 642 27 510 27 320C27 143 86 -11 247 -11C404 -11 468 146 468 317ZM371 311C371 119 326 25 247 25C167 25 123 121 123 315C123 513 167 608 246 608C328 608 371 514 371 311Z" transform="translate(508.44 151.7) scale(0.013 -0.013)" fill="#9C2F2F"/>
+    <text x="514.87" y="151.7" xml:space="preserve" fill="#9C2F2F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="19.5" lengthAdjust="spacingAndGlyphs"> kN</text>
+  </g>
+  <g id="text_37">
+    <path d="M579 519C579 616 497 657 357 657H122L116 627C196 627 202 608 191 553L103 124C86 40 71 30 -3 30L-9 0H267L272 30C186 30 175 41 192 124L229 302H250C286 302 299 296 314 268C345 207 366 165 441 0H593L599 30C553 30 529 41 507 81C425 236 405 287 369 312V317C456 332 579 378 579 519ZM292 615C315 617 325 618 351 618C450 618 480 569 480 515C480 387 387 342 267 338L236 339Z" transform="translate(132 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M642 0 648 30C588 30 574 53 561 119L482 661H440L94 160C19 46 0 30 -55 30L-62 0H147L154 30C110 30 96 36 96 57C96 76 107 94 121 113L191 219H449L459 129C460 117 461 103 461 87C461 37 430 30 381 30L375 0ZM445 259H215L409 548H412Z" transform="translate(140.45 477.2) scale(0.0091 -0.0091)" fill="#2E6B3F"/>
+    <path d="M658 327V395H62V327ZM658 123V190H62V123Z" transform="translate(150.78 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M464 160H435C412 100 399 79 346 79H207L137 76V81L269 206C375 313 432 382 432 471C432 576 353 644 240 644C143 644 75 588 44 491L68 481C105 556 149 579 214 579C291 579 339 531 339 456C339 351 289 288 190 186L38 34V0H432Z" transform="translate(163.75 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M417 549 433 630H159L97 369L109 354C123 354 128 354 154 352C292 345 370 304 370 179C370 75 307 37 236 37C172 37 139 86 99 86C74 86 59 66 59 43C59 6 97 -13 174 -13C333 -13 443 65 443 219C443 376 320 423 202 432L155 435L182 549Z" transform="translate(170.18 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(176.62 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M468 317C468 523 378 642 249 642C104 642 27 510 27 320C27 143 86 -11 247 -11C404 -11 468 146 468 317ZM371 311C371 119 326 25 247 25C167 25 123 121 123 315C123 513 167 608 246 608C328 608 371 514 371 311Z" transform="translate(179.8 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <text x="186.24" y="474.47" xml:space="preserve" fill="#2E6B3F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="19.5" lengthAdjust="spacingAndGlyphs"> kN</text>
+  </g>
+  <g id="text_40">
+    <path d="M579 519C579 616 497 657 357 657H122L116 627C196 627 202 608 191 553L103 124C86 40 71 30 -3 30L-9 0H267L272 30C186 30 175 41 192 124L229 302H250C286 302 299 296 314 268C345 207 366 165 441 0H593L599 30C553 30 529 41 507 81C425 236 405 287 369 312V317C456 332 579 378 579 519ZM292 615C315 617 325 618 351 618C450 618 480 569 480 515C480 387 387 342 267 338L236 339Z" transform="translate(628 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M567 145C500 84 430 54 352 54C220 54 158 125 158 259C158 479 288 627 442 627C541 627 599 573 594 440H627L674 669H645C629 647 619 633 603 633C578 633 552 670 451 670C248 670 60 515 60 234C60 102 124 -11 305 -11C431 -11 517 46 585 126Z" transform="translate(636.45 477.2) scale(0.0091 -0.0091)" fill="#2E6B3F"/>
+    <path d="M658 327V395H62V327ZM658 123V190H62V123Z" transform="translate(646.55 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(659.52 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M417 549 433 630H159L97 369L109 354C123 354 128 354 154 352C292 345 370 304 370 179C370 75 307 37 236 37C172 37 139 86 99 86C74 86 59 66 59 43C59 6 97 -13 174 -13C333 -13 443 65 443 219C443 376 320 423 202 432L155 435L182 549Z" transform="translate(665.96 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(672.39 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M468 317C468 523 378 642 249 642C104 642 27 510 27 320C27 143 86 -11 247 -11C404 -11 468 146 468 317ZM371 311C371 119 326 25 247 25C167 25 123 121 123 315C123 513 167 608 246 608C328 608 371 514 371 311Z" transform="translate(675.58 474.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <text x="682.01" y="474.47" xml:space="preserve" fill="#2E6B3F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="19.5" lengthAdjust="spacingAndGlyphs"> kN</text>
+  </g>
+  <g id="text_41">
+    <path d="M642 0 648 30C588 30 574 53 561 119L482 661H440L94 160C19 46 0 30 -55 30L-62 0H147L154 30C110 30 96 36 96 57C96 76 107 94 121 113L191 219H449L459 129C460 117 461 103 461 87C461 37 430 30 381 30L375 0ZM445 259H215L409 548H412Z" transform="translate(20 410.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M315 298H312L300 349C286 403 267 447 243 475H228L89 459V429C89 429 104 432 120 432C186 433 203 406 230 322L258 231L186 126C147 70 129 69 125 69C108 69 84 82 62 82C38 82 23 60 23 40C23 15 38 -9 81 -9C141 -9 174 38 206 90L270 194H274L299 93C313 28 335 -10 381 -10C449 -10 491 58 520 102L499 118C472 82 453 62 427 62C396 62 376 99 348 191L327 259L388 356C405 384 419 398 442 398C455 398 478 388 494 388C521 388 540 411 540 435C540 463 528 479 490 479C431 479 391 430 364 382Z" transform="translate(29.24 413.2) scale(0.0091 -0.0091)" fill="#2E6B3F"/>
+    <path d="M658 327V395H62V327ZM658 123V190H62V123Z" transform="translate(38.46 410.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <path d="M468 317C468 523 378 642 249 642C104 642 27 510 27 320C27 143 86 -11 247 -11C404 -11 468 146 468 317ZM371 311C371 119 326 25 247 25C167 25 123 121 123 315C123 513 167 608 246 608C328 608 371 514 371 311Z" transform="translate(51.43 410.47) scale(0.013 -0.013)" fill="#2E6B3F"/>
+    <text x="57.87" y="410.47" xml:space="preserve" fill="#2E6B3F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="19.5" lengthAdjust="spacingAndGlyphs"> kN</text>
+  </g>
+  <g id="text_42">
+    <text x="120" y="534.13" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" textLength="346.8" lengthAdjust="spacingAndGlyphs">Blue: tension (T). Red: compression (C). Equilateral bays of 4 m; </text>
+    <path d="M861 70H821C781 -66 746 -150 621 -150H196V-145L545 315V334L237 725V729H566C700 729 766 699 789 532H828L817 782H69V758L449 282L62 -224V-248H800Z" transform="translate(466.8 535.04) scale(0.015 -0.015)" fill="#000000"/>
+    <path d="M607 494 634 657H118L112 627C193 627 204 613 190 544L101 116C86 42 62 30 -7 30L-13 0H275L280 30C218 30 186 37 186 72C186 81 187 93 190 106L233 320H341C427 320 443 309 427 224H460L506 457H474C457 377 436 358 351 358H240L294 618H444C574 618 578 589 577 494Z" transform="translate(482.84 534.13) scale(0.012 -0.012)" fill="#000000"/>
+    <path d="M315 298H312L300 349C286 403 267 447 243 475H228L89 459V429C89 429 104 432 120 432C186 433 203 406 230 322L258 231L186 126C147 70 129 69 125 69C108 69 84 82 62 82C38 82 23 60 23 40C23 15 38 -9 81 -9C141 -9 174 38 206 90L270 194H274L299 93C313 28 335 -10 381 -10C449 -10 491 58 520 102L499 118C472 82 453 62 427 62C396 62 376 99 348 191L327 259L388 356C405 384 419 398 442 398C455 398 478 388 494 388C521 388 540 411 540 435C540 463 528 479 490 479C431 479 391 430 364 382Z" transform="translate(490.2 536.65) scale(0.0084 -0.0084)" fill="#000000"/>
+    <path d="M658 327V395H62V327ZM658 123V190H62V123Z" transform="translate(498.71 534.13) scale(0.012 -0.012)" fill="#000000"/>
+    <path d="M861 70H821C781 -66 746 -150 621 -150H196V-145L545 315V334L237 725V729H566C700 729 766 699 789 532H828L817 782H69V758L449 282L62 -224V-248H800Z" transform="translate(510.68 535.04) scale(0.015 -0.015)" fill="#000000"/>
+    <path d="M607 494 634 657H118L112 627C193 627 204 613 190 544L101 116C86 42 62 30 -7 30L-13 0H275L280 30C218 30 186 37 186 72C186 81 187 93 190 106L233 320H341C427 320 443 309 427 224H460L506 457H474C457 377 436 358 351 358H240L294 618H444C574 618 578 589 577 494Z" transform="translate(526.72 534.13) scale(0.012 -0.012)" fill="#000000"/>
+    <path d="M251 325C239 405 232 437 210 475H195L53 464V435C53 435 74 437 88 437C149 437 154 388 161 343L220 -9C192 -52 112 -165 93 -165C71 -165 60 -112 22 -112C-1 -112 -17 -125 -17 -155C-17 -192 18 -220 60 -220C136 -220 197 -112 289 15C341 87 398 173 452 268C484 322 496 367 496 406C496 449 470 482 433 482C404 482 389 464 389 443C389 405 438 377 438 351C438 327 429 303 405 264L290 79H284L275 179Z" transform="translate(534.08 536.65) scale(0.0084 -0.0084)" fill="#000000"/>
+    <path d="M658 327V395H62V327ZM658 123V190H62V123Z" transform="translate(542.18 534.13) scale(0.012 -0.012)" fill="#000000"/>
+    <path d="M468 317C468 523 378 642 249 642C104 642 27 510 27 320C27 143 86 -11 247 -11C404 -11 468 146 468 317ZM371 311C371 119 326 25 247 25C167 25 123 121 123 315C123 513 167 608 246 608C328 608 371 514 371 311Z" transform="translate(554.15 534.13) scale(0.012 -0.012)" fill="#000000"/>
+    <text x="560.09" y="534.13" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" textLength="71.38" lengthAdjust="spacingAndGlyphs"> at each joint.</text>
+  </g>
+  <g id="caption_43">
+    <text x="96.09" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="9.16" lengthAdjust="spacingAndGlyphs">F</text>
+    <text x="105.25" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" font-weight="700" textLength="38" lengthAdjust="spacingAndGlyphs">IGURE</text>
+    <text x="143.26" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="17.5" lengthAdjust="spacingAndGlyphs"> 4:</text>
+    <text x="160.76" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="14.17" lengthAdjust="spacingAndGlyphs"> P</text>
+    <text x="174.93" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="12" lengthAdjust="spacingAndGlyphs">IN</text>
+    <text x="186.93" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="5" lengthAdjust="spacingAndGlyphs">-</text>
+    <text x="191.93" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="51.33" lengthAdjust="spacingAndGlyphs">JOINTED</text>
+    <text x="243.26" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="247.43" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="40.67" lengthAdjust="spacingAndGlyphs">TRUSS</text>
+    <text x="288.1" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="292.27" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="30.66" lengthAdjust="spacingAndGlyphs">WITH</text>
+    <text x="322.92" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="327.09" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="52.67" lengthAdjust="spacingAndGlyphs">MEMBER</text>
+    <text x="379.76" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="383.93" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="50" lengthAdjust="spacingAndGlyphs">FORCES</text>
+    <text x="433.93" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="438.1" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="35.33" lengthAdjust="spacingAndGlyphs">FROM</text>
+    <text x="473.43" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="477.59" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="501.59" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="505.76" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="52" lengthAdjust="spacingAndGlyphs">METHOD</text>
+    <text x="557.76" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="561.92" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="16.66" lengthAdjust="spacingAndGlyphs">OF</text>
+    <text x="578.59" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="582.76" y="581.46" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="42.67" lengthAdjust="spacingAndGlyphs">JOINTS</text>
+  </g>
+  <g id="polygon_25">
+    <path d="M 120 407 L 104 430 L 136 430 Z" fill="#EEF0F4" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_27">
+    <path d="M 616 407 L 600 430 L 632 430 Z" fill="#EEF0F4" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_15">
+    <path d="M 127 400 L 126.47 402.68 L 124.95 404.95 L 122.68 406.47 L 120 407 L 117.32 406.47 L 115.05 404.95 L 113.53 402.68 L 113 400 L 113.53 397.32 L 115.05 395.05 L 117.32 393.53 L 120 393 L 122.68 393.53 L 124.95 395.05 L 126.47 397.32 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_17">
+    <path d="M 375 400 L 374.47 402.68 L 372.95 404.95 L 370.68 406.47 L 368 407 L 365.32 406.47 L 363.05 404.95 L 361.53 402.68 L 361 400 L 361.53 397.32 L 363.05 395.05 L 365.32 393.53 L 368 393 L 370.68 393.53 L 372.95 395.05 L 374.47 397.32 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_19">
+    <path d="M 623 400 L 622.47 402.68 L 620.95 404.95 L 618.68 406.47 L 616 407 L 613.32 406.47 L 611.05 404.95 L 609.53 402.68 L 609 400 L 609.53 397.32 L 611.05 395.05 L 613.32 393.53 L 616 393 L 618.68 393.53 L 620.95 395.05 L 622.47 397.32 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_21">
+    <path d="M 251 185.23 L 250.47 187.9 L 248.95 190.18 L 246.68 191.69 L 244 192.23 L 241.32 191.69 L 239.05 190.18 L 237.53 187.9 L 237 185.23 L 237.53 182.55 L 239.05 180.28 L 241.32 178.76 L 244 178.23 L 246.68 178.76 L 248.95 180.28 L 250.47 182.55 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_23">
+    <path d="M 499 185.23 L 498.47 187.9 L 496.95 190.18 L 494.68 191.69 L 492 192.23 L 489.32 191.69 L 487.05 190.18 L 485.53 187.9 L 485 185.23 L 485.53 182.55 L 487.05 180.28 L 489.32 178.76 L 492 178.23 L 494.68 178.76 L 496.95 180.28 L 498.47 182.55 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+</svg>

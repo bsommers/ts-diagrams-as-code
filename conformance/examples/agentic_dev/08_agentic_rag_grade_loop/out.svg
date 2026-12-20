@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1215 396" width="1822.5" height="594">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF79C6"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#FF79C6"/>
+    </marker>
+    <marker id="arrow-BD93F9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BD93F9"/>
+    </marker>
+    <marker id="arrow-BD93F9-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#BD93F9"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#282A36"/>
+  <path d="M 185 130 L 255 130" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 465 130 L 535 130" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 665 130 L 735 130" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 945 130 L 1000 130" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 840 190 L 840 320 L 785 320" fill="none" stroke="#BD93F9" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 655 320 L 600 320 L 600 160" fill="none" stroke="#BD93F9" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 360 70 L 360 55 L 1080 55 L 1080 100" fill="none" stroke="#BD93F9" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 1080 160 L 1080 290" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <g class="badge">
+  <rect x="466.43" y="121" width="67.14" height="18" rx="9" fill="#383A59" />
+  <text x="500" y="133.44" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">needs facts</text>
+</g>
+  <g class="badge">
+  <rect x="670.6" y="115.5" width="58.81" height="29" rx="9" fill="#383A59" />
+  <text x="700" y="127.19" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600"><tspan x="700" dy="0">top-k</tspan> <tspan x="700" dy="12.5">passages</tspan></text>
+</g>
+  <g class="badge">
+  <rect x="946.71" y="121" width="51.58" height="18" rx="9" fill="#383A59" />
+  <text x="972.5" y="133.44" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">relevant</text>
+</g>
+  <g class="badge">
+  <rect x="805.87" y="246" width="68.26" height="18" rx="9" fill="#383A59" />
+  <text x="840" y="258.44" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">not relevant</text>
+</g>
+  <g class="badge">
+  <rect x="587.93" y="311" width="62.14" height="18" rx="9" fill="#383A59" />
+  <text x="619" y="323.44" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">new query</text>
+</g>
+  <g class="badge">
+  <rect x="687.27" y="46" width="65.47" height="18" rx="9" fill="#383A59" />
+  <text x="720" y="58.44" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">no retrieval</text>
+</g>
+  <g id="shape_1">
+    <rect x="55" y="100" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(108.6, 109.8) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="120" y="146.87" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">User Question</text>
+  </g>
+  <g id="shape_2">
+    <path d="M 360 70 L 465 130 L 360 190 L 255 130 Z" fill="#383A59" stroke="#BD93F9" stroke-width="2"/>
+    <text x="360" y="126.67" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="360" dy="0">Agent: retrieve</tspan> <tspan x="360" dy="15.6">or answer directly?</tspan></text>
+  </g>
+  <g id="shape_3">
+    <rect x="535" y="100" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <g class="icon icon-vector_db" transform="translate(588.6, 109.8) scale(0.95)">
+  <ellipse cx="12" cy="5" rx="7" ry="2.5" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <path d="M 5 5 V 19 C 5 20.5 19 20.5 19 19 V 5" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <circle cx="9" cy="11" r="1.2" fill="#FF79C6"/>
+  <circle cx="15" cy="13" r="1.2" fill="#FF79C6"/>
+  <circle cx="11" cy="16" r="1.2" fill="#FF79C6"/>
+  <line x1="9" y1="11" x2="15" y2="13" stroke="#FF79C6" stroke-width="1.2"/>
+  <line x1="15" y1="13" x2="11" y2="16" stroke="#FF79C6" stroke-width="1.2"/>
+</g>
+    <text x="600" y="146.87" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Retriever</text>
+  </g>
+  <g id="shape_4">
+    <path d="M 840 70 L 945 130 L 840 190 L 735 130 Z" fill="#383A59" stroke="#BD93F9" stroke-width="2"/>
+    <text x="840" y="126.67" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="840" dy="0">Relevance Grader</tspan> <tspan x="840" dy="15.6">LLM judge</tspan></text>
+  </g>
+  <g id="shape_5">
+    <rect x="1000" y="100" width="160" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <g class="icon icon-model" transform="translate(1068.6, 103.2) scale(0.95)">
+  <path d="M 12 2 L 14 8 L 20 10 L 14 12 L 12 18 L 10 12 L 4 10 L 10 8 Z" fill="none" stroke="#FF79C6" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 18 2 L 18.8 4.2 L 21 5 L 18.8 5.8 L 18 8 L 17.2 5.8 L 15 5 L 17.2 4.2 Z" fill="none" stroke="#FF79C6" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="1080" y="139.33" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1080" dy="0">Answer Generator</tspan> <tspan x="1080" dy="14.4">grounded in passages</tspan></text>
+  </g>
+  <g id="shape_6">
+    <rect x="1000" y="290" width="160" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(1068.6, 299.8) scale(0.95)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#FF79C6" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="1080" y="336.87" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Answer + citations</text>
+  </g>
+  <g id="shape_7">
+    <rect x="655" y="290" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <g class="icon icon-model" transform="translate(708.6, 293.2) scale(0.95)">
+  <path d="M 12 2 L 14 8 L 20 10 L 14 12 L 12 18 L 10 12 L 4 10 L 10 8 Z" fill="none" stroke="#FF79C6" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 18 2 L 18.8 4.2 L 21 5 L 18.8 5.8 L 18 8 L 17.2 5.8 L 15 5 L 17.2 4.2 Z" fill="none" stroke="#FF79C6" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="720" y="329.33" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="720" dy="0">Query Rewriter</tspan> <tspan x="720" dy="14.4">LLM</tspan></text>
+  </g>
+</svg>

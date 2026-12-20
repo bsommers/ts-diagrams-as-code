@@ -1,0 +1,212 @@
+{
+ "title": "Global Enterprise Multi-Region Network Backbone",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "us_dc",
+   "label": "Americas On-Prem DC",
+   "kind": "box",
+   "group": "Americas Region",
+   "metadata": {
+    "location": "Chicago, IL"
+   }
+  },
+  {
+   "id": "us_vpc",
+   "label": "AWS US-East VPC",
+   "kind": "box",
+   "group": "Americas Region",
+   "metadata": {
+    "cidr": "10.10.0.0/16"
+   }
+  },
+  {
+   "id": "eu_dc",
+   "label": "Europe On-Prem DC",
+   "kind": "box",
+   "group": "Europe Region",
+   "metadata": {
+    "location": "Frankfurt, DE"
+   }
+  },
+  {
+   "id": "eu_vpc",
+   "label": "AWS EU-Central VPC",
+   "kind": "box",
+   "group": "Europe Region",
+   "metadata": {
+    "cidr": "10.20.0.0/16"
+   }
+  },
+  {
+   "id": "ap_vpc",
+   "label": "AWS AP-East VPC",
+   "kind": "box",
+   "group": "Asia-Pacific Region",
+   "metadata": {
+    "cidr": "10.30.0.0/16"
+   }
+  },
+  {
+   "id": "cloud_wan",
+   "label": "AWS Cloud WAN Backbone",
+   "kind": "box",
+   "group": "Global Core",
+   "metadata": {
+    "bgp": "ASN 64512"
+   }
+  },
+  {
+   "id": "sec_hub",
+   "label": "Security Hub & Audit",
+   "kind": "box",
+   "group": "Governance",
+   "metadata": {
+    "audit": "Real-Time CIS"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "us_dc",
+   "source_label": "Americas On-Prem DC",
+   "target": "us_vpc",
+   "target_label": "AWS US-East VPC",
+   "protocol": "DirectConnect 10G",
+   "label": "DirectConnect 10G",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "eu_dc",
+   "source_label": "Europe On-Prem DC",
+   "target": "eu_vpc",
+   "target_label": "AWS EU-Central VPC",
+   "protocol": "DirectConnect 10G",
+   "label": "DirectConnect 10G",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "us_vpc",
+   "source_label": "AWS US-East VPC",
+   "target": "cloud_wan",
+   "target_label": "AWS Cloud WAN Backbone",
+   "protocol": "Core Route",
+   "label": "Core Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "eu_vpc",
+   "source_label": "AWS EU-Central VPC",
+   "target": "cloud_wan",
+   "target_label": "AWS Cloud WAN Backbone",
+   "protocol": "Core Route",
+   "label": "Core Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ap_vpc",
+   "source_label": "AWS AP-East VPC",
+   "target": "cloud_wan",
+   "target_label": "AWS Cloud WAN Backbone",
+   "protocol": "Core Route",
+   "label": "Core Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cloud_wan",
+   "source_label": "AWS Cloud WAN Backbone",
+   "target": "sec_hub",
+   "target_label": "Security Hub & Audit",
+   "protocol": "VPC Flow Logs",
+   "label": "VPC Flow Logs",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Americas Region",
+   "children": [
+    "us_dc",
+    "us_vpc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Europe Region",
+   "children": [
+    "eu_dc",
+    "eu_vpc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Asia-Pacific Region",
+   "children": [
+    "ap_vpc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Global Core",
+   "children": [
+    "cloud_wan"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Governance",
+   "children": [
+    "sec_hub"
+   ],
+   "metadata": {}
+  }
+ ]
+}

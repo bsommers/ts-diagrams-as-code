@@ -1,0 +1,179 @@
+{
+ "title": "Continuous Deployment & Release Gating",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "developer",
+   "label": "Software Engineer",
+   "kind": "box",
+   "group": "Engineering",
+   "metadata": {
+    "git": "feature-branch"
+   }
+  },
+  {
+   "id": "pr_merge",
+   "label": "Pull Request Peer Review",
+   "kind": "box",
+   "group": "Engineering",
+   "metadata": {
+    "approvals": "2 Senior Engineers"
+   }
+  },
+  {
+   "id": "ci_runner",
+   "label": "GitHub Actions CI Pipeline",
+   "kind": "box",
+   "group": "Build & Test",
+   "metadata": {
+    "matrix": "Tests & Linting"
+   }
+  },
+  {
+   "id": "sast_gate",
+   "label": "SonarQube & Snyk Security Gate",
+   "kind": "box",
+   "group": "Quality Gates",
+   "metadata": {
+    "threshold": "Zero High Vulnerabilities"
+   }
+  },
+  {
+   "id": "canary",
+   "label": "Canary Deployment (10%)",
+   "kind": "box",
+   "group": "Production Rollout",
+   "metadata": {
+    "duration": "1 Hour Bake"
+   }
+  },
+  {
+   "id": "prod_fleet",
+   "label": "Full Production Cluster",
+   "kind": "box",
+   "group": "Production Rollout",
+   "metadata": {
+    "traffic": "100% Live Users"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "developer",
+   "source_label": "Software Engineer",
+   "target": "pr_merge",
+   "target_label": "Pull Request Peer Review",
+   "protocol": "Open Pull Request",
+   "label": "Open Pull Request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pr_merge",
+   "source_label": "Pull Request Peer Review",
+   "target": "ci_runner",
+   "target_label": "GitHub Actions CI Pipeline",
+   "protocol": "Trigger CI Test Suite",
+   "label": "Trigger CI Test Suite",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ci_runner",
+   "source_label": "GitHub Actions CI Pipeline",
+   "target": "sast_gate",
+   "target_label": "SonarQube & Snyk Security Gate",
+   "protocol": "Scan Dependencies & Code",
+   "label": "Scan Dependencies & Code",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sast_gate",
+   "source_label": "SonarQube & Snyk Security Gate",
+   "target": "canary",
+   "target_label": "Canary Deployment (10%)",
+   "protocol": "Deploy to Canary",
+   "label": "Deploy to Canary",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "canary",
+   "source_label": "Canary Deployment (10%)",
+   "target": "prod_fleet",
+   "target_label": "Full Production Cluster",
+   "protocol": "Promote Release",
+   "label": "Promote Release",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Engineering",
+   "children": [
+    "developer",
+    "pr_merge"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Build & Test",
+   "children": [
+    "ci_runner"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Quality Gates",
+   "children": [
+    "sast_gate"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Production Rollout",
+   "children": [
+    "canary",
+    "prod_fleet"
+   ],
+   "metadata": {}
+  }
+ ]
+}

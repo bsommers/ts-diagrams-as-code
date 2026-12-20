@@ -1,0 +1,119 @@
+{
+ "title": "Alignment, grid and units",
+ "theme": "paper",
+ "canvas": {
+  "width": 690.0,
+  "height": 382.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 60.0,
+   "width": 120.0,
+   "height": 45.35433070866142,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 210.0,
+   "y": 60.0,
+   "width": 120.0,
+   "height": 45.35433070866142,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 360.0,
+   "y": 60.0,
+   "width": 120.0,
+   "height": 45.35433070866142,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 510.0,
+   "y": 60.0,
+   "width": 120.0,
+   "height": 45.35433070866142,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 200.0,
+   "width": 90.0,
+   "height": 40.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 180.0,
+   "y": 170.0,
+   "width": 90.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 300.0,
+   "y": 140.0,
+   "width": 90.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 450.0,
+   "y": 210.0,
+   "width": 160.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 500.0,
+   "y": 160.0,
+   "width": 110.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 540.0,
+   "y": 110.0,
+   "width": 70.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 60.0,
+   "y": 260.0,
+   "width": 202.58203125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "caption_12",
+   "type": "Caption",
+   "x": 115.496337890625,
+   "y": 303.0,
+   "width": 459.00732421875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

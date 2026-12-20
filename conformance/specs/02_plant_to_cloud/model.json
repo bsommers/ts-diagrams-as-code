@@ -1,0 +1,202 @@
+{
+ "title": "Plant floor to cloud",
+ "theme": "iiot_light",
+ "canvas": {
+  "width": 1255.0,
+  "height": 420.0
+ },
+ "elements": [
+  {
+   "id": "plant",
+   "type": "Group",
+   "x": 60.0,
+   "y": 94.71739130434781,
+   "width": 650.0,
+   "height": 230.0,
+   "parent": null
+  },
+  {
+   "id": "line1",
+   "type": "Group",
+   "x": 85.0,
+   "y": 154.7173913043478,
+   "width": 390.0,
+   "height": 145.0,
+   "parent": "plant"
+  },
+  {
+   "id": "sensor",
+   "type": "Shape",
+   "x": 110.0,
+   "y": 214.7173913043478,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "line1"
+  },
+  {
+   "id": "plc",
+   "type": "Shape",
+   "x": 320.0,
+   "y": 214.7173913043478,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "line1"
+  },
+  {
+   "id": "gateway",
+   "type": "Shape",
+   "x": 555.0,
+   "y": 197.2173913043478,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "plant"
+  },
+  {
+   "id": "cloud",
+   "type": "Group",
+   "x": 804.4775390625,
+   "y": 80.0,
+   "width": 390.0,
+   "height": 259.4347826086956,
+   "parent": null
+  },
+  {
+   "id": "broker",
+   "type": "Shape",
+   "x": 829.4775390625,
+   "y": 197.2173913043478,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "cloud"
+  },
+  {
+   "id": "historian",
+   "type": "Shape",
+   "x": 1039.4775390625,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 74.43478260869566,
+   "parent": "cloud"
+  },
+  {
+   "id": "dashboard",
+   "type": "Shape",
+   "x": 1039.4775390625,
+   "y": 254.43478260869566,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "cloud"
+  }
+ ],
+ "edges": [
+  {
+   "source": "sensor",
+   "target": "plc",
+   "label": "4-20 mA",
+   "kind": "polyline",
+   "points": [
+    [
+     240.0,
+     244.7173913043478
+    ],
+    [
+     320.0,
+     244.7173913043478
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "plc",
+   "target": "gateway",
+   "label": "OPC UA",
+   "kind": "polyline",
+   "points": [
+    [
+     450.0,
+     244.7173913043478
+    ],
+    [
+     502.5,
+     244.7173913043478
+    ],
+    [
+     502.5,
+     227.2173913043478
+    ],
+    [
+     555.0,
+     227.2173913043478
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gateway",
+   "target": "broker",
+   "label": "Sparkplug B",
+   "kind": "polyline",
+   "points": [
+    [
+     685.0,
+     227.2173913043478
+    ],
+    [
+     829.4775390625,
+     227.2173913043478
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "broker",
+   "target": "historian",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     959.4775390625,
+     227.2173913043478
+    ],
+    [
+     999.4775390625,
+     227.2173913043478
+    ],
+    [
+     999.4775390625,
+     177.2173913043478
+    ],
+    [
+     1039.4775390625,
+     177.2173913043478
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "broker",
+   "target": "dashboard",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     959.4775390625,
+     227.2173913043478
+    ],
+    [
+     999.4775390625,
+     227.2173913043478
+    ],
+    [
+     999.4775390625,
+     284.4347826086956
+    ],
+    [
+     1039.4775390625,
+     284.4347826086956
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

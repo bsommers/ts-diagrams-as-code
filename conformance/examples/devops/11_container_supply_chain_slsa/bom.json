@@ -1,0 +1,323 @@
+{
+ "title": "Container image supply chain: source to admission, with SLSA build levels",
+ "total_components": 15,
+ "total_connections": 13,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**1 Source**\ngit commit (signed)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "**2 Build**\nhermetic, ephemeral builder",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Image**\nsha256 digest",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**4 Sign + attest**\ncosign keyless",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**5 Registry**\nimage + signature\n+ attestations",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**3a SBOM**\nSPDX / CycloneDX",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "**3b Provenance**\nin-toto, SLSA predicate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Identity\nOIDC -> Fulcio cert",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Transparency log\nRekor",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "**6 Admission policy**\nverify signature, provenance\n>= L3, SBOM present,\nno critical CVE",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "**7 Deploy**\nrun by digest only",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "Rejected\nPod not created",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "**L1  provenance exists**\nProvenance says who built what from which\nsource (stage 3b). Unsigned, so it helps\nvisibility, not trust.",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "**L2  signed, hosted build**\nA hosted platform signs the provenance\n(stage 4) and the signature is logged. Edits\nafter the build are detectable.",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "**L3  hardened build**\nIsolated, ephemeral builder; signing keys not\nreachable by build steps (stage 2). Provenance\ncannot be forged. Admission requires L3 (6).",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**1 Source**\ngit commit (signed)",
+   "target": "shape_2",
+   "target_label": "**2 Build**\nhermetic, ephemeral builder",
+   "protocol": "commit sha",
+   "label": "commit sha",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**2 Build**\nhermetic, ephemeral builder",
+   "target": "shape_3",
+   "target_label": "**Image**\nsha256 digest",
+   "protocol": "push",
+   "label": "push",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Image**\nsha256 digest",
+   "target": "shape_4",
+   "target_label": "**4 Sign + attest**\ncosign keyless",
+   "protocol": "digest",
+   "label": "digest",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**4 Sign + attest**\ncosign keyless",
+   "target": "shape_5",
+   "target_label": "**5 Registry**\nimage + signature\n+ attestations",
+   "protocol": "signature +\nattestations",
+   "label": "signature +\nattestations",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**2 Build**\nhermetic, ephemeral builder",
+   "target": "shape_6",
+   "target_label": "**3a SBOM**\nSPDX / CycloneDX",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**2 Build**\nhermetic, ephemeral builder",
+   "target": "shape_7",
+   "target_label": "**3b Provenance**\nin-toto, SLSA predicate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**3a SBOM**\nSPDX / CycloneDX",
+   "target": "shape_4",
+   "target_label": "**4 Sign + attest**\ncosign keyless",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**3b Provenance**\nin-toto, SLSA predicate",
+   "target": "shape_4",
+   "target_label": "**4 Sign + attest**\ncosign keyless",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Identity\nOIDC -> Fulcio cert",
+   "target": "shape_4",
+   "target_label": "**4 Sign + attest**\ncosign keyless",
+   "protocol": "short-lived cert",
+   "label": "short-lived cert",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**4 Sign + attest**\ncosign keyless",
+   "target": "shape_9",
+   "target_label": "Transparency log\nRekor",
+   "protocol": "log entry",
+   "label": "log entry",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**5 Registry**\nimage + signature\n+ attestations",
+   "target": "shape_10",
+   "target_label": "**6 Admission policy**\nverify signature, provenance\n>= L3, SBOM present,\nno critical CVE",
+   "protocol": "pull + verify",
+   "label": "pull + verify",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "**6 Admission policy**\nverify signature, provenance\n>= L3, SBOM present,\nno critical CVE",
+   "target": "shape_11",
+   "target_label": "**7 Deploy**\nrun by digest only",
+   "protocol": "pass",
+   "label": "pass",
+   "style": "solid",
+   "color": "#2E7D4F",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "**6 Admission policy**\nverify signature, provenance\n>= L3, SBOM present,\nno critical CVE",
+   "target": "shape_12",
+   "target_label": "Rejected\nPod not created",
+   "protocol": "fail",
+   "label": "fail",
+   "style": "dashed",
+   "color": "#B03060",
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

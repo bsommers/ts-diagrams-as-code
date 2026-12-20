@@ -1,0 +1,198 @@
+{
+ "title": "C4 System Context: Retail Internet Banking",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 1130.0,
+  "height": 602.0
+ },
+ "elements": [
+  {
+   "id": "customer",
+   "type": "Shape",
+   "x": 380.0,
+   "y": 40.0,
+   "width": 230.0,
+   "height": 92.0,
+   "parent": null
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 40.0,
+   "y": 185.0,
+   "width": 600.0,
+   "height": 377.0,
+   "parent": null
+  },
+  {
+   "id": "banking",
+   "type": "Shape",
+   "x": 380.0,
+   "y": 250.0,
+   "width": 230.0,
+   "height": 92.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "mainframe",
+   "type": "Shape",
+   "x": 380.0,
+   "y": 440.0,
+   "width": 230.0,
+   "height": 92.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "staff",
+   "type": "Shape",
+   "x": 70.0,
+   "y": 440.0,
+   "width": 230.0,
+   "height": 92.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "idp",
+   "type": "Shape",
+   "x": 860.0,
+   "y": 40.0,
+   "width": 230.0,
+   "height": 92.0,
+   "parent": null
+  },
+  {
+   "id": "email",
+   "type": "Shape",
+   "x": 860.0,
+   "y": 250.0,
+   "width": 230.0,
+   "height": 92.0,
+   "parent": null
+  },
+  {
+   "id": "credit",
+   "type": "Shape",
+   "x": 860.0,
+   "y": 440.0,
+   "width": 230.0,
+   "height": 92.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "customer",
+   "target": "banking",
+   "label": "views accounts, pays [HTTPS]",
+   "kind": "polyline",
+   "points": [
+    [
+     495.0,
+     132.0
+    ],
+    [
+     495.0,
+     250.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "banking",
+   "target": "mainframe",
+   "label": "reads / posts [XML over MQ]",
+   "kind": "polyline",
+   "points": [
+    [
+     495.0,
+     342.0
+    ],
+    [
+     495.0,
+     440.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "banking",
+   "target": "email",
+   "label": "sends statements [SMTP]",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     296.0
+    ],
+    [
+     860.0,
+     296.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "banking",
+   "target": "idp",
+   "label": "verifies TPPs [mTLS]",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     268.4
+    ],
+    [
+     845.0,
+     268.4
+    ],
+    [
+     845.0,
+     147.0
+    ],
+    [
+     929.0,
+     147.0
+    ],
+    [
+     929.0,
+     132.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "staff",
+   "target": "mainframe",
+   "label": "uses [3270]",
+   "kind": "polyline",
+   "points": [
+    [
+     300.0,
+     486.0
+    ],
+    [
+     380.0,
+     486.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "mainframe",
+   "target": "credit",
+   "label": "checks credit [REST]",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     486.0
+    ],
+    [
+     860.0,
+     486.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

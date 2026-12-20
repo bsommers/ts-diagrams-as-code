@@ -1,0 +1,270 @@
+{
+ "title": "Leaf-Spine Clos Datacenter Network",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 810.0,
+  "height": 485.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "spine1",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "spine2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 320.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 325.0,
+   "parent": null
+  },
+  {
+   "id": "leaf1",
+   "type": "Shape",
+   "x": 345.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "leaf2",
+   "type": "Shape",
+   "x": 345.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "leaf3",
+   "type": "Shape",
+   "x": 345.0,
+   "y": 320.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 580.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "pod1",
+   "type": "Shape",
+   "x": 605.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "pod2",
+   "type": "Shape",
+   "x": 605.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "leaf1",
+   "target": "spine1",
+   "label": "ECMP Route",
+   "kind": "polyline",
+   "points": [
+    [
+     345.0,
+     170.0
+    ],
+    [
+     205.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "leaf1",
+   "target": "spine2",
+   "label": "ECMP Route",
+   "kind": "polyline",
+   "points": [
+    [
+     345.0,
+     170.0
+    ],
+    [
+     275.0,
+     170.0
+    ],
+    [
+     275.0,
+     260.0
+    ],
+    [
+     205.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "leaf2",
+   "target": "spine1",
+   "label": "ECMP Route",
+   "kind": "polyline",
+   "points": [
+    [
+     345.0,
+     260.0
+    ],
+    [
+     275.0,
+     260.0
+    ],
+    [
+     275.0,
+     170.0
+    ],
+    [
+     205.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "leaf2",
+   "target": "spine2",
+   "label": "ECMP Route",
+   "kind": "polyline",
+   "points": [
+    [
+     345.0,
+     260.0
+    ],
+    [
+     205.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "leaf3",
+   "target": "spine1",
+   "label": "ECMP Route",
+   "kind": "polyline",
+   "points": [
+    [
+     345.0,
+     350.0
+    ],
+    [
+     275.0,
+     350.0
+    ],
+    [
+     275.0,
+     170.0
+    ],
+    [
+     205.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "leaf3",
+   "target": "spine2",
+   "label": "ECMP Route",
+   "kind": "polyline",
+   "points": [
+    [
+     345.0,
+     350.0
+    ],
+    [
+     275.0,
+     350.0
+    ],
+    [
+     275.0,
+     260.0
+    ],
+    [
+     205.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "pod1",
+   "target": "leaf1",
+   "label": "TOR Trunk",
+   "kind": "polyline",
+   "points": [
+    [
+     605.0,
+     170.0
+    ],
+    [
+     465.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "pod2",
+   "target": "leaf2",
+   "label": "TOR Trunk",
+   "kind": "polyline",
+   "points": [
+    [
+     605.0,
+     260.0
+    ],
+    [
+     465.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

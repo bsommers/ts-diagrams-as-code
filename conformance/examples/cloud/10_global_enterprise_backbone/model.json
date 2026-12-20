@@ -1,0 +1,246 @@
+{
+ "title": "Global Enterprise Multi-Region Network Backbone",
+ "theme": "iiot_dark_gold",
+ "canvas": {
+  "width": 1290.0,
+  "height": 410.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "us_dc",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "us_vpc",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "eu_dc",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "eu_vpc",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "ap_vpc",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "cloud_wan",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1060.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "sec_hub",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  }
+ ],
+ "edges": [
+  {
+   "source": "us_dc",
+   "target": "us_vpc",
+   "label": "DirectConnect 10G",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     200.0
+    ],
+    [
+     145.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "eu_dc",
+   "target": "eu_vpc",
+   "label": "DirectConnect 10G",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "us_vpc",
+   "target": "cloud_wan",
+   "label": "Core Route",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     295.0,
+     260.0
+    ],
+    [
+     295.0,
+     330.0
+    ],
+    [
+     820.0,
+     330.0
+    ],
+    [
+     820.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "eu_vpc",
+   "target": "cloud_wan",
+   "label": "Core Route",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     260.0
+    ],
+    [
+     820.0,
+     260.0
+    ],
+    [
+     820.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ap_vpc",
+   "target": "cloud_wan",
+   "label": "Core Route",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cloud_wan",
+   "target": "sec_hub",
+   "label": "VPC Flow Logs",
+   "kind": "polyline",
+   "points": [
+    [
+     955.0,
+     170.0
+    ],
+    [
+     1085.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

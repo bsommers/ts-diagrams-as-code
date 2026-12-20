@@ -1,0 +1,229 @@
+{
+ "title": "GraphRAG & Knowledge Graph Augmented LLM",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 1290.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "raw_corpus",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "extractor",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "neo4j",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "graph_retriever",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "synth_llm",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1060.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "analyst",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  }
+ ],
+ "edges": [
+  {
+   "source": "raw_corpus",
+   "target": "extractor",
+   "label": "Document Chunks",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "extractor",
+   "target": "neo4j",
+   "label": "Merge Cypher Triples",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "analyst",
+   "target": "graph_retriever",
+   "label": "Natural Language Query",
+   "kind": "polyline",
+   "points": [
+    [
+     1085.0,
+     160.0
+    ],
+    [
+     1020.0,
+     160.0
+    ],
+    [
+     1020.0,
+     170.0
+    ],
+    [
+     955.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "graph_retriever",
+   "target": "neo4j",
+   "label": "Execute Graph Traversal",
+   "kind": "polyline",
+   "points": [
+    [
+     835.0,
+     170.0
+    ],
+    [
+     705.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "graph_retriever",
+   "target": "synth_llm",
+   "label": "Sub-graph Context",
+   "kind": "polyline",
+   "points": [
+    [
+     895.0,
+     200.0
+    ],
+    [
+     895.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "synth_llm",
+   "target": "analyst",
+   "label": "Grounded Graph Synthesis",
+   "kind": "polyline",
+   "points": [
+    [
+     955.0,
+     260.0
+    ],
+    [
+     1020.0,
+     260.0
+    ],
+    [
+     1020.0,
+     180.0
+    ],
+    [
+     1085.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

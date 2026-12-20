@@ -1,0 +1,162 @@
+{
+ "title": "High-Performance Compute Storage Pipeline",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "cpu_host",
+   "label": "AMD Threadripper PRO 64-Core",
+   "kind": "box",
+   "group": "Compute Subsystem",
+   "metadata": {
+    "pcie": "128 Lanes PCIe Gen5"
+   }
+  },
+  {
+   "id": "gpu_accel",
+   "label": "NVIDIA RTX 6000 Ada GPU",
+   "kind": "box",
+   "group": "Compute Subsystem",
+   "metadata": {
+    "vram": "48GB ECC GDDR6"
+   }
+  },
+  {
+   "id": "nvme_raid",
+   "label": "4x Micron 9400 Enterprise NVMe",
+   "kind": "box",
+   "group": "Storage Subsystem",
+   "metadata": {
+    "bandwidth": "28 GB/s Read"
+   }
+  },
+  {
+   "id": "nic_100g",
+   "label": "ConnectX-6 100GbE NIC",
+   "kind": "box",
+   "group": "Network Subsystem",
+   "metadata": {
+    "protocol": "RoCEv2 RDMA"
+   }
+  },
+  {
+   "id": "nvme_over_fabrics",
+   "label": "Remote NVMe-oF Target",
+   "kind": "box",
+   "group": "Network Subsystem",
+   "metadata": {
+    "latency": "15 microseconds"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "cpu_host",
+   "source_label": "AMD Threadripper PRO 64-Core",
+   "target": "gpu_accel",
+   "target_label": "NVIDIA RTX 6000 Ada GPU",
+   "protocol": "PCIe 5.0 x16",
+   "label": "PCIe 5.0 x16",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gpu_accel",
+   "source_label": "NVIDIA RTX 6000 Ada GPU",
+   "target": "nvme_raid",
+   "target_label": "4x Micron 9400 Enterprise NVMe",
+   "protocol": "GPUDirect Storage (GDS)",
+   "label": "GPUDirect Storage (GDS)",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cpu_host",
+   "source_label": "AMD Threadripper PRO 64-Core",
+   "target": "nvme_raid",
+   "target_label": "4x Micron 9400 Enterprise NVMe",
+   "protocol": "NVMe Driver",
+   "label": "NVMe Driver",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gpu_accel",
+   "source_label": "NVIDIA RTX 6000 Ada GPU",
+   "target": "nic_100g",
+   "target_label": "ConnectX-6 100GbE NIC",
+   "protocol": "RDMA Direct Pass",
+   "label": "RDMA Direct Pass",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "nic_100g",
+   "source_label": "ConnectX-6 100GbE NIC",
+   "target": "nvme_over_fabrics",
+   "target_label": "Remote NVMe-oF Target",
+   "protocol": "100GbE Fiber Link",
+   "label": "100GbE Fiber Link",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Compute Subsystem",
+   "children": [
+    "cpu_host",
+    "gpu_accel"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Storage Subsystem",
+   "children": [
+    "nvme_raid"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Network Subsystem",
+   "children": [
+    "nic_100g",
+    "nvme_over_fabrics"
+   ],
+   "metadata": {}
+  }
+ ]
+}

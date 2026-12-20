@@ -1,0 +1,200 @@
+{
+ "title": "Coding-Agent Harness",
+ "total_components": 8,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Developer\nprompt and approvals",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Memory\ninstruction files,\nsaved notes",
+   "kind": "box",
+   "group": "Harness: agent loop",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Context Window\nsystem prompt, history,\ntool results",
+   "kind": "box",
+   "group": "Harness: agent loop",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "LLM\nnext message or\ntool call",
+   "kind": "box",
+   "group": "Harness: agent loop",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Permission Policy\nallow / ask / deny",
+   "kind": "box",
+   "group": "Harness: agent loop",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Shell\ntests, build",
+   "kind": "box",
+   "group": "Sandbox: execution boundary",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "File Edits\nworking tree",
+   "kind": "box",
+   "group": "Sandbox: execution boundary",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "MCP Servers\nexternal tools",
+   "kind": "box",
+   "group": "Sandbox: execution boundary",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "Developer\nprompt and approvals",
+   "target": "shape_4",
+   "target_label": "Context Window\nsystem prompt, history,\ntool results",
+   "protocol": "task",
+   "label": "task",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Permission Policy\nallow / ask / deny",
+   "target": "shape_1",
+   "target_label": "Developer\nprompt and approvals",
+   "protocol": "ask",
+   "label": "ask",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Memory\ninstruction files,\nsaved notes",
+   "target": "shape_4",
+   "target_label": "Context Window\nsystem prompt, history,\ntool results",
+   "protocol": "load at start",
+   "label": "load at start",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Context Window\nsystem prompt, history,\ntool results",
+   "target": "shape_5",
+   "target_label": "LLM\nnext message or\ntool call",
+   "protocol": "prompt",
+   "label": "prompt",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "LLM\nnext message or\ntool call",
+   "target": "shape_6",
+   "target_label": "Permission Policy\nallow / ask / deny",
+   "protocol": "tool call",
+   "label": "tool call",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Permission Policy\nallow / ask / deny",
+   "target": "group_7",
+   "target_label": "Sandbox: execution boundary",
+   "protocol": "approved",
+   "label": "approved",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "group_7",
+   "source_label": "Sandbox: execution boundary",
+   "target": "shape_4",
+   "target_label": "Context Window\nsystem prompt, history,\ntool results",
+   "protocol": "tool results",
+   "label": "tool results",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_2",
+   "label": "Harness: agent loop",
+   "children": [
+    "shape_3",
+    "shape_4",
+    "shape_5",
+    "shape_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Sandbox: execution boundary",
+   "children": [
+    "shape_8",
+    "shape_9",
+    "shape_10"
+   ],
+   "metadata": {}
+  }
+ ]
+}

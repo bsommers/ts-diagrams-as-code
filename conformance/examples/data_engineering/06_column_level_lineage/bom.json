@@ -1,0 +1,334 @@
+{
+ "title": "Column-Level Lineage",
+ "total_components": 16,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "order_id",
+   "kind": "box",
+   "group": "raw.orders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "customer_id",
+   "kind": "box",
+   "group": "raw.orders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "amount_cents",
+   "kind": "box",
+   "group": "raw.orders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "ts",
+   "kind": "box",
+   "group": "raw.orders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "id",
+   "kind": "box",
+   "group": "raw.customers",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "country_code",
+   "kind": "box",
+   "group": "raw.customers",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "order_id",
+   "kind": "box",
+   "group": "stg_orders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "customer_id",
+   "kind": "box",
+   "group": "stg_orders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "amount_usd = amount_cents / 100",
+   "kind": "box",
+   "group": "stg_orders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "ordered_at = cast(ts)",
+   "kind": "box",
+   "group": "stg_orders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "customer_id = id",
+   "kind": "box",
+   "group": "stg_customers",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "country = upper(country_code)",
+   "kind": "box",
+   "group": "stg_customers",
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "order_count = count(order_id)",
+   "kind": "box",
+   "group": "fct_daily_revenue",
+   "metadata": {}
+  },
+  {
+   "id": "shape_19",
+   "label": "country (via join)",
+   "kind": "box",
+   "group": "fct_daily_revenue",
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "revenue_usd = sum(amount_usd)",
+   "kind": "box",
+   "group": "fct_daily_revenue",
+   "metadata": {}
+  },
+  {
+   "id": "shape_21",
+   "label": "order_date = date(ordered_at)",
+   "kind": "box",
+   "group": "fct_daily_revenue",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "order_id",
+   "target": "shape_10",
+   "target_label": "order_id",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "customer_id",
+   "target": "shape_11",
+   "target_label": "customer_id",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "amount_cents",
+   "target": "shape_12",
+   "target_label": "amount_usd = amount_cents / 100",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "ts",
+   "target": "shape_13",
+   "target_label": "ordered_at = cast(ts)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "id",
+   "target": "shape_15",
+   "target_label": "customer_id = id",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "country_code",
+   "target": "shape_16",
+   "target_label": "country = upper(country_code)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "order_id",
+   "target": "shape_18",
+   "target_label": "order_count = count(order_id)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_16",
+   "source_label": "country = upper(country_code)",
+   "target": "shape_19",
+   "target_label": "country (via join)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "amount_usd = amount_cents / 100",
+   "target": "shape_20",
+   "target_label": "revenue_usd = sum(amount_usd)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "ordered_at = cast(ts)",
+   "target": "shape_21",
+   "target_label": "order_date = date(ordered_at)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "raw.orders",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "shape_5"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "raw.customers",
+   "children": [
+    "shape_7",
+    "shape_8"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_9",
+   "label": "stg_orders",
+   "children": [
+    "shape_10",
+    "shape_11",
+    "shape_12",
+    "shape_13"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_14",
+   "label": "stg_customers",
+   "children": [
+    "shape_15",
+    "shape_16"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_17",
+   "label": "fct_daily_revenue",
+   "children": [
+    "shape_18",
+    "shape_19",
+    "shape_20",
+    "shape_21"
+   ],
+   "metadata": {}
+  }
+ ]
+}

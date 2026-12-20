@@ -1,0 +1,373 @@
+{
+ "title": "Terraform Plan and Apply: Desired State, Recorded State, Real Infrastructure",
+ "theme": "solarized_light",
+ "canvas": {
+  "width": 1474.0,
+  "height": 520.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 22.3623046875,
+   "y": 60.0,
+   "width": 255.275390625,
+   "height": 255.0,
+   "parent": null
+  },
+  {
+   "id": "config",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 120.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "tfvars",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 230.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 330.0,
+   "y": 60.0,
+   "width": 810.0,
+   "height": 185.0,
+   "parent": null
+  },
+  {
+   "id": "init",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 140.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "plan",
+   "type": "Shape",
+   "x": 565.0,
+   "y": 140.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "review",
+   "type": "Shape",
+   "x": 775.0,
+   "y": 120.0,
+   "width": 130.0,
+   "height": 100.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "apply",
+   "type": "Shape",
+   "x": 965.0,
+   "y": 140.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 330.0,
+   "y": 315.0,
+   "width": 810.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "state",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 375.0,
+   "width": 760.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 1210.0,
+   "y": 60.0,
+   "width": 240.0,
+   "height": 317.5,
+   "parent": null
+  },
+  {
+   "id": "api",
+   "type": "Shape",
+   "x": 1235.0,
+   "y": 120.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "infra",
+   "type": "Shape",
+   "x": 1235.0,
+   "y": 250.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "text_5",
+   "type": "Text",
+   "x": 1255.092041015625,
+   "y": 325.0,
+   "width": 149.81591796875,
+   "height": 27.5,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "config",
+   "target": "init",
+   "label": "read",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     150.0
+    ],
+    [
+     295.0,
+     150.0
+    ],
+    [
+     295.0,
+     170.0
+    ],
+    [
+     355.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tfvars",
+   "target": "init",
+   "label": "read",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     260.0
+    ],
+    [
+     295.0,
+     260.0
+    ],
+    [
+     295.0,
+     170.0
+    ],
+    [
+     355.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "init",
+   "target": "plan",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     505.0,
+     170.0
+    ],
+    [
+     565.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "plan",
+   "target": "review",
+   "label": "tfplan",
+   "kind": "polyline",
+   "points": [
+    [
+     715.0,
+     170.0
+    ],
+    [
+     775.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "review",
+   "target": "apply",
+   "label": "approved",
+   "kind": "polyline",
+   "points": [
+    [
+     905.0,
+     170.0
+    ],
+    [
+     965.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "review",
+   "target": "config",
+   "label": "changes requested",
+   "kind": "polyline",
+   "points": [
+    [
+     840.0,
+     120.0
+    ],
+    [
+     840.0,
+     105.0
+    ],
+    [
+     150.0,
+     105.0
+    ],
+    [
+     150.0,
+     120.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "init",
+   "target": "state",
+   "label": "configure backend",
+   "kind": "polyline",
+   "points": [
+    [
+     430.0,
+     200.0
+    ],
+    [
+     430.0,
+     287.5
+    ],
+    [
+     431.0,
+     287.5
+    ],
+    [
+     431.0,
+     375.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "plan",
+   "target": "state",
+   "label": "read state",
+   "kind": "polyline",
+   "points": [
+    [
+     640.0,
+     200.0
+    ],
+    [
+     640.0,
+     375.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "apply",
+   "target": "state",
+   "label": "lock, write new state",
+   "kind": "polyline",
+   "points": [
+    [
+     1040.0,
+     200.0
+    ],
+    [
+     1040.0,
+     287.5
+    ],
+    [
+     1039.0,
+     287.5
+    ],
+    [
+     1039.0,
+     375.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "apply",
+   "target": "api",
+   "label": "create / update / destroy",
+   "kind": "polyline",
+   "points": [
+    [
+     1115.0,
+     170.0
+    ],
+    [
+     1175.0,
+     170.0
+    ],
+    [
+     1175.0,
+     150.0
+    ],
+    [
+     1235.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "api",
+   "target": "infra",
+   "label": "reconcile",
+   "kind": "polyline",
+   "points": [
+    [
+     1330.0,
+     180.0
+    ],
+    [
+     1330.0,
+     250.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

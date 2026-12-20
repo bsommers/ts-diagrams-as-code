@@ -1,0 +1,205 @@
+{
+ "title": "Global Edge CDN & Origin Distribution",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "user_na",
+   "label": "North America Clients",
+   "kind": "box",
+   "group": "Global Users",
+   "metadata": {
+    "latency": "<15ms"
+   }
+  },
+  {
+   "id": "user_eu",
+   "label": "Europe Clients",
+   "kind": "box",
+   "group": "Global Users",
+   "metadata": {
+    "latency": "<20ms"
+   }
+  },
+  {
+   "id": "dns",
+   "label": "Route 53 Global DNS",
+   "kind": "box",
+   "group": "Routing Tier",
+   "metadata": {
+    "routing": "Geolocation"
+   }
+  },
+  {
+   "id": "cdn",
+   "label": "CloudFront CDN Edge",
+   "kind": "box",
+   "group": "Edge Infrastructure",
+   "metadata": {
+    "cache": "TTL 86400s"
+   }
+  },
+  {
+   "id": "waf",
+   "label": "AWS WAF Perimeter",
+   "kind": "box",
+   "group": "Edge Infrastructure",
+   "metadata": {
+    "rules": "OWASP Top 10"
+   }
+  },
+  {
+   "id": "s3_static",
+   "label": "S3 Static Assets",
+   "kind": "box",
+   "group": "Origin Tier",
+   "metadata": {
+    "bucket": "prod-web-assets"
+   }
+  },
+  {
+   "id": "alb_api",
+   "label": "Regional API Origin",
+   "kind": "box",
+   "group": "Origin Tier",
+   "metadata": {
+    "vpc": "us-east-1 VPC"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "user_na",
+   "source_label": "North America Clients",
+   "target": "dns",
+   "target_label": "Route 53 Global DNS",
+   "protocol": "DNS Query",
+   "label": "DNS Query",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "user_eu",
+   "source_label": "Europe Clients",
+   "target": "dns",
+   "target_label": "Route 53 Global DNS",
+   "protocol": "DNS Query",
+   "label": "DNS Query",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dns",
+   "source_label": "Route 53 Global DNS",
+   "target": "cdn",
+   "target_label": "CloudFront CDN Edge",
+   "protocol": "Anycast IP",
+   "label": "Anycast IP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cdn",
+   "source_label": "CloudFront CDN Edge",
+   "target": "waf",
+   "target_label": "AWS WAF Perimeter",
+   "protocol": "Filter Threats",
+   "label": "Filter Threats",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cdn",
+   "source_label": "CloudFront CDN Edge",
+   "target": "s3_static",
+   "target_label": "S3 Static Assets",
+   "protocol": "Static Cache",
+   "label": "Static Cache",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cdn",
+   "source_label": "CloudFront CDN Edge",
+   "target": "alb_api",
+   "target_label": "Regional API Origin",
+   "protocol": "API Forward",
+   "label": "API Forward",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Global Users",
+   "children": [
+    "user_na",
+    "user_eu"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Routing Tier",
+   "children": [
+    "dns"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Edge Infrastructure",
+   "children": [
+    "cdn",
+    "waf"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Origin Tier",
+   "children": [
+    "s3_static",
+    "alb_api"
+   ],
+   "metadata": {}
+  }
+ ]
+}

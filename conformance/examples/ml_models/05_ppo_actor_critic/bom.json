@@ -1,0 +1,240 @@
+{
+ "title": "PPO actor-critic agent-environment loop",
+ "total_components": 10,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Shared encoder**\n$s_t \\to h_t$\n$(B, d_{obs}) \\to (B, d_h)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**Actor** $\\pi_\\theta(a \\mid s)$\nlogits $(B, |A|)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**Critic** $V_\\phi(s)$\nvalue $(B, 1)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**Sample**\n$a_t \\sim \\pi_\\theta$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "**Environment**\n$s_{t+1}, r_t = \\mathrm{step}(s_t, a_t)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "**Rollout buffer**\n$(s_t, a_t, r_t, \\log\\pi_{old}, V_t)$\n$T$ steps $\\times$ $N$ envs",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "**GAE**\n$A_t = \\sum_l (\\gamma\\lambda)^l \\delta_{t+l}$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "**PPO loss**\n$L = -L^{CLIP} + c_1 L^{V} - c_2 H[\\pi]$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "**Update**\nAdam, $K$ epochs\nminibatches",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_3",
+   "source_label": "**Shared encoder**\n$s_t \\to h_t$\n$(B, d_{obs}) \\to (B, d_h)$",
+   "target": "shape_4",
+   "target_label": "**Actor** $\\pi_\\theta(a \\mid s)$\nlogits $(B, |A|)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Shared encoder**\n$s_t \\to h_t$\n$(B, d_{obs}) \\to (B, d_h)$",
+   "target": "shape_5",
+   "target_label": "**Critic** $V_\\phi(s)$\nvalue $(B, 1)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Actor** $\\pi_\\theta(a \\mid s)$\nlogits $(B, |A|)$",
+   "target": "shape_6",
+   "target_label": "**Sample**\n$a_t \\sim \\pi_\\theta$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**Sample**\n$a_t \\sim \\pi_\\theta$",
+   "target": "shape_7",
+   "target_label": "**Environment**\n$s_{t+1}, r_t = \\mathrm{step}(s_t, a_t)$",
+   "protocol": "action $a_t$",
+   "label": "action $a_t$",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Environment**\n$s_{t+1}, r_t = \\mathrm{step}(s_t, a_t)$",
+   "target": "shape_3",
+   "target_label": "**Shared encoder**\n$s_t \\to h_t$\n$(B, d_{obs}) \\to (B, d_h)$",
+   "protocol": "state $s_{t+1}$, reward $r_t$",
+   "label": "state $s_{t+1}$, reward $r_t$",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Environment**\n$s_{t+1}, r_t = \\mathrm{step}(s_t, a_t)$",
+   "target": "shape_8",
+   "target_label": "**Rollout buffer**\n$(s_t, a_t, r_t, \\log\\pi_{old}, V_t)$\n$T$ steps $\\times$ $N$ envs",
+   "protocol": "transitions",
+   "label": "transitions",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "**Rollout buffer**\n$(s_t, a_t, r_t, \\log\\pi_{old}, V_t)$\n$T$ steps $\\times$ $N$ envs",
+   "target": "shape_9",
+   "target_label": "**GAE**\n$A_t = \\sum_l (\\gamma\\lambda)^l \\delta_{t+l}$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "**GAE**\n$A_t = \\sum_l (\\gamma\\lambda)^l \\delta_{t+l}$",
+   "target": "shape_10",
+   "target_label": "**PPO loss**\n$L = -L^{CLIP} + c_1 L^{V} - c_2 H[\\pi]$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "**PPO loss**\n$L = -L^{CLIP} + c_1 L^{V} - c_2 H[\\pi]$",
+   "target": "shape_11",
+   "target_label": "**Update**\nAdam, $K$ epochs\nminibatches",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "**Update**\nAdam, $K$ epochs\nminibatches",
+   "target": "shape_3",
+   "target_label": "**Shared encoder**\n$s_t \\to h_t$\n$(B, d_{obs}) \\to (B, d_h)$",
+   "protocol": "new $\\theta, \\phi$",
+   "label": "new $\\theta, \\phi$",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

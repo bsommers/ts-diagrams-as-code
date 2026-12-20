@@ -1,0 +1,426 @@
+{
+ "title": "Multi-Business-Unit Cloud Landing Zone and Operating Model",
+ "total_components": 17,
+ "total_connections": 12,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**Cloud Centre of Excellence**\npolicy and standards",
+   "kind": "box",
+   "group": "Operating Model",
+   "metadata": {
+    "team": "CCoE"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "**Platform Engineering**\nlanding zone as code",
+   "kind": "box",
+   "group": "Operating Model",
+   "metadata": {
+    "team": "Platform"
+   }
+  },
+  {
+   "id": "shape_5",
+   "label": "**Control Tower**\npreventive guardrails",
+   "kind": "box",
+   "group": "Management Account",
+   "metadata": {
+    "service": "AWS Control Tower"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "**Account Vending**\nAFT pipeline",
+   "kind": "box",
+   "group": "Management Account",
+   "metadata": {
+    "service": "Account Factory for Terraform"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "**FinOps & Budgets**\nshowback per BU",
+   "kind": "box",
+   "group": "Management Account",
+   "metadata": {
+    "service": "Cost Explorer + CUR"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "**Log Archive**\nimmutable, 7 years",
+   "kind": "box",
+   "group": "Security OU",
+   "metadata": {
+    "account": "log-archive"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "**Security Tooling**\nGuardDuty, Security Hub",
+   "kind": "box",
+   "group": "Security OU",
+   "metadata": {
+    "account": "audit"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "**Retail BU: Prod**\n14 accounts",
+   "kind": "box",
+   "group": "Workloads OU: Retail and Wholesale BUs",
+   "metadata": {
+    "bu": "Retail",
+    "env": "prod"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "**Wholesale BU: Prod**\n6 accounts (acquired)",
+   "kind": "box",
+   "group": "Workloads OU: Retail and Wholesale BUs",
+   "metadata": {
+    "bu": "Wholesale",
+    "env": "prod"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "**Retail BU: Non-prod**\n22 accounts",
+   "kind": "box",
+   "group": "Workloads OU: Retail and Wholesale BUs",
+   "metadata": {
+    "bu": "Retail",
+    "env": "non-prod"
+   }
+  },
+  {
+   "id": "shape_15",
+   "label": "**Shared Data Platform**\nlakehouse accounts",
+   "kind": "box",
+   "group": "Workloads OU: Retail and Wholesale BUs",
+   "metadata": {
+    "bu": "Group Data",
+    "env": "prod"
+   }
+  },
+  {
+   "id": "shape_17",
+   "label": "**Network Hub**\nTransit Gateway, egress",
+   "kind": "box",
+   "group": "Infrastructure OU",
+   "metadata": {
+    "account": "network"
+   }
+  },
+  {
+   "id": "shape_18",
+   "label": "**Shared Services**\nDNS, directory, CI runners",
+   "kind": "box",
+   "group": "Infrastructure OU",
+   "metadata": {
+    "account": "shared-services"
+   }
+  },
+  {
+   "id": "shape_20",
+   "label": "**Okta (Wholesale BU)**\nacquired directory",
+   "kind": "box",
+   "group": "Identity Federation",
+   "metadata": {
+    "idp": "Okta"
+   }
+  },
+  {
+   "id": "shape_21",
+   "label": "**Microsoft Entra ID**\ncorporate directory",
+   "kind": "box",
+   "group": "Identity Federation",
+   "metadata": {
+    "idp": "Entra ID"
+   }
+  },
+  {
+   "id": "shape_22",
+   "label": "**IAM Identity Center**\npermission sets",
+   "kind": "box",
+   "group": "Identity Federation",
+   "metadata": {
+    "service": "AWS IAM Identity Center"
+   }
+  },
+  {
+   "id": "shape_24",
+   "label": "**Corporate Data Centre**\nSAP, mainframe",
+   "kind": "box",
+   "group": "On-Premises",
+   "metadata": {
+    "site": "Dallas DC1"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "**Cloud Centre of Excellence**\npolicy and standards",
+   "target": "shape_5",
+   "target_label": "**Control Tower**\npreventive guardrails",
+   "protocol": "guardrails",
+   "label": "guardrails",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Cloud Centre of Excellence**\npolicy and standards",
+   "target": "shape_3",
+   "target_label": "**Platform Engineering**\nlanding zone as code",
+   "protocol": "standards",
+   "label": "standards",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Platform Engineering**\nlanding zone as code",
+   "target": "shape_6",
+   "target_label": "**Account Vending**\nAFT pipeline",
+   "protocol": "Terraform",
+   "label": "Terraform",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**Control Tower**\npreventive guardrails",
+   "target": "shape_9",
+   "target_label": "**Log Archive**\nimmutable, 7 years",
+   "protocol": "org trail",
+   "label": "org trail",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "**Log Archive**\nimmutable, 7 years",
+   "target": "shape_10",
+   "target_label": "**Security Tooling**\nGuardDuty, Security Hub",
+   "protocol": "findings",
+   "label": "findings",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**Account Vending**\nAFT pipeline",
+   "target": "shape_12",
+   "target_label": "**Retail BU: Prod**\n14 accounts",
+   "protocol": "vends accounts",
+   "label": "vends accounts",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_14",
+   "source_label": "**Retail BU: Non-prod**\n22 accounts",
+   "target": "shape_7",
+   "target_label": "**FinOps & Budgets**\nshowback per BU",
+   "protocol": "cost & usage",
+   "label": "cost & usage",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_24",
+   "source_label": "**Corporate Data Centre**\nSAP, mainframe",
+   "target": "shape_17",
+   "target_label": "**Network Hub**\nTransit Gateway, egress",
+   "protocol": "Direct Connect 10G",
+   "label": "Direct Connect 10G",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_17",
+   "source_label": "**Network Hub**\nTransit Gateway, egress",
+   "target": "shape_14",
+   "target_label": "**Retail BU: Non-prod**\n22 accounts",
+   "protocol": "TGW attachments",
+   "label": "TGW attachments",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_20",
+   "source_label": "**Okta (Wholesale BU)**\nacquired directory",
+   "target": "shape_21",
+   "target_label": "**Microsoft Entra ID**\ncorporate directory",
+   "protocol": "federation",
+   "label": "federation",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_21",
+   "source_label": "**Microsoft Entra ID**\ncorporate directory",
+   "target": "shape_22",
+   "target_label": "**IAM Identity Center**\npermission sets",
+   "protocol": "SAML + SCIM",
+   "label": "SAML + SCIM",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_22",
+   "source_label": "**IAM Identity Center**\npermission sets",
+   "target": "shape_15",
+   "target_label": "**Shared Data Platform**\nlakehouse accounts",
+   "protocol": "permission sets",
+   "label": "permission sets",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Operating Model",
+   "children": [
+    "shape_2",
+    "shape_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Management Account",
+   "children": [
+    "shape_5",
+    "shape_6",
+    "shape_7"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_8",
+   "label": "Security OU",
+   "children": [
+    "shape_9",
+    "shape_10"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_11",
+   "label": "Workloads OU: Retail and Wholesale BUs",
+   "children": [
+    "shape_12",
+    "shape_13",
+    "shape_14",
+    "shape_15"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_16",
+   "label": "Infrastructure OU",
+   "children": [
+    "shape_17",
+    "shape_18"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_19",
+   "label": "Identity Federation",
+   "children": [
+    "shape_20",
+    "shape_21",
+    "shape_22"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_23",
+   "label": "On-Premises",
+   "children": [
+    "shape_24"
+   ],
+   "metadata": {}
+  }
+ ]
+}

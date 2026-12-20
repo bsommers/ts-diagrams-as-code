@@ -1,0 +1,236 @@
+{
+ "title": "802.1X Network Access Control (NAC) & RADIUS",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 1160.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "supplicant",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 303.93798828125,
+   "y": 80.0,
+   "width": 182.1240234375,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "auth_sw",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 676.26220703125,
+   "y": 80.0,
+   "width": 177.4755859375,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "radius_srv",
+   "type": "Shape",
+   "x": 705.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "ca_ad",
+   "type": "Shape",
+   "x": 705.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 930.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "vlan_corp",
+   "type": "Shape",
+   "x": 955.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "vlan_iso",
+   "type": "Shape",
+   "x": 955.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "supplicant",
+   "target": "auth_sw",
+   "label": "EAPoL-Start",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "auth_sw",
+   "target": "radius_srv",
+   "label": "Access-Request",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     180.0
+    ],
+    [
+     705.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "radius_srv",
+   "target": "ca_ad",
+   "label": "Validate Cert",
+   "kind": "polyline",
+   "points": [
+    [
+     765.0,
+     200.0
+    ],
+    [
+     765.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "radius_srv",
+   "target": "auth_sw",
+   "label": "Access-Accept",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     160.0
+    ],
+    [
+     455.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "auth_sw",
+   "target": "vlan_corp",
+   "label": "Assign VLAN 100",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     180.0
+    ],
+    [
+     661.26220703125,
+     180.0
+    ],
+    [
+     661.26220703125,
+     65.0
+    ],
+    [
+     940.0,
+     65.0
+    ],
+    [
+     940.0,
+     170.0
+    ],
+    [
+     955.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "auth_sw",
+   "target": "vlan_iso",
+   "label": "Assign Quarantine",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     180.0
+    ],
+    [
+     661.26220703125,
+     180.0
+    ],
+    [
+     661.26220703125,
+     330.0
+    ],
+    [
+     940.0,
+     330.0
+    ],
+    [
+     940.0,
+     260.0
+    ],
+    [
+     955.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "title": "IIoT High Availability UNS",
+ "theme": "iiot_dark_gold",
+ "canvas": {
+  "width": 763.0,
+  "height": 374.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 23.3828125,
+   "y": 30.0,
+   "width": 213.234375,
+   "height": 300.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 100.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 240.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 310.0,
+   "y": 118.88888888888889,
+   "width": 130.0,
+   "height": 122.22222222222223,
+   "parent": null
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 501.3310546875,
+   "y": 10.0,
+   "width": 237.337890625,
+   "height": 340.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 550.0,
+   "y": 80.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 550.0,
+   "y": 170.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 550.0,
+   "y": 260.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_5"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "Raw Data",
+   "kind": "polyline",
+   "points": [
+    [
+     130.0,
+     160.0
+    ],
+    [
+     130.0,
+     240.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "MQTT / TLS",
+   "kind": "polyline",
+   "points": [
+    [
+     200.0,
+     270.0
+    ],
+    [
+     255.0,
+     270.0
+    ],
+    [
+     255.0,
+     180.0
+    ],
+    [
+     310.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_6",
+   "label": "Round-Robin",
+   "kind": "polyline",
+   "points": [
+    [
+     440.0,
+     180.0
+    ],
+    [
+     495.0,
+     180.0
+    ],
+    [
+     495.0,
+     110.0
+    ],
+    [
+     550.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_7",
+   "label": "Round-Robin",
+   "kind": "polyline",
+   "points": [
+    [
+     440.0,
+     180.0
+    ],
+    [
+     495.0,
+     180.0
+    ],
+    [
+     495.0,
+     200.0
+    ],
+    [
+     550.0,
+     200.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_8",
+   "label": "Round-Robin",
+   "kind": "polyline",
+   "points": [
+    [
+     440.0,
+     180.0
+    ],
+    [
+     495.0,
+     180.0
+    ],
+    [
+     495.0,
+     290.0
+    ],
+    [
+     550.0,
+     290.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_7",
+   "label": "Cluster Discovery",
+   "kind": "polyline",
+   "points": [
+    [
+     620.0,
+     140.0
+    ],
+    [
+     620.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     620.0,
+     230.0
+    ],
+    [
+     620.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "title": "Dual-Homed Industrial Edge Gateway",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "field_sensors",
+   "label": "RS-485 Modbus RTU Slaves",
+   "kind": "box",
+   "group": "OT Factory Floor",
+   "metadata": {
+    "baud": "115200 bps"
+   }
+  },
+  {
+   "id": "edge_ipc",
+   "label": "Rugged Industrial PC Gateway",
+   "kind": "box",
+   "group": "Edge Demarcation",
+   "metadata": {
+    "os": "Debian Linux Real-Time"
+   }
+  },
+  {
+   "id": "ot_nic",
+   "label": "Isolated OT Ethernet Port",
+   "kind": "box",
+   "group": "Network Interfaces",
+   "metadata": {
+    "ip": "192.168.100.1 (Airgapped)"
+   }
+  },
+  {
+   "id": "it_nic",
+   "label": "Encrypted IT Ethernet Port",
+   "kind": "box",
+   "group": "Network Interfaces",
+   "metadata": {
+    "ip": "10.0.50.25 (Corporate LAN)"
+   }
+  },
+  {
+   "id": "corp_server",
+   "label": "Enterprise SCADA Host",
+   "kind": "box",
+   "group": "Corporate IT Network",
+   "metadata": {
+    "database": "PostgreSQL Timescale"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "field_sensors",
+   "source_label": "RS-485 Modbus RTU Slaves",
+   "target": "edge_ipc",
+   "target_label": "Rugged Industrial PC Gateway",
+   "protocol": "Serial RS-485",
+   "label": "Serial RS-485",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "edge_ipc",
+   "source_label": "Rugged Industrial PC Gateway",
+   "target": "ot_nic",
+   "target_label": "Isolated OT Ethernet Port",
+   "protocol": "Internal Bus",
+   "label": "Internal Bus",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "edge_ipc",
+   "source_label": "Rugged Industrial PC Gateway",
+   "target": "it_nic",
+   "target_label": "Encrypted IT Ethernet Port",
+   "protocol": "Firewall NAT",
+   "label": "Firewall NAT",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "it_nic",
+   "source_label": "Encrypted IT Ethernet Port",
+   "target": "corp_server",
+   "target_label": "Enterprise SCADA Host",
+   "protocol": "TLS MQTT / Sparkplug",
+   "label": "TLS MQTT / Sparkplug",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "OT Factory Floor",
+   "children": [
+    "field_sensors"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Edge Demarcation",
+   "children": [
+    "edge_ipc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Network Interfaces",
+   "children": [
+    "ot_nic",
+    "it_nic"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Corporate IT Network",
+   "children": [
+    "corp_server"
+   ],
+   "metadata": {}
+  }
+ ]
+}

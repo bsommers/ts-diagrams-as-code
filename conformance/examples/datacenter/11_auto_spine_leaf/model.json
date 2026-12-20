@@ -1,0 +1,328 @@
+{
+ "title": "Auto-Laid-Out Spine-Leaf Fabric",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 640.0,
+  "height": 755.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 145.0,
+   "y": 80.0,
+   "width": 350.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 170.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 340.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 60.0,
+   "y": 305.0,
+   "width": 520.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 365.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 255.0,
+   "y": 365.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 425.0,
+   "y": 365.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_8",
+   "type": "Group",
+   "x": 60.0,
+   "y": 530.0,
+   "width": 520.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 590.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_8"
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 255.0,
+   "y": 590.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_8"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 425.0,
+   "y": 590.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_8"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_5",
+   "label": "40G",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     200.0
+    ],
+    [
+     235.0,
+     282.5
+    ],
+    [
+     150.0,
+     282.5
+    ],
+    [
+     150.0,
+     365.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_6",
+   "label": "40G",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     200.0
+    ],
+    [
+     235.0,
+     282.5
+    ],
+    [
+     320.0,
+     282.5
+    ],
+    [
+     320.0,
+     365.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_7",
+   "label": "40G",
+   "kind": "polyline",
+   "points": [
+    [
+     300.0,
+     170.0
+    ],
+    [
+     325.0,
+     170.0
+    ],
+    [
+     325.0,
+     350.0
+    ],
+    [
+     410.0,
+     350.0
+    ],
+    [
+     410.0,
+     395.0
+    ],
+    [
+     425.0,
+     395.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "40G",
+   "kind": "polyline",
+   "points": [
+    [
+     340.0,
+     170.0
+    ],
+    [
+     315.0,
+     170.0
+    ],
+    [
+     315.0,
+     350.0
+    ],
+    [
+     230.0,
+     350.0
+    ],
+    [
+     230.0,
+     395.0
+    ],
+    [
+     215.0,
+     395.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_6",
+   "label": "40G",
+   "kind": "polyline",
+   "points": [
+    [
+     405.0,
+     200.0
+    ],
+    [
+     405.0,
+     282.5
+    ],
+    [
+     320.0,
+     282.5
+    ],
+    [
+     320.0,
+     365.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_7",
+   "label": "40G",
+   "kind": "polyline",
+   "points": [
+    [
+     405.0,
+     200.0
+    ],
+    [
+     405.0,
+     282.5
+    ],
+    [
+     490.0,
+     282.5
+    ],
+    [
+     490.0,
+     365.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_9",
+   "label": "10G",
+   "kind": "polyline",
+   "points": [
+    [
+     150.0,
+     425.0
+    ],
+    [
+     150.0,
+     590.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_10",
+   "label": "10G",
+   "kind": "polyline",
+   "points": [
+    [
+     320.0,
+     425.0
+    ],
+    [
+     320.0,
+     590.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_11",
+   "label": "10G",
+   "kind": "polyline",
+   "points": [
+    [
+     490.0,
+     425.0
+    ],
+    [
+     490.0,
+     590.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "title": "Insurance Claims Processing & AI Fraud Scoring",
+ "total_components": 6,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "claimant",
+   "label": "Policyholder Claimant",
+   "kind": "box",
+   "group": "First Notice of Loss",
+   "metadata": {
+    "type": "Auto Accident Claim"
+   }
+  },
+  {
+   "id": "ocr_docs",
+   "label": "OCR Document Processing",
+   "kind": "box",
+   "group": "Claim Intake",
+   "metadata": {
+    "engine": "AWS Textract"
+   }
+  },
+  {
+   "id": "fraud_ai",
+   "label": "AI Fraud Probability Scoring",
+   "kind": "box",
+   "group": "Risk Analysis",
+   "metadata": {
+    "model": "XGBoost Anomaly Model"
+   }
+  },
+  {
+   "id": "siu_review",
+   "label": "Special Investigation Unit (SIU)",
+   "kind": "box",
+   "group": "Risk Analysis",
+   "metadata": {
+    "action": "Manual Forensic Audit"
+   }
+  },
+  {
+   "id": "adjuster",
+   "label": "Claims Adjuster Settlement",
+   "kind": "box",
+   "group": "Settlement",
+   "metadata": {
+    "authority": "Authorized Settlement"
+   }
+  },
+  {
+   "id": "payment",
+   "label": "Direct Bank Claim Reimbursement",
+   "kind": "box",
+   "group": "Settlement",
+   "metadata": {
+    "rail": "Instant Push-to-Card"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "claimant",
+   "source_label": "Policyholder Claimant",
+   "target": "ocr_docs",
+   "target_label": "OCR Document Processing",
+   "protocol": "Upload Police Report & Photos",
+   "label": "Upload Police Report & Photos",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ocr_docs",
+   "source_label": "OCR Document Processing",
+   "target": "fraud_ai",
+   "target_label": "AI Fraud Probability Scoring",
+   "protocol": "Structured Claim Features",
+   "label": "Structured Claim Features",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fraud_ai",
+   "source_label": "AI Fraud Probability Scoring",
+   "target": "siu_review",
+   "target_label": "Special Investigation Unit (SIU)",
+   "protocol": "High Risk Anomaly Flag (>0.85)",
+   "label": "High Risk Anomaly Flag (>0.85)",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fraud_ai",
+   "source_label": "AI Fraud Probability Scoring",
+   "target": "adjuster",
+   "target_label": "Claims Adjuster Settlement",
+   "protocol": "Normal Risk Clearance (<0.20)",
+   "label": "Normal Risk Clearance (<0.20)",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "siu_review",
+   "source_label": "Special Investigation Unit (SIU)",
+   "target": "adjuster",
+   "target_label": "Claims Adjuster Settlement",
+   "protocol": "Cleared Post Investigation",
+   "label": "Cleared Post Investigation",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "adjuster",
+   "source_label": "Claims Adjuster Settlement",
+   "target": "payment",
+   "target_label": "Direct Bank Claim Reimbursement",
+   "protocol": "Approve Settlement Amount",
+   "label": "Approve Settlement Amount",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "payment",
+   "source_label": "Direct Bank Claim Reimbursement",
+   "target": "claimant",
+   "target_label": "Policyholder Claimant",
+   "protocol": "Disburse Funds",
+   "label": "Disburse Funds",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "First Notice of Loss",
+   "children": [
+    "claimant"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Claim Intake",
+   "children": [
+    "ocr_docs"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Risk Analysis",
+   "children": [
+    "fraud_ai",
+    "siu_review"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Settlement",
+   "children": [
+    "adjuster",
+    "payment"
+   ],
+   "metadata": {}
+  }
+ ]
+}

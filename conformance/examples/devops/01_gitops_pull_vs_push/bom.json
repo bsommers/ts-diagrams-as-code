@@ -1,0 +1,314 @@
+{
+ "title": "GitOps: Push-Based CD vs Pull-Based Reconciliation (Argo CD / Flux)",
+ "total_components": 12,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "p_dev",
+   "label": "Developer",
+   "kind": "box",
+   "group": "Push model: the pipeline holds cluster credentials",
+   "metadata": {
+    "action": "git push"
+   }
+  },
+  {
+   "id": "p_repo",
+   "label": "App Repository",
+   "kind": "box",
+   "group": "Push model: the pipeline holds cluster credentials",
+   "metadata": {
+    "content": "source + manifests"
+   }
+  },
+  {
+   "id": "p_ci",
+   "label": "CI/CD Runner",
+   "kind": "box",
+   "group": "Push model: the pipeline holds cluster credentials",
+   "metadata": {
+    "steps": "build, test, deploy"
+   }
+  },
+  {
+   "id": "p_reg",
+   "label": "Container Registry",
+   "kind": "box",
+   "group": "Push model: the pipeline holds cluster credentials",
+   "metadata": {
+    "artifact": "image:sha"
+   }
+  },
+  {
+   "id": "p_cluster",
+   "label": "Production Cluster",
+   "kind": "box",
+   "group": "Push model: the pipeline holds cluster credentials",
+   "metadata": {
+    "api": "kube-apiserver"
+   }
+  },
+  {
+   "id": "q_dev",
+   "label": "Developer",
+   "kind": "box",
+   "group": "Pull model: an in-cluster agent reconciles Git",
+   "metadata": {
+    "action": "git push / PR"
+   }
+  },
+  {
+   "id": "q_app",
+   "label": "App Repository",
+   "kind": "box",
+   "group": "Pull model: an in-cluster agent reconciles Git",
+   "metadata": {
+    "content": "source code"
+   }
+  },
+  {
+   "id": "q_ci",
+   "label": "CI Runner",
+   "kind": "box",
+   "group": "Pull model: an in-cluster agent reconciles Git",
+   "metadata": {
+    "steps": "build, test, scan"
+   }
+  },
+  {
+   "id": "q_reg",
+   "label": "Container Registry",
+   "kind": "box",
+   "group": "Pull model: an in-cluster agent reconciles Git",
+   "metadata": {
+    "artifact": "image:sha"
+   }
+  },
+  {
+   "id": "q_cfg",
+   "label": "Config Repository",
+   "kind": "box",
+   "group": "Pull model: an in-cluster agent reconciles Git",
+   "metadata": {
+    "content": "desired state"
+   }
+  },
+  {
+   "id": "q_agent",
+   "label": "Argo CD / Flux Controller",
+   "kind": "box",
+   "group": "Production Cluster",
+   "metadata": {
+    "loop": "reconcile 3 min"
+   }
+  },
+  {
+   "id": "q_work",
+   "label": "Workloads",
+   "kind": "box",
+   "group": "Production Cluster",
+   "metadata": {
+    "state": "live state"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "p_dev",
+   "source_label": "Developer",
+   "target": "p_repo",
+   "target_label": "App Repository",
+   "protocol": "commit",
+   "label": "commit",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "p_repo",
+   "source_label": "App Repository",
+   "target": "p_ci",
+   "target_label": "CI/CD Runner",
+   "protocol": "webhook",
+   "label": "webhook",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "p_ci",
+   "source_label": "CI/CD Runner",
+   "target": "p_reg",
+   "target_label": "Container Registry",
+   "protocol": "push image",
+   "label": "push image",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "p_ci",
+   "source_label": "CI/CD Runner",
+   "target": "p_cluster",
+   "target_label": "Production Cluster",
+   "protocol": "kubectl apply / helm upgrade",
+   "label": "kubectl apply / helm upgrade",
+   "style": "dashed",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "q_dev",
+   "source_label": "Developer",
+   "target": "q_app",
+   "target_label": "App Repository",
+   "protocol": "commit",
+   "label": "commit",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "q_app",
+   "source_label": "App Repository",
+   "target": "q_ci",
+   "target_label": "CI Runner",
+   "protocol": "webhook",
+   "label": "webhook",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "q_ci",
+   "source_label": "CI Runner",
+   "target": "q_reg",
+   "target_label": "Container Registry",
+   "protocol": "push image",
+   "label": "push image",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "q_ci",
+   "source_label": "CI Runner",
+   "target": "q_cfg",
+   "target_label": "Config Repository",
+   "protocol": "bump image tag",
+   "label": "bump image tag",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "q_agent",
+   "source_label": "Argo CD / Flux Controller",
+   "target": "q_cfg",
+   "target_label": "Config Repository",
+   "protocol": "pull + diff",
+   "label": "pull + diff",
+   "style": "dashed",
+   "color": "#1E8449",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "q_agent",
+   "source_label": "Argo CD / Flux Controller",
+   "target": "q_work",
+   "target_label": "Workloads",
+   "protocol": "apply",
+   "label": "apply",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Push model: the pipeline holds cluster credentials",
+   "children": [
+    "p_dev",
+    "p_repo",
+    "p_ci",
+    "p_reg",
+    "p_cluster",
+    "text_2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Pull model: an in-cluster agent reconciles Git",
+   "children": [
+    "q_dev",
+    "q_app",
+    "q_ci",
+    "q_reg",
+    "q_cfg",
+    "group_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Production Cluster",
+   "children": [
+    "q_agent",
+    "q_work"
+   ],
+   "metadata": {}
+  }
+ ]
+}

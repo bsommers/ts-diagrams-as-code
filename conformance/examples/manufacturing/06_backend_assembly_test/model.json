@@ -1,0 +1,429 @@
+{
+ "title": "Semiconductor Back-End Assembly & Test Line",
+ "theme": "solarized_light",
+ "canvas": {
+  "width": 1425.0,
+  "height": 794.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 165.0,
+   "y": 170.0,
+   "width": 570.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 190.0,
+   "y": 230.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 380.0,
+   "y": 230.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 570.0,
+   "y": 230.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 795.0,
+   "y": 170.0,
+   "width": 570.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 820.0,
+   "y": 230.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 1010.0,
+   "y": 230.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 1200.0,
+   "y": 230.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_9",
+   "type": "Group",
+   "x": 795.0,
+   "y": 420.0,
+   "width": 570.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 1200.0,
+   "y": 480.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 1010.0,
+   "y": 480.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 820.0,
+   "y": 480.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "group_13",
+   "type": "Group",
+   "x": 165.0,
+   "y": 420.0,
+   "width": 570.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 570.0,
+   "y": 480.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_13"
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 380.0,
+   "y": 480.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_13"
+  },
+  {
+   "id": "shape_16",
+   "type": "Shape",
+   "x": 190.0,
+   "y": 480.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": "group_13"
+  },
+  {
+   "id": "shape_17",
+   "type": "Shape",
+   "x": 860.0,
+   "y": 80.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "shape_18",
+   "type": "Shape",
+   "x": 380.0,
+   "y": 650.0,
+   "width": 140.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "point_19",
+   "type": "Junction",
+   "x": 60.0,
+   "y": 262.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "point_19",
+   "target": "shape_2",
+   "label": "sorted wafers",
+   "kind": "polyline",
+   "points": [
+    [
+     60.0,
+     262.0
+    ],
+    [
+     190.0,
+     262.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     330.0,
+     262.0
+    ],
+    [
+     380.0,
+     262.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     520.0,
+     262.0
+    ],
+    [
+     570.0,
+     262.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_6",
+   "label": "diced wafer",
+   "kind": "polyline",
+   "points": [
+    [
+     710.0,
+     262.0
+    ],
+    [
+     820.0,
+     262.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_17",
+   "target": "shape_6",
+   "label": "good-die map",
+   "kind": "polyline",
+   "points": [
+    [
+     930.0,
+     144.0
+    ],
+    [
+     930.0,
+     187.0
+    ],
+    [
+     930.04,
+     187.0
+    ],
+    [
+     930.04,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     960.0,
+     262.0
+    ],
+    [
+     1010.0,
+     262.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1150.0,
+     262.0
+    ],
+    [
+     1200.0,
+     262.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_10",
+   "label": "molded strip",
+   "kind": "polyline",
+   "points": [
+    [
+     1270.0,
+     294.0
+    ],
+    [
+     1270.0,
+     480.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_11",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1200.0,
+     512.0
+    ],
+    [
+     1150.0,
+     512.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_12",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1010.0,
+     512.0
+    ],
+    [
+     960.0,
+     512.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_14",
+   "label": "units",
+   "kind": "polyline",
+   "points": [
+    [
+     820.0,
+     512.0
+    ],
+    [
+     710.0,
+     512.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_14",
+   "target": "shape_15",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     570.0,
+     512.0
+    ],
+    [
+     520.0,
+     512.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_15",
+   "target": "shape_16",
+   "label": "pass",
+   "kind": "polyline",
+   "points": [
+    [
+     380.0,
+     512.0
+    ],
+    [
+     330.0,
+     512.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_15",
+   "target": "shape_18",
+   "label": "fail bins",
+   "kind": "polyline",
+   "points": [
+    [
+     450.0,
+     544.0
+    ],
+    [
+     450.0,
+     650.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

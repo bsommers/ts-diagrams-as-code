@@ -1,0 +1,146 @@
+{
+ "title": "Smart Factory MES & ERP Integration",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "hmi_station",
+   "label": "Line Operator HMI",
+   "kind": "box",
+   "group": "Shop Floor",
+   "metadata": {
+    "screen": "15-inch Touch"
+   }
+  },
+  {
+   "id": "barcode_scan",
+   "label": "Pallet RFID / Barcode",
+   "kind": "box",
+   "group": "Shop Floor",
+   "metadata": {
+    "type": "Fixed Mount"
+   }
+  },
+  {
+   "id": "ipc_worker",
+   "label": "IPC Edge Controller",
+   "kind": "box",
+   "group": "Edge Industrial PC",
+   "metadata": {
+    "runtime": "Linux IPC"
+   }
+  },
+  {
+   "id": "mes_core",
+   "label": "Core MES Server",
+   "kind": "box",
+   "group": "Enterprise ERP",
+   "metadata": {
+    "function": "OEE & Dispatch"
+   }
+  },
+  {
+   "id": "erp_db",
+   "label": "SAP ERP Database",
+   "kind": "box",
+   "group": "Enterprise ERP",
+   "metadata": {
+    "modules": "MM / PP / QM"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "hmi_station",
+   "source_label": "Line Operator HMI",
+   "target": "ipc_worker",
+   "target_label": "IPC Edge Controller",
+   "protocol": "Work Order Start",
+   "label": "Work Order Start",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "barcode_scan",
+   "source_label": "Pallet RFID / Barcode",
+   "target": "ipc_worker",
+   "target_label": "IPC Edge Controller",
+   "protocol": "Serial Scan",
+   "label": "Serial Scan",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ipc_worker",
+   "source_label": "IPC Edge Controller",
+   "target": "mes_core",
+   "target_label": "Core MES Server",
+   "protocol": "REST API :443",
+   "label": "REST API :443",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "mes_core",
+   "source_label": "Core MES Server",
+   "target": "erp_db",
+   "target_label": "SAP ERP Database",
+   "protocol": "Batch Sync",
+   "label": "Batch Sync",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Shop Floor",
+   "children": [
+    "hmi_station",
+    "barcode_scan"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Edge Industrial PC",
+   "children": [
+    "ipc_worker"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Enterprise ERP",
+   "children": [
+    "mes_core",
+    "erp_db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

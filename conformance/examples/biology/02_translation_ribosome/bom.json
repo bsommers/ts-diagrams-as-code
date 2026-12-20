@@ -1,0 +1,91 @@
+{
+ "title": "Translation at the ribosome",
+ "total_components": 7,
+ "total_connections": 2,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "AUG",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "GCU",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "UGG",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "GAA",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_37",
+   "label": "Ala",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_38",
+   "label": "Met",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_40",
+   "label": "Trp",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "point_41",
+   "source_label": "point_41",
+   "target": "point_42",
+   "target_label": "point_42",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#B03A3A",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_44",
+   "source_label": "point_44",
+   "target": "point_45",
+   "target_label": "point_45",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

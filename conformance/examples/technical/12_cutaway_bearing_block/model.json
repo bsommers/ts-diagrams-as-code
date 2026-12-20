@@ -1,0 +1,214 @@
+{
+ "title": "Cutaway of a stepped bearing block",
+ "theme": "paper",
+ "canvas": {
+  "width": 1000.0,
+  "height": 517.0
+ },
+ "elements": [
+  {
+   "id": "solid_1",
+   "type": "SolidShape",
+   "x": 170.0,
+   "y": 90.0,
+   "width": 337.7499074759311,
+   "height": 322.49999999999994,
+   "parent": null
+  },
+  {
+   "id": "solid_2",
+   "type": "SolidShape",
+   "x": 640.0,
+   "y": 120.0,
+   "width": 285.4110196442288,
+   "height": 186.2940251995326,
+   "parent": null
+  },
+  {
+   "id": "point_3",
+   "type": "Junction",
+   "x": 360.9586015344687,
+   "y": 207.75,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": "solid_1"
+  },
+  {
+   "id": "text_4",
+   "type": "Text",
+   "x": 395.0,
+   "y": 36.0,
+   "width": 103.23291015625,
+   "height": 33.5,
+   "parent": null
+  },
+  {
+   "id": "point_5",
+   "type": "Junction",
+   "x": 338.87495373796554,
+   "y": 232.5,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": "solid_1"
+  },
+  {
+   "id": "text_6",
+   "type": "Text",
+   "x": 45.672000000000025,
+   "y": 318.0,
+   "width": 114.32799999999997,
+   "height": 33.5,
+   "parent": null
+  },
+  {
+   "id": "point_7",
+   "type": "Junction",
+   "x": 228.4567147554496,
+   "y": 251.25,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": "solid_1"
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 40.0,
+   "y": 242.25,
+   "width": 108.759765625,
+   "height": 19.75,
+   "parent": null
+  },
+  {
+   "id": "point_9",
+   "type": "Junction",
+   "x": 767.5,
+   "y": 171.2940251995326,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": "solid_2"
+  },
+  {
+   "id": "text_10",
+   "type": "Text",
+   "x": 930.0,
+   "y": 90.0,
+   "width": 29.2353515625,
+   "height": 19.75,
+   "parent": null
+  },
+  {
+   "id": "point_11",
+   "type": "Junction",
+   "x": 865.0,
+   "y": 276.2940251995326,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": "solid_2"
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 930.0,
+   "y": 330.0,
+   "width": 29.85302734375,
+   "height": 19.75,
+   "parent": null
+  },
+  {
+   "id": "caption_13",
+   "type": "Caption",
+   "x": 75.7685546875,
+   "y": 461.49999999999994,
+   "width": 848.31591796875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "text_4",
+   "target": "point_3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     446.616455078125,
+     69.5
+    ],
+    [
+     360.9586015344687,
+     207.75
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "text_6",
+   "target": "point_5",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     160.0,
+     334.75
+    ],
+    [
+     338.87495373796554,
+     232.5
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "text_8",
+   "target": "point_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     148.759765625,
+     252.125
+    ],
+    [
+     228.4567147554496,
+     251.25
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "text_10",
+   "target": "point_9",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     930.0,
+     99.875
+    ],
+    [
+     767.5,
+     171.2940251995326
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "text_12",
+   "target": "point_11",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     930.0,
+     339.875
+    ],
+    [
+     865.0,
+     276.2940251995326
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

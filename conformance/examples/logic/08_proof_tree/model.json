@@ -1,0 +1,227 @@
+{
+ "title": "Natural deduction proof tree",
+ "theme": "paper",
+ "canvas": {
+  "width": 601.0,
+  "height": 587.0
+ },
+ "elements": [
+  {
+   "id": "text_1",
+   "type": "Text",
+   "x": 228.14602083333335,
+   "y": 330.625,
+   "width": 206.13999999999996,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_2",
+   "type": "Polyline",
+   "x": 228.14602083333335,
+   "y": 323.0,
+   "width": 206.14,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_3",
+   "type": "Text",
+   "x": 442.28602083333334,
+   "y": 315.5,
+   "width": 23.991333333333333,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_4",
+   "type": "Text",
+   "x": 311.0218541666667,
+   "y": 276.625,
+   "width": 40.388333333333335,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_5",
+   "type": "Polyline",
+   "x": 311.0218541666667,
+   "y": 269.0,
+   "width": 40.38833333333332,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_6",
+   "type": "Text",
+   "x": 359.4101875,
+   "y": 261.5,
+   "width": 23.991333333333333,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_7",
+   "type": "Text",
+   "x": 326.56602083333337,
+   "y": 222.625,
+   "width": 9.299999999999999,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_8",
+   "type": "Polyline",
+   "x": 197.84329166666666,
+   "y": 215.0,
+   "width": 266.74545833333343,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_9",
+   "type": "Text",
+   "x": 472.58875000000006,
+   "y": 207.5,
+   "width": 22.221333333333334,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_10",
+   "type": "Text",
+   "x": 197.84329166666666,
+   "y": 168.625,
+   "width": 10.605,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_11",
+   "type": "Polyline",
+   "x": 108.40125,
+   "y": 161.0,
+   "width": 189.48908333333333,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 305.89033333333333,
+   "y": 153.5,
+   "width": 22.221333333333334,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_13",
+   "type": "Text",
+   "x": 108.40125,
+   "y": 114.625,
+   "width": 41.693333333333335,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_14",
+   "type": "Polyline",
+   "x": 60.0,
+   "y": 107.0,
+   "width": 138.49583333333334,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_15",
+   "type": "Text",
+   "x": 206.49583333333334,
+   "y": 99.5,
+   "width": 20.142,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_16",
+   "type": "Text",
+   "x": 60.0,
+   "y": 60.40525,
+   "width": 138.49583333333334,
+   "height": 19.1895,
+   "parent": null
+  },
+  {
+   "id": "text_17",
+   "type": "Text",
+   "x": 272.63783333333333,
+   "y": 114.379,
+   "width": 25.252499999999998,
+   "height": 19.242,
+   "parent": null
+  },
+  {
+   "id": "text_18",
+   "type": "Text",
+   "x": 422.1304166666667,
+   "y": 168.625,
+   "width": 42.45833333333333,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_19",
+   "type": "Polyline",
+   "x": 374.1116666666667,
+   "y": 161.0,
+   "width": 138.4958333333334,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_20",
+   "type": "Text",
+   "x": 520.6075000000001,
+   "y": 153.5,
+   "width": 20.142,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_21",
+   "type": "Text",
+   "x": 374.1116666666667,
+   "y": 114.40525,
+   "width": 138.49583333333334,
+   "height": 19.1895,
+   "parent": null
+  },
+  {
+   "id": "text_22",
+   "type": "Text",
+   "x": 60.0,
+   "y": 410.0,
+   "width": 69.3544921875,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_23",
+   "type": "Text",
+   "x": 60.0,
+   "y": 434.0,
+   "width": 453.3475,
+   "height": 45.0,
+   "parent": null
+  },
+  {
+   "id": "caption_24",
+   "type": "Caption",
+   "x": 74.01317773437506,
+   "y": 507.0,
+   "width": 452.72314453125,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

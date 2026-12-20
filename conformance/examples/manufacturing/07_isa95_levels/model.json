@@ -1,0 +1,328 @@
+{
+ "title": "ISA-95 Functional Hierarchy, Levels 0 to 4",
+ "theme": "iiot_light",
+ "canvas": {
+  "width": 970.0,
+  "height": 982.0
+ },
+ "elements": [
+  {
+   "id": "band_1",
+   "type": "Band",
+   "x": 70.0,
+   "y": 56.0,
+   "width": 840.0,
+   "height": 134.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 90.0,
+   "y": 110.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 330.0,
+   "y": 110.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 570.0,
+   "y": 110.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "band_5",
+   "type": "Band",
+   "x": 70.0,
+   "y": 240.0,
+   "width": 840.0,
+   "height": 134.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 90.0,
+   "y": 294.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_5"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 330.0,
+   "y": 294.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_5"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 570.0,
+   "y": 294.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_5"
+  },
+  {
+   "id": "band_9",
+   "type": "Band",
+   "x": 70.0,
+   "y": 424.0,
+   "width": 840.0,
+   "height": 134.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 90.0,
+   "y": 478.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_9"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 330.0,
+   "y": 478.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_9"
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 570.0,
+   "y": 478.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_9"
+  },
+  {
+   "id": "band_13",
+   "type": "Band",
+   "x": 70.0,
+   "y": 608.0,
+   "width": 840.0,
+   "height": 134.0,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 90.0,
+   "y": 662.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_13"
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 330.0,
+   "y": 662.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_13"
+  },
+  {
+   "id": "shape_16",
+   "type": "Shape",
+   "x": 570.0,
+   "y": 662.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_13"
+  },
+  {
+   "id": "band_17",
+   "type": "Band",
+   "x": 70.0,
+   "y": 792.0,
+   "width": 840.0,
+   "height": 134.0,
+   "parent": null
+  },
+  {
+   "id": "shape_18",
+   "type": "Shape",
+   "x": 90.0,
+   "y": 846.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_17"
+  },
+  {
+   "id": "shape_19",
+   "type": "Shape",
+   "x": 330.0,
+   "y": 846.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_17"
+  },
+  {
+   "id": "shape_20",
+   "type": "Shape",
+   "x": 570.0,
+   "y": 846.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "band_17"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_4",
+   "target": "shape_8",
+   "label": "production schedule (B2MML)",
+   "kind": "polyline",
+   "points": [
+    [
+     612.5,
+     170.0
+    ],
+    [
+     612.5,
+     294.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_4",
+   "label": "production performance",
+   "kind": "polyline",
+   "points": [
+    [
+     697.5,
+     294.0
+    ],
+    [
+     697.5,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_12",
+   "label": "work orders, recipes",
+   "kind": "polyline",
+   "points": [
+    [
+     612.5,
+     354.0
+    ],
+    [
+     612.5,
+     478.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_8",
+   "label": "actuals, genealogy",
+   "kind": "polyline",
+   "points": [
+    [
+     697.5,
+     478.0
+    ],
+    [
+     697.5,
+     354.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_16",
+   "label": "setpoints, sequences",
+   "kind": "polyline",
+   "points": [
+    [
+     612.5,
+     538.0
+    ],
+    [
+     612.5,
+     662.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_16",
+   "target": "shape_12",
+   "label": "tags, alarms",
+   "kind": "polyline",
+   "points": [
+    [
+     697.5,
+     662.0
+    ],
+    [
+     697.5,
+     538.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_16",
+   "target": "shape_20",
+   "label": "outputs",
+   "kind": "polyline",
+   "points": [
+    [
+     612.5,
+     722.0
+    ],
+    [
+     612.5,
+     846.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_20",
+   "target": "shape_16",
+   "label": "I/O signals",
+   "kind": "polyline",
+   "points": [
+    [
+     697.5,
+     846.0
+    ],
+    [
+     697.5,
+     722.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

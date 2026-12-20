@@ -1,0 +1,463 @@
+{
+ "title": "Insurance Business Capability Map with Maturity Heatmap",
+ "total_components": 23,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "shape_3",
+   "label": "Broker Mgmt",
+   "kind": "box",
+   "group": "Distribution",
+   "metadata": {
+    "level": "L3",
+    "domain": "Customer Engagement",
+    "group": "Distribution",
+    "maturity": "strong"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "Direct Sales",
+   "kind": "box",
+   "group": "Distribution",
+   "metadata": {
+    "level": "L3",
+    "domain": "Customer Engagement",
+    "group": "Distribution",
+    "maturity": "adequate"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "Omnichannel\nContact",
+   "kind": "box",
+   "group": "Service",
+   "metadata": {
+    "level": "L3",
+    "domain": "Customer Engagement",
+    "group": "Service",
+    "maturity": "weak"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "Self-Service",
+   "kind": "box",
+   "group": "Service",
+   "metadata": {
+    "level": "L3",
+    "domain": "Customer Engagement",
+    "group": "Service",
+    "maturity": "adequate"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "Product\nConfiguration",
+   "kind": "box",
+   "group": "Product Design",
+   "metadata": {
+    "level": "L3",
+    "domain": "Product & Underwriting",
+    "group": "Product Design",
+    "maturity": "adequate"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "Rating &\nPricing",
+   "kind": "box",
+   "group": "Product Design",
+   "metadata": {
+    "level": "L3",
+    "domain": "Product & Underwriting",
+    "group": "Product Design",
+    "maturity": "strong"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "Risk\nAssessment",
+   "kind": "box",
+   "group": "Underwriting",
+   "metadata": {
+    "level": "L3",
+    "domain": "Product & Underwriting",
+    "group": "Underwriting",
+    "maturity": "strong"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "Referral Mgmt",
+   "kind": "box",
+   "group": "Underwriting",
+   "metadata": {
+    "level": "L3",
+    "domain": "Product & Underwriting",
+    "group": "Underwriting",
+    "maturity": "weak"
+   }
+  },
+  {
+   "id": "shape_17",
+   "label": "Issuance",
+   "kind": "box",
+   "group": "Policy Admin",
+   "metadata": {
+    "level": "L3",
+    "domain": "Policy & Claims",
+    "group": "Policy Admin",
+    "maturity": "strong"
+   }
+  },
+  {
+   "id": "shape_18",
+   "label": "Endorsements",
+   "kind": "box",
+   "group": "Policy Admin",
+   "metadata": {
+    "level": "L3",
+    "domain": "Policy & Claims",
+    "group": "Policy Admin",
+    "maturity": "adequate"
+   }
+  },
+  {
+   "id": "shape_20",
+   "label": "First Notice\nof Loss",
+   "kind": "box",
+   "group": "Claims",
+   "metadata": {
+    "level": "L3",
+    "domain": "Policy & Claims",
+    "group": "Claims",
+    "maturity": "weak"
+   }
+  },
+  {
+   "id": "shape_21",
+   "label": "Settlement",
+   "kind": "box",
+   "group": "Claims",
+   "metadata": {
+    "level": "L3",
+    "domain": "Policy & Claims",
+    "group": "Claims",
+    "maturity": "adequate"
+   }
+  },
+  {
+   "id": "shape_24",
+   "label": "Billing &\nCollections",
+   "kind": "box",
+   "group": "Finance",
+   "metadata": {
+    "level": "L3",
+    "domain": "Finance & Risk",
+    "group": "Finance",
+    "maturity": "adequate"
+   }
+  },
+  {
+   "id": "shape_25",
+   "label": "General\nLedger",
+   "kind": "box",
+   "group": "Finance",
+   "metadata": {
+    "level": "L3",
+    "domain": "Finance & Risk",
+    "group": "Finance",
+    "maturity": "strong"
+   }
+  },
+  {
+   "id": "shape_27",
+   "label": "Solvency II\nReporting",
+   "kind": "box",
+   "group": "Risk & Compliance",
+   "metadata": {
+    "level": "L3",
+    "domain": "Finance & Risk",
+    "group": "Risk & Compliance",
+    "maturity": "weak"
+   }
+  },
+  {
+   "id": "shape_28",
+   "label": "Reinsurance",
+   "kind": "box",
+   "group": "Risk & Compliance",
+   "metadata": {
+    "level": "L3",
+    "domain": "Finance & Risk",
+    "group": "Risk & Compliance",
+    "maturity": "adequate"
+   }
+  },
+  {
+   "id": "shape_30",
+   "label": "Customer Master Data",
+   "kind": "box",
+   "group": "Shared Enablers",
+   "metadata": {
+    "level": "L1",
+    "type": "Enabling"
+   }
+  },
+  {
+   "id": "shape_31",
+   "label": "Document Management",
+   "kind": "box",
+   "group": "Shared Enablers",
+   "metadata": {
+    "level": "L1",
+    "type": "Enabling"
+   }
+  },
+  {
+   "id": "shape_32",
+   "label": "Workflow & Rules",
+   "kind": "box",
+   "group": "Shared Enablers",
+   "metadata": {
+    "level": "L1",
+    "type": "Enabling"
+   }
+  },
+  {
+   "id": "shape_33",
+   "label": "Enterprise Data Platform",
+   "kind": "box",
+   "group": "Shared Enablers",
+   "metadata": {
+    "level": "L1",
+    "type": "Enabling"
+   }
+  },
+  {
+   "id": "shape_35",
+   "label": "Strong",
+   "kind": "box",
+   "group": "Maturity",
+   "metadata": {
+    "legend": "maturity"
+   }
+  },
+  {
+   "id": "shape_36",
+   "label": "Adequate",
+   "kind": "box",
+   "group": "Maturity",
+   "metadata": {
+    "legend": "maturity"
+   }
+  },
+  {
+   "id": "shape_37",
+   "label": "Weak",
+   "kind": "box",
+   "group": "Maturity",
+   "metadata": {
+    "legend": "maturity"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_30",
+   "source_label": "Customer Master Data",
+   "target": "shape_7",
+   "target_label": "Self-Service",
+   "protocol": "supports",
+   "label": "supports",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_31",
+   "source_label": "Document Management",
+   "target": "shape_14",
+   "target_label": "Referral Mgmt",
+   "protocol": "supports",
+   "label": "supports",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_32",
+   "source_label": "Workflow & Rules",
+   "target": "shape_21",
+   "target_label": "Settlement",
+   "protocol": "supports",
+   "label": "supports",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_33",
+   "source_label": "Enterprise Data Platform",
+   "target": "shape_28",
+   "target_label": "Reinsurance",
+   "protocol": "supports",
+   "label": "supports",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Customer Engagement",
+   "children": [
+    "group_2",
+    "group_5"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Distribution",
+   "children": [
+    "shape_3",
+    "shape_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Service",
+   "children": [
+    "shape_6",
+    "shape_7"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_8",
+   "label": "Product & Underwriting",
+   "children": [
+    "group_9",
+    "group_12"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_9",
+   "label": "Product Design",
+   "children": [
+    "shape_10",
+    "shape_11"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_12",
+   "label": "Underwriting",
+   "children": [
+    "shape_13",
+    "shape_14"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_15",
+   "label": "Policy & Claims",
+   "children": [
+    "group_16",
+    "group_19"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_16",
+   "label": "Policy Admin",
+   "children": [
+    "shape_17",
+    "shape_18"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_19",
+   "label": "Claims",
+   "children": [
+    "shape_20",
+    "shape_21"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_22",
+   "label": "Finance & Risk",
+   "children": [
+    "group_23",
+    "group_26"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_23",
+   "label": "Finance",
+   "children": [
+    "shape_24",
+    "shape_25"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_26",
+   "label": "Risk & Compliance",
+   "children": [
+    "shape_27",
+    "shape_28"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_29",
+   "label": "Shared Enablers",
+   "children": [
+    "shape_30",
+    "shape_31",
+    "shape_32",
+    "shape_33"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_34",
+   "label": "Maturity",
+   "children": [
+    "shape_35",
+    "shape_36",
+    "shape_37"
+   ],
+   "metadata": {}
+  }
+ ]
+}

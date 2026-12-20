@@ -1,0 +1,219 @@
+{
+ "title": "Spec-Driven Development Loop",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 995.0,
+  "height": 459.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 40.0,
+   "y": 70.0,
+   "width": 160.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 290.0,
+   "y": 65.0,
+   "width": 160.0,
+   "height": 90.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 540.0,
+   "y": 65.0,
+   "width": 160.0,
+   "height": 90.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 790.0,
+   "y": 65.0,
+   "width": 160.0,
+   "height": 90.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 55.0,
+   "y": 280.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 265.0,
+   "y": 250.0,
+   "width": 210.0,
+   "height": 120.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 785.0,
+   "y": 265.0,
+   "width": 170.0,
+   "height": 90.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "clarify",
+   "kind": "polyline",
+   "points": [
+    [
+     200.0,
+     110.0
+    ],
+    [
+     290.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "design",
+   "kind": "polyline",
+   "points": [
+    [
+     450.0,
+     110.0
+    ],
+    [
+     540.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "decompose",
+   "kind": "polyline",
+   "points": [
+    [
+     700.0,
+     110.0
+    ],
+    [
+     790.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_7",
+   "label": "next task",
+   "kind": "polyline",
+   "points": [
+    [
+     870.0,
+     155.0
+    ],
+    [
+     870.0,
+     265.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_6",
+   "label": "diff + tests",
+   "kind": "polyline",
+   "points": [
+    [
+     785.0,
+     310.0
+    ],
+    [
+     475.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_5",
+   "label": "pass",
+   "kind": "polyline",
+   "points": [
+    [
+     265.0,
+     310.0
+    ],
+    [
+     185.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_7",
+   "label": "fail: fix code",
+   "kind": "polyline",
+   "points": [
+    [
+     370.0,
+     370.0
+    ],
+    [
+     370.0,
+     385.0
+    ],
+    [
+     870.0,
+     385.0
+    ],
+    [
+     870.0,
+     355.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_2",
+   "label": "spec gap: amend",
+   "kind": "polyline",
+   "points": [
+    [
+     370.0,
+     250.0
+    ],
+    [
+     370.0,
+     155.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 371" width="1560" height="556.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F43F5E"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#F43F5E"/>
+    </marker>
+    <marker id="arrow-FB7185" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arrow-FB7185-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#FB7185"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#1A0F14"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="235" rx="8" fill="#26171E" stroke="#3F2432" stroke-width="1.5" />
+    <text x="76" y="104" fill="#F43F5E" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">SuperPOD Racks</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="235" rx="8" fill="#26171E" stroke="#3F2432" stroke-width="1.5" />
+    <text x="326" y="104" fill="#F43F5E" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Fabric Network</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="145" rx="8" fill="#26171E" stroke="#3F2432" stroke-width="1.5" />
+    <text x="576" y="104" fill="#F43F5E" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Storage Cluster</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="145" rx="8" fill="#26171E" stroke="#3F2432" stroke-width="1.5" />
+    <text x="826" y="104" fill="#F43F5E" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Management</text>
+  </g>
+  <path d="M 205 170 L 270 170 L 270 260 L 335 260" fill="none" stroke="#FB7185" stroke-width="2" marker-end="url(#arrow-FB7185)" />
+  <path d="M 205 260 L 335 260" fill="none" stroke="#FB7185" stroke-width="2" marker-end="url(#arrow-FB7185)" />
+  <path d="M 205 170 L 335 170" fill="none" stroke="#FB7185" stroke-width="2" marker-end="url(#arrow-FB7185)" />
+  <path d="M 205 260 L 298 260 L 298 170 L 335 170" fill="none" stroke="#FB7185" stroke-width="2" marker-end="url(#arrow-FB7185)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#FB7185" stroke-width="2" marker-end="url(#arrow-FB7185)" />
+  <path d="M 205 170 L 295 170 L 295 65 L 820 65 L 820 170 L 835 170" fill="none" stroke="#FB7185" stroke-width="2" stroke-dasharray="2,2" marker-end="url(#arrow-FB7185)" />
+  <g class="badge">
+  <rect x="226.54" y="174" width="64.92" height="18" rx="9" fill="#331E29" />
+  <text x="259" y="186.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">NVLink 4.0</text>
+</g>
+  <g class="badge">
+  <rect x="238.54" y="264" width="64.92" height="18" rx="9" fill="#331E29" />
+  <text x="271" y="276.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">NVLink 4.0</text>
+</g>
+  <g class="badge">
+  <rect x="228.76" y="137" width="60.48" height="29" rx="9" fill="#331E29" />
+  <text x="259" y="148.69" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600"><tspan x="259" dy="0">8x 400G</tspan> <tspan x="259" dy="12.5">InfiniBand</tspan></text>
+</g>
+  <g class="badge">
+  <rect x="302" y="206" width="101.06" height="18" rx="9" fill="#331E29" />
+  <text x="352.53" y="218.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">8x 400G InfiniBand</text>
+</g>
+  <g class="badge">
+  <rect x="463.09" y="161" width="113.82" height="18" rx="9" fill="#331E29" />
+  <text x="520" y="173.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">RDMA Storage Mount</text>
+</g>
+  <g class="badge">
+  <rect x="500.33" y="56" width="114.34" height="18" rx="9" fill="#331E29" />
+  <text x="557.5" y="68.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">IPMI / BMC Telemetry</text>
+</g>
+  <g id="dgx_rack1">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-server_rack" transform="translate(133.6, 150.4) scale(0.95)">
+  <rect x="4" y="2" width="16" height="20" rx="2" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="4" y1="7" x2="20" y2="7" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="4" y1="12" x2="20" y2="12" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="4" y1="17" x2="20" y2="17" stroke="#F43F5E" stroke-width="2"/>
+  <circle cx="7" cy="4.5" r="0.8" fill="#F43F5E"/>
+  <circle cx="7" cy="9.5" r="0.8" fill="#F43F5E"/>
+  <circle cx="7" cy="14.5" r="0.8" fill="#F43F5E"/>
+  <circle cx="7" cy="19.5" r="0.8" fill="#F43F5E"/>
+</g>
+    <text x="145" y="186.53" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">DGX H100 Rack 01</text>
+  </g>
+  <g id="dgx_rack2">
+    <rect x="85" y="230" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-server_rack" transform="translate(133.6, 240.4) scale(0.95)">
+  <rect x="4" y="2" width="16" height="20" rx="2" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="4" y1="7" x2="20" y2="7" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="4" y1="12" x2="20" y2="12" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="4" y1="17" x2="20" y2="17" stroke="#F43F5E" stroke-width="2"/>
+  <circle cx="7" cy="4.5" r="0.8" fill="#F43F5E"/>
+  <circle cx="7" cy="9.5" r="0.8" fill="#F43F5E"/>
+  <circle cx="7" cy="14.5" r="0.8" fill="#F43F5E"/>
+  <circle cx="7" cy="19.5" r="0.8" fill="#F43F5E"/>
+</g>
+    <text x="145" y="276.53" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">DGX H100 Rack 02</text>
+  </g>
+  <g id="ib_spine">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#F43F5E"/>
+  <circle cx="17" cy="4" r="1.2" fill="#F43F5E"/>
+  <circle cx="8" cy="16" r="1.2" fill="#F43F5E"/>
+  <circle cx="12" cy="16" r="1.2" fill="#F43F5E"/>
+  <circle cx="16" cy="16" r="1.2" fill="#F43F5E"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Quantum-2</tspan> <tspan x="395" dy="14.4">InfiniBand Switch</tspan></text>
+  </g>
+  <g id="nvlink_switch">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(383.6, 233.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#F43F5E"/>
+  <circle cx="17" cy="4" r="1.2" fill="#F43F5E"/>
+  <circle cx="8" cy="16" r="1.2" fill="#F43F5E"/>
+  <circle cx="12" cy="16" r="1.2" fill="#F43F5E"/>
+  <circle cx="16" cy="16" r="1.2" fill="#F43F5E"/>
+</g>
+    <text x="395" y="269.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">NVLink Network</tspan> <tspan x="395" dy="14.4">Switch Tray</tspan></text>
+  </g>
+  <g id="storage_appliance">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-storage_array" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="3" y1="9" x2="21" y2="9" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="3" y1="15" x2="21" y2="15" stroke="#F43F5E" stroke-width="2"/>
+  <circle cx="6" cy="6" r="1.2" fill="#F43F5E"/>
+  <circle cx="6" cy="12" r="1.2" fill="#F43F5E"/>
+  <circle cx="6" cy="18" r="1.2" fill="#F43F5E"/>
+  <line x1="10" y1="6" x2="18" y2="6" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="10" y1="12" x2="18" y2="12" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="10" y1="18" x2="18" y2="18" stroke="#F43F5E" stroke-width="2"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">AI Lustre Parallel</tspan> <tspan x="645" dy="14.4">File Appliance</tspan></text>
+  </g>
+  <g id="telemetry_node">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-dashboard" transform="translate(883.6, 143.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="15" rx="2" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="3" y1="8" x2="21" y2="8" stroke="#F43F5E" stroke-width="2"/>
+  <polyline points="6,15 10,11 13,13 17,9" fill="none" stroke="#F43F5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="9" y1="21" x2="15" y2="21" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="18" x2="12" y2="21" stroke="#F43F5E" stroke-width="2"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Cluster Health &amp;</tspan> <tspan x="895" dy="14.4">Thermal Monitor</tspan></text>
+  </g>
+</svg>

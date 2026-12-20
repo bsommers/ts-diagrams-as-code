@@ -1,0 +1,433 @@
+{
+ "title": "LSM-Tree Levelled Compaction",
+ "total_components": 34,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**Memtable**\nmutable, 64 MB",
+   "kind": "box",
+   "group": "In memory",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Immutable memtable**\nawaiting flush",
+   "kind": "box",
+   "group": "In memory",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**Write-ahead log**  append-only",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "k: a–h",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "k: e–p",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "k: m–z",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "SST 1",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "SST 2",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "SST 3",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "SST 4",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "SST 1",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "SST 2",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "SST 3",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "SST 4",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "SST 5",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_19",
+   "label": "SST 6",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "SST 7",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_21",
+   "label": "SST 8",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_22",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_23",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_24",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_25",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_26",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_27",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_28",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_29",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_30",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_31",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_32",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_33",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_34",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_35",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_36",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_37",
+   "label": "",
+   "kind": "box",
+   "group": "On disk",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "text_44",
+   "source_label": "picked file and the L2 files it\noverlaps: merge-sort them and\ndrop shadowed versions",
+   "target": "shape_17",
+   "target_label": "SST 4",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_47",
+   "source_label": "point_47",
+   "target": "point_46",
+   "target_label": "point_46",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_46",
+   "source_label": "point_46",
+   "target": "shape_2",
+   "target_label": "**Memtable**\nmutable, 64 MB",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_46",
+   "source_label": "point_46",
+   "target": "shape_6",
+   "target_label": "**Write-ahead log**  append-only",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Memtable**\nmutable, 64 MB",
+   "target": "shape_3",
+   "target_label": "**Immutable memtable**\nawaiting flush",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Immutable memtable**\nawaiting flush",
+   "target": "shape_9",
+   "target_label": "k: m–z",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "k: e–p",
+   "target": "shape_11",
+   "target_label": "SST 2",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "SST 2",
+   "target": "shape_16",
+   "target_label": "SST 3",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_1",
+   "label": "In memory",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "text_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_5",
+   "label": "On disk",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8",
+    "shape_9",
+    "shape_10",
+    "shape_11",
+    "shape_12",
+    "shape_13",
+    "shape_14",
+    "shape_15",
+    "shape_16",
+    "shape_17",
+    "shape_18",
+    "shape_19",
+    "shape_20",
+    "shape_21",
+    "shape_22",
+    "shape_23",
+    "shape_24",
+    "shape_25",
+    "shape_26",
+    "shape_27",
+    "shape_28",
+    "shape_29",
+    "shape_30",
+    "shape_31",
+    "shape_32",
+    "shape_33",
+    "shape_34",
+    "shape_35",
+    "shape_36",
+    "shape_37",
+    "text_38",
+    "text_39",
+    "text_40",
+    "text_41",
+    "text_42",
+    "text_43",
+    "text_44"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Workstation Stack",
+ "theme": "solarized_light",
+ "direction": "TB",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "Applications",
+   "icon": "laptop"
+  },
+  {
+   "id": "shape_2",
+   "label": "Runtime",
+   "icon": "server"
+  },
+  {
+   "id": "shape_3",
+   "label": "Kernel",
+   "icon": "chip"
+  },
+  {
+   "id": "shape_4",
+   "label": "Drivers",
+   "icon": "chip"
+  },
+  {
+   "id": "shape_5",
+   "label": "Hardware",
+   "icon": "server"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_2",
+   "label": "syscalls"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_3",
+   "label": "ABI"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_4",
+   "label": "I/O"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_5",
+   "label": "MMIO"
+  }
+ ]
+}

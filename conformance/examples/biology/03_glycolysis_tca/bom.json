@@ -1,0 +1,622 @@
+{
+ "title": "Glycolysis and the TCA cycle",
+ "total_components": 44,
+ "total_connections": 19,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Glucose",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Glucose 6-phosphate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Fructose 6-phosphate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Fructose 1,6-bisphosphate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "2 x Glyceraldehyde 3-P",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "2 x 1,3-Bisphosphoglycerate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "2 x 3-Phosphoglycerate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "2 x 2-Phosphoglycerate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "2 x Phosphoenolpyruvate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "2 x Pyruvate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_26",
+   "label": "2 x Acetyl-CoA",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_30",
+   "label": "Citrate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_31",
+   "label": "Isocitrate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_32",
+   "label": "alpha-Ketoglutarate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_33",
+   "label": "Succinyl-CoA",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_34",
+   "label": "Succinate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_35",
+   "label": "Fumarate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_36",
+   "label": "Malate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_37",
+   "label": "Oxaloacetate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_45",
+   "label": "**Per glucose**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_46",
+   "label": "**ATP**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_47",
+   "label": "**NADH**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_48",
+   "label": "**FADH2**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_49",
+   "label": "**CO2**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_50",
+   "label": "Glycolysis (net)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_51",
+   "label": "2",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_52",
+   "label": "2",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_53",
+   "label": "0",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_54",
+   "label": "0",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_55",
+   "label": "Pyruvate to acetyl-CoA",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_56",
+   "label": "0",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_57",
+   "label": "2",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_58",
+   "label": "0",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_59",
+   "label": "2",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_60",
+   "label": "TCA cycle (2 turns)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_61",
+   "label": "2",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_62",
+   "label": "6",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_63",
+   "label": "2",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_64",
+   "label": "4",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_65",
+   "label": "**Total**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_66",
+   "label": "**4**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_67",
+   "label": "**10**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_68",
+   "label": "**2**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_69",
+   "label": "**6**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Glucose",
+   "target": "shape_3",
+   "target_label": "Glucose 6-phosphate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Glucose 6-phosphate",
+   "target": "shape_4",
+   "target_label": "Fructose 6-phosphate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Fructose 6-phosphate",
+   "target": "shape_5",
+   "target_label": "Fructose 1,6-bisphosphate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Fructose 1,6-bisphosphate",
+   "target": "shape_6",
+   "target_label": "2 x Glyceraldehyde 3-P",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "2 x Glyceraldehyde 3-P",
+   "target": "shape_7",
+   "target_label": "2 x 1,3-Bisphosphoglycerate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "2 x 1,3-Bisphosphoglycerate",
+   "target": "shape_8",
+   "target_label": "2 x 3-Phosphoglycerate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "2 x 3-Phosphoglycerate",
+   "target": "shape_9",
+   "target_label": "2 x 2-Phosphoglycerate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "2 x 2-Phosphoglycerate",
+   "target": "shape_10",
+   "target_label": "2 x Phosphoenolpyruvate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "2 x Phosphoenolpyruvate",
+   "target": "shape_11",
+   "target_label": "2 x Pyruvate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "2 x Pyruvate",
+   "target": "shape_26",
+   "target_label": "2 x Acetyl-CoA",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_30",
+   "source_label": "Citrate",
+   "target": "shape_31",
+   "target_label": "Isocitrate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_31",
+   "source_label": "Isocitrate",
+   "target": "shape_32",
+   "target_label": "alpha-Ketoglutarate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_32",
+   "source_label": "alpha-Ketoglutarate",
+   "target": "shape_33",
+   "target_label": "Succinyl-CoA",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_33",
+   "source_label": "Succinyl-CoA",
+   "target": "shape_34",
+   "target_label": "Succinate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_34",
+   "source_label": "Succinate",
+   "target": "shape_35",
+   "target_label": "Fumarate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_35",
+   "source_label": "Fumarate",
+   "target": "shape_36",
+   "target_label": "Malate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_36",
+   "source_label": "Malate",
+   "target": "shape_37",
+   "target_label": "Oxaloacetate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_37",
+   "source_label": "Oxaloacetate",
+   "target": "shape_30",
+   "target_label": "Citrate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_26",
+   "source_label": "2 x Acetyl-CoA",
+   "target": "shape_30",
+   "target_label": "Citrate",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

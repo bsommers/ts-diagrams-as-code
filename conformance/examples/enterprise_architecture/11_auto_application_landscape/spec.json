@@ -1,0 +1,87 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Retail Application Landscape",
+ "theme": "dracula",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "Web Shop",
+   "icon": "laptop"
+  },
+  {
+   "id": "shape_2",
+   "label": "Store POS",
+   "icon": "terminal"
+  },
+  {
+   "id": "shape_3",
+   "label": "API Gateway",
+   "icon": "api_gateway"
+  },
+  {
+   "id": "shape_4",
+   "label": "Order Management",
+   "icon": "workflow"
+  },
+  {
+   "id": "shape_5",
+   "label": "CRM",
+   "icon": "user"
+  },
+  {
+   "id": "shape_6",
+   "label": "ERP",
+   "icon": "server"
+  },
+  {
+   "id": "shape_7",
+   "label": "Warehouse Mgmt",
+   "icon": "storage"
+  },
+  {
+   "id": "shape_8",
+   "label": "Data Platform",
+   "icon": "database"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_3",
+   "label": "orders"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_3",
+   "label": "sales"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_4"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_5",
+   "label": "loyalty"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_6",
+   "label": "invoices"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_7",
+   "label": "picks"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_8"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_8",
+   "label": "stock"
+  }
+ ]
+}

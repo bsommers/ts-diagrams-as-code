@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1128 701" width="1692" height="1051.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-B03A3A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B03A3A"/>
+    </marker>
+    <marker id="arrow-B03A3A-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#B03A3A"/>
+    </marker>
+    <marker id="arrow-1F2F57" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F2F57"/>
+    </marker>
+    <marker id="arrow-1F2F57-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#1F2F57"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g id="path_8">
+    <path d="M 355.55 300 L 355.55 150 C 355.55 116.67 372.21 100 405.55 100 L 681.55 100 C 714.88 100 731.55 116.67 731.55 150 L 731.55 300 Z" fill="#DCE6F2" stroke="#1F2F57" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_9">
+    <path d="M 355.55 322 L 731.55 322 L 715.55 366 L 371.55 366 Z" fill="#C4D4EA" stroke="#1F2F57" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+  <path d="M 575.55 184 L 631.46 207.45" fill="none" stroke="#B03A3A" stroke-width="2" stroke-dasharray="5,5" />
+  <path d="M 637.55 210 L 624.63 209.79 L 630.35 206.98 L 628.34 200.93 Z" fill="#B03A3A" />
+  <path d="M 813.55 472 L 876.29 472" fill="none" stroke="#1F2F57" stroke-width="2.2" />
+  <path d="M 883.55 472 L 870.35 477.28 L 874.97 472 L 870.35 466.72 Z" fill="#1F2F57" />
+  <g id="shape_1">
+    <rect x="366.55" y="410" width="114" height="30" rx="3" fill="#F4E9C8" stroke="#1F2F57" stroke-width="1.4" />
+    <text x="423.55" y="429.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">AUG</text>
+  </g>
+  <g id="shape_2">
+    <rect x="486.55" y="410" width="114" height="30" rx="3" fill="#F4E9C8" stroke="#1F2F57" stroke-width="1.4" />
+    <text x="543.55" y="429.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">GCU</text>
+  </g>
+  <g id="shape_3">
+    <rect x="606.55" y="410" width="114" height="30" rx="3" fill="#F4E9C8" stroke="#1F2F57" stroke-width="1.4" />
+    <text x="663.55" y="429.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">UGG</text>
+  </g>
+  <g id="shape_4">
+    <rect x="726.55" y="410" width="114" height="30" rx="3" fill="#F4E9C8" stroke="#1F2F57" stroke-width="1.4" />
+    <text x="783.55" y="429.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">GAA</text>
+  </g>
+  <g id="text_5">
+    <text x="341.09" y="429.82" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start">5&#x27;</text>
+  </g>
+  <g id="text_6">
+    <text x="287.82" y="429.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start">mRNA</text>
+  </g>
+  <g id="text_7">
+    <text x="855.55" y="429.82" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start">3&#x27;</text>
+  </g>
+  <g id="text_10">
+    <text x="369.55" y="120.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start">Large subunit</text>
+  </g>
+  <g id="text_11">
+    <text x="268.87" y="348.13" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Small subunit</text>
+  </g>
+  <g id="path_12">
+    <path d="M 401.55 238 C 396.21 269.33 398.88 300.67 409.55 332 L 437.55 332 C 448.21 300.67 450.88 269.33 445.55 238 Z" fill="#E9F2E1" stroke="#2E6B3F" stroke-width="1.8" stroke-dasharray="5,3" stroke-linejoin="round" />
+  </g>
+  <g id="text_13">
+    <text x="388.49" y="348.82" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">U</text>
+  </g>
+  <g id="polyline_14">
+    <path d="M 393.55 369 L 393.55 406" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="text_15">
+    <text x="418.49" y="348.82" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">A</text>
+  </g>
+  <g id="polyline_16">
+    <path d="M 423.55 369 L 423.55 406" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="text_17">
+    <text x="448.49" y="348.82" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">C</text>
+  </g>
+  <g id="polyline_18">
+    <path d="M 453.55 369 L 453.55 406" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="text_19">
+    <text x="365.55" y="288.19" fill="#2F5FA8" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">E</text>
+  </g>
+  <g id="path_20">
+    <path d="M 521.55 238 C 516.21 269.33 518.88 300.67 529.55 332 L 557.55 332 C 568.21 300.67 570.88 269.33 565.55 238 Z" fill="#E9F2E1" stroke="#2E6B3F" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_21">
+    <text x="508.49" y="348.82" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">C</text>
+  </g>
+  <g id="polyline_22">
+    <path d="M 513.55 369 L 513.55 406" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="text_23">
+    <text x="538.1" y="348.82" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">G</text>
+  </g>
+  <g id="polyline_24">
+    <path d="M 543.55 369 L 543.55 406" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="text_25">
+    <text x="568.49" y="348.82" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">A</text>
+  </g>
+  <g id="polyline_26">
+    <path d="M 573.55 369 L 573.55 406" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="text_27">
+    <text x="485.55" y="288.19" fill="#2F5FA8" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">P</text>
+  </g>
+  <g id="path_28">
+    <path d="M 641.55 238 C 636.21 269.33 638.88 300.67 649.55 332 L 677.55 332 C 688.21 300.67 690.88 269.33 685.55 238 Z" fill="#E9F2E1" stroke="#2E6B3F" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_29">
+    <text x="628.49" y="348.82" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">A</text>
+  </g>
+  <g id="polyline_30">
+    <path d="M 633.55 369 L 633.55 406" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="text_31">
+    <text x="658.49" y="348.82" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">C</text>
+  </g>
+  <g id="polyline_32">
+    <path d="M 663.55 369 L 663.55 406" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="text_33">
+    <text x="688.49" y="348.82" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">C</text>
+  </g>
+  <g id="polyline_34">
+    <path d="M 693.55 369 L 693.55 406" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="text_35">
+    <text x="605.05" y="288.19" fill="#2F5FA8" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">A</text>
+  </g>
+  <g id="text_36">
+    <text x="393.9" y="213.16" text-anchor="start" fill="#555555" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11"><tspan x="393.9" dy="0">empty tRNA</tspan> <tspan x="393.9" dy="13.75">leaves</tspan></text>
+  </g>
+  <g id="shape_37">
+    <rect x="516.55" y="207" width="54" height="26" rx="13" fill="#F0C4C4" stroke="#B03A3A" stroke-width="1.6" />
+    <text x="543.55" y="224.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Ala</text>
+  </g>
+  <g id="shape_38">
+    <rect x="516.55" y="171" width="54" height="26" rx="13" fill="#F0C4C4" stroke="#B03A3A" stroke-width="1.6" />
+    <text x="543.55" y="188.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Met</text>
+  </g>
+  <g id="polyline_39">
+    <path d="M 543.55 197 L 543.55 207" fill="none" stroke="#1F2F57" stroke-width="2.6" stroke-linejoin="round" />
+  </g>
+  <g id="shape_40">
+    <rect x="636.55" y="207" width="54" height="26" rx="13" fill="#F0C4C4" stroke="#B03A3A" stroke-width="1.6" />
+    <text x="663.55" y="224.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Trp</text>
+  </g>
+  <g id="text_43">
+    <text x="578.42" y="168.91" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">peptidyl transfer</text>
+  </g>
+  <g id="text_46">
+    <text x="679.58" y="476.13" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="start">ribosome moves 5&#x27; to 3&#x27;</text>
+  </g>
+  <g id="path_47">
+    <path d="M 761.55 268 C 756.21 289.33 758.88 320.67 769.55 362 L 797.55 362 C 808.21 320.67 810.88 289.33 805.55 268 Z" fill="none" stroke="#8A93A8" stroke-width="1.4" stroke-dasharray="4,3" stroke-linejoin="round" />
+  </g>
+  <g id="text_48">
+    <text x="758.37" y="243.16" text-anchor="start" fill="#555555" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11"><tspan x="758.37" dy="0">next tRNA: Glu</tspan> <tspan x="758.37" dy="13.75">anticodon 3&#x27;-CUU-5&#x27;</tspan></text>
+  </g>
+  <g id="text_49">
+    <text x="243.55" y="521.63" xml:space="preserve" fill="#333333" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" textLength="28.68" lengthAdjust="spacingAndGlyphs">Sites</text>
+    <text x="272.23" y="521.63" xml:space="preserve" fill="#333333" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" textLength="417.75" lengthAdjust="spacingAndGlyphs">  A aminoacyl (incoming charged tRNA)  |  P peptidyl (holds the chain)  |  E exit</text>
+    <text x="243.55" y="536.63" fill="#333333" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="start">Anticodons are drawn 3&#x27; to 5&#x27; so they pair base for base under the codons.</text>
+    <text x="243.55" y="551.63" fill="#333333" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="start">Codons: AUG Met, GCU Ala, UGG Trp, GAA Glu.</text>
+  </g>
+  <g id="caption_50">
+    <text x="60" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="9.16" lengthAdjust="spacingAndGlyphs">F</text>
+    <text x="69.16" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" font-weight="700" textLength="38" lengthAdjust="spacingAndGlyphs">IGURE</text>
+    <text x="107.17" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="17.5" lengthAdjust="spacingAndGlyphs"> 2:</text>
+    <text x="124.67" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="13.33" lengthAdjust="spacingAndGlyphs"> T</text>
+    <text x="138" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="76.68" lengthAdjust="spacingAndGlyphs">RANSLATION</text>
+    <text x="214.68" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="19.17" lengthAdjust="spacingAndGlyphs">. C</text>
+    <text x="233.85" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="51.34" lengthAdjust="spacingAndGlyphs">HARGED</text>
+    <text x="285.19" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="289.36" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="7.33" lengthAdjust="spacingAndGlyphs">T</text>
+    <text x="296.69" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="31.67" lengthAdjust="spacingAndGlyphs">RNA</text>
+    <text x="328.36" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="8" lengthAdjust="spacingAndGlyphs">S</text>
+    <text x="336.36" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="340.53" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="28.01" lengthAdjust="spacingAndGlyphs">PAIR</text>
+    <text x="368.54" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="372.7" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="36" lengthAdjust="spacingAndGlyphs">THEIR</text>
+    <text x="408.7" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="412.87" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="80" lengthAdjust="spacingAndGlyphs">ANTICODONS</text>
+    <text x="492.88" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="497.04" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="30.66" lengthAdjust="spacingAndGlyphs">WITH</text>
+    <text x="527.7" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="531.87" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="10" lengthAdjust="spacingAndGlyphs">M</text>
+    <text x="541.86" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="35.84" lengthAdjust="spacingAndGlyphs">RNA </text>
+    <text x="577.7" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="52.67" lengthAdjust="spacingAndGlyphs">CODONS</text>
+    <text x="630.37" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="634.54" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="12" lengthAdjust="spacingAndGlyphs">IN</text>
+    <text x="646.54" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="650.71" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="674.71" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="18.34" lengthAdjust="spacingAndGlyphs"> A </text>
+    <text x="693.05" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="26.67" lengthAdjust="spacingAndGlyphs">SITE</text>
+    <text x="719.72" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">, </text>
+    <text x="728.05" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="752.05" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="756.22" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="64.68" lengthAdjust="spacingAndGlyphs">RIBOSOME</text>
+    <text x="820.9" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="825.06" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="70.69" lengthAdjust="spacingAndGlyphs">CATALYSES</text>
+    <text x="895.76" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="899.92" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="51.35" lengthAdjust="spacingAndGlyphs">PEPTIDE</text>
+    <text x="951.27" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="5" lengthAdjust="spacingAndGlyphs">-</text>
+    <text x="956.26" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="34.67" lengthAdjust="spacingAndGlyphs">BOND</text>
+    <text x="990.93" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="995.1" y="597.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="71.99" lengthAdjust="spacingAndGlyphs">FORMATION</text>
+    <text x="315.6" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.34" lengthAdjust="spacingAndGlyphs">AND</text>
+    <text x="340.93" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="345.1" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="32.67" lengthAdjust="spacingAndGlyphs">THEN</text>
+    <text x="377.77" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="381.93" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="66.02" lengthAdjust="spacingAndGlyphs">ADVANCES</text>
+    <text x="447.95" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="452.12" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="26" lengthAdjust="spacingAndGlyphs">ONE</text>
+    <text x="478.12" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="482.29" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="44.67" lengthAdjust="spacingAndGlyphs">CODON</text>
+    <text x="526.96" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">; </text>
+    <text x="535.29" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="559.29" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="563.46" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="41.34" lengthAdjust="spacingAndGlyphs">EMPTY</text>
+    <text x="604.8" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="608.96" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="7.33" lengthAdjust="spacingAndGlyphs">T</text>
+    <text x="616.29" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="35.84" lengthAdjust="spacingAndGlyphs">RNA </text>
+    <text x="652.13" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="46.69" lengthAdjust="spacingAndGlyphs">LEAVES</text>
+    <text x="698.83" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="702.99" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="35.33" lengthAdjust="spacingAndGlyphs">FROM</text>
+    <text x="738.32" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="742.49" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="766.49" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="18.34" lengthAdjust="spacingAndGlyphs"> E </text>
+    <text x="784.83" y="616.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="26.67" lengthAdjust="spacingAndGlyphs">SITE</text>
+  </g>
+</svg>

@@ -1,0 +1,143 @@
+{
+ "title": "Nesting and double borders",
+ "theme": "paper",
+ "canvas": {
+  "width": 640.0,
+  "height": 461.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 60.0,
+   "width": 330.0,
+   "height": 190.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 80.0,
+   "y": 110.0,
+   "width": 120.0,
+   "height": 110.0,
+   "parent": "shape_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 250.0,
+   "y": 110.0,
+   "width": 120.0,
+   "height": 110.0,
+   "parent": "shape_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 100.0,
+   "y": 172.0,
+   "width": 80.0,
+   "height": 34.0,
+   "parent": "shape_2"
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 270.0,
+   "y": 172.0,
+   "width": 80.0,
+   "height": 34.0,
+   "parent": "shape_3"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 300.0,
+   "width": 330.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 460.0,
+   "y": 115.0,
+   "width": 120.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "caption_8",
+   "type": "Caption",
+   "x": 82.70556640625,
+   "y": 382.0,
+   "width": 474.5888671875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_4",
+   "target": "shape_6",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     140.0,
+     206.0
+    ],
+    [
+     140.0,
+     300.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     310.0,
+     206.0
+    ],
+    [
+     310.0,
+     300.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_7",
+   "label": "attest",
+   "kind": "polyline",
+   "points": [
+    [
+     370.0,
+     165.0
+    ],
+    [
+     415.0,
+     165.0
+    ],
+    [
+     415.0,
+     155.0
+    ],
+    [
+     460.0,
+     155.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

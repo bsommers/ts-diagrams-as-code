@@ -1,0 +1,203 @@
+{
+ "title": "OSPF Multi-Area Enterprise Routing",
+ "theme": "iiot_light",
+ "canvas": {
+  "width": 1071.0,
+  "height": 419.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "bb_rtr1",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "bb_rtr2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 301.18994140625,
+   "y": 80.0,
+   "width": 187.6201171875,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "abr_campus",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "campus_sw",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "asbr_dc",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 779.42431640625,
+   "y": 80.0,
+   "width": 231.1513671875,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "bgp_peer",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "bb_rtr1",
+   "target": "bb_rtr2",
+   "label": "Area 0 Mesh",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     200.0
+    ],
+    [
+     145.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "bb_rtr1",
+   "target": "abr_campus",
+   "label": "Area 0 Trunk",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "abr_campus",
+   "target": "campus_sw",
+   "label": "Area 10 Internal",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "bb_rtr2",
+   "target": "asbr_dc",
+   "label": "Area 0 Trunk",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     286.18994140625,
+     260.0
+    ],
+    [
+     286.18994140625,
+     330.0
+    ],
+    [
+     570.0,
+     330.0
+    ],
+    [
+     570.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "asbr_dc",
+   "target": "bgp_peer",
+   "label": "eBGP Redistribution",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

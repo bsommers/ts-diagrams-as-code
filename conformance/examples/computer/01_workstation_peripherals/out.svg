@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 371" width="2100" height="556.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0066CC"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#0066CC"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="76" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Compute Core</text>
+  </g>
+  <g id="group_2">
+    <rect x="420" y="80" width="170" height="235" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="436" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Display Peripherals</text>
+  </g>
+  <g id="group_3">
+    <rect x="670" y="80" width="170" height="145" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="686" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Input Devices</text>
+  </g>
+  <g id="group_4">
+    <rect x="920" y="80" width="170" height="145" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="936" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Audio Hardware</text>
+  </g>
+  <g id="group_5">
+    <rect x="1170" y="80" width="170" height="145" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="1186" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Storage Expansion</text>
+  </g>
+  <path d="M 205 180 L 325 180 L 325 170 L 445 170" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 180 L 325 180 L 325 260 L 445 260" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 695 170 L 577 170 L 577 79 L 220 79 L 220 160 L 205 160" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 180 L 405 180 L 405 65 L 930 65 L 930 170 L 945 170" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 180 L 405 180 L 405 65 L 1180 65 L 1180 170 L 1195 170" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="277.1" y="158" width="83.81" height="18" rx="9" fill="#FFFFFF" />
+  <text x="319" y="170.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">DisplayPort 2.1</text>
+</g>
+  <g class="badge">
+  <rect x="283.1" y="211" width="83.81" height="18" rx="9" fill="#FFFFFF" />
+  <text x="325" y="223.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">DisplayPort 1.4</text>
+</g>
+  <g class="badge">
+  <rect x="334.1" y="70" width="63.79" height="18" rx="9" fill="#FFFFFF" />
+  <text x="366" y="82.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">USB-C 2.0</text>
+</g>
+  <g class="badge">
+  <rect x="879.48" y="68" width="101.04" height="18" rx="9" fill="#FFFFFF" />
+  <text x="930" y="80.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">USB Audio Class 2</text>
+</g>
+  <g class="badge">
+  <rect x="987.15" y="56" width="77.71" height="18" rx="9" fill="#FFFFFF" />
+  <text x="1026" y="68.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Thunderbolt 4</text>
+</g>
+  <g id="pc_host">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-laptop" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="4" y="5" width="16" height="11" rx="1" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <path d="M 2 19 H 22 L 20 16 H 4 Z" fill="none" stroke="#0066CC" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Workstation</tspan> <tspan x="145" dy="14.4">Host Tower</tspan></text>
+  </g>
+  <g id="display1">
+    <rect x="445" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-mobile" transform="translate(493.6, 150.4) scale(0.95)">
+  <rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="10" y1="18" x2="14" y2="18" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="10" y1="5" x2="14" y2="5" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="505" y="186.53" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Primary 4K Monitor</text>
+  </g>
+  <g id="display2">
+    <rect x="445" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-mobile" transform="translate(493.6, 233.2) scale(0.95)">
+  <rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="10" y1="18" x2="14" y2="18" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="10" y1="5" x2="14" y2="5" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="505" y="269.33" text-anchor="middle" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="505" dy="0">Secondary</tspan> <tspan x="505" dy="14.4">Vertical Display</tspan></text>
+  </g>
+  <g id="keyboard">
+    <rect x="695" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-terminal" transform="translate(743.6, 143.2) scale(0.95)">
+  <rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <polyline points="7,9 10,12 7,15" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="12" y1="15" x2="17" y2="15" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="755" y="179.33" text-anchor="middle" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="755" dy="0">Custom Mechanical</tspan> <tspan x="755" dy="14.4">Keyboard</tspan></text>
+  </g>
+  <g id="dac">
+    <rect x="945" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(993.6, 143.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#0066CC"/>
+  <circle cx="17" cy="4" r="1.2" fill="#0066CC"/>
+  <circle cx="8" cy="16" r="1.2" fill="#0066CC"/>
+  <circle cx="12" cy="16" r="1.2" fill="#0066CC"/>
+  <circle cx="16" cy="16" r="1.2" fill="#0066CC"/>
+</g>
+    <text x="1005" y="179.33" text-anchor="middle" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1005" dy="0">USB High-Res</tspan> <tspan x="1005" dy="14.4">DAC Audio</tspan></text>
+  </g>
+  <g id="backup_ssd">
+    <rect x="1195" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-storage" transform="translate(1243.6, 143.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <path d="M 4 6 V 18 C 4 20 20 20 20 18 V 6" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <path d="M 4 12 C 4 14 20 14 20 12" fill="none" stroke="#0066CC" stroke-width="2"/>
+</g>
+    <text x="1255" y="179.33" text-anchor="middle" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1255" dy="0">External NVMe</tspan> <tspan x="1255" dy="14.4">RAID SSD</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,260 @@
+{
+ "title": "Professional Workstation Hardware Topology",
+ "theme": "iiot_light",
+ "canvas": {
+  "width": 1400.0,
+  "height": 371.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "pc_host",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 420.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "display1",
+   "type": "Shape",
+   "x": 445.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "display2",
+   "type": "Shape",
+   "x": 445.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 670.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "keyboard",
+   "type": "Shape",
+   "x": 695.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 920.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "dac",
+   "type": "Shape",
+   "x": 945.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1170.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "backup_ssd",
+   "type": "Shape",
+   "x": 1195.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  }
+ ],
+ "edges": [
+  {
+   "source": "pc_host",
+   "target": "display1",
+   "label": "DisplayPort 2.1",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     180.0
+    ],
+    [
+     325.0,
+     180.0
+    ],
+    [
+     325.0,
+     170.0
+    ],
+    [
+     445.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "pc_host",
+   "target": "display2",
+   "label": "DisplayPort 1.4",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     180.0
+    ],
+    [
+     325.0,
+     180.0
+    ],
+    [
+     325.0,
+     260.0
+    ],
+    [
+     445.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "keyboard",
+   "target": "pc_host",
+   "label": "USB-C 2.0",
+   "kind": "polyline",
+   "points": [
+    [
+     695.0,
+     170.0
+    ],
+    [
+     577.0,
+     170.0
+    ],
+    [
+     577.0,
+     79.0
+    ],
+    [
+     220.0,
+     79.0
+    ],
+    [
+     220.0,
+     160.0
+    ],
+    [
+     205.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "pc_host",
+   "target": "dac",
+   "label": "USB Audio Class 2",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     180.0
+    ],
+    [
+     405.0,
+     180.0
+    ],
+    [
+     405.0,
+     65.0
+    ],
+    [
+     930.0,
+     65.0
+    ],
+    [
+     930.0,
+     170.0
+    ],
+    [
+     945.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "pc_host",
+   "target": "backup_ssd",
+   "label": "Thunderbolt 4",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     180.0
+    ],
+    [
+     405.0,
+     180.0
+    ],
+    [
+     405.0,
+     65.0
+    ],
+    [
+     1180.0,
+     65.0
+    ],
+    [
+     1180.0,
+     170.0
+    ],
+    [
+     1195.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

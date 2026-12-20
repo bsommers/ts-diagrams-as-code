@@ -1,0 +1,314 @@
+{
+ "title": "Kubernetes Control Plane and Worker Node Anatomy",
+ "total_components": 11,
+ "total_connections": 11,
+ "items": [
+  {
+   "id": "user",
+   "label": "Engineer / CI",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "client": "kubectl, Helm, Argo CD"
+   }
+  },
+  {
+   "id": "sched",
+   "label": "kube-scheduler",
+   "kind": "box",
+   "group": "Control plane",
+   "metadata": {
+    "job": "bind pods to nodes"
+   }
+  },
+  {
+   "id": "ctrl",
+   "label": "kube-controller-manager",
+   "kind": "box",
+   "group": "Control plane",
+   "metadata": {
+    "job": "reconcile desired state"
+   }
+  },
+  {
+   "id": "cloud",
+   "label": "cloud-controller-manager",
+   "kind": "box",
+   "group": "Control plane",
+   "metadata": {
+    "job": "LBs, volumes, nodes"
+   }
+  },
+  {
+   "id": "api",
+   "label": "kube-apiserver",
+   "kind": "box",
+   "group": "Control plane",
+   "metadata": {
+    "job": "REST front door, authN/Z, admission"
+   }
+  },
+  {
+   "id": "etcd",
+   "label": "etcd",
+   "kind": "box",
+   "group": "Control plane",
+   "metadata": {
+    "job": "consistent key-value store"
+   }
+  },
+  {
+   "id": "kubelet",
+   "label": "kubelet",
+   "kind": "box",
+   "group": "Worker node",
+   "metadata": {
+    "job": "run pods, report status"
+   }
+  },
+  {
+   "id": "proxy",
+   "label": "kube-proxy",
+   "kind": "box",
+   "group": "Worker node",
+   "metadata": {
+    "job": "Service rules (iptables / IPVS)"
+   }
+  },
+  {
+   "id": "runtime",
+   "label": "containerd (CRI)",
+   "kind": "box",
+   "group": "Worker node",
+   "metadata": {
+    "job": "pull images, start containers"
+   }
+  },
+  {
+   "id": "pod_a",
+   "label": "Pod A\napp + sidecar",
+   "kind": "box",
+   "group": "Pods",
+   "metadata": {}
+  },
+  {
+   "id": "pod_b",
+   "label": "Pod B\napp",
+   "kind": "box",
+   "group": "Pods",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "user",
+   "source_label": "Engineer / CI",
+   "target": "api",
+   "target_label": "kube-apiserver",
+   "protocol": "HTTPS API calls",
+   "label": "HTTPS API calls",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "api",
+   "source_label": "kube-apiserver",
+   "target": "etcd",
+   "target_label": "etcd",
+   "protocol": "gRPC read / write",
+   "label": "gRPC read / write",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sched",
+   "source_label": "kube-scheduler",
+   "target": "api",
+   "target_label": "kube-apiserver",
+   "protocol": "watch, bind",
+   "label": "watch, bind",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ctrl",
+   "source_label": "kube-controller-manager",
+   "target": "api",
+   "target_label": "kube-apiserver",
+   "protocol": "watch, update",
+   "label": "watch, update",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cloud",
+   "source_label": "cloud-controller-manager",
+   "target": "api",
+   "target_label": "kube-apiserver",
+   "protocol": "sync cloud",
+   "label": "sync cloud",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "kubelet",
+   "source_label": "kubelet",
+   "target": "api",
+   "target_label": "kube-apiserver",
+   "protocol": "watch pods, post status",
+   "label": "watch pods, post status",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "proxy",
+   "source_label": "kube-proxy",
+   "target": "api",
+   "target_label": "kube-apiserver",
+   "protocol": "watch Services",
+   "label": "watch Services",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "kubelet",
+   "source_label": "kubelet",
+   "target": "runtime",
+   "target_label": "containerd (CRI)",
+   "protocol": "CRI gRPC",
+   "label": "CRI gRPC",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "runtime",
+   "source_label": "containerd (CRI)",
+   "target": "pod_a",
+   "target_label": "Pod A\napp + sidecar",
+   "protocol": "OCI runtime (runc)",
+   "label": "OCI runtime (runc)",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "runtime",
+   "source_label": "containerd (CRI)",
+   "target": "pod_b",
+   "target_label": "Pod B\napp",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "proxy",
+   "source_label": "kube-proxy",
+   "target": "group_3",
+   "target_label": "Pods",
+   "protocol": "route Service traffic",
+   "label": "route Service traffic",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Control plane",
+   "children": [
+    "sched",
+    "ctrl",
+    "cloud",
+    "api",
+    "etcd"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Worker node",
+   "children": [
+    "kubelet",
+    "proxy",
+    "runtime",
+    "group_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Pods",
+   "children": [
+    "pod_a",
+    "pod_b"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "title": "Enterprise Feature Store & MLOps Pipeline",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "stream_in",
+   "label": "Streaming Kafka Topics",
+   "kind": "box",
+   "group": "Data Ingestion",
+   "metadata": {
+    "rate": "250,000 evt/s"
+   }
+  },
+  {
+   "id": "batch_in",
+   "label": "Batch Parquet Dumps",
+   "kind": "box",
+   "group": "Data Ingestion",
+   "metadata": {
+    "frequency": "Hourly ETL"
+   }
+  },
+  {
+   "id": "feast",
+   "label": "Feast Feature Registry",
+   "kind": "box",
+   "group": "Feature Engineering",
+   "metadata": {
+    "schema": "Protobuf Definitions"
+   }
+  },
+  {
+   "id": "redis_online",
+   "label": "Online Low-Latency Redis",
+   "kind": "box",
+   "group": "Serving Tier",
+   "metadata": {
+    "latency": "<2ms P99"
+   }
+  },
+  {
+   "id": "model_svc",
+   "label": "Online Prediction Service",
+   "kind": "box",
+   "group": "Serving Tier",
+   "metadata": {
+    "framework": "Triton Server"
+   }
+  },
+  {
+   "id": "warehouse",
+   "label": "Offline BigQuery Lakehouse",
+   "kind": "box",
+   "group": "Training Tier",
+   "metadata": {
+    "retention": "3 Years"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "stream_in",
+   "source_label": "Streaming Kafka Topics",
+   "target": "feast",
+   "target_label": "Feast Feature Registry",
+   "protocol": "Materialize Features",
+   "label": "Materialize Features",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "batch_in",
+   "source_label": "Batch Parquet Dumps",
+   "target": "warehouse",
+   "target_label": "Offline BigQuery Lakehouse",
+   "protocol": "Load History",
+   "label": "Load History",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "feast",
+   "source_label": "Feast Feature Registry",
+   "target": "redis_online",
+   "target_label": "Online Low-Latency Redis",
+   "protocol": "Sync Hot Vectors",
+   "label": "Sync Hot Vectors",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "model_svc",
+   "source_label": "Online Prediction Service",
+   "target": "redis_online",
+   "target_label": "Online Low-Latency Redis",
+   "protocol": "Retrieve Entity Vector",
+   "label": "Retrieve Entity Vector",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "warehouse",
+   "source_label": "Offline BigQuery Lakehouse",
+   "target": "feast",
+   "target_label": "Feast Feature Registry",
+   "protocol": "Offline Training Features",
+   "label": "Offline Training Features",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Data Ingestion",
+   "children": [
+    "stream_in",
+    "batch_in"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Feature Engineering",
+   "children": [
+    "feast"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Serving Tier",
+   "children": [
+    "redis_online",
+    "model_svc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Training Tier",
+   "children": [
+    "warehouse"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "title": "Sparkplug B Unified Namespace",
+ "total_components": 4,
+ "total_connections": 3,
+ "items": [
+  {
+   "id": "sensors",
+   "label": "Sensors & PLCs",
+   "kind": "box",
+   "group": "Field Sensors",
+   "metadata": {
+    "io": "4-20mA / Modbus"
+   }
+  },
+  {
+   "id": "eon",
+   "label": "Sparkplug B Edge Node",
+   "kind": "box",
+   "group": "Edge Node",
+   "metadata": {
+    "compression": "Gzip",
+    "payload": "Protobuf"
+   }
+  },
+  {
+   "id": "broker",
+   "label": "UNS Central Broker",
+   "kind": "box",
+   "group": "Unified Namespace",
+   "metadata": {
+    "namespace": "spBv1.0/Plant1"
+   }
+  },
+  {
+   "id": "scada",
+   "label": "Host SCADA Application",
+   "kind": "box",
+   "group": "Consumer Applications",
+   "metadata": {
+    "role": "Primary Application"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "sensors",
+   "source_label": "Sensors & PLCs",
+   "target": "eon",
+   "target_label": "Sparkplug B Edge Node",
+   "protocol": "Modbus RTU",
+   "label": "Modbus RTU",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "eon",
+   "source_label": "Sparkplug B Edge Node",
+   "target": "broker",
+   "target_label": "UNS Central Broker",
+   "protocol": "NBIRTH / NDATA",
+   "label": "NBIRTH / NDATA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "broker",
+   "source_label": "UNS Central Broker",
+   "target": "scada",
+   "target_label": "Host SCADA Application",
+   "protocol": "MQTT Subscription",
+   "label": "MQTT Subscription",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Field Sensors",
+   "children": [
+    "sensors"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Edge Node",
+   "children": [
+    "eon"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Unified Namespace",
+   "children": [
+    "broker"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Consumer Applications",
+   "children": [
+    "scada"
+   ],
+   "metadata": {}
+  }
+ ]
+}

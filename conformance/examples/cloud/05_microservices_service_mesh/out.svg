@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 525" width="1365" height="787.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-81A1C1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#81A1C1"/>
+    </marker>
+    <marker id="arrow-81A1C1-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#81A1C1"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#2E3440"/>
+  <g id="group_1">
+    <rect x="40" y="210" width="170" height="145" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="56" y="234" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Edge Routing</text>
+  </g>
+  <g id="group_2">
+    <rect x="360" y="120" width="170" height="325" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="376" y="144" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Services Mesh</text>
+  </g>
+  <g id="group_3">
+    <rect x="680" y="120" width="170" height="235" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="696" y="144" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Data Layer</text>
+  </g>
+  <path d="M 185 300 L 285 300 L 285 210 L 385 210" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 185 300 L 385 300" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 185 300 L 285 300 L 285 390 L 385 390" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 505 210 L 705 210" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 505 390 L 605 390 L 605 300 L 705 300" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <g class="badge">
+  <rect x="247.27" y="246" width="75.46" height="18" rx="9" fill="#434C5E" />
+  <text x="285" y="258.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Validate JWT</text>
+</g>
+  <g class="badge">
+  <rect x="292.93" y="291" width="72.13" height="18" rx="9" fill="#434C5E" />
+  <text x="329" y="303.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">mTLS Route</text>
+</g>
+  <g class="badge">
+  <rect x="248.93" y="336" width="72.13" height="18" rx="9" fill="#434C5E" />
+  <text x="285" y="348.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">mTLS Route</text>
+</g>
+  <g class="badge">
+  <rect x="563.37" y="201" width="83.26" height="18" rx="9" fill="#434C5E" />
+  <text x="605" y="213.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Cache Session</text>
+</g>
+  <g class="badge">
+  <rect x="567.55" y="336" width="74.9" height="18" rx="9" fill="#434C5E" />
+  <text x="605" y="348.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Persist Order</text>
+</g>
+  <g id="ingress">
+    <rect x="65" y="270" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-api_gateway" transform="translate(113.6, 273.2) scale(0.95)">
+  <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 8 12 H 16 M 13 9 L 16 12 L 13 15" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="125" y="309.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="125" dy="0">Ingress Envoy</tspan> <tspan x="125" dy="14.4">Gateway</tspan></text>
+  </g>
+  <g id="auth_svc">
+    <rect x="385" y="180" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-serverless" transform="translate(433.6, 189.8) scale(0.95)">
+  <path d="M 4 20 L 10 7 L 14 16 L 20 4" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="12" y1="12" x2="18" y2="20" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="445" y="226.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Auth Microservice</text>
+  </g>
+  <g id="catalog_svc">
+    <rect x="385" y="270" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(433.6, 279.8) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="6" cy="17" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="17" r="1" fill="#88C0D0"/>
+</g>
+    <text x="445" y="316.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Catalog Service</text>
+  </g>
+  <g id="order_svc">
+    <rect x="385" y="360" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(433.6, 369.8) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="6" cy="17" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="17" r="1" fill="#88C0D0"/>
+</g>
+    <text x="445" y="406.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Order Service</text>
+  </g>
+  <g id="redis">
+    <rect x="705" y="180" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-storage" transform="translate(753.6, 183.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 6 V 18 C 4 20 20 20 20 18 V 6" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 12 C 4 14 20 14 20 12" fill="none" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="765" y="219.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="765" dy="0">Redis Session</tspan> <tspan x="765" dy="14.4">Cache</tspan></text>
+  </g>
+  <g id="db_orders">
+    <rect x="705" y="270" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-database" transform="translate(753.6, 279.8) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 12 C 4 15 20 15 20 12" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 18 C 4 21 20 21 20 18" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="4" y1="6" x2="4" y2="18" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="20" y1="6" x2="20" y2="18" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="765" y="316.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Orders Database</text>
+  </g>
+</svg>

@@ -1,0 +1,172 @@
+{
+ "title": "Enterprise Virtual Desktop Infrastructure (VDI)",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "thin1",
+   "label": "Dell Wyse Thin Client 01",
+   "kind": "box",
+   "group": "Office Floor",
+   "metadata": {
+    "os": "ThinOS"
+   }
+  },
+  {
+   "id": "thin2",
+   "label": "Dell Wyse Thin Client 02",
+   "kind": "box",
+   "group": "Office Floor",
+   "metadata": {
+    "os": "ThinOS"
+   }
+  },
+  {
+   "id": "broker",
+   "label": "VDI Connection Broker",
+   "kind": "box",
+   "group": "Control Plane",
+   "metadata": {
+    "auth": "MFA RADIUS"
+   }
+  },
+  {
+   "id": "ad_dc",
+   "label": "Active Directory Domain Controller",
+   "kind": "box",
+   "group": "Control Plane",
+   "metadata": {
+    "domain": "corp.internal"
+   }
+  },
+  {
+   "id": "esxi_cluster",
+   "label": "VMware ESXi Compute Cluster",
+   "kind": "box",
+   "group": "Virtual Desktop Farm",
+   "metadata": {
+    "hosts": "6x Dual Xeon Servers"
+   }
+  },
+  {
+   "id": "san_storage",
+   "label": "All-Flash SAN Storage",
+   "kind": "box",
+   "group": "Virtual Desktop Farm",
+   "metadata": {
+    "latency": "0.2ms IOPS"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "thin1",
+   "source_label": "Dell Wyse Thin Client 01",
+   "target": "broker",
+   "target_label": "VDI Connection Broker",
+   "protocol": "Blast Extreme :443",
+   "label": "Blast Extreme :443",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "thin2",
+   "source_label": "Dell Wyse Thin Client 02",
+   "target": "broker",
+   "target_label": "VDI Connection Broker",
+   "protocol": "Blast Extreme :443",
+   "label": "Blast Extreme :443",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "broker",
+   "source_label": "VDI Connection Broker",
+   "target": "ad_dc",
+   "target_label": "Active Directory Domain Controller",
+   "protocol": "Kerberos Ticket",
+   "label": "Kerberos Ticket",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "broker",
+   "source_label": "VDI Connection Broker",
+   "target": "esxi_cluster",
+   "target_label": "VMware ESXi Compute Cluster",
+   "protocol": "Allocate VM Session",
+   "label": "Allocate VM Session",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "esxi_cluster",
+   "source_label": "VMware ESXi Compute Cluster",
+   "target": "san_storage",
+   "target_label": "All-Flash SAN Storage",
+   "protocol": "VMDK Disk I/O",
+   "label": "VMDK Disk I/O",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Office Floor",
+   "children": [
+    "thin1",
+    "thin2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Control Plane",
+   "children": [
+    "broker",
+    "ad_dc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Virtual Desktop Farm",
+   "children": [
+    "esxi_cluster",
+    "san_storage"
+   ],
+   "metadata": {}
+  }
+ ]
+}

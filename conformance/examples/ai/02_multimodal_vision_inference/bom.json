@@ -1,0 +1,153 @@
+{
+ "title": "Multimodal Vision Inference Pipeline",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "cam",
+   "label": "IP Surveillance Camera",
+   "kind": "box",
+   "group": "Perception Tier",
+   "metadata": {
+    "stream": "RTSP 4K 60fps"
+   }
+  },
+  {
+   "id": "sampler",
+   "label": "Frame Sampler & Decoder",
+   "kind": "box",
+   "group": "Preprocessing",
+   "metadata": {
+    "resolution": "1080p 15fps"
+   }
+  },
+  {
+   "id": "vit",
+   "label": "Vision Transformer (ViT)",
+   "kind": "box",
+   "group": "Inference Tier",
+   "metadata": {
+    "backbone": "ViT-H/14"
+   }
+  },
+  {
+   "id": "yolo",
+   "label": "YOLO Object Detector",
+   "kind": "box",
+   "group": "Inference Tier",
+   "metadata": {
+    "framework": "TensorRT"
+   }
+  },
+  {
+   "id": "alert",
+   "label": "Alert Event Dispatcher",
+   "kind": "box",
+   "group": "Notification Tier",
+   "metadata": {
+    "webhook": "Enterprise Slack / PagerDuty"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "cam",
+   "source_label": "IP Surveillance Camera",
+   "target": "sampler",
+   "target_label": "Frame Sampler & Decoder",
+   "protocol": "RTSP Feed",
+   "label": "RTSP Feed",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sampler",
+   "source_label": "Frame Sampler & Decoder",
+   "target": "vit",
+   "target_label": "Vision Transformer (ViT)",
+   "protocol": "Normalized Tensors",
+   "label": "Normalized Tensors",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vit",
+   "source_label": "Vision Transformer (ViT)",
+   "target": "yolo",
+   "target_label": "YOLO Object Detector",
+   "protocol": "Feature Embeddings",
+   "label": "Feature Embeddings",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "yolo",
+   "source_label": "YOLO Object Detector",
+   "target": "alert",
+   "target_label": "Alert Event Dispatcher",
+   "protocol": "Hazard Detected",
+   "label": "Hazard Detected",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Perception Tier",
+   "children": [
+    "cam"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Preprocessing",
+   "children": [
+    "sampler"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Inference Tier",
+   "children": [
+    "vit",
+    "yolo"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Notification Tier",
+   "children": [
+    "alert"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Training Pipeline",
+ "theme": "dracula",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Data"
+  },
+  {
+   "id": "group_4",
+   "label": "Training"
+  },
+  {
+   "id": "group_7",
+   "label": "Serving"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "shape_2",
+   "label": "Raw Lake",
+   "icon": "database",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "label": "Feature Store",
+   "icon": "database",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "label": "Trainer",
+   "icon": "chip",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "label": "Experiment Tracker",
+   "icon": "dashboard",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_8",
+   "label": "Model Registry",
+   "icon": "database",
+   "group": "group_7"
+  },
+  {
+   "id": "shape_9",
+   "label": "Inference API",
+   "icon": "api_gateway",
+   "group": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_2",
+   "to": "shape_3",
+   "label": "ETL"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_5",
+   "label": "features"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_6",
+   "label": "metrics"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_8",
+   "label": "register"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_9",
+   "label": "deploy"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 485" width="1560" height="727.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FFC000"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#FFC000"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#000000"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#1A1A1E" stroke="#2E2E36" stroke-width="1.5" />
+    <text x="76" y="104" fill="#FFC000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Compute Hosts</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#1A1A1E" stroke="#2E2E36" stroke-width="1.5" />
+    <text x="326" y="104" fill="#FFC000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Fabric A</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="145" rx="8" fill="#1A1A1E" stroke="#2E2E36" stroke-width="1.5" />
+    <text x="576" y="104" fill="#FFC000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Fabric B</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="325" rx="8" fill="#1A1A1E" stroke="#2E2E36" stroke-width="1.5" />
+    <text x="826" y="104" fill="#FFC000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Storage Array</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#FFC000" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 170 L 295 170 L 295 254 L 570 254 L 570 170 L 585 170" fill="none" stroke="#FFC000" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 545 170 L 545 212 L 820 212 L 820 170 L 835 170" fill="none" stroke="#FFC000" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 705 170 L 770 170 L 770 260 L 835 260" fill="none" stroke="#FFC000" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <path d="M 895 200 L 895 215 L 820 215 L 820 305 L 895 305 L 895 320" fill="none" stroke="#FFC000" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 895 290 L 895 320" fill="none" stroke="#FFC000" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="233.93" y="161" width="72.13" height="18" rx="9" fill="#24242A" />
+  <text x="270" y="173.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">32G FC Link</text>
+</g>
+  <g class="badge">
+  <rect x="641.99" y="203" width="81.03" height="18" rx="9" fill="#24242A" />
+  <text x="682.5" y="215.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Target Port A1</text>
+</g>
+  <g class="badge">
+  <rect x="729.49" y="216" width="81.03" height="18" rx="9" fill="#24242A" />
+  <text x="770" y="228.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Target Port B1</text>
+</g>
+  <g class="badge">
+  <rect x="849.2" y="296" width="91.61" height="18" rx="9" fill="#24242A" />
+  <text x="895" y="308.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">SAS-4 24G Loop</text>
+</g>
+  <g id="host_app">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#24242A" stroke="#FFC000" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#FFC000" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#FFC000" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#FFC000"/>
+  <circle cx="9" cy="7" r="1" fill="#FFC000"/>
+  <circle cx="6" cy="17" r="1" fill="#FFC000"/>
+  <circle cx="9" cy="17" r="1" fill="#FFC000"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Enterprise</tspan> <tspan x="145" dy="14.4">Application Host</tspan></text>
+  </g>
+  <g id="fc_switch_a">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#24242A" stroke="#FFC000" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#FFC000" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#FFC000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#FFC000" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#FFC000"/>
+  <circle cx="17" cy="4" r="1.2" fill="#FFC000"/>
+  <circle cx="8" cy="16" r="1.2" fill="#FFC000"/>
+  <circle cx="12" cy="16" r="1.2" fill="#FFC000"/>
+  <circle cx="16" cy="16" r="1.2" fill="#FFC000"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Brocade 32G</tspan> <tspan x="395" dy="14.4">FC Switch A</tspan></text>
+  </g>
+  <g id="fc_switch_b">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#24242A" stroke="#FFC000" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#FFC000" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#FFC000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#FFC000" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#FFC000"/>
+  <circle cx="17" cy="4" r="1.2" fill="#FFC000"/>
+  <circle cx="8" cy="16" r="1.2" fill="#FFC000"/>
+  <circle cx="12" cy="16" r="1.2" fill="#FFC000"/>
+  <circle cx="16" cy="16" r="1.2" fill="#FFC000"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Brocade 32G</tspan> <tspan x="645" dy="14.4">FC Switch B</tspan></text>
+  </g>
+  <g id="ctrl_a">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#24242A" stroke="#FFC000" stroke-width="2" />
+    <g class="icon icon-storage_array" transform="translate(883.6, 143.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#FFC000" stroke-width="2"/>
+  <line x1="3" y1="9" x2="21" y2="9" stroke="#FFC000" stroke-width="2"/>
+  <line x1="3" y1="15" x2="21" y2="15" stroke="#FFC000" stroke-width="2"/>
+  <circle cx="6" cy="6" r="1.2" fill="#FFC000"/>
+  <circle cx="6" cy="12" r="1.2" fill="#FFC000"/>
+  <circle cx="6" cy="18" r="1.2" fill="#FFC000"/>
+  <line x1="10" y1="6" x2="18" y2="6" stroke="#FFC000" stroke-width="2"/>
+  <line x1="10" y1="12" x2="18" y2="12" stroke="#FFC000" stroke-width="2"/>
+  <line x1="10" y1="18" x2="18" y2="18" stroke="#FFC000" stroke-width="2"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Storage</tspan> <tspan x="895" dy="14.4">Controller A</tspan></text>
+  </g>
+  <g id="ctrl_b">
+    <rect x="835" y="230" width="120" height="60" rx="6" fill="#24242A" stroke="#FFC000" stroke-width="2" />
+    <g class="icon icon-storage_array" transform="translate(883.6, 233.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#FFC000" stroke-width="2"/>
+  <line x1="3" y1="9" x2="21" y2="9" stroke="#FFC000" stroke-width="2"/>
+  <line x1="3" y1="15" x2="21" y2="15" stroke="#FFC000" stroke-width="2"/>
+  <circle cx="6" cy="6" r="1.2" fill="#FFC000"/>
+  <circle cx="6" cy="12" r="1.2" fill="#FFC000"/>
+  <circle cx="6" cy="18" r="1.2" fill="#FFC000"/>
+  <line x1="10" y1="6" x2="18" y2="6" stroke="#FFC000" stroke-width="2"/>
+  <line x1="10" y1="12" x2="18" y2="12" stroke="#FFC000" stroke-width="2"/>
+  <line x1="10" y1="18" x2="18" y2="18" stroke="#FFC000" stroke-width="2"/>
+</g>
+    <text x="895" y="269.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Storage</tspan> <tspan x="895" dy="14.4">Controller B</tspan></text>
+  </g>
+  <g id="disk_shelf">
+    <rect x="835" y="320" width="120" height="60" rx="6" fill="#24242A" stroke="#FFC000" stroke-width="2" />
+    <g class="icon icon-storage" transform="translate(883.6, 323.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#FFC000" stroke-width="2"/>
+  <path d="M 4 6 V 18 C 4 20 20 20 20 18 V 6" fill="none" stroke="#FFC000" stroke-width="2"/>
+  <path d="M 4 12 C 4 14 20 14 20 12" fill="none" stroke="#FFC000" stroke-width="2"/>
+</g>
+    <text x="895" y="359.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">24x NVMe SSD</tspan> <tspan x="895" dy="14.4">Drive Shelf</tspan></text>
+  </g>
+</svg>

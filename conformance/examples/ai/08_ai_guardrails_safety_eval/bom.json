@@ -1,0 +1,202 @@
+{
+ "title": "AI Safety Guardrails & Jailbreak Defense",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "user_input",
+   "label": "Untrusted User Prompt",
+   "kind": "box",
+   "group": "Ingress Gate",
+   "metadata": {
+    "risk": "Potential Jailbreak"
+   }
+  },
+  {
+   "id": "guard_in",
+   "label": "NeMo Input Guardrail",
+   "kind": "box",
+   "group": "Security Filter",
+   "metadata": {
+    "check": "Prompt Injection / Jailbreak"
+   }
+  },
+  {
+   "id": "pii_mask",
+   "label": "PII Redaction Engine",
+   "kind": "box",
+   "group": "Security Filter",
+   "metadata": {
+    "compliance": "HIPAA / GDPR"
+   }
+  },
+  {
+   "id": "llm_core",
+   "label": "Core Reasoning LLM",
+   "kind": "box",
+   "group": "Model Execution",
+   "metadata": {
+    "temperature": "0.2"
+   }
+  },
+  {
+   "id": "guard_out",
+   "label": "Toxicity & Hallucination Filter",
+   "kind": "box",
+   "group": "Egress Filter",
+   "metadata": {
+    "metric": "Faithfulness Score"
+   }
+  },
+  {
+   "id": "audit_log",
+   "label": "Security Audit Log",
+   "kind": "box",
+   "group": "Compliance Store",
+   "metadata": {
+    "retention": "7 Years Immutable"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "user_input",
+   "source_label": "Untrusted User Prompt",
+   "target": "guard_in",
+   "target_label": "NeMo Input Guardrail",
+   "protocol": "Raw Prompt",
+   "label": "Raw Prompt",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "guard_in",
+   "source_label": "NeMo Input Guardrail",
+   "target": "pii_mask",
+   "target_label": "PII Redaction Engine",
+   "protocol": "Sanitized Input",
+   "label": "Sanitized Input",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pii_mask",
+   "source_label": "PII Redaction Engine",
+   "target": "llm_core",
+   "target_label": "Core Reasoning LLM",
+   "protocol": "Anonymized Prompt",
+   "label": "Anonymized Prompt",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "llm_core",
+   "source_label": "Core Reasoning LLM",
+   "target": "guard_out",
+   "target_label": "Toxicity & Hallucination Filter",
+   "protocol": "Draft Response",
+   "label": "Draft Response",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "guard_out",
+   "source_label": "Toxicity & Hallucination Filter",
+   "target": "audit_log",
+   "target_label": "Security Audit Log",
+   "protocol": "Log Prompt & Evaluation",
+   "label": "Log Prompt & Evaluation",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "guard_out",
+   "source_label": "Toxicity & Hallucination Filter",
+   "target": "user_input",
+   "target_label": "Untrusted User Prompt",
+   "protocol": "Verified Safe Response",
+   "label": "Verified Safe Response",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Ingress Gate",
+   "children": [
+    "user_input"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Security Filter",
+   "children": [
+    "guard_in",
+    "pii_mask"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Model Execution",
+   "children": [
+    "llm_core"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Egress Filter",
+   "children": [
+    "guard_out"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Compliance Store",
+   "children": [
+    "audit_log"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "title": "KV cache and speculative decoding",
+ "total_components": 25,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "shape_3",
+   "label": "$k_1$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "$k_2$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "$k_3$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "$k_4$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "$k_5$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "$k_t$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "$v_1$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "$v_2$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "$v_3$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "$v_4$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "$v_5$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "$v_t$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_25",
+   "label": "$t_1$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_26",
+   "label": "$t_2$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_27",
+   "label": "$t_3$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_28",
+   "label": "$t_4$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_30",
+   "label": "$d_1$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_31",
+   "label": "$d_2$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_32",
+   "label": "$d_3$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_33",
+   "label": "$d_4$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_34",
+   "label": "verify 5 positions\n$(B, \\gamma + 1, |V|)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_35",
+   "label": "$d_1$\naccept",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_36",
+   "label": "$d_2$\naccept",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_37",
+   "label": "$d_3$\naccept",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_38",
+   "label": "$d_4 \\to d_4'$\nreject:\nresample",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_34",
+   "source_label": "verify 5 positions\n$(B, \\gamma + 1, |V|)$",
+   "target": "point_39",
+   "target_label": "point_39",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_40",
+   "source_label": "point_40",
+   "target": "shape_34",
+   "target_label": "verify 5 positions\n$(B, \\gamma + 1, |V|)$",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_41",
+   "source_label": "point_41",
+   "target": "point_42",
+   "target_label": "point_42",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#9C3B1B",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_44",
+   "source_label": "point_44",
+   "target": "point_45",
+   "target_label": "point_45",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

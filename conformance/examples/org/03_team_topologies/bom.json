@@ -1,0 +1,132 @@
+{
+ "title": "Team Topologies",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Security Enablement\nenabling team",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Checkout\nstream-aligned team",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Catalogue\nstream-aligned team",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Recommendations\nstream-aligned team",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Fraud Scoring Engine\ncomplicated-subsystem team",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Internal Developer Platform\nplatform team: CI/CD, runtime, observability",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "Security Enablement\nenabling team",
+   "target": "shape_2",
+   "target_label": "Checkout\nstream-aligned team",
+   "protocol": "facilitating",
+   "label": "facilitating",
+   "style": "dotted",
+   "color": "#8A6D00",
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Recommendations\nstream-aligned team",
+   "target": "shape_5",
+   "target_label": "Fraud Scoring Engine\ncomplicated-subsystem team",
+   "protocol": "collaboration",
+   "label": "collaboration",
+   "style": "solid",
+   "color": "#B0502E",
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Checkout\nstream-aligned team",
+   "target": "shape_6",
+   "target_label": "Internal Developer Platform\nplatform team: CI/CD, runtime, observability",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#2F4B86",
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Catalogue\nstream-aligned team",
+   "target": "shape_6",
+   "target_label": "Internal Developer Platform\nplatform team: CI/CD, runtime, observability",
+   "protocol": "X-as-a-Service",
+   "label": "X-as-a-Service",
+   "style": "dashed",
+   "color": "#2F4B86",
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Recommendations\nstream-aligned team",
+   "target": "shape_6",
+   "target_label": "Internal Developer Platform\nplatform team: CI/CD, runtime, observability",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#2F4B86",
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

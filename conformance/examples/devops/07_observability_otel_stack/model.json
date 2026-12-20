@@ -1,0 +1,377 @@
+{
+ "title": "Observability Stack: Metrics, Logs and Traces via the OpenTelemetry Collector",
+ "theme": "paper",
+ "canvas": {
+  "width": 1680.0,
+  "height": 585.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 40.0,
+   "y": 60.0,
+   "width": 240.0,
+   "height": 355.0,
+   "parent": null
+  },
+  {
+   "id": "app",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 120.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "infra",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 225.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "files",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 330.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 360.0,
+   "y": 60.0,
+   "width": 710.0,
+   "height": 385.0,
+   "parent": null
+  },
+  {
+   "id": "rcv",
+   "type": "Shape",
+   "x": 385.0,
+   "y": 120.0,
+   "width": 160.0,
+   "height": 300.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "proc",
+   "type": "Shape",
+   "x": 635.0,
+   "y": 120.0,
+   "width": 160.0,
+   "height": 300.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "exp",
+   "type": "Shape",
+   "x": 885.0,
+   "y": 120.0,
+   "width": 160.0,
+   "height": 300.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 1150.0,
+   "y": 60.0,
+   "width": 220.0,
+   "height": 355.0,
+   "parent": null
+  },
+  {
+   "id": "logs",
+   "type": "Shape",
+   "x": 1175.0,
+   "y": 120.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "traces",
+   "type": "Shape",
+   "x": 1175.0,
+   "y": 225.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "metrics",
+   "type": "Shape",
+   "x": 1175.0,
+   "y": 330.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 1440.0,
+   "y": 60.0,
+   "width": 200.0,
+   "height": 385.0,
+   "parent": null
+  },
+  {
+   "id": "grafana",
+   "type": "Shape",
+   "x": 1465.0,
+   "y": 120.0,
+   "width": 150.0,
+   "height": 300.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "alert",
+   "type": "Shape",
+   "x": 1175.0,
+   "y": 465.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "pager",
+   "type": "Shape",
+   "x": 1415.0,
+   "y": 465.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "app",
+   "target": "rcv",
+   "label": "OTLP",
+   "kind": "polyline",
+   "points": [
+    [
+     255.0,
+     150.0
+    ],
+    [
+     385.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "infra",
+   "target": "rcv",
+   "label": "scrape",
+   "kind": "polyline",
+   "points": [
+    [
+     255.0,
+     255.0
+    ],
+    [
+     385.0,
+     255.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "files",
+   "target": "rcv",
+   "label": "tail",
+   "kind": "polyline",
+   "points": [
+    [
+     255.0,
+     360.0
+    ],
+    [
+     385.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "rcv",
+   "target": "proc",
+   "label": "pipeline",
+   "kind": "polyline",
+   "points": [
+    [
+     545.0,
+     270.0
+    ],
+    [
+     635.0,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "proc",
+   "target": "exp",
+   "label": "batched",
+   "kind": "polyline",
+   "points": [
+    [
+     795.0,
+     270.0
+    ],
+    [
+     885.0,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "exp",
+   "target": "logs",
+   "label": "push",
+   "kind": "polyline",
+   "points": [
+    [
+     1045.0,
+     150.0
+    ],
+    [
+     1175.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "exp",
+   "target": "traces",
+   "label": "OTLP",
+   "kind": "polyline",
+   "points": [
+    [
+     1045.0,
+     255.0
+    ],
+    [
+     1175.0,
+     255.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "exp",
+   "target": "metrics",
+   "label": "remote write",
+   "kind": "polyline",
+   "points": [
+    [
+     1045.0,
+     360.0
+    ],
+    [
+     1175.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "logs",
+   "target": "grafana",
+   "label": "LogQL",
+   "kind": "polyline",
+   "points": [
+    [
+     1345.0,
+     150.0
+    ],
+    [
+     1465.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "traces",
+   "target": "grafana",
+   "label": "TraceQL",
+   "kind": "polyline",
+   "points": [
+    [
+     1345.0,
+     255.0
+    ],
+    [
+     1465.0,
+     255.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "metrics",
+   "target": "grafana",
+   "label": "PromQL",
+   "kind": "polyline",
+   "points": [
+    [
+     1345.0,
+     360.0
+    ],
+    [
+     1465.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "metrics",
+   "target": "alert",
+   "label": "alert rules fire",
+   "kind": "polyline",
+   "points": [
+    [
+     1260.0,
+     390.0
+    ],
+    [
+     1260.0,
+     465.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "alert",
+   "target": "pager",
+   "label": "page",
+   "kind": "polyline",
+   "points": [
+    [
+     1345.0,
+     495.0
+    ],
+    [
+     1415.0,
+     495.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

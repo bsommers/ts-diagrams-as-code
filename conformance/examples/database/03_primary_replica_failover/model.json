@@ -1,0 +1,356 @@
+{
+ "title": "PostgreSQL Primary/Replica Replication with Automatic Failover",
+ "theme": "nord",
+ "canvas": {
+  "width": 1200.0,
+  "height": 765.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 300.0,
+   "width": 200.0,
+   "height": 245.0,
+   "parent": null
+  },
+  {
+   "id": "app",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 360.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "reports",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 460.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 330.0,
+   "y": 350.0,
+   "width": 220.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "proxy",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 410.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 620.0,
+   "y": 300.0,
+   "width": 210.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "primary",
+   "type": "Shape",
+   "x": 645.0,
+   "y": 360.0,
+   "width": 160.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 920.0,
+   "y": 300.0,
+   "width": 210.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "standby",
+   "type": "Shape",
+   "x": 945.0,
+   "y": 360.0,
+   "width": 160.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 620.0,
+   "y": 540.0,
+   "width": 210.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "replica",
+   "type": "Shape",
+   "x": 645.0,
+   "y": 600.0,
+   "width": 160.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 745.0,
+   "y": 80.0,
+   "width": 220.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "dcs",
+   "type": "Shape",
+   "x": 770.0,
+   "y": 140.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 920.0,
+   "y": 540.0,
+   "width": 220.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "dr",
+   "type": "Shape",
+   "x": 945.0,
+   "y": 600.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "source": "app",
+   "target": "proxy",
+   "label": "SQL",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     390.0
+    ],
+    [
+     295.0,
+     390.0
+    ],
+    [
+     295.0,
+     440.0
+    ],
+    [
+     355.0,
+     440.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "reports",
+   "target": "proxy",
+   "label": "SQL",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     490.0
+    ],
+    [
+     295.0,
+     490.0
+    ],
+    [
+     295.0,
+     440.0
+    ],
+    [
+     355.0,
+     440.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "proxy",
+   "target": "primary",
+   "label": "writes :5432",
+   "kind": "polyline",
+   "points": [
+    [
+     525.0,
+     440.0
+    ],
+    [
+     585.0,
+     440.0
+    ],
+    [
+     585.0,
+     390.0
+    ],
+    [
+     645.0,
+     390.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "proxy",
+   "target": "replica",
+   "label": "reads :5433",
+   "kind": "polyline",
+   "points": [
+    [
+     525.0,
+     440.0
+    ],
+    [
+     585.0,
+     440.0
+    ],
+    [
+     585.0,
+     630.0
+    ],
+    [
+     645.0,
+     630.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "primary",
+   "target": "standby",
+   "label": "WAL sync",
+   "kind": "polyline",
+   "points": [
+    [
+     805.0,
+     390.0
+    ],
+    [
+     945.0,
+     390.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "primary",
+   "target": "replica",
+   "label": "WAL async",
+   "kind": "polyline",
+   "points": [
+    [
+     725.0,
+     420.0
+    ],
+    [
+     725.0,
+     600.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "standby",
+   "target": "dr",
+   "label": "cascade WAL",
+   "kind": "polyline",
+   "points": [
+    [
+     1025.0,
+     420.0
+    ],
+    [
+     1025.0,
+     510.0
+    ],
+    [
+     1030.0,
+     510.0
+    ],
+    [
+     1030.0,
+     600.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "dcs",
+   "target": "primary",
+   "label": "leader lock",
+   "kind": "polyline",
+   "points": [
+    [
+     812.5,
+     200.0
+    ],
+    [
+     812.5,
+     280.0
+    ],
+    [
+     725.0,
+     280.0
+    ],
+    [
+     725.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "dcs",
+   "target": "standby",
+   "label": "promote on lock loss",
+   "kind": "polyline",
+   "points": [
+    [
+     897.5,
+     200.0
+    ],
+    [
+     897.5,
+     280.0
+    ],
+    [
+     1025.0,
+     280.0
+    ],
+    [
+     1025.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

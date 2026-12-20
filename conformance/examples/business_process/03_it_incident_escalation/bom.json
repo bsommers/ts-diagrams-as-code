@@ -1,0 +1,186 @@
+{
+ "title": "ITSM Major Incident Escalation & Response",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "alert_source",
+   "label": "Prometheus / Datadog Alert",
+   "kind": "box",
+   "group": "Monitoring",
+   "metadata": {
+    "threshold": "API Error Rate > 5%"
+   }
+  },
+  {
+   "id": "l1_triage",
+   "label": "L1 Operations NOC",
+   "kind": "box",
+   "group": "Incident Response",
+   "metadata": {
+    "sla": "5 min Response"
+   }
+  },
+  {
+   "id": "decision_gate",
+   "label": "Severity 1 Assessment",
+   "kind": "box",
+   "group": "Incident Response",
+   "metadata": {
+    "criteria": "Revenue Impacting"
+   }
+  },
+  {
+   "id": "war_room",
+   "label": "SRE Major Incident Bridge",
+   "kind": "box",
+   "group": "Swarm Engineering",
+   "metadata": {
+    "bridge": "Zoom Incident Command"
+   }
+  },
+  {
+   "id": "status_page",
+   "label": "Public Status Page Update",
+   "kind": "box",
+   "group": "Stakeholder Comms",
+   "metadata": {
+    "comms": "status.company.com"
+   }
+  },
+  {
+   "id": "postmortem",
+   "label": "Blameless RCA Postmortem",
+   "kind": "box",
+   "group": "Post-Incident",
+   "metadata": {
+    "template": "Corrective Action Plan"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "alert_source",
+   "source_label": "Prometheus / Datadog Alert",
+   "target": "l1_triage",
+   "target_label": "L1 Operations NOC",
+   "protocol": "PagerDuty Trigger",
+   "label": "PagerDuty Trigger",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "l1_triage",
+   "source_label": "L1 Operations NOC",
+   "target": "decision_gate",
+   "target_label": "Severity 1 Assessment",
+   "protocol": "Evaluate Outage",
+   "label": "Evaluate Outage",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "decision_gate",
+   "source_label": "Severity 1 Assessment",
+   "target": "war_room",
+   "target_label": "SRE Major Incident Bridge",
+   "protocol": "Escalate to Sev-1",
+   "label": "Escalate to Sev-1",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "war_room",
+   "source_label": "SRE Major Incident Bridge",
+   "target": "status_page",
+   "target_label": "Public Status Page Update",
+   "protocol": "Publish Degradation",
+   "label": "Publish Degradation",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "war_room",
+   "source_label": "SRE Major Incident Bridge",
+   "target": "postmortem",
+   "target_label": "Blameless RCA Postmortem",
+   "protocol": "Resolve & File RCA",
+   "label": "Resolve & File RCA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Monitoring",
+   "children": [
+    "alert_source"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Incident Response",
+   "children": [
+    "l1_triage",
+    "decision_gate"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Swarm Engineering",
+   "children": [
+    "war_room"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Stakeholder Comms",
+   "children": [
+    "status_page"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Post-Incident",
+   "children": [
+    "postmortem"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 371" width="1935" height="556.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#10B981"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#0B1713"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#11241E" stroke="#1D3D32" stroke-width="1.5" />
+    <text x="76" y="104" fill="#10B981" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Load Balancing</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="235" rx="8" fill="#11241E" stroke="#1D3D32" stroke-width="1.5" />
+    <text x="326" y="104" fill="#10B981" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Cluster Control</text>
+  </g>
+  <g id="group_3">
+    <rect x="548.86" y="80" width="192.29" height="235" rx="8" fill="#11241E" stroke="#1D3D32" stroke-width="1.5" />
+    <text x="564.86" y="104" fill="#10B981" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Tensor Parallel Workers</text>
+  </g>
+  <g id="group_4">
+    <rect x="807.43" y="80" width="175.14" height="145" rx="8" fill="#11241E" stroke="#1D3D32" stroke-width="1.5" />
+    <text x="823.43" y="104" fill="#10B981" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Memory Management</text>
+  </g>
+  <g id="group_5">
+    <rect x="1060" y="80" width="170" height="145" rx="8" fill="#11241E" stroke="#1D3D32" stroke-width="1.5" />
+    <text x="1076" y="104" fill="#10B981" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Observability</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#10B981" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 395 200 L 395 230" fill="none" stroke="#10B981" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 260 L 534 260 L 534 170 L 585 170" fill="none" stroke="#10B981" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 260 L 585 260" fill="none" stroke="#10B981" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 705 170 L 835 170" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <path d="M 705 260 L 770 260 L 770 170 L 835 170" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 533.86 170 L 533.86 65 L 1070 65 L 1070 170 L 1085 170" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="206.14" y="161" width="127.73" height="18" rx="9" fill="#163028" />
+  <text x="270" y="173.44" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">OpenAI Compatible /chat</text>
+</g>
+  <g class="badge">
+  <rect x="353.37" y="206" width="83.26" height="18" rx="9" fill="#163028" />
+  <text x="395" y="218.44" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Dispatch Batch</text>
+</g>
+  <g class="badge">
+  <rect x="470.7" y="206" width="126.61" height="18" rx="9" fill="#163028" />
+  <text x="534" y="218.44" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Tensor Parallel Rank 0-7</text>
+</g>
+  <g class="badge">
+  <rect x="479.37" y="264" width="83.25" height="29" rx="9" fill="#163028" />
+  <text x="521" y="275.69" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600"><tspan x="521" dy="0">Tensor Parallel</tspan> <tspan x="521" dy="12.5">Rank 8-15</tspan></text>
+</g>
+  <g class="badge">
+  <rect x="710.3" y="161" width="119.4" height="18" rx="9" fill="#163028" />
+  <text x="770" y="173.44" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Paged Attention Blocks</text>
+</g>
+  <g class="badge">
+  <rect x="741.69" y="56" width="120.48" height="18" rx="9" fill="#163028" />
+  <text x="801.93" y="68.44" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Report Latency &amp; TTFT</text>
+</g>
+  <g id="ingress_lb">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-api_gateway" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M 8 12 H 16 M 13 9 L 16 12 L 13 15" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Traefik</tspan> <tspan x="145" dy="14.4">Ingress Router</tspan></text>
+  </g>
+  <g id="vllm_router">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-workflow" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="3" y="3" width="6" height="6" rx="1" fill="none" stroke="#10B981" stroke-width="2"/>
+  <rect x="15" y="3" width="6" height="6" rx="1" fill="none" stroke="#10B981" stroke-width="2"/>
+  <rect x="9" y="15" width="6" height="6" rx="1" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M 6 9 V 12 H 12 V 15 M 18 9 V 12 H 12" fill="none" stroke="#10B981" stroke-width="2"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">vLLM Request</tspan> <tspan x="395" dy="14.4">Coordinator</tspan></text>
+  </g>
+  <g id="ray_head">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(383.6, 233.2) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#10B981" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#10B981" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#10B981"/>
+  <circle cx="9" cy="7" r="1" fill="#10B981"/>
+  <circle cx="6" cy="17" r="1" fill="#10B981"/>
+  <circle cx="9" cy="17" r="1" fill="#10B981"/>
+</g>
+    <text x="395" y="269.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Ray Cluster</tspan> <tspan x="395" dy="14.4">Head Node</tspan></text>
+  </g>
+  <g id="worker1">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-chip" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="5" y="5" width="14" height="14" rx="2" fill="none" stroke="#10B981" stroke-width="2"/>
+  <rect x="9" y="9" width="6" height="6" rx="1" fill="none" stroke="#10B981" stroke-width="2"/>
+  <line x1="9" y1="2" x2="9" y2="5" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="15" y1="2" x2="15" y2="5" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="9" y1="19" x2="9" y2="22" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="15" y1="19" x2="15" y2="22" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="9" x2="5" y2="9" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="15" x2="5" y2="15" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="19" y1="9" x2="22" y2="9" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="19" y1="15" x2="22" y2="15" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">GPU Pod 01</tspan> <tspan x="645" dy="14.4">(8x H100)</tspan></text>
+  </g>
+  <g id="worker2">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-chip" transform="translate(633.6, 233.2) scale(0.95)">
+  <rect x="5" y="5" width="14" height="14" rx="2" fill="none" stroke="#10B981" stroke-width="2"/>
+  <rect x="9" y="9" width="6" height="6" rx="1" fill="none" stroke="#10B981" stroke-width="2"/>
+  <line x1="9" y1="2" x2="9" y2="5" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="15" y1="2" x2="15" y2="5" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="9" y1="19" x2="9" y2="22" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="15" y1="19" x2="15" y2="22" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="9" x2="5" y2="9" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="15" x2="5" y2="15" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="19" y1="9" x2="22" y2="9" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="19" y1="15" x2="22" y2="15" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="645" y="269.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">GPU Pod 02</tspan> <tspan x="645" dy="14.4">(8x H100)</tspan></text>
+  </g>
+  <g id="kv_cache">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-storage" transform="translate(883.6, 143.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M 4 6 V 18 C 4 20 20 20 20 18 V 6" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M 4 12 C 4 14 20 14 20 12" fill="none" stroke="#10B981" stroke-width="2"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">PagedAttention</tspan> <tspan x="895" dy="14.4">RAM Buffer</tspan></text>
+  </g>
+  <g id="metrics">
+    <rect x="1085" y="140" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-dashboard" transform="translate(1133.6, 144.4) scale(0.95)">
+  <rect x="3" y="3" width="18" height="15" rx="2" fill="none" stroke="#10B981" stroke-width="2"/>
+  <line x1="3" y1="8" x2="21" y2="8" stroke="#10B981" stroke-width="2"/>
+  <polyline points="6,15 10,11 13,13 17,9" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="9" y1="21" x2="15" y2="21" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="18" x2="12" y2="21" stroke="#10B981" stroke-width="2"/>
+</g>
+    <text x="1145" y="179.58" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500"><tspan x="1145" dy="0">Prometheus</tspan> <tspan x="1145" dy="13.2">Performance Metrics</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 395" width="1560" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00D2FF"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#0B1E36"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="76" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Public Zone</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="326" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Public Subnet</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="235" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="576" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Private App Subnet</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="145" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="826" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Private DB Subnet</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 520 170 L 520 260 L 585 260" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 705 170 L 835 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 705 260 L 770 260 L 770 170 L 835 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="234.49" y="161" width="71.02" height="18" rx="9" fill="#133663" />
+  <text x="270" y="173.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">HTTPS :443</text>
+</g>
+  <g class="badge">
+  <rect x="485.04" y="161" width="69.91" height="18" rx="9" fill="#133663" />
+  <text x="520" y="173.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">HTTP :8080</text>
+</g>
+  <g class="badge">
+  <rect x="738.1" y="161" width="63.8" height="18" rx="9" fill="#133663" />
+  <text x="770" y="173.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">TCP :5432</text>
+</g>
+  <g id="client">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-mobile" transform="translate(133.6, 149.8) scale(0.95)">
+  <rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="10" y1="18" x2="14" y2="18" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="10" y1="5" x2="14" y2="5" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="145" y="186.87" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Web Client</text>
+  </g>
+  <g id="alb">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-api_gateway" transform="translate(383.6, 149.8) scale(0.95)">
+  <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <path d="M 8 12 H 16 M 13 9 L 16 12 L 13 15" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="186.87" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Application LB</text>
+  </g>
+  <g id="web1">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(633.6, 149.8) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#00D2FF"/>
+  <circle cx="9" cy="7" r="1" fill="#00D2FF"/>
+  <circle cx="6" cy="17" r="1" fill="#00D2FF"/>
+  <circle cx="9" cy="17" r="1" fill="#00D2FF"/>
+</g>
+    <text x="645" y="186.87" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Web Server 01</text>
+  </g>
+  <g id="web2">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(633.6, 239.8) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#00D2FF"/>
+  <circle cx="9" cy="7" r="1" fill="#00D2FF"/>
+  <circle cx="6" cy="17" r="1" fill="#00D2FF"/>
+  <circle cx="9" cy="17" r="1" fill="#00D2FF"/>
+</g>
+    <text x="645" y="276.87" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Web Server 02</text>
+  </g>
+  <g id="db">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-database" transform="translate(883.6, 143.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <path d="M 4 12 C 4 15 20 15 20 12" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <path d="M 4 18 C 4 21 20 21 20 18" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="4" y1="6" x2="4" y2="18" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="20" y1="6" x2="20" y2="18" stroke="#00D2FF" stroke-width="2"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Primary</tspan> <tspan x="895" dy="14.4">PostgreSQL</tspan></text>
+  </g>
+</svg>

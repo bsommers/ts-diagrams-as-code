@@ -1,0 +1,274 @@
+{
+ "title": "Agent evaluation loop",
+ "total_components": 11,
+ "total_connections": 11,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Dataset**\ncases: input,\nexpected outcome, rubric",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "**Agent run**\nagent under test,\ntools in a sandbox",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Trace**\nmessages, tool calls,\nfinal output, cost",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**Code checks**\nschema, tests pass,\nforbidden calls",
+   "kind": "box",
+   "group": "Graders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**LLM judge**\nrubric score with\nreason per case",
+   "kind": "box",
+   "group": "Graders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "**Human spot-check**\nsample, calibrates\nthe judge",
+   "kind": "box",
+   "group": "Graders",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "**Metrics**\npass rate, cost,\nlatency, tool errors",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "**Regression gate**\nmetrics vs. baseline\nof last release",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "**Ship**\nrecord as new\nbaseline",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "**Feedback**\nread failing traces,\nfix prompt or tools",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "**Grow the dataset**\nadd the failing cases",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**Dataset**\ncases: input,\nexpected outcome, rubric",
+   "target": "shape_2",
+   "target_label": "**Agent run**\nagent under test,\ntools in a sandbox",
+   "protocol": "run",
+   "label": "run",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Agent run**\nagent under test,\ntools in a sandbox",
+   "target": "shape_3",
+   "target_label": "**Trace**\nmessages, tool calls,\nfinal output, cost",
+   "protocol": "record",
+   "label": "record",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Trace**\nmessages, tool calls,\nfinal output, cost",
+   "target": "group_4",
+   "target_label": "Graders",
+   "protocol": "score",
+   "label": "score",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "group_4",
+   "source_label": "Graders",
+   "target": "shape_8",
+   "target_label": "**Metrics**\npass rate, cost,\nlatency, tool errors",
+   "protocol": "scores",
+   "label": "scores",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "**Metrics**\npass rate, cost,\nlatency, tool errors",
+   "target": "shape_9",
+   "target_label": "**Regression gate**\nmetrics vs. baseline\nof last release",
+   "protocol": "compare",
+   "label": "compare",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "**Regression gate**\nmetrics vs. baseline\nof last release",
+   "target": "shape_10",
+   "target_label": "**Ship**\nrecord as new\nbaseline",
+   "protocol": "pass",
+   "label": "pass",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "**Regression gate**\nmetrics vs. baseline\nof last release",
+   "target": "shape_11",
+   "target_label": "**Feedback**\nread failing traces,\nfix prompt or tools",
+   "protocol": "fail",
+   "label": "fail",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "**Feedback**\nread failing traces,\nfix prompt or tools",
+   "target": "shape_2",
+   "target_label": "**Agent run**\nagent under test,\ntools in a sandbox",
+   "protocol": "new agent version",
+   "label": "new agent version",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "**Feedback**\nread failing traces,\nfix prompt or tools",
+   "target": "shape_12",
+   "target_label": "**Grow the dataset**\nadd the failing cases",
+   "protocol": "cases that failed",
+   "label": "cases that failed",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "**Grow the dataset**\nadd the failing cases",
+   "target": "shape_1",
+   "target_label": "**Dataset**\ncases: input,\nexpected outcome, rubric",
+   "protocol": "versioned",
+   "label": "versioned",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Human spot-check**\nsample, calibrates\nthe judge",
+   "target": "shape_6",
+   "target_label": "**LLM judge**\nrubric score with\nreason per case",
+   "protocol": "calibrate",
+   "label": "calibrate",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_4",
+   "label": "Graders",
+   "children": [
+    "shape_5",
+    "shape_6",
+    "shape_7"
+   ],
+   "metadata": {}
+  }
+ ]
+}

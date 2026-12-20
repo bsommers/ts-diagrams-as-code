@@ -1,0 +1,41 @@
+{
+ "title": "Cell cycle",
+ "total_components": 0,
+ "total_connections": 2,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_10",
+   "source_label": "point_10",
+   "target": "point_11",
+   "target_label": "point_11",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_30",
+   "source_label": "point_30",
+   "target": "point_31",
+   "target_label": "point_31",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

@@ -1,0 +1,188 @@
+{
+ "title": "Enterprise IAM Federation & SSO Pipeline",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "user_node",
+   "label": "Corporate User",
+   "kind": "box",
+   "group": "User Principal",
+   "metadata": {
+    "browser": "Chrome / Edge"
+   }
+  },
+  {
+   "id": "fido_mfa",
+   "label": "Hardware Security Key",
+   "kind": "box",
+   "group": "User Principal",
+   "metadata": {
+    "standard": "FIDO2 / WebAuthn"
+   }
+  },
+  {
+   "id": "idp_cloud",
+   "label": "Cloud IdP (Okta/Entra)",
+   "kind": "box",
+   "group": "Identity Provider Tier",
+   "metadata": {
+    "standards": "SAML 2.0 & OIDC"
+   }
+  },
+  {
+   "id": "directory",
+   "label": "Enterprise LDAP/AD",
+   "kind": "box",
+   "group": "Identity Provider Tier",
+   "metadata": {
+    "sync": "SCIM Provisioning"
+   }
+  },
+  {
+   "id": "saas_app",
+   "label": "SaaS Business App",
+   "kind": "box",
+   "group": "Service Providers",
+   "metadata": {
+    "auth": "SAML Assertion"
+   }
+  },
+  {
+   "id": "portal_app",
+   "label": "Internal Microservice",
+   "kind": "box",
+   "group": "Service Providers",
+   "metadata": {
+    "auth": "OAuth2 / OIDC JWT"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "user_node",
+   "source_label": "Corporate User",
+   "target": "idp_cloud",
+   "target_label": "Cloud IdP (Okta/Entra)",
+   "protocol": "SSO Login Request",
+   "label": "SSO Login Request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "idp_cloud",
+   "source_label": "Cloud IdP (Okta/Entra)",
+   "target": "fido_mfa",
+   "target_label": "Hardware Security Key",
+   "protocol": "Challenge MFA",
+   "label": "Challenge MFA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fido_mfa",
+   "source_label": "Hardware Security Key",
+   "target": "idp_cloud",
+   "target_label": "Cloud IdP (Okta/Entra)",
+   "protocol": "FIDO Attestation",
+   "label": "FIDO Attestation",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "idp_cloud",
+   "source_label": "Cloud IdP (Okta/Entra)",
+   "target": "directory",
+   "target_label": "Enterprise LDAP/AD",
+   "protocol": "Verify Group Membership",
+   "label": "Verify Group Membership",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "idp_cloud",
+   "source_label": "Cloud IdP (Okta/Entra)",
+   "target": "saas_app",
+   "target_label": "SaaS Business App",
+   "protocol": "SAML Assertion Post",
+   "label": "SAML Assertion Post",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "idp_cloud",
+   "source_label": "Cloud IdP (Okta/Entra)",
+   "target": "portal_app",
+   "target_label": "Internal Microservice",
+   "protocol": "ID Token / PKCE",
+   "label": "ID Token / PKCE",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "User Principal",
+   "children": [
+    "user_node",
+    "fido_mfa"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Identity Provider Tier",
+   "children": [
+    "idp_cloud",
+    "directory"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Service Providers",
+   "children": [
+    "saas_app",
+    "portal_app"
+   ],
+   "metadata": {}
+  }
+ ]
+}

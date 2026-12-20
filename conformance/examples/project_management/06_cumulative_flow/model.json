@@ -1,0 +1,505 @@
+{
+ "title": "Cumulative flow diagram",
+ "theme": "paper",
+ "canvas": {
+  "width": 1019.0,
+  "height": 557.0
+ },
+ "elements": [
+  {
+   "id": "polygon_1",
+   "type": "Polygon",
+   "x": 188.342529296875,
+   "y": 92.0,
+   "width": 600.0,
+   "height": 280.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_2",
+   "type": "Polygon",
+   "x": 188.342529296875,
+   "y": 164.0,
+   "width": 600.0,
+   "height": 216.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_3",
+   "type": "Polygon",
+   "x": 188.342529296875,
+   "y": 208.0,
+   "width": 600.0,
+   "height": 172.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_4",
+   "type": "Polygon",
+   "x": 188.342529296875,
+   "y": 244.0,
+   "width": 600.0,
+   "height": 136.0,
+   "parent": null
+  },
+  {
+   "id": "path_5",
+   "type": "Path",
+   "x": 188.342529296875,
+   "y": 60.0,
+   "width": 600.0,
+   "height": 320.0,
+   "parent": null
+  },
+  {
+   "id": "point_6",
+   "type": "Junction",
+   "x": 188.342529296875,
+   "y": 380.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "point_7",
+   "type": "Junction",
+   "x": 800.342529296875,
+   "y": 380.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "point_8",
+   "type": "Junction",
+   "x": 188.342529296875,
+   "y": 380.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "point_9",
+   "type": "Junction",
+   "x": 188.342529296875,
+   "y": 48.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_10",
+   "type": "Text",
+   "x": 245.28369140625,
+   "y": 386.0,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 305.28369140625,
+   "y": 386.0,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 365.28369140625,
+   "y": 386.0,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_13",
+   "type": "Text",
+   "x": 425.28369140625,
+   "y": 386.0,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_14",
+   "type": "Text",
+   "x": 482.224853515625,
+   "y": 386.0,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_15",
+   "type": "Text",
+   "x": 542.224853515625,
+   "y": 386.0,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_16",
+   "type": "Text",
+   "x": 602.224853515625,
+   "y": 386.0,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_17",
+   "type": "Text",
+   "x": 662.224853515625,
+   "y": 386.0,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_18",
+   "type": "Text",
+   "x": 722.224853515625,
+   "y": 386.0,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_19",
+   "type": "Text",
+   "x": 782.224853515625,
+   "y": 386.0,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_20",
+   "type": "Text",
+   "x": 169.107177734375,
+   "y": 333.125,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_21",
+   "type": "Text",
+   "x": 169.107177734375,
+   "y": 293.125,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_22",
+   "type": "Text",
+   "x": 169.107177734375,
+   "y": 253.125,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_23",
+   "type": "Text",
+   "x": 169.107177734375,
+   "y": 213.125,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_24",
+   "type": "Text",
+   "x": 169.107177734375,
+   "y": 173.125,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_25",
+   "type": "Text",
+   "x": 169.107177734375,
+   "y": 133.125,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_26",
+   "type": "Text",
+   "x": 169.107177734375,
+   "y": 93.125,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_27",
+   "type": "Text",
+   "x": 169.107177734375,
+   "y": 53.125,
+   "width": 12.2353515625,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_28",
+   "type": "Text",
+   "x": 176.224853515625,
+   "y": 384.0,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "path_29",
+   "type": "Path",
+   "x": 185.342529296875,
+   "y": 60.0,
+   "width": 603.0,
+   "height": 323.0,
+   "parent": null
+  },
+  {
+   "id": "text_30",
+   "type": "Text",
+   "x": 806.342529296875,
+   "y": 371.25,
+   "width": 77.806640625,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_31",
+   "type": "Text",
+   "x": 134.659912109375,
+   "y": 24.5,
+   "width": 107.365234375,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "path_32",
+   "type": "Path",
+   "x": 188.342529296875,
+   "y": 92.0,
+   "width": 600.0,
+   "height": 256.0,
+   "parent": null
+  },
+  {
+   "id": "path_33",
+   "type": "Path",
+   "x": 188.342529296875,
+   "y": 164.0,
+   "width": 600.0,
+   "height": 208.0,
+   "parent": null
+  },
+  {
+   "id": "path_34",
+   "type": "Path",
+   "x": 188.342529296875,
+   "y": 208.0,
+   "width": 600.0,
+   "height": 172.0,
+   "parent": null
+  },
+  {
+   "id": "path_35",
+   "type": "Path",
+   "x": 188.342529296875,
+   "y": 244.0,
+   "width": 600.0,
+   "height": 136.0,
+   "parent": null
+  },
+  {
+   "id": "text_36",
+   "type": "Text",
+   "x": 798.342529296875,
+   "y": 120.5,
+   "width": 66.697265625,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_37",
+   "type": "Text",
+   "x": 798.342529296875,
+   "y": 178.5,
+   "width": 85.365234375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_38",
+   "type": "Text",
+   "x": 798.342529296875,
+   "y": 218.5,
+   "width": 54.697265625,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_39",
+   "type": "Text",
+   "x": 798.342529296875,
+   "y": 304.5,
+   "width": 50.015625,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "path_40",
+   "type": "Path",
+   "x": 728.342529296875,
+   "y": 184.0,
+   "width": 0.0,
+   "height": 76.0,
+   "parent": null
+  },
+  {
+   "id": "path_41",
+   "type": "Path",
+   "x": 720.842529296875,
+   "y": 260.0,
+   "width": 15.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_42",
+   "type": "Path",
+   "x": 720.842529296875,
+   "y": 184.0,
+   "width": 15.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_43",
+   "type": "Text",
+   "x": 670.655029296875,
+   "y": 214.5,
+   "width": 49.6875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "path_44",
+   "type": "Path",
+   "x": 368.342529296875,
+   "y": 308.0,
+   "width": 180.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_45",
+   "type": "Path",
+   "x": 368.342529296875,
+   "y": 303.2,
+   "width": 0.0,
+   "height": 9.600000000000023,
+   "parent": null
+  },
+  {
+   "id": "path_46",
+   "type": "Path",
+   "x": 548.342529296875,
+   "y": 303.2,
+   "width": 0.0,
+   "height": 9.600000000000023,
+   "parent": null
+  },
+  {
+   "id": "text_47",
+   "type": "Text",
+   "x": 411.488037109375,
+   "y": 287.0,
+   "width": 93.708984375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_48",
+   "type": "Text",
+   "x": 188.342529296875,
+   "y": 421.875,
+   "width": 168.34619140625,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_49",
+   "type": "Text",
+   "x": 188.342529296875,
+   "y": 446.5,
+   "width": 570.57421875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_50",
+   "type": "Text",
+   "x": 188.342529296875,
+   "y": 470.5,
+   "width": 480.216796875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "caption_51",
+   "type": "Caption",
+   "x": 60.0,
+   "y": 513.5,
+   "width": 898.80908203125,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "point_6",
+   "target": "point_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     188.342529296875,
+     380.0
+    ],
+    [
+     800.342529296875,
+     380.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "point_8",
+   "target": "point_9",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     188.342529296875,
+     380.0
+    ],
+    [
+     188.342529296875,
+     48.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

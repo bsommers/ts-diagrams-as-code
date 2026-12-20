@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 419" width="1560" height="628.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#10B981"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#0B1713"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#11241E" stroke="#1D3D32" stroke-width="1.5" />
+    <text x="76" y="104" fill="#10B981" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">First Notice of Loss</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#11241E" stroke="#1D3D32" stroke-width="1.5" />
+    <text x="326" y="104" fill="#10B981" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Claim Intake</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="235" rx="8" fill="#11241E" stroke="#1D3D32" stroke-width="1.5" />
+    <text x="576" y="104" fill="#10B981" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Risk Analysis</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="235" rx="8" fill="#11241E" stroke="#1D3D32" stroke-width="1.5" />
+    <text x="826" y="104" fill="#10B981" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Settlement</text>
+  </g>
+  <path d="M 205 160 L 270 160 L 270 170 L 335 170" fill="none" stroke="#10B981" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#10B981" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 645 200 L 645 230" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <path d="M 705 170 L 835 170" fill="none" stroke="#10B981" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 705 260 L 742 260 L 742 170 L 835 170" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <path d="M 895 200 L 895 230" fill="none" stroke="#10B981" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 835 260 L 745 260 L 745 330 L 220 330 L 220 180 L 205 180" fill="none" stroke="#10B981" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="225.31" y="150.5" width="89.37" height="29" rx="9" fill="#163028" />
+  <text x="270" y="162.19" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600"><tspan x="270" dy="0">Upload Police</tspan> <tspan x="270" dy="12.5">Report &amp; Photos</tspan></text>
+</g>
+  <g class="badge">
+  <rect x="478.1" y="155.5" width="83.8" height="29" rx="9" fill="#163028" />
+  <text x="520" y="167.19" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600"><tspan x="520" dy="0">Structured</tspan> <tspan x="520" dy="12.5">Claim Features</tspan></text>
+</g>
+  <g class="badge">
+  <rect x="566.28" y="206" width="157.45" height="18" rx="9" fill="#163028" />
+  <text x="645" y="218.44" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">High Risk Anomaly Flag (&gt;0.85)</text>
+</g>
+  <g class="badge">
+  <rect x="722.84" y="137" width="96.32" height="29" rx="9" fill="#163028" />
+  <text x="771" y="148.69" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600"><tspan x="771" dy="0">Normal Risk</tspan> <tspan x="771" dy="12.5">Clearance (&lt;0.20)</tspan></text>
+</g>
+  <g class="badge">
+  <rect x="710.1" y="174" width="73.81" height="29" rx="9" fill="#163028" />
+  <text x="747" y="185.69" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600"><tspan x="747" dy="0">Cleared Post</tspan> <tspan x="747" dy="12.5">Investigation</tspan></text>
+</g>
+  <g class="badge">
+  <rect x="824.47" y="206" width="141.07" height="18" rx="9" fill="#163028" />
+  <text x="895" y="218.44" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Approve Settlement Amount</text>
+</g>
+  <g class="badge">
+  <rect x="439.49" y="321" width="86.03" height="18" rx="9" fill="#163028" />
+  <text x="482.5" y="333.44" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Disburse Funds</text>
+</g>
+  <g id="claimant">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(133.6, 143.2) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Policyholder</tspan> <tspan x="145" dy="14.4">Claimant</tspan></text>
+  </g>
+  <g id="ocr_docs">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(383.6, 143.2) scale(0.95)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#10B981" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#10B981" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">OCR Document</tspan> <tspan x="395" dy="14.4">Processing</tspan></text>
+  </g>
+  <g id="fraud_ai">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-brain" transform="translate(633.6, 143.2) scale(0.95)">
+  <path d="M 9.5 2 A 4.5 4.5 0 0 0 5 6.5 A 4 4 0 0 0 4 12 A 4 4 0 0 0 7 17 A 3 3 0 0 0 10 20 L 12 20 L 14 20 A 3 3 0 0 0 17 17 A 4 4 0 0 0 20 12 A 4 4 0 0 0 19 6.5 A 4.5 4.5 0 0 0 14.5 2 C 13.5 2 12.5 2.5 12 3.2 C 11.5 2.5 10.5 2 9.5 2 Z" fill="none" stroke="#10B981" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="12" y1="4" x2="12" y2="20" stroke="#10B981" stroke-width="2" stroke-dasharray="2,2"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">AI Fraud</tspan> <tspan x="645" dy="14.4">Probability Scoring</tspan></text>
+  </g>
+  <g id="siu_review">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-shield" transform="translate(633.6, 234.4) scale(0.95)">
+  <path d="M 12 2 L 20 6 V 12 C 20 17 12 22 12 22 C 12 22 4 17 4 12 V 6 Z" fill="none" stroke="#10B981" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="9,12 11,14 15,10" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="645" y="269.58" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500"><tspan x="645" dy="0">Special Investigation</tspan> <tspan x="645" dy="13.2">Unit (SIU)</tspan></text>
+  </g>
+  <g id="adjuster">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(883.6, 143.2) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Claims Adjuster</tspan> <tspan x="895" dy="14.4">Settlement</tspan></text>
+  </g>
+  <g id="payment">
+    <rect x="835" y="230" width="120" height="60" rx="6" fill="#163028" stroke="#10B981" stroke-width="2" />
+    <g class="icon icon-storage" transform="translate(883.6, 233.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M 4 6 V 18 C 4 20 20 20 20 18 V 6" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M 4 12 C 4 14 20 14 20 12" fill="none" stroke="#10B981" stroke-width="2"/>
+</g>
+    <text x="895" y="269.33" text-anchor="middle" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Direct Bank Claim</tspan> <tspan x="895" dy="14.4">Reimbursement</tspan></text>
+  </g>
+</svg>

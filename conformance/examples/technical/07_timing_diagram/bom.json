@@ -1,0 +1,41 @@
+{
+ "title": "Valid/ready handshake timing",
+ "total_components": 0,
+ "total_connections": 2,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_29",
+   "source_label": "point_29",
+   "target": "point_30",
+   "target_label": "point_30",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "point_31",
+   "source_label": "point_31",
+   "target": "point_32",
+   "target_label": "point_32",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

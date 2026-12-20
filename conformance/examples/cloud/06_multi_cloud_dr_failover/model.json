@@ -1,0 +1,237 @@
+{
+ "title": "Multi-Cloud Active-Passive Disaster Recovery",
+ "theme": "nord",
+ "canvas": {
+  "width": 804.0,
+  "height": 431.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "dns_mgr",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 307.03466796875,
+   "y": 80.0,
+   "width": 175.9306640625,
+   "height": 325.0,
+   "parent": null
+  },
+  {
+   "id": "aws_alb",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "aws_app",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "aws_db",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 320.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 546.51416015625,
+   "y": 80.0,
+   "width": 196.9716796875,
+   "height": 325.0,
+   "parent": null
+  },
+  {
+   "id": "azure_agw",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "azure_app",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "azure_db",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 320.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "dns_mgr",
+   "target": "aws_alb",
+   "label": "Active (Weight 100)",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "dns_mgr",
+   "target": "azure_agw",
+   "label": "Standby (Weight 0)",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     262.03466796875,
+     170.0
+    ],
+    [
+     262.03466796875,
+     35.0
+    ],
+    [
+     540.0,
+     35.0
+    ],
+    [
+     540.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "aws_alb",
+   "target": "aws_app",
+   "label": "Proxy Route",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "aws_app",
+   "target": "aws_db",
+   "label": "SQL R/W",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     290.0
+    ],
+    [
+     395.0,
+     320.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "azure_agw",
+   "target": "azure_app",
+   "label": "Failover Traffic",
+   "kind": "polyline",
+   "points": [
+    [
+     645.0,
+     200.0
+    ],
+    [
+     645.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "azure_app",
+   "target": "azure_db",
+   "label": "Read Query",
+   "kind": "polyline",
+   "points": [
+    [
+     645.0,
+     290.0
+    ],
+    [
+     645.0,
+     320.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "aws_db",
+   "target": "azure_db",
+   "label": "Cross-Cloud Replication",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     350.0
+    ],
+    [
+     585.0,
+     350.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

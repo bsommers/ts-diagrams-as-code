@@ -1,0 +1,73 @@
+{
+ "title": "Bode plot",
+ "total_components": 0,
+ "total_connections": 4,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_2",
+   "source_label": "point_2",
+   "target": "point_3",
+   "target_label": "point_3",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_4",
+   "source_label": "point_4",
+   "target": "point_5",
+   "target_label": "point_5",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_25",
+   "source_label": "point_25",
+   "target": "point_26",
+   "target_label": "point_26",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_27",
+   "source_label": "point_27",
+   "target": "point_28",
+   "target_label": "point_28",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

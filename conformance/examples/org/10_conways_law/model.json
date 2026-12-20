@@ -1,0 +1,369 @@
+{
+ "title": "Conway's law",
+ "theme": "paper",
+ "canvas": {
+  "width": 1175.0,
+  "height": 675.0
+ },
+ "elements": [
+  {
+   "id": "text_1",
+   "type": "Text",
+   "x": 80.0,
+   "y": 60.0,
+   "width": 383.4814453125,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 80.0,
+   "y": 100.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 400.0,
+   "y": 100.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 100.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 80.0,
+   "y": 230.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 400.0,
+   "y": 230.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 230.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 950.0,
+   "y": 104.0,
+   "width": 158.748046875,
+   "height": 45.0,
+   "parent": null
+  },
+  {
+   "id": "text_9",
+   "type": "Text",
+   "x": 80.0,
+   "y": 360.0,
+   "width": 435.1318359375,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 80.0,
+   "y": 400.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 400.0,
+   "y": 400.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 400.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_13",
+   "type": "Shape",
+   "x": 80.0,
+   "y": 530.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 400.0,
+   "y": 530.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 530.0,
+   "width": 190.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "text_16",
+   "type": "Text",
+   "x": 950.0,
+   "y": 404.0,
+   "width": 164.09765625,
+   "height": 45.0,
+   "parent": null
+  },
+  {
+   "id": "text_17",
+   "type": "Text",
+   "x": 80.0,
+   "y": 600.0,
+   "width": 496.875,
+   "height": 15.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_5",
+   "label": "owns",
+   "kind": "polyline",
+   "points": [
+    [
+     175.0,
+     156.0
+    ],
+    [
+     175.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_6",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     495.0,
+     156.0
+    ],
+    [
+     495.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     815.0,
+     156.0
+    ],
+    [
+     815.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "handoffs",
+   "kind": "polyline",
+   "points": [
+    [
+     270.0,
+     128.0
+    ],
+    [
+     400.0,
+     128.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "calls",
+   "kind": "polyline",
+   "points": [
+    [
+     270.0,
+     258.0
+    ],
+    [
+     400.0,
+     258.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     128.0
+    ],
+    [
+     720.0,
+     128.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     258.0
+    ],
+    [
+     720.0,
+     258.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_13",
+   "label": "owns",
+   "kind": "polyline",
+   "points": [
+    [
+     175.0,
+     456.0
+    ],
+    [
+     175.0,
+     530.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_14",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     495.0,
+     456.0
+    ],
+    [
+     495.0,
+     530.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_15",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     815.0,
+     456.0
+    ],
+    [
+     815.0,
+     530.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_12",
+   "label": "handoffs",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     428.0
+    ],
+    [
+     720.0,
+     428.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_14",
+   "target": "shape_15",
+   "label": "calls",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     558.0
+    ],
+    [
+     720.0,
+     558.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

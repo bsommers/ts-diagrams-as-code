@@ -1,0 +1,169 @@
+{
+ "title": "Automated Secrets Vault & Credential Rotation",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "k8s_app",
+   "label": "Kubernetes Workload",
+   "kind": "box",
+   "group": "Workload Layer",
+   "metadata": {
+    "identity": "SPIFFE / JWT"
+   }
+  },
+  {
+   "id": "vault_srv",
+   "label": "HashiCorp Vault",
+   "kind": "box",
+   "group": "Secrets Management Enclave",
+   "metadata": {
+    "storage": "Integrated Raft"
+   }
+  },
+  {
+   "id": "hsm",
+   "label": "FIPS 140-2 Level 3 HSM",
+   "kind": "box",
+   "group": "Secrets Management Enclave",
+   "metadata": {
+    "function": "Root Key Auto-Unwrap"
+   }
+  },
+  {
+   "id": "rotator",
+   "label": "Rotation Controller",
+   "kind": "box",
+   "group": "Credential Lifecycle",
+   "metadata": {
+    "cron": "Every 24 Hours"
+   }
+  },
+  {
+   "id": "prod_db",
+   "label": "Production Postgres",
+   "kind": "box",
+   "group": "Protected Datastores",
+   "metadata": {
+    "ssl": "Enforced TLS 1.3"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "k8s_app",
+   "source_label": "Kubernetes Workload",
+   "target": "vault_srv",
+   "target_label": "HashiCorp Vault",
+   "protocol": "Authenticate Pod",
+   "label": "Authenticate Pod",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vault_srv",
+   "source_label": "HashiCorp Vault",
+   "target": "hsm",
+   "target_label": "FIPS 140-2 Level 3 HSM",
+   "protocol": "Master Key Unwrap",
+   "label": "Master Key Unwrap",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vault_srv",
+   "source_label": "HashiCorp Vault",
+   "target": "k8s_app",
+   "target_label": "Kubernetes Workload",
+   "protocol": "Dynamic Lease Token",
+   "label": "Dynamic Lease Token",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rotator",
+   "source_label": "Rotation Controller",
+   "target": "prod_db",
+   "target_label": "Production Postgres",
+   "protocol": "Rotate Password",
+   "label": "Rotate Password",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rotator",
+   "source_label": "Rotation Controller",
+   "target": "vault_srv",
+   "target_label": "HashiCorp Vault",
+   "protocol": "Commit New Secret",
+   "label": "Commit New Secret",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Workload Layer",
+   "children": [
+    "k8s_app"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Secrets Management Enclave",
+   "children": [
+    "vault_srv",
+    "hsm"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Credential Lifecycle",
+   "children": [
+    "rotator"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Protected Datastores",
+   "children": [
+    "prod_db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

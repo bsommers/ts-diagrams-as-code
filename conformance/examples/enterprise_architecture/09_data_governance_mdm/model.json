@@ -1,0 +1,470 @@
+{
+ "title": "Enterprise Data Governance and Master Data Management",
+ "theme": "emerald",
+ "canvas": {
+  "width": 1290.0,
+  "height": 845.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 35.0,
+   "y": 30.0,
+   "width": 890.0,
+   "height": 155.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 90.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 390.0,
+   "y": 90.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 90.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 35.0,
+   "y": 210.0,
+   "width": 250.0,
+   "height": 449.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 270.0,
+   "width": 200.0,
+   "height": 64.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 370.0,
+   "width": 200.0,
+   "height": 64.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 470.0,
+   "width": 200.0,
+   "height": 64.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 570.0,
+   "width": 200.0,
+   "height": 64.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_10",
+   "type": "Group",
+   "x": 365.0,
+   "y": 210.0,
+   "width": 560.0,
+   "height": 415.0,
+   "parent": null
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 270.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_10"
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 390.0,
+   "y": 400.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_10"
+  },
+  {
+   "id": "shape_13",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 400.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_10"
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 390.0,
+   "y": 530.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_10"
+  },
+  {
+   "id": "group_15",
+   "type": "Group",
+   "x": 1005.0,
+   "y": 340.0,
+   "width": 250.0,
+   "height": 285.0,
+   "parent": null
+  },
+  {
+   "id": "shape_16",
+   "type": "Shape",
+   "x": 1030.0,
+   "y": 530.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_15"
+  },
+  {
+   "id": "shape_17",
+   "type": "Shape",
+   "x": 1030.0,
+   "y": 400.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_15"
+  },
+  {
+   "id": "group_18",
+   "type": "Group",
+   "x": 675.0,
+   "y": 660.0,
+   "width": 580.0,
+   "height": 155.0,
+   "parent": null
+  },
+  {
+   "id": "shape_19",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 720.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_18"
+  },
+  {
+   "id": "shape_20",
+   "type": "Shape",
+   "x": 1030.0,
+   "y": 720.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": "group_18"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "chairs",
+   "kind": "polyline",
+   "points": [
+    [
+     260.0,
+     125.0
+    ],
+    [
+     390.0,
+     125.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "delegates",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     125.0
+    ],
+    [
+     700.0,
+     125.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_11",
+   "label": "define",
+   "kind": "polyline",
+   "points": [
+    [
+     800.0,
+     160.0
+    ],
+    [
+     800.0,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_12",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     260.0,
+     302.0
+    ],
+    [
+     330.0,
+     302.0
+    ],
+    [
+     330.0,
+     435.0
+    ],
+    [
+     390.0,
+     435.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_12",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     260.0,
+     402.0
+    ],
+    [
+     330.0,
+     402.0
+    ],
+    [
+     330.0,
+     435.0
+    ],
+    [
+     390.0,
+     435.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_12",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     260.0,
+     502.0
+    ],
+    [
+     330.0,
+     502.0
+    ],
+    [
+     330.0,
+     435.0
+    ],
+    [
+     390.0,
+     435.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_12",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     260.0,
+     602.0
+    ],
+    [
+     330.0,
+     602.0
+    ],
+    [
+     330.0,
+     435.0
+    ],
+    [
+     390.0,
+     435.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_13",
+   "label": "survivorship",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     435.0
+    ],
+    [
+     700.0,
+     435.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_13",
+   "label": "validate",
+   "kind": "polyline",
+   "points": [
+    [
+     800.0,
+     340.0
+    ],
+    [
+     800.0,
+     400.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_14",
+   "label": "exceptions",
+   "kind": "polyline",
+   "points": [
+    [
+     490.0,
+     470.0
+    ],
+    [
+     490.0,
+     530.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_13",
+   "target": "shape_17",
+   "label": "publish",
+   "kind": "polyline",
+   "points": [
+    [
+     900.0,
+     435.0
+    ],
+    [
+     1030.0,
+     435.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_13",
+   "target": "shape_16",
+   "label": "CDC",
+   "kind": "polyline",
+   "points": [
+    [
+     900.0,
+     456.0
+    ],
+    [
+     965.0,
+     456.0
+    ],
+    [
+     965.0,
+     565.0
+    ],
+    [
+     1030.0,
+     565.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_13",
+   "target": "shape_19",
+   "label": "lineage",
+   "kind": "polyline",
+   "points": [
+    [
+     860.0,
+     470.0
+    ],
+    [
+     860.0,
+     720.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_19",
+   "target": "shape_20",
+   "label": "tags",
+   "kind": "polyline",
+   "points": [
+    [
+     900.0,
+     755.0
+    ],
+    [
+     1030.0,
+     755.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

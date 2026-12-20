@@ -1,0 +1,271 @@
+{
+ "title": "Self-Hosted vLLM Ray Cluster with PagedAttention",
+ "theme": "emerald",
+ "canvas": {
+  "width": 1290.0,
+  "height": 371.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "ingress_lb",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "vllm_router",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "ray_head",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 548.85546875,
+   "y": 80.0,
+   "width": 192.2890625,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "worker1",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "worker2",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 807.427734375,
+   "y": 80.0,
+   "width": 175.14453125,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "kv_cache",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1060.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "metrics",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  }
+ ],
+ "edges": [
+  {
+   "source": "ingress_lb",
+   "target": "vllm_router",
+   "label": "OpenAI Compatible /chat",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "vllm_router",
+   "target": "ray_head",
+   "label": "Dispatch Batch",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ray_head",
+   "target": "worker1",
+   "label": "Tensor Parallel Rank 0-7",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     260.0
+    ],
+    [
+     534.0,
+     260.0
+    ],
+    [
+     534.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ray_head",
+   "target": "worker2",
+   "label": "Tensor Parallel Rank 8-15",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     260.0
+    ],
+    [
+     585.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "worker1",
+   "target": "kv_cache",
+   "label": "Paged Attention Blocks",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "worker2",
+   "target": "kv_cache",
+   "label": "Paged Attention Blocks",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     260.0
+    ],
+    [
+     770.0,
+     260.0
+    ],
+    [
+     770.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "vllm_router",
+   "target": "metrics",
+   "label": "Report Latency & TTFT",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     533.85546875,
+     170.0
+    ],
+    [
+     533.85546875,
+     65.0
+    ],
+    [
+     1070.0,
+     65.0
+    ],
+    [
+     1070.0,
+     170.0
+    ],
+    [
+     1085.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "title": "IIoT Reference Architecture",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Automation PLC",
+   "kind": "box",
+   "group": "Plant Floor (Edge Tier)",
+   "metadata": {
+    "vendor": "Siemens S7-1500",
+    "protocol": "OPC UA"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "IIoT Edge Gateway",
+   "kind": "box",
+   "group": "Plant Floor (Edge Tier)",
+   "metadata": {
+    "software": "Node-RED / Ignition Edge",
+    "specs": "4-Core IPC"
+   }
+  },
+  {
+   "id": "shape_5",
+   "label": "Enterprise MQTT Broker",
+   "kind": "server_rack",
+   "group": "Cloud Platform (UNS Tier)",
+   "metadata": {
+    "engine": "Enterprise MQTT Broker Cluster",
+    "ha": "3-Node Multi-AZ"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "Time-Series Database",
+   "kind": "database",
+   "group": "Cloud Platform (UNS Tier)",
+   "metadata": {
+    "engine": "InfluxDB Enterprise",
+    "retention": "365 Days"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "Executive Dashboard",
+   "kind": "box",
+   "group": "Enterprise Operations",
+   "metadata": {
+    "platform": "Grafana Enterprise",
+    "kpis": "OEE / MTBF / Scada"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Automation PLC",
+   "target": "shape_3",
+   "target_label": "IIoT Edge Gateway",
+   "protocol": "OPC UA / Modbus",
+   "label": "OPC UA / Modbus",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Enterprise MQTT Broker",
+   "target": "shape_6",
+   "target_label": "Time-Series Database",
+   "protocol": "Historian Ingest",
+   "label": "Historian Ingest",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "IIoT Edge Gateway",
+   "target": "shape_5",
+   "target_label": "Enterprise MQTT Broker",
+   "protocol": "Secure TLS Bridge",
+   "label": "Secure TLS Bridge",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Enterprise MQTT Broker",
+   "target": "shape_8",
+   "target_label": "Executive Dashboard",
+   "protocol": "Analytics Stream",
+   "label": "Analytics Stream",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Plant Floor (Edge Tier)",
+   "children": [
+    "shape_2",
+    "shape_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Cloud Platform (UNS Tier)",
+   "children": [
+    "shape_5",
+    "shape_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Enterprise Operations",
+   "children": [
+    "shape_8"
+   ],
+   "metadata": {}
+  }
+ ]
+}

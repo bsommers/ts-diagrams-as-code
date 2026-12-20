@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Campus Core",
+ "theme": "emerald",
+ "direction": "TB",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "Internet",
+   "icon": "cloud"
+  },
+  {
+   "id": "shape_2",
+   "label": "Edge Router",
+   "icon": "router"
+  },
+  {
+   "id": "shape_3",
+   "label": "Core Switch",
+   "icon": "switch"
+  },
+  {
+   "id": "shape_4",
+   "label": "Distribution A",
+   "icon": "switch"
+  },
+  {
+   "id": "shape_5",
+   "label": "Distribution B",
+   "icon": "switch"
+  },
+  {
+   "id": "shape_6",
+   "label": "Access A",
+   "icon": "switch"
+  },
+  {
+   "id": "shape_7",
+   "label": "Access B",
+   "icon": "switch"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_2",
+   "label": "BGP"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_3"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_4"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_5"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_6"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_7"
+  }
+ ]
+}

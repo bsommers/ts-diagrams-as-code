@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Order to Cash",
+ "theme": "pastel_light",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "Order Received"
+  },
+  {
+   "id": "shape_2",
+   "label": "Credit Check",
+   "kind": "diamond"
+  },
+  {
+   "id": "shape_3",
+   "label": "Fulfil Order"
+  },
+  {
+   "id": "shape_4",
+   "label": "Invoice"
+  },
+  {
+   "id": "shape_5",
+   "label": "Payment Received"
+  },
+  {
+   "id": "shape_6",
+   "label": "Collections"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_2"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_3",
+   "label": "approved"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_6",
+   "label": "rejected"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_4"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_5"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_6",
+   "label": "overdue"
+  }
+ ]
+}

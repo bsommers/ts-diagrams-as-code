@@ -1,0 +1,332 @@
+{
+ "title": "300 mm Fab Automation: MES to AMHS to Tool",
+ "theme": "nord",
+ "canvas": {
+  "width": 1100.0,
+  "height": 729.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 55.0,
+   "y": 60.0,
+   "width": 990.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 80.0,
+   "y": 120.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 340.0,
+   "y": 120.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 600.0,
+   "y": 120.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 860.0,
+   "y": 120.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 55.0,
+   "y": 320.0,
+   "width": 470.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 80.0,
+   "y": 380.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 340.0,
+   "y": 380.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "group_9",
+   "type": "Group",
+   "x": 575.0,
+   "y": 320.0,
+   "width": 470.0,
+   "height": 349.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 600.0,
+   "y": 380.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 860.0,
+   "y": 380.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 600.0,
+   "y": 580.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_13",
+   "type": "Shape",
+   "x": 860.0,
+   "y": 580.0,
+   "width": 160.0,
+   "height": 64.0,
+   "parent": "group_9"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_3",
+   "target": "shape_2",
+   "label": "move request",
+   "kind": "polyline",
+   "points": [
+    [
+     340.0,
+     152.0
+    ],
+    [
+     240.0,
+     152.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "lot start, recipe",
+   "kind": "polyline",
+   "points": [
+    [
+     500.0,
+     152.0
+    ],
+    [
+     600.0,
+     152.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_7",
+   "label": "store / retrieve",
+   "kind": "polyline",
+   "points": [
+    [
+     160.0,
+     184.0
+    ],
+    [
+     160.0,
+     380.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_8",
+   "label": "transport job",
+   "kind": "polyline",
+   "points": [
+    [
+     208.0,
+     184.0
+    ],
+    [
+     208.0,
+     282.0
+    ],
+    [
+     372.0,
+     282.0
+    ],
+    [
+     372.0,
+     380.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "FOUP",
+   "kind": "polyline",
+   "points": [
+    [
+     240.0,
+     412.0
+    ],
+    [
+     340.0,
+     412.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_10",
+   "label": "E84 hand-off",
+   "kind": "polyline",
+   "points": [
+    [
+     500.0,
+     412.0
+    ],
+    [
+     600.0,
+     412.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_12",
+   "label": "E87 dock, open FOUP",
+   "kind": "polyline",
+   "points": [
+    [
+     680.0,
+     444.0
+    ],
+    [
+     680.0,
+     580.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_13",
+   "label": "E90 wafer moves",
+   "kind": "polyline",
+   "points": [
+    [
+     760.0,
+     612.0
+    ],
+    [
+     860.0,
+     612.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_11",
+   "label": "SECS/GEM (HSMS)",
+   "kind": "polyline",
+   "points": [
+    [
+     728.0,
+     184.0
+    ],
+    [
+     728.0,
+     282.0
+    ],
+    [
+     892.0,
+     282.0
+    ],
+    [
+     892.0,
+     380.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_13",
+   "label": "E40 / E94 jobs",
+   "kind": "polyline",
+   "points": [
+    [
+     940.0,
+     444.0
+    ],
+    [
+     940.0,
+     580.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_5",
+   "label": "EDA / Interface A",
+   "kind": "polyline",
+   "points": [
+    [
+     988.0,
+     380.0
+    ],
+    [
+     988.0,
+     184.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

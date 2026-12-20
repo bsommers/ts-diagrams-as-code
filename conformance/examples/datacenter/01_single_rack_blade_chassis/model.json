@@ -1,0 +1,226 @@
+{
+ "title": "High-Density Blade Server Enclosure",
+ "theme": "iiot_dark_gold",
+ "canvas": {
+  "width": 650.0,
+  "height": 575.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "tor1",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "tor2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 420.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 415.0,
+   "parent": null
+  },
+  {
+   "id": "chassis_mgmt",
+   "type": "Shape",
+   "x": 445.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "blade1",
+   "type": "Shape",
+   "x": 445.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "blade2",
+   "type": "Shape",
+   "x": 445.0,
+   "y": 320.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "blade3",
+   "type": "Shape",
+   "x": 445.0,
+   "y": 410.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  }
+ ],
+ "edges": [
+  {
+   "source": "tor1",
+   "target": "blade1",
+   "label": "10GbE Fabric",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     325.0,
+     170.0
+    ],
+    [
+     325.0,
+     260.0
+    ],
+    [
+     445.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tor2",
+   "target": "blade1",
+   "label": "10GbE Fabric Redundant",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     445.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tor1",
+   "target": "blade2",
+   "label": "10GbE Fabric",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     325.0,
+     170.0
+    ],
+    [
+     325.0,
+     350.0
+    ],
+    [
+     445.0,
+     350.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tor2",
+   "target": "blade2",
+   "label": "10GbE Fabric Redundant",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     325.0,
+     260.0
+    ],
+    [
+     325.0,
+     350.0
+    ],
+    [
+     445.0,
+     350.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "chassis_mgmt",
+   "target": "blade1",
+   "label": "Telemetry Bus",
+   "kind": "polyline",
+   "points": [
+    [
+     505.0,
+     200.0
+    ],
+    [
+     505.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "chassis_mgmt",
+   "target": "blade2",
+   "label": "Telemetry Bus",
+   "kind": "polyline",
+   "points": [
+    [
+     505.0,
+     200.0
+    ],
+    [
+     505.0,
+     215.0
+    ],
+    [
+     430.0,
+     215.0
+    ],
+    [
+     430.0,
+     305.0
+    ],
+    [
+     505.0,
+     305.0
+    ],
+    [
+     505.0,
+     320.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

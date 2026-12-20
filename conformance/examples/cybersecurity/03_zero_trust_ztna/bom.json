@@ -1,0 +1,172 @@
+{
+ "title": "Zero Trust Network Access (ZTNA) Architecture",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "employee",
+   "label": "Remote Employee",
+   "kind": "box",
+   "group": "Endpoint Tier",
+   "metadata": {
+    "auth": "MFA Challenge"
+   }
+  },
+  {
+   "id": "device",
+   "label": "Managed Laptop",
+   "kind": "box",
+   "group": "Endpoint Tier",
+   "metadata": {
+    "posture": "EDR Healthy"
+   }
+  },
+  {
+   "id": "idp",
+   "label": "Enterprise IdP",
+   "kind": "box",
+   "group": "Control Plane",
+   "metadata": {
+    "protocol": "OIDC / FIDO2"
+   }
+  },
+  {
+   "id": "ztna_broker",
+   "label": "ZTNA Policy Broker",
+   "kind": "box",
+   "group": "Control Plane",
+   "metadata": {
+    "eval": "Continuous Trust"
+   }
+  },
+  {
+   "id": "app_gw",
+   "label": "Private App Gateway",
+   "kind": "box",
+   "group": "Application Enclave",
+   "metadata": {
+    "tunnel": "WireGuard"
+   }
+  },
+  {
+   "id": "corp_crm",
+   "label": "Corporate CRM",
+   "kind": "box",
+   "group": "Application Enclave",
+   "metadata": {
+    "access": "Microsegmented"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "employee",
+   "source_label": "Remote Employee",
+   "target": "idp",
+   "target_label": "Enterprise IdP",
+   "protocol": "Sign-In Request",
+   "label": "Sign-In Request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "device",
+   "source_label": "Managed Laptop",
+   "target": "ztna_broker",
+   "target_label": "ZTNA Policy Broker",
+   "protocol": "Posture State",
+   "label": "Posture State",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "idp",
+   "source_label": "Enterprise IdP",
+   "target": "ztna_broker",
+   "target_label": "ZTNA Policy Broker",
+   "protocol": "Identity Assertion",
+   "label": "Identity Assertion",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ztna_broker",
+   "source_label": "ZTNA Policy Broker",
+   "target": "app_gw",
+   "target_label": "Private App Gateway",
+   "protocol": "Session Grant",
+   "label": "Session Grant",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "app_gw",
+   "source_label": "Private App Gateway",
+   "target": "corp_crm",
+   "target_label": "Corporate CRM",
+   "protocol": "Local Proxy",
+   "label": "Local Proxy",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Endpoint Tier",
+   "children": [
+    "employee",
+    "device"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Control Plane",
+   "children": [
+    "idp",
+    "ztna_broker"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Application Enclave",
+   "children": [
+    "app_gw",
+    "corp_crm"
+   ],
+   "metadata": {}
+  }
+ ]
+}

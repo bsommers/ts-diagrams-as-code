@@ -1,0 +1,91 @@
+{
+ "$schema": "https://bsommers.github.io/diagrams-as-code/diagram-spec.schema.json",
+ "version": 1,
+ "title": "Plant floor to cloud",
+ "theme": "iiot_light",
+ "direction": "LR",
+ "groups": [
+  {
+   "id": "plant",
+   "label": "Plant floor"
+  },
+  {
+   "id": "line1",
+   "label": "Line 1",
+   "parent": "plant"
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud platform"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "sensor",
+   "label": "Vibration sensor",
+   "icon": "sensor",
+   "group": "line1"
+  },
+  {
+   "id": "plc",
+   "label": "PLC",
+   "icon": "plc",
+   "group": "line1"
+  },
+  {
+   "id": "gateway",
+   "label": "Edge gateway",
+   "icon": "gateway",
+   "group": "plant",
+   "metadata": {
+    "software": "Ignition Edge"
+   }
+  },
+  {
+   "id": "broker",
+   "label": "MQTT broker",
+   "icon": "broker",
+   "group": "cloud"
+  },
+  {
+   "id": "historian",
+   "label": "Historian",
+   "kind": "database",
+   "icon": "historian",
+   "group": "cloud"
+  },
+  {
+   "id": "dashboard",
+   "label": "OEE dashboard",
+   "icon": "dashboard",
+   "group": "cloud"
+  }
+ ],
+ "edges": [
+  {
+   "from": "sensor",
+   "to": "plc",
+   "label": "4-20 mA"
+  },
+  {
+   "from": "plc",
+   "to": "gateway",
+   "label": "OPC UA"
+  },
+  {
+   "from": "gateway",
+   "to": "broker",
+   "label": "Sparkplug B",
+   "color": "#1f6feb"
+  },
+  {
+   "from": "broker",
+   "to": "historian"
+  },
+  {
+   "from": "broker",
+   "to": "dashboard",
+   "style": "dotted"
+  }
+ ]
+}

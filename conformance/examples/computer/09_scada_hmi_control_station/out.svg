@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 395" width="1185" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00E5A3"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00E5A3"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#181B20"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="235" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="76" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Control Room</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="235" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="326" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Server Room</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="145" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="576" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Substation Field</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 260 L 270 260 L 270 170 L 335 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 395 200 L 395 230" fill="none" stroke="#00E5A3" stroke-width="2" stroke-dasharray="2,2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="222.43" y="148" width="97.13" height="18" rx="9" fill="#2B313B" />
+  <text x="271" y="160.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">OPC UA Graphics</text>
+</g>
+  <g class="badge">
+  <rect x="225.6" y="206" width="88.81" height="18" rx="9" fill="#2B313B" />
+  <text x="270" y="218.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Live Alarm Feed</text>
+</g>
+  <g class="badge">
+  <rect x="352.54" y="206" width="84.93" height="18" rx="9" fill="#2B313B" />
+  <text x="395" y="218.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Heartbeat Sync</text>
+</g>
+  <g class="badge">
+  <rect x="466.15" y="161" width="107.69" height="18" rx="9" fill="#2B313B" />
+  <text x="520" y="173.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Serial DNP3 Over IP</text>
+</g>
+  <g id="hmi_left">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-dashboard" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="15" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="3" y1="8" x2="21" y2="8" stroke="#00E5A3" stroke-width="2"/>
+  <polyline points="6,15 10,11 13,13 17,9" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="9" y1="21" x2="15" y2="21" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="18" x2="12" y2="21" stroke="#00E5A3" stroke-width="2"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Primary Operator</tspan> <tspan x="145" dy="14.4">Touchscreen</tspan></text>
+  </g>
+  <g id="hmi_right">
+    <rect x="85" y="230" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-dashboard" transform="translate(133.6, 233.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="15" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="3" y1="8" x2="21" y2="8" stroke="#00E5A3" stroke-width="2"/>
+  <polyline points="6,15 10,11 13,13 17,9" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="9" y1="21" x2="15" y2="21" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="18" x2="12" y2="21" stroke="#00E5A3" stroke-width="2"/>
+</g>
+    <text x="145" y="269.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Secondary</tspan> <tspan x="145" dy="14.4">Alarm Monitor</tspan></text>
+  </g>
+  <g id="scada_pri">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-server_rack" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="4" y="2" width="16" height="20" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="4" y1="7" x2="20" y2="7" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="4" y1="12" x2="20" y2="12" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="4" y1="17" x2="20" y2="17" stroke="#00E5A3" stroke-width="2"/>
+  <circle cx="7" cy="4.5" r="0.8" fill="#00E5A3"/>
+  <circle cx="7" cy="9.5" r="0.8" fill="#00E5A3"/>
+  <circle cx="7" cy="14.5" r="0.8" fill="#00E5A3"/>
+  <circle cx="7" cy="19.5" r="0.8" fill="#00E5A3"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">SCADA</tspan> <tspan x="395" dy="14.4">Server Primary</tspan></text>
+  </g>
+  <g id="scada_sec">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-server_rack" transform="translate(383.6, 233.2) scale(0.95)">
+  <rect x="4" y="2" width="16" height="20" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="4" y1="7" x2="20" y2="7" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="4" y1="12" x2="20" y2="12" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="4" y1="17" x2="20" y2="17" stroke="#00E5A3" stroke-width="2"/>
+  <circle cx="7" cy="4.5" r="0.8" fill="#00E5A3"/>
+  <circle cx="7" cy="9.5" r="0.8" fill="#00E5A3"/>
+  <circle cx="7" cy="14.5" r="0.8" fill="#00E5A3"/>
+  <circle cx="7" cy="19.5" r="0.8" fill="#00E5A3"/>
+</g>
+    <text x="395" y="269.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">SCADA Server</tspan> <tspan x="395" dy="14.4">Secondary</tspan></text>
+  </g>
+  <g id="field_rtu">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-plc" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="4" y1="9" x2="20" y2="9" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="8" y1="4" x2="8" y2="9" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="12" y1="4" x2="12" y2="9" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="16" y1="4" x2="16" y2="9" stroke="#00E5A3" stroke-width="2"/>
+  <circle cx="8" cy="15" r="1.5" fill="#00E5A3"/>
+  <circle cx="12" cy="15" r="1.5" fill="#00E5A3"/>
+  <circle cx="16" cy="15" r="1.5" fill="#00E5A3"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Remote Terminal</tspan> <tspan x="645" dy="14.4">Units (RTUs)</tspan></text>
+  </g>
+</svg>

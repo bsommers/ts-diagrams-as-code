@@ -1,0 +1,346 @@
+{
+ "title": "Enterprise Integration Architecture: API, Event and ESB Patterns",
+ "total_components": 13,
+ "total_connections": 11,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**Web & Mobile Apps**",
+   "kind": "box",
+   "group": "Consumers & Partners",
+   "metadata": {
+    "pattern": "API consumer"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "**Partner APIs**\nmarketplaces, brokers",
+   "kind": "box",
+   "group": "Consumers & Partners",
+   "metadata": {
+    "pattern": "API consumer"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "**EDI Trading Partners**\nX12 / EDIFACT",
+   "kind": "box",
+   "group": "Consumers & Partners",
+   "metadata": {
+    "pattern": "File exchange"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "**Authorisation Server**\nOAuth 2.0 / OIDC",
+   "kind": "box",
+   "group": "API Management",
+   "metadata": {
+    "product": "Okta"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "**API Gateway**\nrate limits, keys",
+   "kind": "box",
+   "group": "API Management",
+   "metadata": {
+    "product": "Apigee X"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "**Managed File Transfer**\nSFTP / AS2",
+   "kind": "box",
+   "group": "API Management",
+   "metadata": {
+    "product": "GoAnywhere"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "**iPaaS**\nprocess & system APIs",
+   "kind": "box",
+   "group": "Integration Platform",
+   "metadata": {
+    "product": "MuleSoft Anypoint"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "**Event Streaming**\ndomain topics",
+   "kind": "box",
+   "group": "Integration Platform",
+   "metadata": {
+    "product": "Confluent Cloud"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "**Legacy ESB**\ncontainment only",
+   "kind": "box",
+   "group": "Integration Platform",
+   "metadata": {
+    "product": "IBM App Connect",
+    "lifecycle": "Tolerate"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "**Salesforce CRM**",
+   "kind": "box",
+   "group": "Systems of Record",
+   "metadata": {
+    "domain": "Customer"
+   }
+  },
+  {
+   "id": "shape_15",
+   "label": "**SAP S/4HANA**",
+   "kind": "box",
+   "group": "Systems of Record",
+   "metadata": {
+    "domain": "Finance & Supply"
+   }
+  },
+  {
+   "id": "shape_16",
+   "label": "**Enterprise Data Lake**",
+   "kind": "box",
+   "group": "Systems of Record",
+   "metadata": {
+    "domain": "Analytics"
+   }
+  },
+  {
+   "id": "shape_17",
+   "label": "**z/OS Mainframe**\nCICS policy admin",
+   "kind": "box",
+   "group": "Systems of Record",
+   "metadata": {
+    "domain": "Policy"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "**Web & Mobile Apps**",
+   "target": "shape_7",
+   "target_label": "**API Gateway**\nrate limits, keys",
+   "protocol": "REST / HTTPS",
+   "label": "REST / HTTPS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Partner APIs**\nmarketplaces, brokers",
+   "target": "shape_7",
+   "target_label": "**API Gateway**\nrate limits, keys",
+   "protocol": "REST + mTLS",
+   "label": "REST + mTLS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**API Gateway**\nrate limits, keys",
+   "target": "shape_6",
+   "target_label": "**Authorisation Server**\nOAuth 2.0 / OIDC",
+   "protocol": "token check",
+   "label": "token check",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**API Gateway**\nrate limits, keys",
+   "target": "shape_10",
+   "target_label": "**iPaaS**\nprocess & system APIs",
+   "protocol": "routes",
+   "label": "routes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "**iPaaS**\nprocess & system APIs",
+   "target": "shape_14",
+   "target_label": "**Salesforce CRM**",
+   "protocol": "Bulk API",
+   "label": "Bulk API",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "**iPaaS**\nprocess & system APIs",
+   "target": "shape_11",
+   "target_label": "**Event Streaming**\ndomain topics",
+   "protocol": "publish",
+   "label": "publish",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_15",
+   "source_label": "**SAP S/4HANA**",
+   "target": "shape_11",
+   "target_label": "**Event Streaming**\ndomain topics",
+   "protocol": "CDC events",
+   "label": "CDC events",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "**Event Streaming**\ndomain topics",
+   "target": "shape_16",
+   "target_label": "**Enterprise Data Lake**",
+   "protocol": "sink connector",
+   "label": "sink connector",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**EDI Trading Partners**\nX12 / EDIFACT",
+   "target": "shape_8",
+   "target_label": "**Managed File Transfer**\nSFTP / AS2",
+   "protocol": "AS2 / SFTP",
+   "label": "AS2 / SFTP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "**Managed File Transfer**\nSFTP / AS2",
+   "target": "shape_12",
+   "target_label": "**Legacy ESB**\ncontainment only",
+   "protocol": "file events",
+   "label": "file events",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "**Legacy ESB**\ncontainment only",
+   "target": "shape_17",
+   "target_label": "**z/OS Mainframe**\nCICS policy admin",
+   "protocol": "IBM MQ",
+   "label": "IBM MQ",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Consumers & Partners",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "API Management",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_9",
+   "label": "Integration Platform",
+   "children": [
+    "shape_10",
+    "shape_11",
+    "shape_12"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_13",
+   "label": "Systems of Record",
+   "children": [
+    "shape_14",
+    "shape_15",
+    "shape_16",
+    "shape_17"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 778 395" width="1167" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00D2FF"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#0B1E36"/>
+  <g id="group_1">
+    <rect x="37.19" y="80" width="215.62" height="235" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="53.19" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Upstream Transit Providers</text>
+  </g>
+  <g id="group_2">
+    <rect x="292.24" y="80" width="205.52" height="235" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="308.24" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Enterprise Edge AS 65001</text>
+  </g>
+  <g id="group_3">
+    <rect x="549.26" y="80" width="191.49" height="145" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="565.26" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Enterprise Internal Core</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 260 L 335 260" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 395 200 L 395 230" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 260 L 520 260 L 520 170 L 585 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="230.04" y="161" width="79.93" height="18" rx="9" fill="#133663" />
+  <text x="270" y="173.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">eBGP Peering</text>
+</g>
+  <g class="badge">
+  <rect x="230.04" y="251" width="79.93" height="18" rx="9" fill="#133663" />
+  <text x="270" y="263.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">eBGP Peering</text>
+</g>
+  <g class="badge">
+  <rect x="352.27" y="206" width="85.46" height="18" rx="9" fill="#133663" />
+  <text x="395" y="218.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">iBGP Full Mesh</text>
+</g>
+  <g class="badge">
+  <rect x="480.32" y="161" width="79.36" height="18" rx="9" fill="#133663" />
+  <text x="520" y="173.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">OSPF Internal</text>
+</g>
+  <g id="isp1">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-bgp" transform="translate(133.6, 143.2) scale(0.95)">
+  <circle cx="6" cy="7" r="3" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <circle cx="18" cy="7" r="3" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <circle cx="12" cy="18" r="3" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="9" y1="7" x2="15" y2="7" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="8" y1="9.5" x2="10.5" y2="15.5" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="16" y1="9.5" x2="13.5" y2="15.5" stroke="#00D2FF" stroke-width="2"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Tier-1 ISP</tspan> <tspan x="145" dy="14.4">A (AS 174)</tspan></text>
+  </g>
+  <g id="isp2">
+    <rect x="85" y="230" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-bgp" transform="translate(133.6, 233.2) scale(0.95)">
+  <circle cx="6" cy="7" r="3" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <circle cx="18" cy="7" r="3" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <circle cx="12" cy="18" r="3" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="9" y1="7" x2="15" y2="7" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="8" y1="9.5" x2="10.5" y2="15.5" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="16" y1="9.5" x2="13.5" y2="15.5" stroke="#00D2FF" stroke-width="2"/>
+</g>
+    <text x="145" y="269.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Tier-1 ISP B</tspan> <tspan x="145" dy="14.4">(AS 2914)</tspan></text>
+  </g>
+  <g id="edge1">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-core_router" transform="translate(383.6, 150.4) scale(0.95)">
+  <circle cx="12" cy="12" r="9.5" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="12" y1="4.5" x2="12" y2="19.5" stroke="#00D2FF" stroke-width="2"/>
+  <polyline points="9.5,7 12,4.5 14.5,7" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.5,17 12,19.5 14.5,17" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="4.5" y1="12" x2="19.5" y2="12" stroke="#00D2FF" stroke-width="2"/>
+  <polyline points="7,9.5 4.5,12 7,14.5" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17,9.5 19.5,12 17,14.5" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="186.53" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">BGP Edge Router 1</text>
+  </g>
+  <g id="edge2">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-core_router" transform="translate(383.6, 240.4) scale(0.95)">
+  <circle cx="12" cy="12" r="9.5" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="12" y1="4.5" x2="12" y2="19.5" stroke="#00D2FF" stroke-width="2"/>
+  <polyline points="9.5,7 12,4.5 14.5,7" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.5,17 12,19.5 14.5,17" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="4.5" y1="12" x2="19.5" y2="12" stroke="#00D2FF" stroke-width="2"/>
+  <polyline points="7,9.5 4.5,12 7,14.5" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17,9.5 19.5,12 17,14.5" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="276.53" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">BGP Edge Router 2</text>
+  </g>
+  <g id="core_fabric">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-switch" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="2" y="6" width="20" height="12" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="6" y1="10" x2="13" y2="10" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="11,8 13,10 11,12" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="18" y1="14" x2="11" y2="14" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="13,12 11,14 13,16" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Campus</tspan> <tspan x="645" dy="14.4">Core Fabric</tspan></text>
+  </g>
+</svg>

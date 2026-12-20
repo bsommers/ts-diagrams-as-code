@@ -1,0 +1,72 @@
+{
+ "$schema": "https://bsommers.github.io/diagrams-as-code/diagram-spec.schema.json",
+ "version": 1,
+ "title": "Web request path",
+ "theme": "paper",
+ "direction": "LR",
+ "nodes": [
+  {
+   "id": "user",
+   "label": "Browser",
+   "icon": "laptop"
+  },
+  {
+   "id": "cdn",
+   "label": "CDN edge",
+   "icon": "cdn"
+  },
+  {
+   "id": "lb",
+   "label": "Load balancer",
+   "icon": "load_balancer"
+  },
+  {
+   "id": "api",
+   "label": "API service",
+   "icon": "server"
+  },
+  {
+   "id": "cache",
+   "label": "Cache",
+   "kind": "cylinder"
+  },
+  {
+   "id": "db",
+   "label": "Orders DB",
+   "kind": "database",
+   "icon": "database",
+   "metadata": {
+    "engine": "PostgreSQL 16",
+    "replicas": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "user",
+   "to": "cdn",
+   "label": "HTTPS"
+  },
+  {
+   "from": "cdn",
+   "to": "lb",
+   "label": "cache miss"
+  },
+  {
+   "from": "lb",
+   "to": "api"
+  },
+  {
+   "from": "api",
+   "to": "cache",
+   "label": "GET",
+   "style": "dashed"
+  },
+  {
+   "from": "api",
+   "to": "db",
+   "label": "SQL"
+  }
+ ],
+ "caption": "**Figure 1:** a request reaches the database only on a cache miss"
+}

@@ -1,0 +1,285 @@
+{
+ "title": "Corporate Employee Onboarding Lifecycle",
+ "theme": "monochrome",
+ "canvas": {
+  "width": 1290.0,
+  "height": 371.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "candidate",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "hr_intake",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "it_provision",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "iam_setup",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "badge_access",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1060.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "payroll",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  }
+ ],
+ "edges": [
+  {
+   "source": "candidate",
+   "target": "hr_intake",
+   "label": "Signed Offer Letter",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     160.0
+    ],
+    [
+     270.0,
+     160.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "hr_intake",
+   "target": "it_provision",
+   "label": "Trigger Equipment Dispatch",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     520.0,
+     170.0
+    ],
+    [
+     520.0,
+     160.0
+    ],
+    [
+     585.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "hr_intake",
+   "target": "iam_setup",
+   "label": "Create Cloud Account",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     520.0,
+     170.0
+    ],
+    [
+     520.0,
+     260.0
+    ],
+    [
+     585.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "hr_intake",
+   "target": "badge_access",
+   "label": "Issue Security Card",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     545.0,
+     170.0
+    ],
+    [
+     545.0,
+     65.0
+    ],
+    [
+     820.0,
+     65.0
+    ],
+    [
+     820.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "hr_intake",
+   "target": "payroll",
+   "label": "Enroll Benefits",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     545.0,
+     170.0
+    ],
+    [
+     545.0,
+     65.0
+    ],
+    [
+     1070.0,
+     65.0
+    ],
+    [
+     1070.0,
+     170.0
+    ],
+    [
+     1085.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "it_provision",
+   "target": "candidate",
+   "label": "Deliver Workstation",
+   "kind": "polyline",
+   "points": [
+    [
+     585.0,
+     180.0
+    ],
+    [
+     495.0,
+     180.0
+    ],
+    [
+     495.0,
+     240.0
+    ],
+    [
+     220.0,
+     240.0
+    ],
+    [
+     220.0,
+     180.0
+    ],
+    [
+     205.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

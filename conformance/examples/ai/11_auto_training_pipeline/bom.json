@@ -1,0 +1,160 @@
+{
+ "title": "Auto-Laid-Out Training Pipeline",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Raw Lake",
+   "kind": "box",
+   "group": "Data",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Feature Store",
+   "kind": "box",
+   "group": "Data",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Trainer",
+   "kind": "box",
+   "group": "Training",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Experiment Tracker",
+   "kind": "box",
+   "group": "Training",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Model Registry",
+   "kind": "box",
+   "group": "Serving",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Inference API",
+   "kind": "box",
+   "group": "Serving",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Raw Lake",
+   "target": "shape_3",
+   "target_label": "Feature Store",
+   "protocol": "ETL",
+   "label": "ETL",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Feature Store",
+   "target": "shape_5",
+   "target_label": "Trainer",
+   "protocol": "features",
+   "label": "features",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Trainer",
+   "target": "shape_6",
+   "target_label": "Experiment Tracker",
+   "protocol": "metrics",
+   "label": "metrics",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Trainer",
+   "target": "shape_8",
+   "target_label": "Model Registry",
+   "protocol": "register",
+   "label": "register",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Model Registry",
+   "target": "shape_9",
+   "target_label": "Inference API",
+   "protocol": "deploy",
+   "label": "deploy",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Data",
+   "children": [
+    "shape_2",
+    "shape_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Training",
+   "children": [
+    "shape_5",
+    "shape_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Serving",
+   "children": [
+    "shape_8",
+    "shape_9"
+   ],
+   "metadata": {}
+  }
+ ]
+}

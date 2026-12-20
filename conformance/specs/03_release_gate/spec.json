@@ -1,0 +1,66 @@
+{
+ "$schema": "https://bsommers.github.io/diagrams-as-code/diagram-spec.schema.json",
+ "version": 1,
+ "title": "Release gate",
+ "theme": "monochrome",
+ "direction": "TB",
+ "nodes": [
+  {
+   "id": "commit",
+   "label": "Commit",
+   "icon": "terminal"
+  },
+  {
+   "id": "tests",
+   "label": "Tests pass?",
+   "kind": "diamond",
+   "width": 150,
+   "height": 90
+  },
+  {
+   "id": "stage",
+   "label": "Deploy to staging",
+   "icon": "container"
+  },
+  {
+   "id": "fix",
+   "label": "Fix and retry",
+   "icon": "task"
+  },
+  {
+   "id": "prod",
+   "label": "Production",
+   "kind": "cloud",
+   "width": 160,
+   "height": 80
+  }
+ ],
+ "edges": [
+  {
+   "from": "commit",
+   "to": "tests"
+  },
+  {
+   "from": "tests",
+   "to": "stage",
+   "label": "yes"
+  },
+  {
+   "from": "tests",
+   "to": "fix",
+   "label": "no",
+   "style": "dashed"
+  },
+  {
+   "from": "fix",
+   "to": "commit",
+   "style": "dashed",
+   "routing": "curve"
+  },
+  {
+   "from": "stage",
+   "to": "prod",
+   "label": "approve"
+  }
+ ]
+}

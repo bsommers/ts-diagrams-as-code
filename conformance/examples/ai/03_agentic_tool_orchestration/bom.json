@@ -1,0 +1,195 @@
+{
+ "title": "Autonomous Agent Tool Orchestration",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "user",
+   "label": "Enterprise Operator",
+   "kind": "box",
+   "group": "User Tier",
+   "metadata": {
+    "auth": "SSO RBAC"
+   }
+  },
+  {
+   "id": "agent",
+   "label": "Agent Controller",
+   "kind": "box",
+   "group": "Orchestration Tier",
+   "metadata": {
+    "reasoning": "ReAct Loop"
+   }
+  },
+  {
+   "id": "tool_repl",
+   "label": "Python REPL Sandbox",
+   "kind": "box",
+   "group": "Tool Execution Tier",
+   "metadata": {
+    "env": "Isolated WASM / gVisor"
+   }
+  },
+  {
+   "id": "tool_search",
+   "label": "Vector Document Search",
+   "kind": "box",
+   "group": "Tool Execution Tier",
+   "metadata": {
+    "engine": "Qdrant"
+   }
+  },
+  {
+   "id": "tool_sql",
+   "label": "SQL Analytics Engine",
+   "kind": "box",
+   "group": "Tool Execution Tier",
+   "metadata": {
+    "engine": "DuckDB"
+   }
+  },
+  {
+   "id": "memory",
+   "label": "Conversation Buffer",
+   "kind": "box",
+   "group": "Memory Tier",
+   "metadata": {
+    "type": "Short-Term / Long-Term"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "user",
+   "source_label": "Enterprise Operator",
+   "target": "agent",
+   "target_label": "Agent Controller",
+   "protocol": "Task Request",
+   "label": "Task Request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "agent",
+   "source_label": "Agent Controller",
+   "target": "memory",
+   "target_label": "Conversation Buffer",
+   "protocol": "Recall History",
+   "label": "Recall History",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "agent",
+   "source_label": "Agent Controller",
+   "target": "tool_repl",
+   "target_label": "Python REPL Sandbox",
+   "protocol": "Execute Code",
+   "label": "Execute Code",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "agent",
+   "source_label": "Agent Controller",
+   "target": "tool_search",
+   "target_label": "Vector Document Search",
+   "protocol": "Semantic Lookup",
+   "label": "Semantic Lookup",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "agent",
+   "source_label": "Agent Controller",
+   "target": "tool_sql",
+   "target_label": "SQL Analytics Engine",
+   "protocol": "Run Query",
+   "label": "Run Query",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "agent",
+   "source_label": "Agent Controller",
+   "target": "user",
+   "target_label": "Enterprise Operator",
+   "protocol": "Verified Plan & Result",
+   "label": "Verified Plan & Result",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "User Tier",
+   "children": [
+    "user"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Orchestration Tier",
+   "children": [
+    "agent"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Tool Execution Tier",
+   "children": [
+    "tool_repl",
+    "tool_search",
+    "tool_sql"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Memory Tier",
+   "children": [
+    "memory"
+   ],
+   "metadata": {}
+  }
+ ]
+}

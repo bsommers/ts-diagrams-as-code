@@ -1,0 +1,179 @@
+{
+ "title": "Hybrid Cloud IPSec & Transit Gateway",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "onprem_gw",
+   "label": "Corporate VPN Gateway",
+   "kind": "box",
+   "group": "Corporate On-Prem",
+   "metadata": {
+    "device": "Cisco ASA"
+   }
+  },
+  {
+   "id": "onprem_srv",
+   "label": "Active Directory Server",
+   "kind": "box",
+   "group": "Corporate On-Prem",
+   "metadata": {
+    "role": "Identity Provider"
+   }
+  },
+  {
+   "id": "ipsec",
+   "label": "Dual IPSec VPN Tunnels",
+   "kind": "box",
+   "group": "Secure Interconnect",
+   "metadata": {
+    "encryption": "AES-256"
+   }
+  },
+  {
+   "id": "tgw",
+   "label": "AWS Transit Gateway",
+   "kind": "box",
+   "group": "AWS Cloud Network",
+   "metadata": {
+    "asn": "64512"
+   }
+  },
+  {
+   "id": "prod_vpc",
+   "label": "Production VPC",
+   "kind": "box",
+   "group": "Spoke VPCs",
+   "metadata": {
+    "cidr": "10.100.0.0/16"
+   }
+  },
+  {
+   "id": "stage_vpc",
+   "label": "Staging VPC",
+   "kind": "box",
+   "group": "Spoke VPCs",
+   "metadata": {
+    "cidr": "10.200.0.0/16"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "onprem_srv",
+   "source_label": "Active Directory Server",
+   "target": "onprem_gw",
+   "target_label": "Corporate VPN Gateway",
+   "protocol": "Local LAN",
+   "label": "Local LAN",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "onprem_gw",
+   "source_label": "Corporate VPN Gateway",
+   "target": "ipsec",
+   "target_label": "Dual IPSec VPN Tunnels",
+   "protocol": "IPSec Tunnel",
+   "label": "IPSec Tunnel",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ipsec",
+   "source_label": "Dual IPSec VPN Tunnels",
+   "target": "tgw",
+   "target_label": "AWS Transit Gateway",
+   "protocol": "BGP Peering",
+   "label": "BGP Peering",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tgw",
+   "source_label": "AWS Transit Gateway",
+   "target": "prod_vpc",
+   "target_label": "Production VPC",
+   "protocol": "Attachment A",
+   "label": "Attachment A",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tgw",
+   "source_label": "AWS Transit Gateway",
+   "target": "stage_vpc",
+   "target_label": "Staging VPC",
+   "protocol": "Attachment B",
+   "label": "Attachment B",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Corporate On-Prem",
+   "children": [
+    "onprem_gw",
+    "onprem_srv"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Secure Interconnect",
+   "children": [
+    "ipsec"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "AWS Cloud Network",
+   "children": [
+    "tgw"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Spoke VPCs",
+   "children": [
+    "prod_vpc",
+    "stage_vpc"
+   ],
+   "metadata": {}
+  }
+ ]
+}

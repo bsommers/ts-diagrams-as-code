@@ -1,0 +1,352 @@
+{
+ "title": "C4 Container View: Internet Banking System",
+ "total_components": 13,
+ "total_connections": 13,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Personal Customer**\n[Person]\nUses web and mobile banking",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "c4": "Person"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "**Single-Page App**\n[Container: React]\nBanking UI in browser",
+   "kind": "box",
+   "group": "Internet Banking System [Software System]",
+   "metadata": {
+    "c4": "Container: React"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "**Mobile App**\n[Container: Swift / Kotlin]\nBanking on the phone",
+   "kind": "box",
+   "group": "Internet Banking System [Software System]",
+   "metadata": {
+    "c4": "Container: Swift / Kotlin"
+   }
+  },
+  {
+   "id": "shape_5",
+   "label": "**API Gateway**\n[Container: Kong]\nAuth, quotas, routing",
+   "kind": "box",
+   "group": "Internet Banking System [Software System]",
+   "metadata": {
+    "c4": "Container: Kong"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "**Accounts Service**\n[Container: Java / Spring]\nBalances, statements",
+   "kind": "box",
+   "group": "Internet Banking System [Software System]",
+   "metadata": {
+    "c4": "Container: Java / Spring"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "**Payments Service**\n[Container: Go]\nTransfers, standing orders",
+   "kind": "box",
+   "group": "Internet Banking System [Software System]",
+   "metadata": {
+    "c4": "Container: Go"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "**Event Bus**\n[Container: Kafka]\nDomain events",
+   "kind": "box",
+   "group": "Internet Banking System [Software System]",
+   "metadata": {
+    "c4": "Container: Kafka"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "**Accounts Cache**\n[PostgreSQL]",
+   "kind": "cylinder",
+   "group": "Internet Banking System [Software System]",
+   "metadata": {
+    "c4": "Container: Database"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "**Payments Ledger**\n[PostgreSQL]",
+   "kind": "cylinder",
+   "group": "Internet Banking System [Software System]",
+   "metadata": {
+    "c4": "Container: Database"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "**Notification Worker**\n[Container: Node.js]\nBuilds e-mails",
+   "kind": "box",
+   "group": "Internet Banking System [Software System]",
+   "metadata": {
+    "c4": "Container: Node.js"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "**Core Banking**\n[External: Mainframe]\nSystem of record",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "c4": "External: Mainframe"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "**Fraud Scoring**\n[External: SaaS]\nReal-time risk score",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "c4": "External: SaaS"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "**E-mail Service**\n[External: SaaS]\nSends e-mail",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "c4": "External: SaaS"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**Personal Customer**\n[Person]\nUses web and mobile banking",
+   "target": "shape_3",
+   "target_label": "**Single-Page App**\n[Container: React]\nBanking UI in browser",
+   "protocol": "HTTPS",
+   "label": "HTTPS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_1",
+   "source_label": "**Personal Customer**\n[Person]\nUses web and mobile banking",
+   "target": "shape_4",
+   "target_label": "**Mobile App**\n[Container: Swift / Kotlin]\nBanking on the phone",
+   "protocol": "HTTPS",
+   "label": "HTTPS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Single-Page App**\n[Container: React]\nBanking UI in browser",
+   "target": "shape_5",
+   "target_label": "**API Gateway**\n[Container: Kong]\nAuth, quotas, routing",
+   "protocol": "JSON / HTTPS",
+   "label": "JSON / HTTPS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Mobile App**\n[Container: Swift / Kotlin]\nBanking on the phone",
+   "target": "shape_5",
+   "target_label": "**API Gateway**\n[Container: Kong]\nAuth, quotas, routing",
+   "protocol": "JSON / HTTPS",
+   "label": "JSON / HTTPS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**API Gateway**\n[Container: Kong]\nAuth, quotas, routing",
+   "target": "shape_6",
+   "target_label": "**Accounts Service**\n[Container: Java / Spring]\nBalances, statements",
+   "protocol": "REST",
+   "label": "REST",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**API Gateway**\n[Container: Kong]\nAuth, quotas, routing",
+   "target": "shape_7",
+   "target_label": "**Payments Service**\n[Container: Go]\nTransfers, standing orders",
+   "protocol": "REST",
+   "label": "REST",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**Accounts Service**\n[Container: Java / Spring]\nBalances, statements",
+   "target": "shape_9",
+   "target_label": "**Accounts Cache**\n[PostgreSQL]",
+   "protocol": "reads / writes",
+   "label": "reads / writes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Payments Service**\n[Container: Go]\nTransfers, standing orders",
+   "target": "shape_10",
+   "target_label": "**Payments Ledger**\n[PostgreSQL]",
+   "protocol": "reads / writes",
+   "label": "reads / writes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**Accounts Service**\n[Container: Java / Spring]\nBalances, statements",
+   "target": "shape_12",
+   "target_label": "**Core Banking**\n[External: Mainframe]\nSystem of record",
+   "protocol": "MQ",
+   "label": "MQ",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Payments Service**\n[Container: Go]\nTransfers, standing orders",
+   "target": "shape_8",
+   "target_label": "**Event Bus**\n[Container: Kafka]\nDomain events",
+   "protocol": "publishes",
+   "label": "publishes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "**Event Bus**\n[Container: Kafka]\nDomain events",
+   "target": "shape_13",
+   "target_label": "**Fraud Scoring**\n[External: SaaS]\nReal-time risk score",
+   "protocol": "payment events",
+   "label": "payment events",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "**Event Bus**\n[Container: Kafka]\nDomain events",
+   "target": "shape_11",
+   "target_label": "**Notification Worker**\n[Container: Node.js]\nBuilds e-mails",
+   "protocol": "subscribes",
+   "label": "subscribes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "**Notification Worker**\n[Container: Node.js]\nBuilds e-mails",
+   "target": "shape_14",
+   "target_label": "**E-mail Service**\n[External: SaaS]\nSends e-mail",
+   "protocol": "SMTP",
+   "label": "SMTP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_2",
+   "label": "Internet Banking System [Software System]",
+   "children": [
+    "shape_3",
+    "shape_4",
+    "shape_5",
+    "shape_6",
+    "shape_7",
+    "shape_8",
+    "shape_9",
+    "shape_10",
+    "shape_11"
+   ],
+   "metadata": {}
+  }
+ ]
+}

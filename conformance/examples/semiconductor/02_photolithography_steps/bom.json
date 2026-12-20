@@ -1,0 +1,57 @@
+{
+ "title": "Photolithography and pattern transfer (schematic cross-sections, not to scale)",
+ "total_components": 0,
+ "total_connections": 3,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_21",
+   "source_label": "point_21",
+   "target": "point_22",
+   "target_label": "point_22",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#7A3FBF",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_23",
+   "source_label": "point_23",
+   "target": "point_24",
+   "target_label": "point_24",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#7A3FBF",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_25",
+   "source_label": "point_25",
+   "target": "point_26",
+   "target_label": "point_26",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#7A3FBF",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

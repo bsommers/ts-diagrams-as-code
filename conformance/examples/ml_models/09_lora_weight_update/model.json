@@ -1,0 +1,273 @@
+{
+ "title": "LoRA low-rank weight update",
+ "theme": "paper",
+ "canvas": {
+  "width": 1014.0,
+  "height": 688.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 325.0,
+   "y": 13.0,
+   "width": 150.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 383.0,
+   "y": 113.0,
+   "width": 34.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 120.0,
+   "y": 245.0,
+   "width": 220.0,
+   "height": 170.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 545.0,
+   "y": 175.0,
+   "width": 90.0,
+   "height": 30.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 555.0,
+   "y": 245.0,
+   "width": 70.0,
+   "height": 170.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 480.0,
+   "y": 463.0,
+   "width": 220.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 325.0,
+   "y": 563.0,
+   "width": 150.0,
+   "height": 54.0,
+   "parent": null
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 600.0,
+   "y": 432.5,
+   "width": 37.288000000000004,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_9",
+   "type": "Text",
+   "x": 235.0,
+   "y": 197.5,
+   "width": 22.662,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_10",
+   "type": "Text",
+   "x": 760.0,
+   "y": 92.07159999999999,
+   "width": 105.76183333333333,
+   "height": 35.85680000000001,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 760.0,
+   "y": 210.625,
+   "width": 114.37802300347222,
+   "height": 48.75,
+   "parent": null
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 760.0,
+   "y": 327.5,
+   "width": 193.96167578125002,
+   "height": 65.0,
+   "parent": null
+  },
+  {
+   "id": "text_13",
+   "type": "Text",
+   "x": 760.0,
+   "y": 470.2272,
+   "width": 148.865234375,
+   "height": 49.5456,
+   "parent": null
+  },
+  {
+   "id": "caption_14",
+   "type": "Caption",
+   "x": 214.86245898437505,
+   "y": 645.0,
+   "width": 644.2367578125,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_7",
+   "target": "shape_3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     325.0,
+     590.0
+    ],
+    [
+     230.0,
+     590.0
+    ],
+    [
+     230.0,
+     415.0
+    ]
+   ],
+   "corner_radius": 8.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_6",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     475.0,
+     590.0
+    ],
+    [
+     590.0,
+     590.0
+    ],
+    [
+     590.0,
+     497.0
+    ]
+   ],
+   "corner_radius": 8.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_5",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     463.0
+    ],
+    [
+     590.0,
+     415.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     245.0
+    ],
+    [
+     590.0,
+     205.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     230.0,
+     245.0
+    ],
+    [
+     230.0,
+     130.0
+    ],
+    [
+     383.0,
+     130.0
+    ]
+   ],
+   "corner_radius": 8.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     175.0
+    ],
+    [
+     590.0,
+     130.0
+    ],
+    [
+     417.0,
+     130.0
+    ]
+   ],
+   "corner_radius": 8.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_1",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     400.0,
+     113.0
+    ],
+    [
+     400.0,
+     67.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

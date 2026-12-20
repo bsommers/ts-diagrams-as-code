@@ -1,0 +1,57 @@
+{
+ "title": "Standing waves on a string",
+ "total_components": 0,
+ "total_connections": 3,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_71",
+   "source_label": "point_71",
+   "target": "point_72",
+   "target_label": "point_72",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "text_74",
+   "source_label": "antinode",
+   "target": "point_75",
+   "target_label": "point_75",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "text_76",
+   "source_label": "node",
+   "target": "point_77",
+   "target_label": "point_77",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

@@ -1,0 +1,284 @@
+{
+ "title": "PostgreSQL Primary/Replica Replication with Automatic Failover",
+ "total_components": 8,
+ "total_connections": 9,
+ "items": [
+  {
+   "id": "app",
+   "label": "Order Service",
+   "kind": "box",
+   "group": "Application Tier",
+   "metadata": {
+    "pool": "20 conns / pod"
+   }
+  },
+  {
+   "id": "reports",
+   "label": "Reporting API",
+   "kind": "box",
+   "group": "Application Tier",
+   "metadata": {
+    "mode": "read-only"
+   }
+  },
+  {
+   "id": "proxy",
+   "label": "HAProxy + PgBouncer",
+   "kind": "box",
+   "group": "Routing",
+   "metadata": {
+    "ports": ":5432 rw / :5433 ro"
+   }
+  },
+  {
+   "id": "primary",
+   "label": "Primary (leader)",
+   "kind": "box",
+   "group": "Zone A",
+   "metadata": {
+    "role": "read-write"
+   }
+  },
+  {
+   "id": "standby",
+   "label": "Sync Standby",
+   "kind": "box",
+   "group": "Zone B",
+   "metadata": {
+    "synchronous_commit": "remote_apply"
+   }
+  },
+  {
+   "id": "replica",
+   "label": "Async Read Replica",
+   "kind": "box",
+   "group": "Zone C",
+   "metadata": {
+    "hot_standby": "on"
+   }
+  },
+  {
+   "id": "dcs",
+   "label": "Patroni + etcd Quorum",
+   "kind": "box",
+   "group": "Failover Control",
+   "metadata": {
+    "ttl": "30 s leader lock"
+   }
+  },
+  {
+   "id": "dr",
+   "label": "DR Cascading Replica",
+   "kind": "box",
+   "group": "DR Region",
+   "metadata": {
+    "lag_target": "< 60 s"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "app",
+   "source_label": "Order Service",
+   "target": "proxy",
+   "target_label": "HAProxy + PgBouncer",
+   "protocol": "SQL",
+   "label": "SQL",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "reports",
+   "source_label": "Reporting API",
+   "target": "proxy",
+   "target_label": "HAProxy + PgBouncer",
+   "protocol": "SQL",
+   "label": "SQL",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "proxy",
+   "source_label": "HAProxy + PgBouncer",
+   "target": "primary",
+   "target_label": "Primary (leader)",
+   "protocol": "writes :5432",
+   "label": "writes :5432",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "proxy",
+   "source_label": "HAProxy + PgBouncer",
+   "target": "replica",
+   "target_label": "Async Read Replica",
+   "protocol": "reads :5433",
+   "label": "reads :5433",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "primary",
+   "source_label": "Primary (leader)",
+   "target": "standby",
+   "target_label": "Sync Standby",
+   "protocol": "WAL sync",
+   "label": "WAL sync",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "primary",
+   "source_label": "Primary (leader)",
+   "target": "replica",
+   "target_label": "Async Read Replica",
+   "protocol": "WAL async",
+   "label": "WAL async",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "standby",
+   "source_label": "Sync Standby",
+   "target": "dr",
+   "target_label": "DR Cascading Replica",
+   "protocol": "cascade WAL",
+   "label": "cascade WAL",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dcs",
+   "source_label": "Patroni + etcd Quorum",
+   "target": "primary",
+   "target_label": "Primary (leader)",
+   "protocol": "leader lock",
+   "label": "leader lock",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dcs",
+   "source_label": "Patroni + etcd Quorum",
+   "target": "standby",
+   "target_label": "Sync Standby",
+   "protocol": "promote on lock loss",
+   "label": "promote on lock loss",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Application Tier",
+   "children": [
+    "app",
+    "reports"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Routing",
+   "children": [
+    "proxy"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Zone A",
+   "children": [
+    "primary"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Zone B",
+   "children": [
+    "standby"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Zone C",
+   "children": [
+    "replica"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Failover Control",
+   "children": [
+    "dcs"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "DR Region",
+   "children": [
+    "dr"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "title": "Project management icon set",
+ "total_components": 26,
+ "total_connections": 0,
+ "items": [
+  {
+   "id": "big_backlog",
+   "label": "backlog",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_backlog",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_baseline",
+   "label": "baseline",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_baseline",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_deliverable",
+   "label": "deliverable",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_deliverable",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_dependency",
+   "label": "dependency",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_dependency",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_epic",
+   "label": "epic",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_epic",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_gate",
+   "label": "gate",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_gate",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_kanban_card",
+   "label": "kanban_card",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_kanban_card",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_milestone",
+   "label": "milestone",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_milestone",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_resource",
+   "label": "resource",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_resource",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_risk",
+   "label": "risk",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_risk",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_sprint",
+   "label": "sprint",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_sprint",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_task",
+   "label": "task",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_task",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_timebox",
+   "label": "timebox",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_timebox",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  }
+ ],
+ "connections": [],
+ "groups": []
+}

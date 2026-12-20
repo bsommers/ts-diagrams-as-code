@@ -1,0 +1,176 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out ISA-88 Batch Recipe Hierarchy",
+ "theme": "dracula",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Recipe Types"
+  },
+  {
+   "id": "group_6",
+   "label": "Procedural Control"
+  },
+  {
+   "id": "group_15",
+   "label": "Physical Model"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "shape_2",
+   "label": "General Recipe",
+   "icon": "document",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "label": "Site Recipe",
+   "icon": "document",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "label": "Master Recipe",
+   "icon": "document",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "label": "Control Recipe\n(one batch)",
+   "icon": "document",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_7",
+   "label": "Procedure\nMake Batch",
+   "icon": "workflow",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_8",
+   "label": "Unit Procedure\nReactor R-101",
+   "icon": "workflow",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_9",
+   "label": "Operation\nCharge",
+   "icon": "workflow",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_10",
+   "label": "Operation\nReact",
+   "icon": "workflow",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_11",
+   "label": "Phase\nAdd Solvent",
+   "icon": "queue",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_12",
+   "label": "Operation\nTransfer",
+   "icon": "workflow",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_13",
+   "label": "Phase\nHeat to Setpoint",
+   "icon": "queue",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_14",
+   "label": "Phase\nPump to Hold Tank",
+   "icon": "queue",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_16",
+   "label": "Equipment Module\nDosing",
+   "icon": "plc",
+   "group": "group_15"
+  },
+  {
+   "id": "shape_17",
+   "label": "Equipment Module\nJacket Heating",
+   "icon": "plc",
+   "group": "group_15"
+  },
+  {
+   "id": "shape_18",
+   "label": "Equipment Module\nTransfer Pump",
+   "icon": "plc",
+   "group": "group_15"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_2",
+   "to": "shape_3",
+   "label": "localise"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_4",
+   "label": "to cell"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_5",
+   "label": "per batch"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_7",
+   "label": "runs"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_8"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_9"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_10"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_12"
+  },
+  {
+   "from": "shape_9",
+   "to": "shape_11"
+  },
+  {
+   "from": "shape_12",
+   "to": "shape_14"
+  },
+  {
+   "from": "shape_10",
+   "to": "shape_13"
+  },
+  {
+   "from": "shape_11",
+   "to": "shape_16",
+   "label": "executes on"
+  },
+  {
+   "from": "shape_13",
+   "to": "shape_17",
+   "label": "executes on"
+  },
+  {
+   "from": "shape_14",
+   "to": "shape_18",
+   "label": "executes on"
+  }
+ ]
+}

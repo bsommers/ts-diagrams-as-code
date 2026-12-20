@@ -1,0 +1,260 @@
+{
+ "title": "Fibre Channel Storage Area Network (SAN)",
+ "theme": "iiot_dark_gold",
+ "canvas": {
+  "width": 1040.0,
+  "height": 485.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "host_app",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "fc_switch_a",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "fc_switch_b",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 325.0,
+   "parent": null
+  },
+  {
+   "id": "ctrl_a",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "ctrl_b",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "disk_shelf",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 320.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "host_app",
+   "target": "fc_switch_a",
+   "label": "32G FC Link",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "host_app",
+   "target": "fc_switch_b",
+   "label": "32G FC Link",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     295.0,
+     170.0
+    ],
+    [
+     295.0,
+     254.0
+    ],
+    [
+     570.0,
+     254.0
+    ],
+    [
+     570.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "fc_switch_a",
+   "target": "ctrl_a",
+   "label": "Target Port A1",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     545.0,
+     170.0
+    ],
+    [
+     545.0,
+     212.0
+    ],
+    [
+     820.0,
+     212.0
+    ],
+    [
+     820.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "fc_switch_b",
+   "target": "ctrl_b",
+   "label": "Target Port B1",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     770.0,
+     170.0
+    ],
+    [
+     770.0,
+     260.0
+    ],
+    [
+     835.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ctrl_a",
+   "target": "disk_shelf",
+   "label": "SAS-4 24G Loop",
+   "kind": "polyline",
+   "points": [
+    [
+     895.0,
+     200.0
+    ],
+    [
+     895.0,
+     215.0
+    ],
+    [
+     820.0,
+     215.0
+    ],
+    [
+     820.0,
+     305.0
+    ],
+    [
+     895.0,
+     305.0
+    ],
+    [
+     895.0,
+     320.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ctrl_b",
+   "target": "disk_shelf",
+   "label": "SAS-4 24G Loop",
+   "kind": "polyline",
+   "points": [
+    [
+     895.0,
+     290.0
+    ],
+    [
+     895.0,
+     320.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

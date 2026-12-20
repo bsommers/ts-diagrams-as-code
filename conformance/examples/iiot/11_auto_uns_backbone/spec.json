@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out UNS Backbone",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Plant Floor"
+  },
+  {
+   "id": "group_4",
+   "label": "Edge"
+  },
+  {
+   "id": "group_6",
+   "label": "Enterprise"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "shape_2",
+   "label": "PLC",
+   "icon": "plc",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "label": "Sensor Array",
+   "icon": "sensor",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "label": "Edge Gateway",
+   "icon": "gateway",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_7",
+   "label": "MQTT Broker",
+   "icon": "broker",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_8",
+   "label": "Historian",
+   "icon": "database",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_9",
+   "label": "Dashboard",
+   "icon": "dashboard",
+   "group": "group_6"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_2",
+   "to": "shape_5",
+   "label": "OPC UA"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_5",
+   "label": "Modbus"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_7",
+   "label": "Sparkplug B"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_8",
+   "label": "ingest"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_9",
+   "label": "subscribe"
+  }
+ ]
+}

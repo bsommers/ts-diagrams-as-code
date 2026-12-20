@@ -1,0 +1,146 @@
+{
+ "title": "MPLS Layer 3 VPN Service Provider Backbone",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "ce1",
+   "label": "Customer Router Alpha",
+   "kind": "box",
+   "group": "Customer Site Alpha",
+   "metadata": {
+    "vrf": "VRF-Finance"
+   }
+  },
+  {
+   "id": "pe1",
+   "label": "Provider Edge 1",
+   "kind": "box",
+   "group": "Service Provider MPLS Core",
+   "metadata": {
+    "labels": "LDP / RSVP-TE"
+   }
+  },
+  {
+   "id": "p_core",
+   "label": "Core Transit LSR",
+   "kind": "box",
+   "group": "Service Provider MPLS Core",
+   "metadata": {
+    "speed": "400Gbps Backbone"
+   }
+  },
+  {
+   "id": "pe2",
+   "label": "Provider Edge 2",
+   "kind": "box",
+   "group": "Service Provider MPLS Core",
+   "metadata": {
+    "labels": "MP-BGP VPNv4"
+   }
+  },
+  {
+   "id": "ce2",
+   "label": "Customer Router Beta",
+   "kind": "box",
+   "group": "Customer Site Beta",
+   "metadata": {
+    "vrf": "VRF-Finance"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "ce1",
+   "source_label": "Customer Router Alpha",
+   "target": "pe1",
+   "target_label": "Provider Edge 1",
+   "protocol": "BGP Peering",
+   "label": "BGP Peering",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pe1",
+   "source_label": "Provider Edge 1",
+   "target": "p_core",
+   "target_label": "Core Transit LSR",
+   "protocol": "MPLS Label Push",
+   "label": "MPLS Label Push",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "p_core",
+   "source_label": "Core Transit LSR",
+   "target": "pe2",
+   "target_label": "Provider Edge 2",
+   "protocol": "MPLS Label Swap",
+   "label": "MPLS Label Swap",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pe2",
+   "source_label": "Provider Edge 2",
+   "target": "ce2",
+   "target_label": "Customer Router Beta",
+   "protocol": "MPLS Label Pop",
+   "label": "MPLS Label Pop",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Customer Site Alpha",
+   "children": [
+    "ce1"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Service Provider MPLS Core",
+   "children": [
+    "pe1",
+    "p_core",
+    "pe2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Customer Site Beta",
+   "children": [
+    "ce2"
+   ],
+   "metadata": {}
+  }
+ ]
+}

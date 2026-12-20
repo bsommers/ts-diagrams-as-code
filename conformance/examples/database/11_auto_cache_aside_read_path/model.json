@@ -1,0 +1,287 @@
+{
+ "title": "Auto-Laid-Out Cache-Aside Read and Write Path",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 590.0,
+  "height": 780.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 145.0,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 145.0,
+   "y": 220.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 145.0,
+   "y": 360.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 500.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 230.0,
+   "y": 500.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 230.0,
+   "y": 640.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 315.0,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 315.0,
+   "y": 220.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 315.0,
+   "y": 360.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 400.0,
+   "y": 500.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "GET /product",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     140.0
+    ],
+    [
+     210.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     280.0
+    ],
+    [
+     210.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "hit",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     420.0
+    ],
+    [
+     210.0,
+     460.0
+    ],
+    [
+     125.0,
+     460.0
+    ],
+    [
+     125.0,
+     500.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "miss",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     420.0
+    ],
+    [
+     210.0,
+     460.0
+    ],
+    [
+     295.0,
+     460.0
+    ],
+    [
+     295.0,
+     500.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "row",
+   "kind": "polyline",
+   "points": [
+    [
+     295.0,
+     560.0
+    ],
+    [
+     295.0,
+     640.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "UPDATE",
+   "kind": "polyline",
+   "points": [
+    [
+     380.0,
+     140.0
+    ],
+    [
+     380.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_5",
+   "label": "WAL stream",
+   "kind": "polyline",
+   "points": [
+    [
+     380.0,
+     280.0
+    ],
+    [
+     380.0,
+     345.0
+    ],
+    [
+     295.0,
+     345.0
+    ],
+    [
+     295.0,
+     500.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_9",
+   "label": "change events",
+   "kind": "polyline",
+   "points": [
+    [
+     380.0,
+     280.0
+    ],
+    [
+     380.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_10",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     380.0,
+     420.0
+    ],
+    [
+     380.0,
+     460.0
+    ],
+    [
+     465.0,
+     460.0
+    ],
+    [
+     465.0,
+     500.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

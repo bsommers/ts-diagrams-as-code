@@ -1,0 +1,227 @@
+{
+ "title": "Enterprise Feature Store & MLOps Pipeline",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 1040.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "stream_in",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "batch_in",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "feast",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "redis_online",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "model_svc",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "warehouse",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "stream_in",
+   "target": "feast",
+   "label": "Materialize Features",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "batch_in",
+   "target": "warehouse",
+   "label": "Load History",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     545.0,
+     260.0
+    ],
+    [
+     545.0,
+     330.0
+    ],
+    [
+     820.0,
+     330.0
+    ],
+    [
+     820.0,
+     180.0
+    ],
+    [
+     835.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "feast",
+   "target": "redis_online",
+   "label": "Sync Hot Vectors",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     180.0
+    ],
+    [
+     520.0,
+     180.0
+    ],
+    [
+     520.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "model_svc",
+   "target": "redis_online",
+   "label": "Retrieve Entity Vector",
+   "kind": "polyline",
+   "points": [
+    [
+     645.0,
+     230.0
+    ],
+    [
+     645.0,
+     200.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "warehouse",
+   "target": "feast",
+   "label": "Offline Training Features",
+   "kind": "polyline",
+   "points": [
+    [
+     835.0,
+     160.0
+    ],
+    [
+     745.0,
+     160.0
+    ],
+    [
+     745.0,
+     65.0
+    ],
+    [
+     470.0,
+     65.0
+    ],
+    [
+     470.0,
+     160.0
+    ],
+    [
+     455.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

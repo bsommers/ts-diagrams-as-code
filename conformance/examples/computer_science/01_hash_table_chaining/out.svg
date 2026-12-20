@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 753 469" width="1129.5" height="703.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#268BD2"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#268BD2"/>
+    </marker>
+    <marker id="arrow-CB4B16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#CB4B16"/>
+    </marker>
+    <marker id="arrow-CB4B16-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#CB4B16"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FDF6E3"/>
+  <g id="shape_3">
+    <rect x="300" y="70" width="64" height="34" rx="0" fill="#EEE8D5" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="shape_10">
+    <rect x="300" y="116" width="64" height="34" rx="0" fill="#EEE8D5" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="shape_21">
+    <rect x="300" y="162" width="64" height="34" rx="0" fill="#EEE8D5" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="shape_24">
+    <rect x="300" y="208" width="64" height="34" rx="0" fill="#EEE8D5" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="shape_39">
+    <rect x="300" y="254" width="64" height="34" rx="0" fill="#EEE8D5" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="shape_42">
+    <rect x="300" y="300" width="64" height="34" rx="0" fill="#EEE8D5" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="shape_53">
+    <rect x="300" y="346" width="64" height="34" rx="0" fill="#EEE8D5" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <path d="M 346.08 87 L 402.24 87" fill="none" stroke="#268BD2" stroke-width="1.2" />
+  <path d="M 408 87 L 400.8 89.88 L 400.8 84.12 Z" fill="#268BD2" />
+  <path d="M 346.08 133 L 402.24 133" fill="none" stroke="#268BD2" stroke-width="1.2" />
+  <path d="M 408 133 L 400.8 135.88 L 400.8 130.12 Z" fill="#268BD2" />
+  <path d="M 470 133 L 520.24 133" fill="none" stroke="#268BD2" stroke-width="1.2" />
+  <path d="M 526 133 L 518.8 135.88 L 518.8 130.12 Z" fill="#268BD2" />
+  <path d="M 346.08 225 L 400.32 225" fill="none" stroke="#CB4B16" stroke-width="2" />
+  <path d="M 408 225 L 398.4 228.84 L 398.4 221.16 Z" fill="#CB4B16" />
+  <path d="M 470 225 L 518.32 225" fill="none" stroke="#CB4B16" stroke-width="2" />
+  <path d="M 526 225 L 516.4 228.84 L 516.4 221.16 Z" fill="#CB4B16" />
+  <path d="M 588 225 L 638.24 225" fill="none" stroke="#268BD2" stroke-width="1.2" />
+  <path d="M 644 225 L 636.8 227.88 L 636.8 222.12 Z" fill="#268BD2" />
+  <path d="M 346.08 317 L 402.24 317" fill="none" stroke="#268BD2" stroke-width="1.2" />
+  <path d="M 408 317 L 400.8 319.88 L 400.8 314.12 Z" fill="#268BD2" />
+  <path d="M 470 317 L 520.24 317" fill="none" stroke="#268BD2" stroke-width="1.2" />
+  <path d="M 526 317 L 518.8 319.88 L 518.8 314.12 Z" fill="#268BD2" />
+  <path d="M 100 176 L 100 189.4" fill="none" stroke="#CB4B16" stroke-width="2" />
+  <path d="M 100 199 L 95.2 187 L 104.8 187 Z" fill="#CB4B16" />
+  <path d="M 165 225 L 290.4 225" fill="none" stroke="#CB4B16" stroke-width="2" />
+  <path d="M 300 225 L 288 229.8 L 288 220.2 Z" fill="#CB4B16" />
+  <g id="text_1">
+    <text x="273.41" y="54.35" xml:space="preserve" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" textLength="77.32" lengthAdjust="spacingAndGlyphs">bucket array</text>
+    <text x="350.73" y="54.35" xml:space="preserve" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" textLength="3.61" lengthAdjust="spacingAndGlyphs"> </text>
+    <path d="M628 484 658 657H121L80 484H112C156 593 167 618 278 618H335L236 131C217 40 203 30 119 30L113 0H398L404 30C319 30 307 40 326 131L425 618H482C593 618 597 593 597 484Z" transform="translate(354.34 54.35) scale(0.013 -0.013)" fill="#073642"/>
+    <path d="M299 -196V-164H169V704H299V736H90V-196Z" transform="translate(362.27 54.35) scale(0.013 -0.013)" fill="#073642"/>
+    <path d="M468 317C468 523 378 642 249 642C104 642 27 510 27 320C27 143 86 -11 247 -11C404 -11 468 146 468 317ZM371 311C371 119 326 25 247 25C167 25 123 121 123 315C123 513 167 608 246 608C328 608 371 514 371 311Z" transform="translate(366.81 54.35) scale(0.013 -0.013)" fill="#073642"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(373.25 54.35) scale(0.013 -0.013)" fill="#073642"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(376.43 54.35) scale(0.013 -0.013)" fill="#073642"/>
+    <path d="M415 646C200 637 45 498 45 257C45 110 110 -12 259 -12C385 -12 457 67 457 203C457 334 386 413 277 413C225 413 188 391 147 351L140 352C165 498 277 596 417 617ZM370 195C370 68 330 23 263 23C176 23 135 112 135 236C135 323 189 355 247 355C330 355 370 285 370 195Z" transform="translate(379.62 54.35) scale(0.013 -0.013)" fill="#073642"/>
+    <path d="M259 -196V736H50V704H180V-164H50V-196Z" transform="translate(386.05 54.35) scale(0.013 -0.013)" fill="#073642"/>
+  </g>
+  <g id="text_2">
+    <text x="408" y="54.35" xml:space="preserve" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" textLength="41.18" lengthAdjust="spacingAndGlyphs">chains</text>
+    <text x="449.18" y="54.35" xml:space="preserve" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" textLength="109.08" lengthAdjust="spacingAndGlyphs"> (singly linked lists)</text>
+  </g>
+  <g id="text_4">
+    <text x="307" y="91.13" fill="#657B83" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" text-anchor="start">0</text>
+  </g>
+  <g id="point_5">
+    <path d="M 349.08 87 C 349.08 88.66 347.74 90 346.08 90 C 344.42 90 343.08 88.66 343.08 87 C 343.08 85.34 344.42 84 346.08 84 C 347.74 84 349.08 85.34 349.08 87 Z" fill="#268BD2" />
+  </g>
+  <g id="shape_6">
+    <rect x="408" y="70" width="50" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+    <text x="433" y="91.82" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" text-anchor="middle">14</text>
+  </g>
+  <g id="shape_7">
+    <rect x="458" y="70" width="24" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="polyline_9">
+    <path d="M 462 100 L 478 74" fill="none" stroke="#657B83" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="text_11">
+    <text x="307" y="137.13" fill="#657B83" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" text-anchor="start">1</text>
+  </g>
+  <g id="point_12">
+    <path d="M 349.08 133 C 349.08 134.66 347.74 136 346.08 136 C 344.42 136 343.08 134.66 343.08 133 C 343.08 131.34 344.42 130 346.08 130 C 347.74 130 349.08 131.34 349.08 133 Z" fill="#268BD2" />
+  </g>
+  <g id="shape_13">
+    <rect x="408" y="116" width="50" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+    <text x="433" y="137.82" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" text-anchor="middle">8</text>
+  </g>
+  <g id="shape_14">
+    <rect x="458" y="116" width="24" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="point_16">
+    <path d="M 473 133 C 473 134.66 471.66 136 470 136 C 468.34 136 467 134.66 467 133 C 467 131.34 468.34 130 470 130 C 471.66 130 473 131.34 473 133 Z" fill="#268BD2" />
+  </g>
+  <g id="shape_17">
+    <rect x="526" y="116" width="50" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+    <text x="551" y="137.82" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" text-anchor="middle">22</text>
+  </g>
+  <g id="shape_18">
+    <rect x="576" y="116" width="24" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="polyline_20">
+    <path d="M 580 146 L 596 120" fill="none" stroke="#657B83" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="text_22">
+    <text x="307" y="183.13" fill="#657B83" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" text-anchor="start">2</text>
+  </g>
+  <g id="polyline_23">
+    <path d="M 336 192 L 360 166" fill="none" stroke="#657B83" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="text_25">
+    <text x="307" y="229.13" fill="#657B83" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" text-anchor="start">3</text>
+  </g>
+  <g id="point_26">
+    <path d="M 349.08 225 C 349.08 226.66 347.74 228 346.08 228 C 344.42 228 343.08 226.66 343.08 225 C 343.08 223.34 344.42 222 346.08 222 C 347.74 222 349.08 223.34 349.08 225 Z" fill="#268BD2" />
+  </g>
+  <g id="shape_27">
+    <rect x="408" y="208" width="50" height="34" rx="0" fill="#F5D67B" stroke="#B58900" stroke-width="1.8" />
+    <text x="433" y="229.82" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" text-anchor="middle">31</text>
+  </g>
+  <g id="shape_28">
+    <rect x="458" y="208" width="24" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="point_30">
+    <path d="M 473 225 C 473 226.66 471.66 228 470 228 C 468.34 228 467 226.66 467 225 C 467 223.34 468.34 222 470 222 C 471.66 222 473 223.34 473 225 Z" fill="#268BD2" />
+  </g>
+  <g id="shape_31">
+    <rect x="526" y="208" width="50" height="34" rx="0" fill="#F5D67B" stroke="#B58900" stroke-width="1.8" />
+    <text x="551" y="229.82" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" text-anchor="middle">17</text>
+  </g>
+  <g id="shape_32">
+    <rect x="576" y="208" width="24" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="point_34">
+    <path d="M 591 225 C 591 226.66 589.66 228 588 228 C 586.34 228 585 226.66 585 225 C 585 223.34 586.34 222 588 222 C 589.66 222 591 223.34 591 225 Z" fill="#268BD2" />
+  </g>
+  <g id="shape_35">
+    <rect x="644" y="208" width="50" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+    <text x="669" y="229.82" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" text-anchor="middle">3</text>
+  </g>
+  <g id="shape_36">
+    <rect x="694" y="208" width="24" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="polyline_38">
+    <path d="M 698 238 L 714 212" fill="none" stroke="#657B83" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="text_40">
+    <text x="307" y="275.13" fill="#657B83" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" text-anchor="start">4</text>
+  </g>
+  <g id="polyline_41">
+    <path d="M 336 284 L 360 258" fill="none" stroke="#657B83" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="text_43">
+    <text x="307" y="321.13" fill="#657B83" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" text-anchor="start">5</text>
+  </g>
+  <g id="point_44">
+    <path d="M 349.08 317 C 349.08 318.66 347.74 320 346.08 320 C 344.42 320 343.08 318.66 343.08 317 C 343.08 315.34 344.42 314 346.08 314 C 347.74 314 349.08 315.34 349.08 317 Z" fill="#268BD2" />
+  </g>
+  <g id="shape_45">
+    <rect x="408" y="300" width="50" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+    <text x="433" y="321.82" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" text-anchor="middle">26</text>
+  </g>
+  <g id="shape_46">
+    <rect x="458" y="300" width="24" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="point_48">
+    <path d="M 473 317 C 473 318.66 471.66 320 470 320 C 468.34 320 467 318.66 467 317 C 467 315.34 468.34 314 470 314 C 471.66 314 473 315.34 473 317 Z" fill="#268BD2" />
+  </g>
+  <g id="shape_49">
+    <rect x="526" y="300" width="50" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+    <text x="551" y="321.82" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" text-anchor="middle">12</text>
+  </g>
+  <g id="shape_50">
+    <rect x="576" y="300" width="24" height="34" rx="0" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+  </g>
+  <g id="polyline_52">
+    <path d="M 580 330 L 596 304" fill="none" stroke="#657B83" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="text_54">
+    <text x="307" y="367.13" fill="#657B83" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" text-anchor="start">6</text>
+  </g>
+  <g id="polyline_55">
+    <path d="M 336 376 L 360 350" fill="none" stroke="#657B83" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="shape_56">
+    <rect x="40" y="138" width="120" height="38" rx="6" fill="#FDF6E3" stroke="#268BD2" stroke-width="2" />
+    <text x="100" y="161.47" fill="#000000" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="middle">search(17)</text>
+  </g>
+  <g id="shape_57">
+    <rect x="35" y="199" width="130" height="52" rx="6" fill="#EEE8D5" stroke="#268BD2" stroke-width="2" />
+    <path d="M528 112C513 93 489 60 453 60C440 60 434 68 434 79C434 91 438 103 438 103L494 334C497 348 503 382 503 408C503 444 488 479 437 479C319 479 227 334 185 259H177L278 706H255L117 695V668C117 668 137 670 150 670C173 670 182 660 182 644C182 629 179 610 179 610L47 0H129L165 158C197 227 313 407 387 407C410 407 417 390 417 367C417 347 410 319 410 319L351 88C349 83 346 65 346 49C346 19 361 -10 411 -10C483 -10 523 60 549 97Z" transform="translate(58.67 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M45 270C45 47 150 -112 311 -196L327 -170C181 -71 127 66 127 270C127 474 181 611 327 710L311 736C150 652 45 493 45 270Z" transform="translate(66.07 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M256 705H234L96 694V668C96 668 115 670 127 670C152 670 162 661 162 638C162 625 159 608 159 608L41 0H123L158 184L216 235L285 68C300 32 318 -10 369 -10C446 -10 497 83 507 102L486 116C464 85 441 58 407 58C377 58 367 79 353 112L279 284L390 382C423 412 454 440 522 442L525 467H310L307 442C331 442 352 437 352 416C352 402 342 391 328 379L172 238H167Z" transform="translate(70.71 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M312 270C312 493 207 652 46 736L30 710C176 611 230 474 230 270C230 66 176 -71 30 -170L46 -196C207 -112 312 47 312 270Z" transform="translate(77.64 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M658 327V395H62V327ZM658 123V190H62V123Z" transform="translate(85.89 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M256 705H234L96 694V668C96 668 115 670 127 670C152 670 162 661 162 638C162 625 159 608 159 608L41 0H123L158 184L216 235L285 68C300 32 318 -10 369 -10C446 -10 497 83 507 102L486 116C464 85 441 58 407 58C377 58 367 79 353 112L279 284L390 382C423 412 454 440 522 442L525 467H310L307 442C331 442 352 437 352 416C352 402 342 391 328 379L172 238H167Z" transform="translate(98.86 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M185 357C214 384 258 421 310 421C356 421 390 399 390 314V116C390 46 384 29 313 29V0H550V29C478 29 473 47 473 116V359C506 387 547 421 588 421C635 421 674 399 674 308V116C674 55 671 29 603 29V0H829V29C760 29 757 53 757 116V320C757 441 706 485 628 485C575 485 524 456 469 402H465C445 450 411 485 354 485C286 485 240 448 186 401H182V482H158L33 453V424C33 424 45 426 60 426C88 426 102 417 102 381V101C102 41 95 29 32 29V0H260V29C198 29 185 41 185 97Z" transform="translate(107.96 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M258 485C123 485 34 387 34 242C34 80 118 -10 258 -10C388 -10 480 78 480 246C480 394 395 485 258 485ZM254 447C343 447 388 364 388 241C388 78 344 30 262 30C176 29 127 96 127 255C127 383 178 447 254 447Z" transform="translate(119.04 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M514 18V45H493C456 45 443 55 443 107V706H416L290 671V643C290 643 307 645 316 645C355 645 360 636 360 592V461C329 478 296 485 263 485C137 485 33 384 33 219C33 91 91 -8 204 -8C270 -8 321 30 359 64H363V-5H386ZM360 101C325 77 298 64 251 64C166 64 120 120 120 258C120 384 177 445 261 445C323 445 352 406 360 365Z" transform="translate(125.72 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M464 599V630H82L42 477L73 474C100 539 108 549 164 549H387L151 -8H230Z" transform="translate(134.89 221.67) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M528 112C513 93 489 60 453 60C440 60 434 68 434 79C434 91 438 103 438 103L494 334C497 348 503 382 503 408C503 444 488 479 437 479C319 479 227 334 185 259H177L278 706H255L117 695V668C117 668 137 670 150 670C173 670 182 660 182 644C182 629 179 610 179 610L47 0H129L165 158C197 227 313 407 387 407C410 407 417 390 417 367C417 347 410 319 410 319L351 88C349 83 346 65 346 49C346 19 361 -10 411 -10C483 -10 523 60 549 97Z" transform="translate(73.72 237.27) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M45 270C45 47 150 -112 311 -196L327 -170C181 -71 127 66 127 270C127 474 181 611 327 710L311 736C150 652 45 493 45 270Z" transform="translate(81.11 237.27) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(85.75 237.27) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M464 599V630H82L42 477L73 474C100 539 108 549 164 549H387L151 -8H230Z" transform="translate(92.19 237.27) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M312 270C312 493 207 652 46 736L30 710C176 611 230 474 230 270C230 66 176 -71 30 -170L46 -196C207 -112 312 47 312 270Z" transform="translate(98.62 237.27) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M658 327V395H62V327ZM658 123V190H62V123Z" transform="translate(106.88 237.27) scale(0.013 -0.013)" fill="#000000"/>
+    <path d="M86 498C120 551 157 579 217 579C279 579 319 545 319 486C319 405 248 350 180 350H161V312H181C277 312 362 253 362 164C362 66 301 37 238 37C214 37 200 41 157 63C122 81 114 86 98 86C72 86 59 63 59 42C59 16 81 -13 171 -13C317 -13 444 57 444 194C444 283 377 336 297 361V364C360 404 405 441 405 510C405 586 346 644 244 644C162 644 100 598 63 511Z" transform="translate(119.85 237.27) scale(0.013 -0.013)" fill="#000000"/>
+  </g>
+  <g id="text_58">
+    <text x="408" y="256.63" text-anchor="start" fill="#CB4B16" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic"><tspan x="408" dy="0">compare 31, then 17: found</tspan> <tspan x="408" dy="15">after 2 probes</tspan></text>
+  </g>
+  <g id="text_59">
+    <text x="40" y="295.63" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="63.38" lengthAdjust="spacingAndGlyphs">Load factor </text>
+    <path d="M403 332C394 388 375 479 278 479C140 479 42 355 42 171C42 56 75 -14 157 -14C230 -14 297 64 356 159H364C361 126 356 98 356 74C356 25 373 -11 420 -11C501 -11 539 62 554 87L538 103C519 82 500 64 470 64C417 64 417 161 417 233C417 237 417 241 417 244C417 248 466 315 542 421C549 431 564 449 571 457L570 472L487 470C468 444 433 388 409 332ZM179 74C133 74 88 107 88 194C88 328 165 396 273 396C337 396 370 368 370 306C370 290 369 278 368 271C360 202 280 74 179 74Z" transform="translate(103.38 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M658 327V395H62V327ZM658 123V190H62V123Z" transform="translate(113.73 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M521 112C506 93 481 60 447 60C433 60 428 68 428 79C428 91 430 103 430 103L487 334C490 348 496 382 496 408C496 444 481 479 430 479C312 479 227 334 185 259H177L227 476H205L66 465V438C66 438 86 440 99 440C122 440 131 430 131 413C131 398 128 380 128 380L47 0H129L165 158C197 227 307 407 380 407C403 407 410 390 410 367C410 347 403 319 403 319L344 88C343 83 339 65 339 49C339 19 354 -10 404 -10C476 -10 516 60 542 97Z" transform="translate(125.7 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M351 709H296L35 -89H91Z" transform="translate(132.48 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M403 0 435 138C472 228 587 407 649 407C672 407 679 390 679 367C679 346 670 308 663 282L612 88C611 83 607 65 607 49C607 19 622 -10 673 -10C744 -10 784 60 810 97L790 112C774 93 750 60 715 60C702 60 696 68 696 79C696 91 699 103 699 103L754 334C757 348 764 382 764 408C764 444 750 479 700 479C596 479 514 346 471 270H463L480 334C481 339 489 379 489 408C489 444 476 479 426 479C312 479 227 338 185 259H177L227 476H204L66 465V438C66 438 85 440 98 440C122 440 130 430 130 413C130 398 127 380 127 380L47 0H129L160 137C210 250 309 407 375 407C398 407 405 390 405 367C405 351 400 328 399 325C375 215 349 107 320 0Z" transform="translate(137.11 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M658 327V395H62V327ZM658 123V190H62V123Z" transform="translate(150.41 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M448 150C448 230 412 278 295 349V352C388 403 424 436 424 509C424 588 348 647 249 647C139 647 59 590 59 499C59 431 81 390 183 319V316C90 254 46 222 46 142C46 40 130 -12 246 -12C365 -12 448 45 448 150ZM213 300C334 222 364 185 364 121C364 53 312 19 250 19C174 19 124 60 124 150C124 219 156 254 213 300ZM350 511C350 447 330 408 264 368C175 422 137 458 137 517C137 578 179 614 247 614C311 614 350 577 350 511Z" transform="translate(162.38 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M351 709H296L35 -89H91Z" transform="translate(168.32 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M464 599V630H82L42 477L73 474C100 539 108 549 164 549H387L151 -8H230Z" transform="translate(172.95 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M628 486C613 413 579 345 508 345C434 345 324 476 226 476C125 476 64 369 59 267H93C109 340 147 408 219 408C292 408 402 277 500 277C601 277 656 399 662 486ZM628 244C613 172 579 103 508 103C434 103 324 234 226 234C125 234 64 128 59 25H93C109 98 147 167 219 167C292 167 402 36 500 36C601 36 656 157 662 244Z" transform="translate(182.23 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(194.2 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M183 50C183 84 161 114 122 114C85 114 62 85 62 51C62 17 81 -8 121 -8C161 -8 183 19 183 50Z" transform="translate(200.14 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(203.08 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M481 158V227H379V645H318L13 221V158H290V0H379V158ZM290 227H68V231L286 536H290Z" transform="translate(209.02 295.63) scale(0.012 -0.012)" fill="#073642"/>
+    <text x="214.96" y="295.63" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="3.33" lengthAdjust="spacingAndGlyphs">.</text>
+    <text x="40" y="310.63" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="118.06" lengthAdjust="spacingAndGlyphs">Expected search cost </text>
+    <path d="M688 326C688 524 569 668 369 668C171 668 50 532 50 329C50 117 171 -13 370 -13C568 -13 688 117 688 326ZM579 340C579 138 513 30 371 30C227 30 159 147 159 335C159 518 241 627 368 627C496 627 579 520 579 340ZM491 229V417H468C468 378 456 361 426 361H316C285 361 270 376 269 417H246V229H270C270 274 283 289 316 289H426C454 289 468 273 468 229Z" transform="translate(158.06 310.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M45 270C45 47 150 -112 311 -196L327 -170C181 -71 127 66 127 270C127 474 181 611 327 710L311 736C150 652 45 493 45 270Z" transform="translate(166.92 310.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(171.2 310.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M658 225V293H396V558H324V293H62V225H324V-40H396V225Z" transform="translate(179.81 310.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M403 332C394 388 375 479 278 479C140 479 42 355 42 171C42 56 75 -14 157 -14C230 -14 297 64 356 159H364C361 126 356 98 356 74C356 25 373 -11 420 -11C501 -11 539 62 554 87L538 103C519 82 500 64 470 64C417 64 417 161 417 233C417 237 417 241 417 244C417 248 466 315 542 421C549 431 564 449 571 457L570 472L487 470C468 444 433 388 409 332ZM179 74C133 74 88 107 88 194C88 328 165 396 273 396C337 396 370 368 370 306C370 290 369 278 368 271C360 202 280 74 179 74Z" transform="translate(191.11 310.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M312 270C312 493 207 652 46 736L30 710C176 611 230 474 230 270C230 66 176 -71 30 -170L46 -196C207 -112 312 47 312 270Z" transform="translate(198.13 310.63) scale(0.012 -0.012)" fill="#073642"/>
+    <text x="40" y="325.63" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="160.75" lengthAdjust="spacingAndGlyphs">under simple uniform hashing;</text>
+    <text x="40" y="340.63" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="108.06" lengthAdjust="spacingAndGlyphs">insert at the head is </text>
+    <path d="M685 410C685 545 611 669 430 669C215 669 60 487 60 249C60 102 129 -12 313 -12C524 -12 685 155 685 410ZM583 414C583 192 487 31 325 31C201 31 163 124 163 243C163 455 261 626 419 626C522 626 583 555 583 414Z" transform="translate(148.06 340.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M45 270C45 47 150 -112 311 -196L327 -170C181 -71 127 66 127 270C127 474 181 611 327 710L311 736C150 652 45 493 45 270Z" transform="translate(156.55 340.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M426 0V28C334 28 297 46 297 95V639H268L74 584V551C105 561 156 567 176 567C201 567 209 553 209 518V95C209 45 174 28 80 28V0Z" transform="translate(160.83 340.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M312 270C312 493 207 652 46 736L30 710C176 611 230 474 230 270C230 66 176 -71 30 -170L46 -196C207 -112 312 47 312 270Z" transform="translate(166.77 340.63) scale(0.012 -0.012)" fill="#073642"/>
+    <text x="171.06" y="340.63" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="3.33" lengthAdjust="spacingAndGlyphs">,</text>
+    <text x="40" y="355.63" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="100.7" lengthAdjust="spacingAndGlyphs">worst-case search </text>
+    <path d="M688 326C688 524 569 668 369 668C171 668 50 532 50 329C50 117 171 -13 370 -13C568 -13 688 117 688 326ZM579 340C579 138 513 30 371 30C227 30 159 147 159 335C159 518 241 627 368 627C496 627 579 520 579 340ZM491 229V417H468C468 378 456 361 426 361H316C285 361 270 376 269 417H246V229H270C270 274 283 289 316 289H426C454 289 468 273 468 229Z" transform="translate(140.7 355.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M45 270C45 47 150 -112 311 -196L327 -170C181 -71 127 66 127 270C127 474 181 611 327 710L311 736C150 652 45 493 45 270Z" transform="translate(149.56 355.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M521 112C506 93 481 60 447 60C433 60 428 68 428 79C428 91 430 103 430 103L487 334C490 348 496 382 496 408C496 444 481 479 430 479C312 479 227 334 185 259H177L227 476H205L66 465V438C66 438 86 440 99 440C122 440 131 430 131 413C131 398 128 380 128 380L47 0H129L165 158C197 227 307 407 380 407C403 407 410 390 410 367C410 347 403 319 403 319L344 88C343 83 339 65 339 49C339 19 354 -10 404 -10C476 -10 516 60 542 97Z" transform="translate(153.84 355.63) scale(0.012 -0.012)" fill="#073642"/>
+    <path d="M312 270C312 493 207 652 46 736L30 710C176 611 230 474 230 270C230 66 176 -71 30 -170L46 -196C207 -112 312 47 312 270Z" transform="translate(160.62 355.63) scale(0.012 -0.012)" fill="#073642"/>
+    <text x="164.9" y="355.63" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="3.33" lengthAdjust="spacingAndGlyphs">.</text>
+  </g>
+  <g id="text_60">
+    <text x="40" y="93.63" xml:space="preserve" fill="#657B83" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-style="italic" textLength="90.05" lengthAdjust="spacingAndGlyphs">inserted in order:</text>
+    <text x="130.05" y="93.63" xml:space="preserve" fill="#657B83" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" textLength="143.44" lengthAdjust="spacingAndGlyphs"> 14, 22, 8, 3, 17, 31, 12, 26</text>
+  </g>
+  <g id="caption_61">
+    <text x="57.87" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="9.16" lengthAdjust="spacingAndGlyphs">F</text>
+    <text x="67.03" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" font-weight="700" textLength="38" lengthAdjust="spacingAndGlyphs">IGURE</text>
+    <text x="105.03" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="17.5" lengthAdjust="spacingAndGlyphs"> 1:</text>
+    <text x="122.54" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="14.17" lengthAdjust="spacingAndGlyphs"> S</text>
+    <text x="136.71" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="56.02" lengthAdjust="spacingAndGlyphs">EPARATE</text>
+    <text x="192.73" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="196.89" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="58.67" lengthAdjust="spacingAndGlyphs">CHAINING</text>
+    <text x="255.56" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="259.73" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="30.66" lengthAdjust="spacingAndGlyphs">WITH</text>
+    <text x="290.39" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="294.56" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="33.34" lengthAdjust="spacingAndGlyphs">HEAD</text>
+    <text x="327.9" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="332.06" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="65.34" lengthAdjust="spacingAndGlyphs">INSERTION</text>
+    <text x="397.4" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">; </text>
+    <text x="405.74" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="429.74" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="433.9" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="50.02" lengthAdjust="spacingAndGlyphs">LOOKUP</text>
+    <text x="483.92" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="488.09" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="16.66" lengthAdjust="spacingAndGlyphs">OF</text>
+    <text x="504.75" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="508.92" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24.01" lengthAdjust="spacingAndGlyphs">KEY</text>
+    <text x="532.93" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="25.02" lengthAdjust="spacingAndGlyphs"> 17 </text>
+    <text x="557.95" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="11.34" lengthAdjust="spacingAndGlyphs">IS</text>
+    <text x="569.29" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="573.45" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="49.34" lengthAdjust="spacingAndGlyphs">TRACED</text>
+    <text x="622.79" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="626.96" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="12" lengthAdjust="spacingAndGlyphs">IN</text>
+    <text x="638.96" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="643.12" y="422.53" xml:space="preserve" fill="#073642" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="52.01" lengthAdjust="spacingAndGlyphs">ORANGE</text>
+  </g>
+</svg>

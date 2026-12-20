@@ -1,0 +1,220 @@
+{
+ "title": "Distributed Multi-GPU Training Cluster",
+ "total_components": 6,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "param_server",
+   "label": "Parameter Server Coordinator",
+   "kind": "box",
+   "group": "Coordination",
+   "metadata": {
+    "framework": "Megatron-LM"
+   }
+  },
+  {
+   "id": "gpu1",
+   "label": "Worker Node 01 (8x H100)",
+   "kind": "box",
+   "group": "GPU Workers",
+   "metadata": {
+    "interconnect": "NVLink 900GB/s"
+   }
+  },
+  {
+   "id": "gpu2",
+   "label": "Worker Node 02 (8x H100)",
+   "kind": "box",
+   "group": "GPU Workers",
+   "metadata": {
+    "interconnect": "NVLink 900GB/s"
+   }
+  },
+  {
+   "id": "gpu3",
+   "label": "Worker Node 03 (8x H100)",
+   "kind": "box",
+   "group": "GPU Workers",
+   "metadata": {
+    "interconnect": "NVLink 900GB/s"
+   }
+  },
+  {
+   "id": "gpu4",
+   "label": "Worker Node 04 (8x H100)",
+   "kind": "box",
+   "group": "GPU Workers",
+   "metadata": {
+    "interconnect": "NVLink 900GB/s"
+   }
+  },
+  {
+   "id": "lustre",
+   "label": "Lustre Parallel Storage",
+   "kind": "box",
+   "group": "Dataset Storage",
+   "metadata": {
+    "throughput": "2.5 TB/s"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "param_server",
+   "source_label": "Parameter Server Coordinator",
+   "target": "gpu1",
+   "target_label": "Worker Node 01 (8x H100)",
+   "protocol": "Broadcast Weights",
+   "label": "Broadcast Weights",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "param_server",
+   "source_label": "Parameter Server Coordinator",
+   "target": "gpu2",
+   "target_label": "Worker Node 02 (8x H100)",
+   "protocol": "Broadcast Weights",
+   "label": "Broadcast Weights",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "param_server",
+   "source_label": "Parameter Server Coordinator",
+   "target": "gpu3",
+   "target_label": "Worker Node 03 (8x H100)",
+   "protocol": "Broadcast Weights",
+   "label": "Broadcast Weights",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "param_server",
+   "source_label": "Parameter Server Coordinator",
+   "target": "gpu4",
+   "target_label": "Worker Node 04 (8x H100)",
+   "protocol": "Broadcast Weights",
+   "label": "Broadcast Weights",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gpu1",
+   "source_label": "Worker Node 01 (8x H100)",
+   "target": "gpu2",
+   "target_label": "Worker Node 02 (8x H100)",
+   "protocol": "Ring AllReduce",
+   "label": "Ring AllReduce",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gpu2",
+   "source_label": "Worker Node 02 (8x H100)",
+   "target": "gpu3",
+   "target_label": "Worker Node 03 (8x H100)",
+   "protocol": "Ring AllReduce",
+   "label": "Ring AllReduce",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gpu3",
+   "source_label": "Worker Node 03 (8x H100)",
+   "target": "gpu4",
+   "target_label": "Worker Node 04 (8x H100)",
+   "protocol": "Ring AllReduce",
+   "label": "Ring AllReduce",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "lustre",
+   "source_label": "Lustre Parallel Storage",
+   "target": "gpu1",
+   "target_label": "Worker Node 01 (8x H100)",
+   "protocol": "Sharded Batch Feed",
+   "label": "Sharded Batch Feed",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Coordination",
+   "children": [
+    "param_server"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "GPU Workers",
+   "children": [
+    "gpu1",
+    "gpu2",
+    "gpu3",
+    "gpu4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Dataset Storage",
+   "children": [
+    "lustre"
+   ],
+   "metadata": {}
+  }
+ ]
+}

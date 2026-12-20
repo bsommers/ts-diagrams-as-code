@@ -1,0 +1,201 @@
+{
+ "title": "Prompt Chaining with a Gate",
+ "theme": "paper",
+ "canvas": {
+  "width": 1340.0,
+  "height": 320.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 270.0,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 480.0,
+   "y": 110.0,
+   "width": 170.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 730.0,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 940.0,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 1150.0,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 730.0,
+   "y": 180.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "task",
+   "kind": "polyline",
+   "points": [
+    [
+     190.0,
+     160.0
+    ],
+    [
+     270.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "outline",
+   "kind": "polyline",
+   "points": [
+    [
+     400.0,
+     160.0
+    ],
+    [
+     480.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "pass",
+   "kind": "polyline",
+   "points": [
+    [
+     650.0,
+     160.0
+    ],
+    [
+     690.0,
+     160.0
+    ],
+    [
+     690.0,
+     110.0
+    ],
+    [
+     730.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "draft",
+   "kind": "polyline",
+   "points": [
+    [
+     860.0,
+     110.0
+    ],
+    [
+     900.0,
+     110.0
+    ],
+    [
+     900.0,
+     160.0
+    ],
+    [
+     940.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "final text",
+   "kind": "polyline",
+   "points": [
+    [
+     1070.0,
+     160.0
+    ],
+    [
+     1150.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_7",
+   "label": "fail",
+   "kind": "polyline",
+   "points": [
+    [
+     650.0,
+     160.0
+    ],
+    [
+     690.0,
+     160.0
+    ],
+    [
+     690.0,
+     210.0
+    ],
+    [
+     730.0,
+     210.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

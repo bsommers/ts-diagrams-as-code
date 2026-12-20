@@ -1,0 +1,187 @@
+{
+ "title": "Spec-Driven Development Loop",
+ "total_components": 7,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Intent\nuser story, constraints",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Spec\nrequirements +\nacceptance criteria",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Plan\narchitecture, stack,\ninterfaces",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Tasks\nsmall, ordered,\ntestable",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Merge",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Verify\ntests + criteria met?",
+   "kind": "diamond",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Implement\nagent edits code,\none task at a time",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "Intent\nuser story, constraints",
+   "target": "shape_2",
+   "target_label": "Spec\nrequirements +\nacceptance criteria",
+   "protocol": "clarify",
+   "label": "clarify",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Spec\nrequirements +\nacceptance criteria",
+   "target": "shape_3",
+   "target_label": "Plan\narchitecture, stack,\ninterfaces",
+   "protocol": "design",
+   "label": "design",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Plan\narchitecture, stack,\ninterfaces",
+   "target": "shape_4",
+   "target_label": "Tasks\nsmall, ordered,\ntestable",
+   "protocol": "decompose",
+   "label": "decompose",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Tasks\nsmall, ordered,\ntestable",
+   "target": "shape_7",
+   "target_label": "Implement\nagent edits code,\none task at a time",
+   "protocol": "next task",
+   "label": "next task",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Implement\nagent edits code,\none task at a time",
+   "target": "shape_6",
+   "target_label": "Verify\ntests + criteria met?",
+   "protocol": "diff + tests",
+   "label": "diff + tests",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Verify\ntests + criteria met?",
+   "target": "shape_5",
+   "target_label": "Merge",
+   "protocol": "pass",
+   "label": "pass",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Verify\ntests + criteria met?",
+   "target": "shape_7",
+   "target_label": "Implement\nagent edits code,\none task at a time",
+   "protocol": "fail: fix code",
+   "label": "fail: fix code",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Verify\ntests + criteria met?",
+   "target": "shape_2",
+   "target_label": "Spec\nrequirements +\nacceptance criteria",
+   "protocol": "spec gap: amend",
+   "label": "spec gap: amend",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

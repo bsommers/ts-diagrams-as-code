@@ -1,0 +1,241 @@
+{
+ "title": "Multi-Agent Topologies: Supervisor vs Swarm",
+ "total_components": 9,
+ "total_connections": 9,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "User",
+   "kind": "box",
+   "group": "Supervisor: hub and spoke",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Supervisor Agent\nroutes and aggregates",
+   "kind": "box",
+   "group": "Supervisor: hub and spoke",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Research Agent",
+   "kind": "box",
+   "group": "Supervisor: hub and spoke",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Coding Agent",
+   "kind": "box",
+   "group": "Supervisor: hub and spoke",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "QA Agent",
+   "kind": "box",
+   "group": "Supervisor: hub and spoke",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "User",
+   "kind": "box",
+   "group": "Swarm: peer handoff",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Research Agent\nfirst active",
+   "kind": "box",
+   "group": "Swarm: peer handoff",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "Coding Agent",
+   "kind": "box",
+   "group": "Swarm: peer handoff",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "QA Agent",
+   "kind": "box",
+   "group": "Swarm: peer handoff",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "User",
+   "target": "shape_3",
+   "target_label": "Supervisor Agent\nroutes and aggregates",
+   "protocol": "request",
+   "label": "request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Supervisor Agent\nroutes and aggregates",
+   "target": "shape_4",
+   "target_label": "Research Agent",
+   "protocol": "delegate / result",
+   "label": "delegate / result",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Supervisor Agent\nroutes and aggregates",
+   "target": "shape_5",
+   "target_label": "Coding Agent",
+   "protocol": "delegate / result",
+   "label": "delegate / result",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Supervisor Agent\nroutes and aggregates",
+   "target": "shape_6",
+   "target_label": "QA Agent",
+   "protocol": "delegate / result",
+   "label": "delegate / result",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Supervisor Agent\nroutes and aggregates",
+   "target": "shape_2",
+   "target_label": "User",
+   "protocol": "answer",
+   "label": "answer",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "User",
+   "target": "shape_9",
+   "target_label": "Research Agent\nfirst active",
+   "protocol": "request",
+   "label": "request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "Research Agent\nfirst active",
+   "target": "shape_10",
+   "target_label": "Coding Agent",
+   "protocol": "handoff",
+   "label": "handoff",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Coding Agent",
+   "target": "shape_11",
+   "target_label": "QA Agent",
+   "protocol": "handoff",
+   "label": "handoff",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": true,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "QA Agent",
+   "target": "shape_8",
+   "target_label": "User",
+   "protocol": "answer",
+   "label": "answer",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Supervisor: hub and spoke",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "shape_5",
+    "shape_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Swarm: peer handoff",
+   "children": [
+    "shape_8",
+    "shape_9",
+    "shape_10",
+    "shape_11"
+   ],
+   "metadata": {}
+  }
+ ]
+}

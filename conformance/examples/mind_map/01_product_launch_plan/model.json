@@ -1,0 +1,497 @@
+{
+ "title": "Product Launch Plan Mind Map",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 1210.0,
+  "height": 475.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 510.0,
+   "y": 215.0,
+   "width": 190.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 280.0,
+   "y": 97.0,
+   "width": 130.0,
+   "height": 46.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 53.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 103.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 153.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 800.0,
+   "y": 97.0,
+   "width": 130.0,
+   "height": 46.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 53.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 103.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 153.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 280.0,
+   "y": 357.0,
+   "width": 130.0,
+   "height": 46.0,
+   "parent": null
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 338.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 388.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_13",
+   "type": "Shape",
+   "x": 800.0,
+   "y": 357.0,
+   "width": 130.0,
+   "height": 46.0,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 338.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 388.0,
+   "width": 150.0,
+   "height": 34.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     510.0,
+     250.0
+    ],
+    [
+     460.0,
+     250.0
+    ],
+    [
+     460.0,
+     120.0
+    ],
+    [
+     410.0,
+     120.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     280.0,
+     120.0
+    ],
+    [
+     245.0,
+     120.0
+    ],
+    [
+     245.0,
+     70.0
+    ],
+    [
+     210.0,
+     70.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_4",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     280.0,
+     120.0
+    ],
+    [
+     245.0,
+     120.0
+    ],
+    [
+     245.0,
+     120.0
+    ],
+    [
+     210.0,
+     120.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_5",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     280.0,
+     120.0
+    ],
+    [
+     245.0,
+     120.0
+    ],
+    [
+     245.0,
+     170.0
+    ],
+    [
+     210.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_1",
+   "target": "shape_6",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     700.0,
+     250.0
+    ],
+    [
+     750.0,
+     250.0
+    ],
+    [
+     750.0,
+     120.0
+    ],
+    [
+     800.0,
+     120.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_7",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     930.0,
+     120.0
+    ],
+    [
+     965.0,
+     120.0
+    ],
+    [
+     965.0,
+     70.0
+    ],
+    [
+     1000.0,
+     70.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_8",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     930.0,
+     120.0
+    ],
+    [
+     965.0,
+     120.0
+    ],
+    [
+     965.0,
+     120.0
+    ],
+    [
+     1000.0,
+     120.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_9",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     930.0,
+     120.0
+    ],
+    [
+     965.0,
+     120.0
+    ],
+    [
+     965.0,
+     170.0
+    ],
+    [
+     1000.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_1",
+   "target": "shape_10",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     510.0,
+     250.0
+    ],
+    [
+     460.0,
+     250.0
+    ],
+    [
+     460.0,
+     380.0
+    ],
+    [
+     410.0,
+     380.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_11",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     280.0,
+     380.0
+    ],
+    [
+     245.0,
+     380.0
+    ],
+    [
+     245.0,
+     355.0
+    ],
+    [
+     210.0,
+     355.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_12",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     280.0,
+     380.0
+    ],
+    [
+     245.0,
+     380.0
+    ],
+    [
+     245.0,
+     405.0
+    ],
+    [
+     210.0,
+     405.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_1",
+   "target": "shape_13",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     700.0,
+     250.0
+    ],
+    [
+     750.0,
+     250.0
+    ],
+    [
+     750.0,
+     380.0
+    ],
+    [
+     800.0,
+     380.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_13",
+   "target": "shape_14",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     930.0,
+     380.0
+    ],
+    [
+     965.0,
+     380.0
+    ],
+    [
+     965.0,
+     355.0
+    ],
+    [
+     1000.0,
+     355.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_13",
+   "target": "shape_15",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     930.0,
+     380.0
+    ],
+    [
+     965.0,
+     380.0
+    ],
+    [
+     965.0,
+     405.0
+    ],
+    [
+     1000.0,
+     405.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "title": "Progressive Delivery: Blue-Green Cutover vs Canary Rollout",
+ "total_components": 11,
+ "total_connections": 11,
+ "items": [
+  {
+   "id": "bg_users",
+   "label": "Users",
+   "kind": "box",
+   "group": "Blue-green: two full environments, one switch",
+   "metadata": {
+    "traffic": "all requests"
+   }
+  },
+  {
+   "id": "bg_router",
+   "label": "Router / Load Balancer",
+   "kind": "box",
+   "group": "Blue-green: two full environments, one switch",
+   "metadata": {
+    "control": "atomic switch"
+   }
+  },
+  {
+   "id": "blue_app",
+   "label": "v1 Application Pods",
+   "kind": "box",
+   "group": "Blue (v1, live)",
+   "metadata": {
+    "replicas": "6"
+   }
+  },
+  {
+   "id": "green_app",
+   "label": "v2 Application Pods",
+   "kind": "box",
+   "group": "Green (v2, standby)",
+   "metadata": {
+    "replicas": "6"
+   }
+  },
+  {
+   "id": "bg_db",
+   "label": "Shared Database",
+   "kind": "box",
+   "group": "Blue-green: two full environments, one switch",
+   "metadata": {
+    "schema": "backward compatible"
+   }
+  },
+  {
+   "id": "cn_users",
+   "label": "Users",
+   "kind": "box",
+   "group": "Canary: a small slice of traffic, promoted by metrics",
+   "metadata": {
+    "traffic": "all requests"
+   }
+  },
+  {
+   "id": "cn_router",
+   "label": "Ingress with Weighted Routing",
+   "kind": "box",
+   "group": "Canary: a small slice of traffic, promoted by metrics",
+   "metadata": {
+    "control": "weight per step"
+   }
+  },
+  {
+   "id": "stable_app",
+   "label": "v1 Pods",
+   "kind": "box",
+   "group": "Stable ReplicaSet (v1)",
+   "metadata": {
+    "replicas": "9"
+   }
+  },
+  {
+   "id": "canary_app",
+   "label": "v2 Pods",
+   "kind": "box",
+   "group": "Canary ReplicaSet (v2)",
+   "metadata": {
+    "replicas": "1"
+   }
+  },
+  {
+   "id": "analysis",
+   "label": "Metric Analysis",
+   "kind": "box",
+   "group": "Canary: a small slice of traffic, promoted by metrics",
+   "metadata": {
+    "slis": "error rate, p99 latency"
+   }
+  },
+  {
+   "id": "controller",
+   "label": "Rollout Controller",
+   "kind": "box",
+   "group": "Canary: a small slice of traffic, promoted by metrics",
+   "metadata": {
+    "steps": "5, 25, 50, 100 percent"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "bg_users",
+   "source_label": "Users",
+   "target": "bg_router",
+   "target_label": "Router / Load Balancer",
+   "protocol": "requests",
+   "label": "requests",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "bg_router",
+   "source_label": "Router / Load Balancer",
+   "target": "blue_app",
+   "target_label": "v1 Application Pods",
+   "protocol": "100%",
+   "label": "100%",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "bg_router",
+   "source_label": "Router / Load Balancer",
+   "target": "green_app",
+   "target_label": "v2 Application Pods",
+   "protocol": "0%, smoke tests only",
+   "label": "0%, smoke tests only",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "blue_app",
+   "source_label": "v1 Application Pods",
+   "target": "bg_db",
+   "target_label": "Shared Database",
+   "protocol": "SQL",
+   "label": "SQL",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "green_app",
+   "source_label": "v2 Application Pods",
+   "target": "bg_db",
+   "target_label": "Shared Database",
+   "protocol": "SQL",
+   "label": "SQL",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cn_users",
+   "source_label": "Users",
+   "target": "cn_router",
+   "target_label": "Ingress with Weighted Routing",
+   "protocol": "requests",
+   "label": "requests",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cn_router",
+   "source_label": "Ingress with Weighted Routing",
+   "target": "stable_app",
+   "target_label": "v1 Pods",
+   "protocol": "90%",
+   "label": "90%",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cn_router",
+   "source_label": "Ingress with Weighted Routing",
+   "target": "canary_app",
+   "target_label": "v2 Pods",
+   "protocol": "10%",
+   "label": "10%",
+   "style": "solid",
+   "color": "#D08770",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "canary_app",
+   "source_label": "v2 Pods",
+   "target": "analysis",
+   "target_label": "Metric Analysis",
+   "protocol": "SLI queries",
+   "label": "SLI queries",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "analysis",
+   "source_label": "Metric Analysis",
+   "target": "controller",
+   "target_label": "Rollout Controller",
+   "protocol": "pass / fail",
+   "label": "pass / fail",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "controller",
+   "source_label": "Rollout Controller",
+   "target": "cn_router",
+   "target_label": "Ingress with Weighted Routing",
+   "protocol": "set weight or abort",
+   "label": "set weight or abort",
+   "style": "dashed",
+   "color": "#D08770",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Blue-green: two full environments, one switch",
+   "children": [
+    "bg_users",
+    "bg_router",
+    "group_2",
+    "group_3",
+    "bg_db",
+    "text_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Blue (v1, live)",
+   "children": [
+    "blue_app"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Green (v2, standby)",
+   "children": [
+    "green_app"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Canary: a small slice of traffic, promoted by metrics",
+   "children": [
+    "cn_users",
+    "cn_router",
+    "group_6",
+    "group_7",
+    "analysis",
+    "controller"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Stable ReplicaSet (v1)",
+   "children": [
+    "stable_app"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Canary ReplicaSet (v2)",
+   "children": [
+    "canary_app"
+   ],
+   "metadata": {}
+  }
+ ]
+}

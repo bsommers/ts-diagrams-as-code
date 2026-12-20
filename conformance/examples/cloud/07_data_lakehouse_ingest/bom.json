@@ -1,0 +1,212 @@
+{
+ "title": "Enterprise Cloud Data Lakehouse Ingest",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "producers",
+   "label": "Event Producers",
+   "kind": "box",
+   "group": "Data Sources",
+   "metadata": {
+    "protocol": "HTTPS Webhooks"
+   }
+  },
+  {
+   "id": "kinesis",
+   "label": "Amazon Kinesis Stream",
+   "kind": "box",
+   "group": "Ingest Layer",
+   "metadata": {
+    "shards": "16 Shards"
+   }
+  },
+  {
+   "id": "firehose",
+   "label": "Kinesis Data Firehose",
+   "kind": "box",
+   "group": "Ingest Layer",
+   "metadata": {
+    "buffer": "5MB/300s"
+   }
+  },
+  {
+   "id": "s3_raw",
+   "label": "S3 Raw Bucket",
+   "kind": "box",
+   "group": "Lakehouse Tier",
+   "metadata": {
+    "format": "JSON Gzip"
+   }
+  },
+  {
+   "id": "s3_curated",
+   "label": "S3 Curated Lake",
+   "kind": "box",
+   "group": "Lakehouse Tier",
+   "metadata": {
+    "format": "Snappy Parquet"
+   }
+  },
+  {
+   "id": "glue",
+   "label": "AWS Glue Metastore",
+   "kind": "box",
+   "group": "Governance Tier",
+   "metadata": {
+    "catalog": "Iceberg"
+   }
+  },
+  {
+   "id": "athena",
+   "label": "Athena Serverless SQL",
+   "kind": "box",
+   "group": "Analytics Tier",
+   "metadata": {
+    "engine": "Trino SQL"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "producers",
+   "source_label": "Event Producers",
+   "target": "kinesis",
+   "target_label": "Amazon Kinesis Stream",
+   "protocol": "Stream Push",
+   "label": "Stream Push",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "kinesis",
+   "source_label": "Amazon Kinesis Stream",
+   "target": "firehose",
+   "target_label": "Kinesis Data Firehose",
+   "protocol": "Buffer Batch",
+   "label": "Buffer Batch",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "firehose",
+   "source_label": "Kinesis Data Firehose",
+   "target": "s3_raw",
+   "target_label": "S3 Raw Bucket",
+   "protocol": "Object Put",
+   "label": "Object Put",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s3_raw",
+   "source_label": "S3 Raw Bucket",
+   "target": "glue",
+   "target_label": "AWS Glue Metastore",
+   "protocol": "Crawl Schema",
+   "label": "Crawl Schema",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "glue",
+   "source_label": "AWS Glue Metastore",
+   "target": "s3_curated",
+   "target_label": "S3 Curated Lake",
+   "protocol": "ETL Transform",
+   "label": "ETL Transform",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "athena",
+   "source_label": "Athena Serverless SQL",
+   "target": "s3_curated",
+   "target_label": "S3 Curated Lake",
+   "protocol": "Direct SQL",
+   "label": "Direct SQL",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Data Sources",
+   "children": [
+    "producers"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Ingest Layer",
+   "children": [
+    "kinesis",
+    "firehose"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Lakehouse Tier",
+   "children": [
+    "s3_raw",
+    "s3_curated"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Governance Tier",
+   "children": [
+    "glue"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Analytics Tier",
+   "children": [
+    "athena"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,443 @@
+{
+ "title": "Continuous Integration Pipeline with Quality Gates",
+ "theme": "paper",
+ "canvas": {
+  "width": 1290.0,
+  "height": 830.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 40.0,
+   "y": 70.0,
+   "width": 170.0,
+   "height": 325.0,
+   "parent": null
+  },
+  {
+   "id": "pr",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 130.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "lint",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 220.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "unit",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 310.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 280.0,
+   "y": 70.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "compile",
+   "type": "Shape",
+   "x": 305.0,
+   "y": 130.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "image",
+   "type": "Shape",
+   "x": 305.0,
+   "y": 220.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 520.0,
+   "y": 70.0,
+   "width": 170.0,
+   "height": 325.0,
+   "parent": null
+  },
+  {
+   "id": "integ",
+   "type": "Shape",
+   "x": 545.0,
+   "y": 130.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "sast",
+   "type": "Shape",
+   "x": 545.0,
+   "y": 220.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "deps",
+   "type": "Shape",
+   "x": 545.0,
+   "y": 310.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 520.0,
+   "y": 455.0,
+   "width": 490.0,
+   "height": 195.0,
+   "parent": null
+  },
+  {
+   "id": "gate_cov",
+   "type": "Shape",
+   "x": 545.0,
+   "y": 515.0,
+   "width": 190.0,
+   "height": 110.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "gate_sec",
+   "type": "Shape",
+   "x": 795.0,
+   "y": 515.0,
+   "width": 190.0,
+   "height": 110.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1080.0,
+   "y": 455.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "registry",
+   "type": "Shape",
+   "x": 1105.0,
+   "y": 515.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "deploy",
+   "type": "Shape",
+   "x": 1105.0,
+   "y": 605.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "blocked",
+   "type": "Shape",
+   "x": 705.0,
+   "y": 700.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "pr",
+   "target": "lint",
+   "label": "trigger",
+   "kind": "polyline",
+   "points": [
+    [
+     125.0,
+     190.0
+    ],
+    [
+     125.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "lint",
+   "target": "unit",
+   "label": "pass",
+   "kind": "polyline",
+   "points": [
+    [
+     125.0,
+     280.0
+    ],
+    [
+     125.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "unit",
+   "target": "compile",
+   "label": "pass",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     340.0
+    ],
+    [
+     245.0,
+     340.0
+    ],
+    [
+     245.0,
+     160.0
+    ],
+    [
+     305.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "compile",
+   "target": "image",
+   "label": "artifact",
+   "kind": "polyline",
+   "points": [
+    [
+     365.0,
+     190.0
+    ],
+    [
+     365.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "image",
+   "target": "integ",
+   "label": "image",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     250.0
+    ],
+    [
+     485.0,
+     250.0
+    ],
+    [
+     485.0,
+     160.0
+    ],
+    [
+     545.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "integ",
+   "target": "sast",
+   "label": "report",
+   "kind": "polyline",
+   "points": [
+    [
+     605.0,
+     190.0
+    ],
+    [
+     605.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "sast",
+   "target": "deps",
+   "label": "report",
+   "kind": "polyline",
+   "points": [
+    [
+     605.0,
+     280.0
+    ],
+    [
+     605.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "deps",
+   "target": "gate_cov",
+   "label": "all reports",
+   "kind": "polyline",
+   "points": [
+    [
+     605.0,
+     370.0
+    ],
+    [
+     605.0,
+     442.5
+    ],
+    [
+     640.0,
+     442.5
+    ],
+    [
+     640.0,
+     515.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gate_cov",
+   "target": "gate_sec",
+   "label": "yes",
+   "kind": "polyline",
+   "points": [
+    [
+     735.0,
+     570.0
+    ],
+    [
+     795.0,
+     570.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gate_sec",
+   "target": "registry",
+   "label": "yes",
+   "kind": "polyline",
+   "points": [
+    [
+     985.0,
+     570.0
+    ],
+    [
+     1045.0,
+     570.0
+    ],
+    [
+     1045.0,
+     545.0
+    ],
+    [
+     1105.0,
+     545.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "registry",
+   "target": "deploy",
+   "label": "promote",
+   "kind": "polyline",
+   "points": [
+    [
+     1165.0,
+     575.0
+    ],
+    [
+     1165.0,
+     605.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gate_cov",
+   "target": "blocked",
+   "label": "no",
+   "kind": "polyline",
+   "points": [
+    [
+     640.0,
+     625.0
+    ],
+    [
+     640.0,
+     662.5
+    ],
+    [
+     765.0,
+     662.5
+    ],
+    [
+     765.0,
+     700.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gate_sec",
+   "target": "blocked",
+   "label": "no",
+   "kind": "polyline",
+   "points": [
+    [
+     890.0,
+     625.0
+    ],
+    [
+     890.0,
+     662.5
+    ],
+    [
+     765.0,
+     662.5
+    ],
+    [
+     765.0,
+     700.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

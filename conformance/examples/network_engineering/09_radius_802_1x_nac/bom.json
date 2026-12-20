@@ -1,0 +1,195 @@
+{
+ "title": "802.1X Network Access Control (NAC) & RADIUS",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "supplicant",
+   "label": "Corporate Laptop",
+   "kind": "box",
+   "group": "Supplicant Endpoint",
+   "metadata": {
+    "auth": "EAP-TLS Certificate"
+   }
+  },
+  {
+   "id": "auth_sw",
+   "label": "802.1X Access Switch",
+   "kind": "box",
+   "group": "Network Authenticator",
+   "metadata": {
+    "feature": "Dynamic VLAN & ACLs"
+   }
+  },
+  {
+   "id": "radius_srv",
+   "label": "FreeRADIUS / ISE Server",
+   "kind": "box",
+   "group": "Authentication Server",
+   "metadata": {
+    "protocol": "RADIUS UDP 1812"
+   }
+  },
+  {
+   "id": "ca_ad",
+   "label": "Active Directory & PKI",
+   "kind": "box",
+   "group": "Authentication Server",
+   "metadata": {
+    "check": "LDAP / CRL Verification"
+   }
+  },
+  {
+   "id": "vlan_corp",
+   "label": "Corporate VLAN 100",
+   "kind": "box",
+   "group": "Enforced Segments",
+   "metadata": {
+    "subnet": "10.100.0.0/24"
+   }
+  },
+  {
+   "id": "vlan_iso",
+   "label": "Quarantine VLAN 666",
+   "kind": "box",
+   "group": "Enforced Segments",
+   "metadata": {
+    "policy": "Remediation Only"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "supplicant",
+   "source_label": "Corporate Laptop",
+   "target": "auth_sw",
+   "target_label": "802.1X Access Switch",
+   "protocol": "EAPoL-Start",
+   "label": "EAPoL-Start",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "auth_sw",
+   "source_label": "802.1X Access Switch",
+   "target": "radius_srv",
+   "target_label": "FreeRADIUS / ISE Server",
+   "protocol": "Access-Request",
+   "label": "Access-Request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "radius_srv",
+   "source_label": "FreeRADIUS / ISE Server",
+   "target": "ca_ad",
+   "target_label": "Active Directory & PKI",
+   "protocol": "Validate Cert",
+   "label": "Validate Cert",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "radius_srv",
+   "source_label": "FreeRADIUS / ISE Server",
+   "target": "auth_sw",
+   "target_label": "802.1X Access Switch",
+   "protocol": "Access-Accept",
+   "label": "Access-Accept",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "auth_sw",
+   "source_label": "802.1X Access Switch",
+   "target": "vlan_corp",
+   "target_label": "Corporate VLAN 100",
+   "protocol": "Assign VLAN 100",
+   "label": "Assign VLAN 100",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "auth_sw",
+   "source_label": "802.1X Access Switch",
+   "target": "vlan_iso",
+   "target_label": "Quarantine VLAN 666",
+   "protocol": "Assign Quarantine",
+   "label": "Assign Quarantine",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Supplicant Endpoint",
+   "children": [
+    "supplicant"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Network Authenticator",
+   "children": [
+    "auth_sw"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Authentication Server",
+   "children": [
+    "radius_srv",
+    "ca_ad"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Enforced Segments",
+   "children": [
+    "vlan_corp",
+    "vlan_iso"
+   ],
+   "metadata": {}
+  }
+ ]
+}

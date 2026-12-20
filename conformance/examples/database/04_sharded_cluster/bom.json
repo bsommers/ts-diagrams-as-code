@@ -1,0 +1,469 @@
+{
+ "title": "Range-Sharded Document Database Cluster",
+ "total_components": 16,
+ "total_connections": 16,
+ "items": [
+  {
+   "id": "web",
+   "label": "Web API Pods",
+   "kind": "box",
+   "group": "Applications",
+   "metadata": {
+    "driver": "v6 driver"
+   }
+  },
+  {
+   "id": "batch",
+   "label": "Analytics Jobs",
+   "kind": "box",
+   "group": "Applications",
+   "metadata": {
+    "read_pref": "secondary"
+   }
+  },
+  {
+   "id": "mongos_a",
+   "label": "mongos A",
+   "kind": "box",
+   "group": "Query Routers",
+   "metadata": {
+    "state": "stateless"
+   }
+  },
+  {
+   "id": "mongos_b",
+   "label": "mongos B",
+   "kind": "box",
+   "group": "Query Routers",
+   "metadata": {
+    "state": "stateless"
+   }
+  },
+  {
+   "id": "cfg1",
+   "label": "cfg-1",
+   "kind": "cylinder",
+   "group": "Config Server Replica Set",
+   "metadata": {
+    "role": "primary"
+   }
+  },
+  {
+   "id": "cfg2",
+   "label": "cfg-2",
+   "kind": "cylinder",
+   "group": "Config Server Replica Set",
+   "metadata": {
+    "role": "secondary"
+   }
+  },
+  {
+   "id": "cfg3",
+   "label": "cfg-3",
+   "kind": "cylinder",
+   "group": "Config Server Replica Set",
+   "metadata": {
+    "role": "secondary"
+   }
+  },
+  {
+   "id": "s1p",
+   "label": "Primary",
+   "kind": "box",
+   "group": "Shard 1   user_id [MinKey, 3M)",
+   "metadata": {
+    "shard": "rs1"
+   }
+  },
+  {
+   "id": "s1s1",
+   "label": "Secondary",
+   "kind": "box",
+   "group": "Shard 1   user_id [MinKey, 3M)",
+   "metadata": {
+    "shard": "rs1"
+   }
+  },
+  {
+   "id": "s1s2",
+   "label": "Secondary",
+   "kind": "box",
+   "group": "Shard 1   user_id [MinKey, 3M)",
+   "metadata": {
+    "shard": "rs1"
+   }
+  },
+  {
+   "id": "s2p",
+   "label": "Primary",
+   "kind": "box",
+   "group": "Shard 2   user_id [3M, 7M)",
+   "metadata": {
+    "shard": "rs2"
+   }
+  },
+  {
+   "id": "s2s1",
+   "label": "Secondary",
+   "kind": "box",
+   "group": "Shard 2   user_id [3M, 7M)",
+   "metadata": {
+    "shard": "rs2"
+   }
+  },
+  {
+   "id": "s2s2",
+   "label": "Secondary",
+   "kind": "box",
+   "group": "Shard 2   user_id [3M, 7M)",
+   "metadata": {
+    "shard": "rs2"
+   }
+  },
+  {
+   "id": "s3p",
+   "label": "Primary",
+   "kind": "box",
+   "group": "Shard 3   user_id [7M, MaxKey)",
+   "metadata": {
+    "shard": "rs3"
+   }
+  },
+  {
+   "id": "s3s1",
+   "label": "Secondary",
+   "kind": "box",
+   "group": "Shard 3   user_id [7M, MaxKey)",
+   "metadata": {
+    "shard": "rs3"
+   }
+  },
+  {
+   "id": "s3s2",
+   "label": "Secondary",
+   "kind": "box",
+   "group": "Shard 3   user_id [7M, MaxKey)",
+   "metadata": {
+    "shard": "rs3"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "web",
+   "source_label": "Web API Pods",
+   "target": "mongos_a",
+   "target_label": "mongos A",
+   "protocol": "queries",
+   "label": "queries",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "batch",
+   "source_label": "Analytics Jobs",
+   "target": "mongos_b",
+   "target_label": "mongos B",
+   "protocol": "queries",
+   "label": "queries",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "mongos_a",
+   "source_label": "mongos A",
+   "target": "point_7",
+   "target_label": "point_7",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "mongos_b",
+   "source_label": "mongos B",
+   "target": "point_7",
+   "target_label": "point_7",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_7",
+   "source_label": "point_7",
+   "target": "s1p",
+   "target_label": "Primary",
+   "protocol": "targeted",
+   "label": "targeted",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s1p",
+   "source_label": "Primary",
+   "target": "s1s1",
+   "target_label": "Secondary",
+   "protocol": "oplog",
+   "label": "oplog",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s1s1",
+   "source_label": "Secondary",
+   "target": "s1s2",
+   "target_label": "Secondary",
+   "protocol": "oplog",
+   "label": "oplog",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_7",
+   "source_label": "point_7",
+   "target": "s2p",
+   "target_label": "Primary",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s2p",
+   "source_label": "Primary",
+   "target": "s2s1",
+   "target_label": "Secondary",
+   "protocol": "oplog",
+   "label": "oplog",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s2s1",
+   "source_label": "Secondary",
+   "target": "s2s2",
+   "target_label": "Secondary",
+   "protocol": "oplog",
+   "label": "oplog",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_7",
+   "source_label": "point_7",
+   "target": "s3p",
+   "target_label": "Primary",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s3p",
+   "source_label": "Primary",
+   "target": "s3s1",
+   "target_label": "Secondary",
+   "protocol": "oplog",
+   "label": "oplog",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s3s1",
+   "source_label": "Secondary",
+   "target": "s3s2",
+   "target_label": "Secondary",
+   "protocol": "oplog",
+   "label": "oplog",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "mongos_b",
+   "source_label": "mongos B",
+   "target": "cfg3",
+   "target_label": "cfg-3",
+   "protocol": "chunk map",
+   "label": "chunk map",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cfg1",
+   "source_label": "cfg-1",
+   "target": "cfg2",
+   "target_label": "cfg-2",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cfg2",
+   "source_label": "cfg-2",
+   "target": "cfg3",
+   "target_label": "cfg-3",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Applications",
+   "children": [
+    "web",
+    "batch"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Query Routers",
+   "children": [
+    "mongos_a",
+    "mongos_b"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Config Server Replica Set",
+   "children": [
+    "cfg1",
+    "cfg2",
+    "cfg3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Shard 1   user_id [MinKey, 3M)",
+   "children": [
+    "s1p",
+    "s1s1",
+    "s1s2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Shard 2   user_id [3M, 7M)",
+   "children": [
+    "s2p",
+    "s2s1",
+    "s2s2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Shard 3   user_id [7M, MaxKey)",
+   "children": [
+    "s3p",
+    "s3s1",
+    "s3s2"
+   ],
+   "metadata": {}
+  }
+ ]
+}

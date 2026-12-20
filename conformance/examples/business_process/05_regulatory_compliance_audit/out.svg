@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 395" width="1935" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7287FD"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#7287FD"/>
+    </marker>
+    <marker id="arrow-1E66F5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E66F5"/>
+    </marker>
+    <marker id="arrow-1E66F5-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#1E66F5"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#EFF1F5"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#E6E9EF" stroke="#CCD0DA" stroke-width="1.5" />
+    <text x="76" y="104" fill="#7287FD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Audit Boundary</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#E6E9EF" stroke="#CCD0DA" stroke-width="1.5" />
+    <text x="326" y="104" fill="#7287FD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Evidence Engine</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="145" rx="8" fill="#E6E9EF" stroke="#CCD0DA" stroke-width="1.5" />
+    <text x="576" y="104" fill="#7287FD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Compliance Matrix</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="235" rx="8" fill="#E6E9EF" stroke="#CCD0DA" stroke-width="1.5" />
+    <text x="826" y="104" fill="#7287FD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Audit Team</text>
+  </g>
+  <g id="group_5">
+    <rect x="1060" y="80" width="170" height="145" rx="8" fill="#E6E9EF" stroke="#CCD0DA" stroke-width="1.5" />
+    <text x="1076" y="104" fill="#7287FD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Final Deliverable</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#1E66F5" stroke-width="2" marker-end="url(#arrow-1E66F5)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#1E66F5" stroke-width="2" marker-end="url(#arrow-1E66F5)" />
+  <path d="M 705 170 L 835 170" fill="none" stroke="#1E66F5" stroke-width="2" marker-end="url(#arrow-1E66F5)" />
+  <path d="M 705 170 L 770 170 L 770 260 L 835 260" fill="none" stroke="#1E66F5" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-1E66F5)" />
+  <path d="M 955 170 L 1085 170" fill="none" stroke="#1E66F5" stroke-width="2" marker-end="url(#arrow-1E66F5)" />
+  <g class="badge">
+  <rect x="222.26" y="161" width="95.49" height="18" rx="9" fill="#FFFFFF" />
+  <text x="270" y="173.44" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Read API Configs</text>
+</g>
+  <g class="badge">
+  <rect x="470.59" y="161" width="98.82" height="18" rx="9" fill="#FFFFFF" />
+  <text x="520" y="173.44" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Evaluate Pass/Fail</text>
+</g>
+  <g class="badge">
+  <rect x="714.08" y="148" width="113.84" height="18" rx="9" fill="#FFFFFF" />
+  <text x="771" y="160.44" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Present Evidence Log</text>
+</g>
+  <g class="badge">
+  <rect x="730.04" y="206" width="79.92" height="18" rx="9" fill="#FFFFFF" />
+  <text x="770" y="218.44" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Flag Deviation</text>
+</g>
+  <g class="badge">
+  <rect x="966.97" y="161" width="106.05" height="18" rx="9" fill="#FFFFFF" />
+  <text x="1020" y="173.44" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Issue Clean Opinion</text>
+</g>
+  <g id="cloud_env">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#7287FD" stroke-width="2" />
+    <g class="icon icon-cloud" transform="translate(133.6, 143.2) scale(0.95)">
+  <path d="M 6.5 19 H 17.5 A 4 4 0 0 0 17.5 11 A 5.5 5.5 0 0 0 7 12 A 4 4 0 0 0 6.5 19 Z" fill="none" stroke="#7287FD" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">AWS / Azure</tspan> <tspan x="145" dy="14.4">Infrastructure</tspan></text>
+  </g>
+  <g id="evidence_bot">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#7287FD" stroke-width="2" />
+    <g class="icon icon-agent" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="4" y="8" width="16" height="12" rx="3" fill="none" stroke="#7287FD" stroke-width="2"/>
+  <line x1="12" y1="4" x2="12" y2="8" stroke="#7287FD" stroke-width="2"/>
+  <circle cx="12" cy="3" r="1.5" fill="#7287FD"/>
+  <circle cx="9" cy="13" r="1.5" fill="#7287FD"/>
+  <circle cx="15" cy="13" r="1.5" fill="#7287FD"/>
+  <line x1="8" y1="17" x2="16" y2="17" stroke="#7287FD" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Automated</tspan> <tspan x="395" dy="14.4">Evidence Collector</tspan></text>
+  </g>
+  <g id="sec_controls">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#7287FD" stroke-width="2" />
+    <g class="icon icon-shield" transform="translate(633.6, 143.2) scale(0.95)">
+  <path d="M 12 2 L 20 6 V 12 C 20 17 12 22 12 22 C 12 22 4 17 4 12 V 6 Z" fill="none" stroke="#7287FD" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="9,12 11,14 15,10" fill="none" stroke="#7287FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Access &amp;</tspan> <tspan x="645" dy="14.4">Encryption Controls</tspan></text>
+  </g>
+  <g id="auditor">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#7287FD" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(883.6, 143.2) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#7287FD" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#7287FD" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Independent</tspan> <tspan x="895" dy="14.4">External Auditor</tspan></text>
+  </g>
+  <g id="remediation">
+    <rect x="835" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#7287FD" stroke-width="2" />
+    <g class="icon icon-workflow" transform="translate(883.6, 233.2) scale(0.95)">
+  <rect x="3" y="3" width="6" height="6" rx="1" fill="none" stroke="#7287FD" stroke-width="2"/>
+  <rect x="15" y="3" width="6" height="6" rx="1" fill="none" stroke="#7287FD" stroke-width="2"/>
+  <rect x="9" y="15" width="6" height="6" rx="1" fill="none" stroke="#7287FD" stroke-width="2"/>
+  <path d="M 6 9 V 12 H 12 V 15 M 18 9 V 12 H 12" fill="none" stroke="#7287FD" stroke-width="2"/>
+</g>
+    <text x="895" y="269.33" text-anchor="middle" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Engineering</tspan> <tspan x="895" dy="14.4">Remediation Task</tspan></text>
+  </g>
+  <g id="attestation">
+    <rect x="1085" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#7287FD" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(1133.6, 143.2) scale(0.95)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#7287FD" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#7287FD" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#7287FD" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#7287FD" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="1145" y="179.33" text-anchor="middle" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1145" dy="0">Formal</tspan> <tspan x="1145" dy="14.4">Attestation Report</tspan></text>
+  </g>
+</svg>

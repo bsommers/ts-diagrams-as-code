@@ -1,0 +1,205 @@
+{
+ "title": "Enterprise DMZ Perimeter Defense",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "client",
+   "label": "Web Client",
+   "kind": "box",
+   "group": "Untrusted External",
+   "metadata": {
+    "origin": "Internet"
+   }
+  },
+  {
+   "id": "ext_fw",
+   "label": "External Firewall",
+   "kind": "box",
+   "group": "DMZ Perimeter",
+   "metadata": {
+    "policy": "Drop Default"
+   }
+  },
+  {
+   "id": "proxy",
+   "label": "Reverse Proxy",
+   "kind": "box",
+   "group": "DMZ Perimeter",
+   "metadata": {
+    "port": "443/TLS"
+   }
+  },
+  {
+   "id": "waf",
+   "label": "WAF Inspector",
+   "kind": "box",
+   "group": "DMZ Perimeter",
+   "metadata": {
+    "rules": "OWASP Core"
+   }
+  },
+  {
+   "id": "int_fw",
+   "label": "Internal Firewall",
+   "kind": "box",
+   "group": "Trusted Corporate Core",
+   "metadata": {
+    "policy": "Strict mTLS"
+   }
+  },
+  {
+   "id": "app",
+   "label": "Application Cluster",
+   "kind": "box",
+   "group": "Trusted Corporate Core",
+   "metadata": {
+    "env": "Production"
+   }
+  },
+  {
+   "id": "db",
+   "label": "Encrypted Database",
+   "kind": "box",
+   "group": "Protected Datastore",
+   "metadata": {
+    "data": "AES-256 at Rest"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "client",
+   "source_label": "Web Client",
+   "target": "ext_fw",
+   "target_label": "External Firewall",
+   "protocol": "HTTPS :443",
+   "label": "HTTPS :443",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ext_fw",
+   "source_label": "External Firewall",
+   "target": "proxy",
+   "target_label": "Reverse Proxy",
+   "protocol": "Clean Traffic",
+   "label": "Clean Traffic",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "proxy",
+   "source_label": "Reverse Proxy",
+   "target": "waf",
+   "target_label": "WAF Inspector",
+   "protocol": "Deep Inspect",
+   "label": "Deep Inspect",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "waf",
+   "source_label": "WAF Inspector",
+   "target": "int_fw",
+   "target_label": "Internal Firewall",
+   "protocol": "Sanitized Forward",
+   "label": "Sanitized Forward",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "int_fw",
+   "source_label": "Internal Firewall",
+   "target": "app",
+   "target_label": "Application Cluster",
+   "protocol": "mTLS :8443",
+   "label": "mTLS :8443",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "app",
+   "source_label": "Application Cluster",
+   "target": "db",
+   "target_label": "Encrypted Database",
+   "protocol": "TCP TLS :5432",
+   "label": "TCP TLS :5432",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Untrusted External",
+   "children": [
+    "client"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "DMZ Perimeter",
+   "children": [
+    "ext_fw",
+    "proxy",
+    "waf"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Trusted Corporate Core",
+   "children": [
+    "int_fw",
+    "app"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Protected Datastore",
+   "children": [
+    "db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "title": "SCADA & Historian Dual Redundancy",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "plc_main",
+   "label": "Plant Main PLC",
+   "kind": "box",
+   "group": "Control Network",
+   "metadata": {
+    "cpu": "Redundant Rack"
+   }
+  },
+  {
+   "id": "scada_pri",
+   "label": "Primary SCADA Server",
+   "kind": "box",
+   "group": "SCADA Server Pair",
+   "metadata": {
+    "state": "Active Host"
+   }
+  },
+  {
+   "id": "scada_sec",
+   "label": "Standby SCADA Server",
+   "kind": "box",
+   "group": "SCADA Server Pair",
+   "metadata": {
+    "state": "Hot Standby"
+   }
+  },
+  {
+   "id": "hist_pri",
+   "label": "Primary Historian",
+   "kind": "box",
+   "group": "Historian Archive",
+   "metadata": {
+    "storage": "NVMe RAID"
+   }
+  },
+  {
+   "id": "hist_sec",
+   "label": "Replica Historian",
+   "kind": "box",
+   "group": "Historian Archive",
+   "metadata": {
+    "sync": "Async Stream"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "plc_main",
+   "source_label": "Plant Main PLC",
+   "target": "scada_pri",
+   "target_label": "Primary SCADA Server",
+   "protocol": "OPC UA :4840",
+   "label": "OPC UA :4840",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "plc_main",
+   "source_label": "Plant Main PLC",
+   "target": "scada_sec",
+   "target_label": "Standby SCADA Server",
+   "protocol": "OPC UA :4840",
+   "label": "OPC UA :4840",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "scada_pri",
+   "source_label": "Primary SCADA Server",
+   "target": "scada_sec",
+   "target_label": "Standby SCADA Server",
+   "protocol": "Heartbeat Sync",
+   "label": "Heartbeat Sync",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "scada_pri",
+   "source_label": "Primary SCADA Server",
+   "target": "hist_pri",
+   "target_label": "Primary Historian",
+   "protocol": "Tag Ingest",
+   "label": "Tag Ingest",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hist_pri",
+   "source_label": "Primary Historian",
+   "target": "hist_sec",
+   "target_label": "Replica Historian",
+   "protocol": "DB Replication",
+   "label": "DB Replication",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Control Network",
+   "children": [
+    "plc_main"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "SCADA Server Pair",
+   "children": [
+    "scada_pri",
+    "scada_sec"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Historian Archive",
+   "children": [
+    "hist_pri",
+    "hist_sec"
+   ],
+   "metadata": {}
+  }
+ ]
+}

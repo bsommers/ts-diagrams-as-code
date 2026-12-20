@@ -1,0 +1,153 @@
+{
+ "title": "Modular Edge Micro-Datacenter Container",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "env_sensors",
+   "label": "Environmental & Smoke Sensors",
+   "kind": "box",
+   "group": "Facilities Automation",
+   "metadata": {
+    "detection": "VESDA Laser Air"
+   }
+  },
+  {
+   "id": "fire_suppress",
+   "label": "Clean Agent Fire Extinguishing",
+   "kind": "box",
+   "group": "Facilities Automation",
+   "metadata": {
+    "agent": "Novec 1230"
+   }
+  },
+  {
+   "id": "ups_lithium",
+   "label": "Modular Lithium-Ion UPS (10kVA)",
+   "kind": "box",
+   "group": "Critical Power",
+   "metadata": {
+    "runtime": "45 Minutes"
+   }
+  },
+  {
+   "id": "hyperconverged",
+   "label": "3-Node Proxmox Micro-Cluster",
+   "kind": "box",
+   "group": "Compute & Virtualization",
+   "metadata": {
+    "storage": "Ceph Full Mesh"
+   }
+  },
+  {
+   "id": "cellular_oob",
+   "label": "5G Out-of-Band Gateway",
+   "kind": "box",
+   "group": "Remote Management",
+   "metadata": {
+    "failover": "Dual SIM Cellular"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "env_sensors",
+   "source_label": "Environmental & Smoke Sensors",
+   "target": "fire_suppress",
+   "target_label": "Clean Agent Fire Extinguishing",
+   "protocol": "Interlock Trigger",
+   "label": "Interlock Trigger",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ups_lithium",
+   "source_label": "Modular Lithium-Ion UPS (10kVA)",
+   "target": "hyperconverged",
+   "target_label": "3-Node Proxmox Micro-Cluster",
+   "protocol": "AC Power Feed",
+   "label": "AC Power Feed",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hyperconverged",
+   "source_label": "3-Node Proxmox Micro-Cluster",
+   "target": "cellular_oob",
+   "target_label": "5G Out-of-Band Gateway",
+   "protocol": "Remote IPMI Console",
+   "label": "Remote IPMI Console",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "env_sensors",
+   "source_label": "Environmental & Smoke Sensors",
+   "target": "cellular_oob",
+   "target_label": "5G Out-of-Band Gateway",
+   "protocol": "Telemetry Telemetry",
+   "label": "Telemetry Telemetry",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Facilities Automation",
+   "children": [
+    "env_sensors",
+    "fire_suppress"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Critical Power",
+   "children": [
+    "ups_lithium"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Compute & Virtualization",
+   "children": [
+    "hyperconverged"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Remote Management",
+   "children": [
+    "cellular_oob"
+   ],
+   "metadata": {}
+  }
+ ]
+}

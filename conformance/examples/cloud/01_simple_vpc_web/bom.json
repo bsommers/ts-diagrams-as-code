@@ -1,0 +1,173 @@
+{
+ "title": "Simple VPC Web Application",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "client",
+   "label": "Web Client",
+   "kind": "box",
+   "group": "Public Zone",
+   "metadata": {
+    "type": "Mobile/Browser"
+   }
+  },
+  {
+   "id": "alb",
+   "label": "Application LB",
+   "kind": "box",
+   "group": "Public Subnet",
+   "metadata": {
+    "layer": "Layer 7",
+    "protocol": "HTTPS"
+   }
+  },
+  {
+   "id": "web1",
+   "label": "Web Server 01",
+   "kind": "box",
+   "group": "Private App Subnet",
+   "metadata": {
+    "cpu": "2 vCPU",
+    "mem": "4GB"
+   }
+  },
+  {
+   "id": "web2",
+   "label": "Web Server 02",
+   "kind": "box",
+   "group": "Private App Subnet",
+   "metadata": {
+    "cpu": "2 vCPU",
+    "mem": "4GB"
+   }
+  },
+  {
+   "id": "db",
+   "label": "Primary PostgreSQL",
+   "kind": "box",
+   "group": "Private DB Subnet",
+   "metadata": {
+    "engine": "PostgreSQL 16",
+    "ha": "Multi-AZ"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "client",
+   "source_label": "Web Client",
+   "target": "alb",
+   "target_label": "Application LB",
+   "protocol": "HTTPS :443",
+   "label": "HTTPS :443",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "alb",
+   "source_label": "Application LB",
+   "target": "web1",
+   "target_label": "Web Server 01",
+   "protocol": "HTTP :8080",
+   "label": "HTTP :8080",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "alb",
+   "source_label": "Application LB",
+   "target": "web2",
+   "target_label": "Web Server 02",
+   "protocol": "HTTP :8080",
+   "label": "HTTP :8080",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "web1",
+   "source_label": "Web Server 01",
+   "target": "db",
+   "target_label": "Primary PostgreSQL",
+   "protocol": "TCP :5432",
+   "label": "TCP :5432",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "web2",
+   "source_label": "Web Server 02",
+   "target": "db",
+   "target_label": "Primary PostgreSQL",
+   "protocol": "TCP :5432",
+   "label": "TCP :5432",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Public Zone",
+   "children": [
+    "client"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Public Subnet",
+   "children": [
+    "alb"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Private App Subnet",
+   "children": [
+    "web1",
+    "web2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Private DB Subnet",
+   "children": [
+    "db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

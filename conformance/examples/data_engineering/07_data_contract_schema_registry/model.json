@@ -1,0 +1,296 @@
+{
+ "title": "Data Contract and Schema Registry Flow",
+ "theme": "paper",
+ "canvas": {
+  "width": 1310.0,
+  "height": 622.0
+ },
+ "elements": [
+  {
+   "id": "band_1",
+   "type": "Band",
+   "x": 40.0,
+   "y": 36.0,
+   "width": 1020.0,
+   "height": 210.66666666666666,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 90.0,
+   "width": 230.0,
+   "height": 76.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 340.0,
+   "y": 90.0,
+   "width": 190.0,
+   "height": 136.66666666666666,
+   "parent": "band_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 620.0,
+   "y": 90.0,
+   "width": 250.0,
+   "height": 76.0,
+   "parent": "band_1"
+  },
+  {
+   "id": "band_5",
+   "type": "Band",
+   "x": 40.0,
+   "y": 336.0,
+   "width": 1230.0,
+   "height": 250.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 390.0,
+   "width": 160.0,
+   "height": 56.0,
+   "parent": "band_5"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 260.0,
+   "y": 390.0,
+   "width": 160.0,
+   "height": 56.0,
+   "parent": "band_5"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 490.0,
+   "y": 390.0,
+   "width": 140.0,
+   "height": 56.0,
+   "parent": "band_5"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 390.0,
+   "width": 160.0,
+   "height": 56.0,
+   "parent": "band_5"
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 920.0,
+   "y": 390.0,
+   "width": 160.0,
+   "height": 56.0,
+   "parent": "band_5"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 510.0,
+   "width": 160.0,
+   "height": 56.0,
+   "parent": "band_5"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "PR",
+   "kind": "polyline",
+   "points": [
+    [
+     290.0,
+     128.0
+    ],
+    [
+     315.0,
+     128.0
+    ],
+    [
+     315.0,
+     158.33333333333331
+    ],
+    [
+     340.0,
+     158.33333333333331
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "register on merge",
+   "kind": "polyline",
+   "points": [
+    [
+     530.0,
+     158.33333333333331
+    ],
+    [
+     575.0,
+     158.33333333333331
+    ],
+    [
+     575.0,
+     128.0
+    ],
+    [
+     620.0,
+     128.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     220.0,
+     418.0
+    ],
+    [
+     260.0,
+     418.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "ID + payload",
+   "kind": "polyline",
+   "points": [
+    [
+     420.0,
+     418.0
+    ],
+    [
+     490.0,
+     418.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_9",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     630.0,
+     418.0
+    ],
+    [
+     700.0,
+     418.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_10",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     860.0,
+     418.0
+    ],
+    [
+     920.0,
+     418.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_11",
+   "label": "fails validation",
+   "kind": "polyline",
+   "points": [
+    [
+     780.0,
+     446.0
+    ],
+    [
+     780.0,
+     510.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_9",
+   "label": "get ID 42 (first use)",
+   "kind": "polyline",
+   "points": [
+    [
+     707.5,
+     166.0
+    ],
+    [
+     707.5,
+     278.0
+    ],
+    [
+     780.0,
+     278.0
+    ],
+    [
+     780.0,
+     390.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_4",
+   "label": "register / look up",
+   "kind": "polyline",
+   "points": [
+    [
+     340.0,
+     390.0
+    ],
+    [
+     340.0,
+     278.0
+    ],
+    [
+     645.0,
+     278.0
+    ],
+    [
+     645.0,
+     166.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

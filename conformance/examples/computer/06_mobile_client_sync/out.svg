@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 485" width="810" height="727.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-81A1C1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#81A1C1"/>
+    </marker>
+    <marker id="arrow-81A1C1-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#81A1C1"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#2E3440"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="325" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="76" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Mobile Client</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="235" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="326" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Cloud Endpoint</text>
+  </g>
+  <path d="M 145 200 L 145 230" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 145 290 L 145 320" fill="none" stroke="#81A1C1" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 205 350 L 270 350 L 270 170 L 335 170" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 395 200 L 395 230" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <g class="badge">
+  <rect x="90.32" y="206" width="109.36" height="18" rx="9" fill="#434C5E" />
+  <text x="145" y="218.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Local CRUD Queries</text>
+</g>
+  <g class="badge">
+  <rect x="96.14" y="296" width="97.72" height="18" rx="9" fill="#434C5E" />
+  <text x="145" y="308.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Queued Mutations</text>
+</g>
+  <g class="badge">
+  <rect x="213.37" y="251" width="113.26" height="18" rx="9" fill="#434C5E" />
+  <text x="270" y="263.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">TLS WebSocket Sync</text>
+</g>
+  <g class="badge">
+  <rect x="317.53" y="206" width="154.94" height="18" rx="9" fill="#434C5E" />
+  <text x="395" y="218.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Commit Resolved Transactions</text>
+</g>
+  <g id="mobile_app">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-mobile" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="10" y1="18" x2="14" y2="18" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="10" y1="5" x2="14" y2="5" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Field</tspan> <tspan x="145" dy="14.4">Technician App</tspan></text>
+  </g>
+  <g id="sqlite">
+    <rect x="85" y="230" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-database" transform="translate(133.6, 233.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 12 C 4 15 20 15 20 12" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 18 C 4 21 20 21 20 18" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="4" y1="6" x2="4" y2="18" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="20" y1="6" x2="20" y2="18" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="145" y="269.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Encrypted SQLite</tspan> <tspan x="145" dy="14.4">DB (SQLCipher)</tspan></text>
+  </g>
+  <g id="sync_mgr">
+    <rect x="85" y="320" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-workflow" transform="translate(133.6, 323.2) scale(0.95)">
+  <rect x="3" y="3" width="6" height="6" rx="1" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="15" y="3" width="6" height="6" rx="1" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="9" y="15" width="6" height="6" rx="1" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 6 9 V 12 H 12 V 15 M 18 9 V 12 H 12" fill="none" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="145" y="359.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Background</tspan> <tspan x="145" dy="14.4">Sync Engine</tspan></text>
+  </g>
+  <g id="ws_gateway">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-api_gateway" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 8 12 H 16 M 13 9 L 16 12 L 13 15" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">WebSocket</tspan> <tspan x="395" dy="14.4">Sync Gateway</tspan></text>
+  </g>
+  <g id="cloud_db">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-storage" transform="translate(383.6, 233.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 6 V 18 C 4 20 20 20 20 18 V 6" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 12 C 4 14 20 14 20 12" fill="none" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="395" y="269.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Master</tspan> <tspan x="395" dy="14.4">PostgreSQL DB</tspan></text>
+  </g>
+</svg>

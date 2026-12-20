@@ -1,0 +1,487 @@
+{
+ "title": "Data mesh and an SCD Type 2 dimension (schematic, illustrative data)",
+ "total_components": 45,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Operational\nsources",
+   "kind": "box",
+   "group": "Domain data products (contract + SLA each)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Orders** (Sales)\nfact_orders\nowner: Sales team",
+   "kind": "box",
+   "group": "Domain data products (contract + SLA each)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**Payments** (Finance)\nfact_payments\nowner: Finance team",
+   "kind": "box",
+   "group": "Domain data products (contract + SLA each)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**Customers** (CRM)\ndim_customer, SCD Type 2\nowner: CRM team",
+   "kind": "box",
+   "group": "Domain data products (contract + SLA each)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Ingest\nCDC + streams",
+   "kind": "box",
+   "group": "Self-serve platform",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Lakehouse storage\nIceberg tables",
+   "kind": "box",
+   "group": "Self-serve platform",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Catalog + lineage\nsearch, owners",
+   "kind": "box",
+   "group": "Self-serve platform",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "Compute\nSQL + Spark",
+   "kind": "box",
+   "group": "Self-serve platform",
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "PII masking\n+ retention",
+   "kind": "box",
+   "group": "Federated governance (policy as code)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "Schema contracts\n+ quality checks",
+   "kind": "box",
+   "group": "Federated governance (policy as code)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "Access control\n(per product)",
+   "kind": "box",
+   "group": "Federated governance (policy as code)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "Interoperability\nstandards",
+   "kind": "box",
+   "group": "Federated governance (policy as code)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "BI dashboards",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "ML features",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "Data apps",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "customer_sk",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_21",
+   "label": "customer_id",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_22",
+   "label": "tier",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_23",
+   "label": "valid_from",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_24",
+   "label": "valid_to",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_25",
+   "label": "is_current",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_26",
+   "label": "1",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_27",
+   "label": "C-1001",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_28",
+   "label": "Silver",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_29",
+   "label": "2023-01-15",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_30",
+   "label": "2024-03-01",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_31",
+   "label": "false",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_32",
+   "label": "2",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_33",
+   "label": "C-1001",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_34",
+   "label": "Gold",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_35",
+   "label": "2024-03-01",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_36",
+   "label": "2025-06-10",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_37",
+   "label": "false",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_38",
+   "label": "3",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_39",
+   "label": "C-1001",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_40",
+   "label": "Platinum",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_41",
+   "label": "2025-06-10",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_42",
+   "label": "9999-12-31",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_43",
+   "label": "true",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_44",
+   "label": "4",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_45",
+   "label": "C-1002",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_46",
+   "label": "Silver",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_47",
+   "label": "2024-02-20",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_48",
+   "label": "9999-12-31",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_49",
+   "label": "true",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Operational\nsources",
+   "target": "shape_3",
+   "target_label": "**Orders** (Sales)\nfact_orders\nowner: Sales team",
+   "protocol": "CDC / events",
+   "label": "CDC / events",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Orders** (Sales)\nfact_orders\nowner: Sales team",
+   "target": "shape_8",
+   "target_label": "Lakehouse storage\nIceberg tables",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Payments** (Finance)\nfact_payments\nowner: Finance team",
+   "target": "shape_8",
+   "target_label": "Lakehouse storage\nIceberg tables",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**Customers** (CRM)\ndim_customer, SCD Type 2\nowner: CRM team",
+   "target": "shape_8",
+   "target_label": "Lakehouse storage\nIceberg tables",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Ingest\nCDC + streams",
+   "target": "shape_8",
+   "target_label": "Lakehouse storage\nIceberg tables",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Lakehouse storage\nIceberg tables",
+   "target": "shape_9",
+   "target_label": "Catalog + lineage\nsearch, owners",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "Catalog + lineage\nsearch, owners",
+   "target": "shape_10",
+   "target_label": "Compute\nSQL + Spark",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Compute\nSQL + Spark",
+   "target": "shape_16",
+   "target_label": "BI dashboards",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_1",
+   "label": "Domain data products (contract + SLA each)",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "shape_5"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_6",
+   "label": "Self-serve platform",
+   "children": [
+    "shape_7",
+    "shape_8",
+    "shape_9",
+    "shape_10"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_11",
+   "label": "Federated governance (policy as code)",
+   "children": [
+    "shape_12",
+    "shape_13",
+    "shape_14",
+    "shape_15"
+   ],
+   "metadata": {}
+  }
+ ]
+}

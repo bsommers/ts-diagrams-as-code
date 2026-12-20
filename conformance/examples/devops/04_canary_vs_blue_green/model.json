@@ -1,0 +1,421 @@
+{
+ "title": "Progressive Delivery: Blue-Green Cutover vs Canary Rollout",
+ "theme": "nord",
+ "canvas": {
+  "width": 820.0,
+  "height": 1125.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 40.0,
+   "y": 60.0,
+   "width": 740.0,
+   "height": 420.0,
+   "parent": null
+  },
+  {
+   "id": "bg_users",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 120.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "bg_router",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 260.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 335.0,
+   "y": 120.0,
+   "width": 240.0,
+   "height": 145.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "blue_app",
+   "type": "Shape",
+   "x": 360.0,
+   "y": 180.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 335.0,
+   "y": 310.0,
+   "width": 240.0,
+   "height": 145.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "green_app",
+   "type": "Shape",
+   "x": 360.0,
+   "y": 370.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "bg_db",
+   "type": "Shape",
+   "x": 635.0,
+   "y": 255.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "text_4",
+   "type": "Text",
+   "x": 65.0,
+   "y": 360.0,
+   "width": 138.16064453125,
+   "height": 27.5,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 40.0,
+   "y": 560.0,
+   "width": 740.0,
+   "height": 505.0,
+   "parent": null
+  },
+  {
+   "id": "cn_users",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 620.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "cn_router",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 760.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 335.0,
+   "y": 620.0,
+   "width": 240.0,
+   "height": 145.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "stable_app",
+   "type": "Shape",
+   "x": 360.0,
+   "y": 680.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 335.0,
+   "y": 810.0,
+   "width": 240.0,
+   "height": 145.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "canary_app",
+   "type": "Shape",
+   "x": 360.0,
+   "y": 870.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "analysis",
+   "type": "Shape",
+   "x": 635.0,
+   "y": 840.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "controller",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 980.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  }
+ ],
+ "edges": [
+  {
+   "source": "bg_users",
+   "target": "bg_router",
+   "label": "requests",
+   "kind": "polyline",
+   "points": [
+    [
+     125.0,
+     180.0
+    ],
+    [
+     125.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "bg_router",
+   "target": "blue_app",
+   "label": "100%",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     290.0
+    ],
+    [
+     272.5,
+     290.0
+    ],
+    [
+     272.5,
+     210.0
+    ],
+    [
+     360.0,
+     210.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "bg_router",
+   "target": "green_app",
+   "label": "0%, smoke tests only",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     290.0
+    ],
+    [
+     272.5,
+     290.0
+    ],
+    [
+     272.5,
+     400.0
+    ],
+    [
+     360.0,
+     400.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "blue_app",
+   "target": "bg_db",
+   "label": "SQL",
+   "kind": "polyline",
+   "points": [
+    [
+     550.0,
+     210.0
+    ],
+    [
+     592.5,
+     210.0
+    ],
+    [
+     592.5,
+     285.0
+    ],
+    [
+     635.0,
+     285.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "green_app",
+   "target": "bg_db",
+   "label": "SQL",
+   "kind": "polyline",
+   "points": [
+    [
+     550.0,
+     400.0
+    ],
+    [
+     592.5,
+     400.0
+    ],
+    [
+     592.5,
+     285.0
+    ],
+    [
+     635.0,
+     285.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cn_users",
+   "target": "cn_router",
+   "label": "requests",
+   "kind": "polyline",
+   "points": [
+    [
+     125.0,
+     680.0
+    ],
+    [
+     125.0,
+     760.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cn_router",
+   "target": "stable_app",
+   "label": "90%",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     790.0
+    ],
+    [
+     272.5,
+     790.0
+    ],
+    [
+     272.5,
+     710.0
+    ],
+    [
+     360.0,
+     710.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cn_router",
+   "target": "canary_app",
+   "label": "10%",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     790.0
+    ],
+    [
+     272.5,
+     790.0
+    ],
+    [
+     272.5,
+     900.0
+    ],
+    [
+     360.0,
+     900.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "canary_app",
+   "target": "analysis",
+   "label": "SLI queries",
+   "kind": "polyline",
+   "points": [
+    [
+     550.0,
+     900.0
+    ],
+    [
+     592.5,
+     900.0
+    ],
+    [
+     592.5,
+     870.0
+    ],
+    [
+     635.0,
+     870.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "analysis",
+   "target": "controller",
+   "label": "pass / fail",
+   "kind": "polyline",
+   "points": [
+    [
+     695.0,
+     900.0
+    ],
+    [
+     695.0,
+     1010.0
+    ],
+    [
+     185.0,
+     1010.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "controller",
+   "target": "cn_router",
+   "label": "set weight or abort",
+   "kind": "polyline",
+   "points": [
+    [
+     125.0,
+     980.0
+    ],
+    [
+     125.0,
+     820.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

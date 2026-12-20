@@ -1,0 +1,343 @@
+{
+ "title": "Variational autoencoder",
+ "theme": "paper",
+ "canvas": {
+  "width": 1209.0,
+  "height": 676.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 15.0,
+   "y": 188.0,
+   "width": 130.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_2",
+   "type": "Polygon",
+   "x": 165.0,
+   "y": 140.0,
+   "width": 170.0,
+   "height": 160.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 430.0,
+   "y": 134.0,
+   "width": 100.0,
+   "height": 52.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 430.0,
+   "y": 254.0,
+   "width": 100.0,
+   "height": 52.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 630.0,
+   "y": 188.0,
+   "width": 100.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 615.0,
+   "y": 330.0,
+   "width": 130.0,
+   "height": 40.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_7",
+   "type": "Polygon",
+   "x": 815.0,
+   "y": 140.0,
+   "width": 170.0,
+   "height": 160.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 1055.0,
+   "y": 188.0,
+   "width": 130.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "text_9",
+   "type": "Text",
+   "x": 580.2215779079861,
+   "y": 133.75,
+   "width": 199.55684418402777,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 655.0,
+   "y": 432.0,
+   "width": 330.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 95.0,
+   "y": 425.0,
+   "width": 470.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 400.7590940451389,
+   "y": 530.0,
+   "width": 358.4818119097221,
+   "height": 19.20776,
+   "parent": null
+  },
+  {
+   "id": "caption_13",
+   "type": "Caption",
+   "x": 306.95361328125,
+   "y": 577.20776,
+   "width": 586.0927734375,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "polygon_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     220.0
+    ],
+    [
+     165.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "polygon_2",
+   "target": "shape_3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     335.0,
+     188.0
+    ],
+    [
+     382.5,
+     188.0
+    ],
+    [
+     382.5,
+     160.0
+    ],
+    [
+     430.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 6.0
+  },
+  {
+   "source": "polygon_2",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     335.0,
+     252.0
+    ],
+    [
+     382.5,
+     252.0
+    ],
+    [
+     382.5,
+     280.0
+    ],
+    [
+     430.0,
+     280.0
+    ]
+   ],
+   "corner_radius": 6.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     530.0,
+     160.0
+    ],
+    [
+     580.0,
+     160.0
+    ],
+    [
+     580.0,
+     207.2
+    ],
+    [
+     630.0,
+     207.2
+    ]
+   ],
+   "corner_radius": 6.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "$\\sigma = e^{\\log\\sigma^2 / 2}$",
+   "kind": "polyline",
+   "points": [
+    [
+     530.0,
+     280.0
+    ],
+    [
+     580.0,
+     280.0
+    ],
+    [
+     580.0,
+     232.8
+    ],
+    [
+     630.0,
+     232.8
+    ]
+   ],
+   "corner_radius": 6.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_5",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     680.0,
+     330.0
+    ],
+    [
+     680.0,
+     252.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "polygon_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     730.0,
+     220.0
+    ],
+    [
+     815.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "polygon_7",
+   "target": "shape_8",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     985.0,
+     220.0
+    ],
+    [
+     1055.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_10",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1120.0,
+     252.0
+    ],
+    [
+     1120.0,
+     460.0
+    ],
+    [
+     985.0,
+     460.0
+    ]
+   ],
+   "corner_radius": 8.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_11",
+   "label": "$\\mu$, $\\log\\sigma^2$",
+   "kind": "polyline",
+   "points": [
+    [
+     480.0,
+     306.0
+    ],
+    [
+     480.0,
+     365.5
+    ],
+    [
+     471.0,
+     365.5
+    ],
+    [
+     471.0,
+     425.0
+    ]
+   ],
+   "corner_radius": 8.0
+  }
+ ]
+}

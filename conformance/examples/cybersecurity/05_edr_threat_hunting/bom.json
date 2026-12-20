@@ -1,0 +1,214 @@
+{
+ "title": "Endpoint Detection & Threat Hunting Grid",
+ "total_components": 7,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "win_host",
+   "label": "Finance Desktop",
+   "kind": "box",
+   "group": "Managed Endpoints",
+   "metadata": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "linux_srv",
+   "label": "Production Server",
+   "kind": "box",
+   "group": "Managed Endpoints",
+   "metadata": {
+    "os": "RHEL 9"
+   }
+  },
+  {
+   "id": "mac_host",
+   "label": "Executive Laptop",
+   "kind": "box",
+   "group": "Managed Endpoints",
+   "metadata": {
+    "os": "macOS Sonoma"
+   }
+  },
+  {
+   "id": "sensor_hub",
+   "label": "Telemetry Ingestion",
+   "kind": "box",
+   "group": "Threat Analytics Engine",
+   "metadata": {
+    "protocol": "gRPC Streaming"
+   }
+  },
+  {
+   "id": "mitre_engine",
+   "label": "ATT&CK Correlator",
+   "kind": "box",
+   "group": "Threat Analytics Engine",
+   "metadata": {
+    "rules": "Behavioral Heuristics"
+   }
+  },
+  {
+   "id": "analyst_ws",
+   "label": "Threat Hunter Console",
+   "kind": "box",
+   "group": "Security Operations",
+   "metadata": {
+    "role": "Lead Investigator"
+   }
+  },
+  {
+   "id": "quarantine",
+   "label": "Host Isolation Action",
+   "kind": "box",
+   "group": "Security Operations",
+   "metadata": {
+    "status": "Isolated at NIC"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "win_host",
+   "source_label": "Finance Desktop",
+   "target": "sensor_hub",
+   "target_label": "Telemetry Ingestion",
+   "protocol": "Process Events",
+   "label": "Process Events",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "linux_srv",
+   "source_label": "Production Server",
+   "target": "sensor_hub",
+   "target_label": "Telemetry Ingestion",
+   "protocol": "Auditd Telemetry",
+   "label": "Auditd Telemetry",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "mac_host",
+   "source_label": "Executive Laptop",
+   "target": "sensor_hub",
+   "target_label": "Telemetry Ingestion",
+   "protocol": "Endpoint Events",
+   "label": "Endpoint Events",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sensor_hub",
+   "source_label": "Telemetry Ingestion",
+   "target": "mitre_engine",
+   "target_label": "ATT&CK Correlator",
+   "protocol": "Structured Events",
+   "label": "Structured Events",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "mitre_engine",
+   "source_label": "ATT&CK Correlator",
+   "target": "analyst_ws",
+   "target_label": "Threat Hunter Console",
+   "protocol": "TTP Incident",
+   "label": "TTP Incident",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "analyst_ws",
+   "source_label": "Threat Hunter Console",
+   "target": "quarantine",
+   "target_label": "Host Isolation Action",
+   "protocol": "Execute Containment",
+   "label": "Execute Containment",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "quarantine",
+   "source_label": "Host Isolation Action",
+   "target": "win_host",
+   "target_label": "Finance Desktop",
+   "protocol": "Isolate NIC",
+   "label": "Isolate NIC",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Managed Endpoints",
+   "children": [
+    "win_host",
+    "linux_srv",
+    "mac_host"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Threat Analytics Engine",
+   "children": [
+    "sensor_hub",
+    "mitre_engine"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Security Operations",
+   "children": [
+    "analyst_ws",
+    "quarantine"
+   ],
+   "metadata": {}
+  }
+ ]
+}

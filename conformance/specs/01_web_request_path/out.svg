@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1131 382" width="1696.5" height="573">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#000000"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <path d="M 190 167.22 L 280.01 167.22" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arrow)" />
+  <path d="M 410.01 167.22 L 500.03 167.22" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arrow)" />
+  <path d="M 630.03 167.22 L 720.04 167.22" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arrow)" />
+  <path d="M 850.04 167.22 L 895.05 167.22 L 895.05 110 L 940.06 110" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,5" marker-end="url(#arrow)" />
+  <path d="M 850.04 167.22 L 895.05 167.22 L 895.05 217.22 L 940.06 217.22" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="210.62" y="158.22" width="48.78" height="18" rx="9" fill="#FFFFFF" />
+  <text x="235.01" y="170.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" text-anchor="middle">HTTPS</text>
+</g>
+  <g class="badge">
+  <rect x="422.01" y="158.22" width="66.01" height="18" rx="9" fill="#FFFFFF" />
+  <text x="455.02" y="170.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" text-anchor="middle">cache miss</text>
+</g>
+  <g class="badge">
+  <rect x="876.77" y="129.61" width="36.56" height="18" rx="9" fill="#FFFFFF" />
+  <text x="895.05" y="142.05" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" text-anchor="middle">GET</text>
+</g>
+  <g class="badge">
+  <rect x="877.05" y="183.22" width="36.01" height="18" rx="9" fill="#FFFFFF" />
+  <text x="895.05" y="195.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" text-anchor="middle">SQL</text>
+</g>
+  <g id="user">
+    <rect x="60" y="137.22" width="130" height="60" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1" />
+    <g class="icon icon-laptop" transform="translate(113.6, 147.02) scale(0.95)">
+  <rect x="4" y="5" width="16" height="11" rx="1" fill="none" stroke="#000000" stroke-width="2"/>
+  <path d="M 2 19 H 22 L 20 16 H 4 Z" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="125" y="184.09" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Browser</text>
+  </g>
+  <g id="cdn">
+    <rect x="280.01" y="137.22" width="130" height="60" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1" />
+    <g class="icon icon-cdn" transform="translate(333.61, 147.02) scale(0.95)">
+  <circle cx="12" cy="12" r="9" fill="none" stroke="#000000" stroke-width="2"/>
+  <ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="#000000" stroke-width="2"/>
+  <line x1="3" y1="12" x2="21" y2="12" stroke="#000000" stroke-width="2"/>
+</g>
+    <text x="345.01" y="184.09" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">CDN edge</text>
+  </g>
+  <g id="lb">
+    <rect x="500.03" y="137.22" width="130" height="60" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1" />
+    <g class="icon icon-load_balancer" transform="translate(553.63, 147.02) scale(0.95)">
+  <rect x="3" y="10" width="5" height="5" rx="1" fill="none" stroke="#000000" stroke-width="2"/>
+  <line x1="8" y1="12.5" x2="13" y2="12.5" stroke="#000000" stroke-width="2"/>
+  <line x1="13" y1="6" x2="13" y2="19" stroke="#000000" stroke-width="2"/>
+  <line x1="13" y1="6" x2="16" y2="6" stroke="#000000" stroke-width="2"/>
+  <line x1="13" y1="12.5" x2="16" y2="12.5" stroke="#000000" stroke-width="2"/>
+  <line x1="13" y1="19" x2="16" y2="19" stroke="#000000" stroke-width="2"/>
+  <rect x="16" y="4.5" width="5" height="3" rx="0.5" fill="none" stroke="#000000" stroke-width="2"/>
+  <rect x="16" y="11" width="5" height="3" rx="0.5" fill="none" stroke="#000000" stroke-width="2"/>
+  <rect x="16" y="17.5" width="5" height="3" rx="0.5" fill="none" stroke="#000000" stroke-width="2"/>
+</g>
+    <text x="565.03" y="184.09" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Load balancer</text>
+  </g>
+  <g id="api">
+    <rect x="720.04" y="137.22" width="130" height="60" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1" />
+    <g class="icon icon-server" transform="translate(773.64, 147.02) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#000000" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#000000" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#000000"/>
+  <circle cx="9" cy="7" r="1" fill="#000000"/>
+  <circle cx="6" cy="17" r="1" fill="#000000"/>
+  <circle cx="9" cy="17" r="1" fill="#000000"/>
+</g>
+    <text x="785.04" y="184.09" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">API service</text>
+  </g>
+  <g id="cache">
+    <path d="M 940.06 92 A 65 12 0 0 1 1070.06 92 L 1070.06 128 A 65 12 0 0 1 940.06 128 Z" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<ellipse cx="1005.06" cy="92" rx="65" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+    <text x="1005.06" y="123.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Cache</text>
+  </g>
+  <g id="db">
+    <path d="M 940.06 192 L 940.06 242.43 A 65 12 0 0 0 1070.06 242.43 L 1070.06 192 A 65 12 0 0 1 940.06 192 Z" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<path d="M 940.06 208.81 A 65 12 0 0 0 1070.06 208.81" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M 940.06 225.62 A 65 12 0 0 0 1070.06 225.62" fill="none" stroke="#000000" stroke-width="1"/>
+<ellipse cx="1005.06" cy="192" rx="65" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+    <rect class="label-plate" x="975.44" y="204.22" width="59.23" height="44" rx="3" fill="#FFFFFF" />
+    <g class="icon icon-database" transform="translate(993.06, 207.22) scale(1)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#000000" stroke-width="2"/>
+  <path d="M 4 12 C 4 15 20 15 20 12" fill="none" stroke="#000000" stroke-width="2"/>
+  <path d="M 4 18 C 4 21 20 21 20 18" fill="none" stroke="#000000" stroke-width="2"/>
+  <line x1="4" y1="6" x2="4" y2="18" stroke="#000000" stroke-width="2"/>
+  <line x1="20" y1="6" x2="20" y2="18" stroke="#000000" stroke-width="2"/>
+</g>
+    <text x="1005.06" y="242.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">Orders DB</text>
+  </g>
+  <g id="caption_7">
+    <text x="353.67" y="296.97" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="63.34" lengthAdjust="spacingAndGlyphs">Figure 1:</text>
+    <text x="417.01" y="296.97" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="359.38" lengthAdjust="spacingAndGlyphs"> a request reaches the database only on a cache miss</text>
+  </g>
+</svg>

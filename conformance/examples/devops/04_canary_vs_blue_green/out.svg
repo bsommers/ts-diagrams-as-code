@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1125" width="1230" height="1687.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-81A1C1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#81A1C1"/>
+    </marker>
+    <marker id="arrow-81A1C1-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#81A1C1"/>
+    </marker>
+    <marker id="arrow-D08770" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D08770"/>
+    </marker>
+    <marker id="arrow-D08770-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#D08770"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#2E3440"/>
+  <g id="group_1">
+    <rect x="40" y="60" width="740" height="420" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="56" y="84" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Blue-green: two full environments, one switch</text>
+  </g>
+  <g id="group_5">
+    <rect x="40" y="560" width="740" height="505" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="56" y="584" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Canary: a small slice of traffic, promoted by metrics</text>
+  </g>
+  <g id="group_2">
+    <rect x="335" y="120" width="240" height="145" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="351" y="144" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Blue (v1, live)</text>
+  </g>
+  <g id="group_3">
+    <rect x="335" y="310" width="240" height="145" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="351" y="334" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Green (v2, standby)</text>
+  </g>
+  <g id="group_6">
+    <rect x="335" y="620" width="240" height="145" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="351" y="644" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Stable ReplicaSet (v1)</text>
+  </g>
+  <g id="group_7">
+    <rect x="335" y="810" width="240" height="145" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="351" y="834" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Canary ReplicaSet (v2)</text>
+  </g>
+  <path d="M 125 180 L 125 260" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 185 290 L 272.5 290 L 272.5 210 L 360 210" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 185 290 L 272.5 290 L 272.5 400 L 360 400" fill="none" stroke="#81A1C1" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 550 210 L 592.5 210 L 592.5 285 L 635 285" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 550 400 L 592.5 400 L 592.5 285 L 635 285" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 125 680 L 125 760" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 185 790 L 272.5 790 L 272.5 710 L 360 710" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 185 790 L 272.5 790 L 272.5 900 L 360 900" fill="none" stroke="#D08770" stroke-width="2" marker-end="url(#arrow-D08770)" />
+  <path d="M 550 900 L 592.5 900 L 592.5 870 L 635 870" fill="none" stroke="#81A1C1" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 695 900 L 695 1010 L 185 1010" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 125 980 L 125 820" fill="none" stroke="#D08770" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-D08770)" />
+  <g class="badge">
+  <rect x="97.82" y="211" width="54.35" height="18" rx="9" fill="#434C5E" />
+  <text x="125" y="223.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">requests</text>
+</g>
+  <g class="badge">
+  <rect x="251.71" y="241" width="41.58" height="18" rx="9" fill="#434C5E" />
+  <text x="272.5" y="253.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">100%</text>
+</g>
+  <g class="badge">
+  <rect x="217.26" y="336" width="110.48" height="18" rx="9" fill="#434C5E" />
+  <text x="272.5" y="348.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">0%, smoke tests only</text>
+</g>
+  <g class="badge">
+  <rect x="574.5" y="238.5" width="36.01" height="18" rx="9" fill="#434C5E" />
+  <text x="592.5" y="250.94" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">SQL</text>
+</g>
+  <g class="badge">
+  <rect x="574.5" y="333.5" width="36.01" height="18" rx="9" fill="#434C5E" />
+  <text x="592.5" y="345.94" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">SQL</text>
+</g>
+  <g class="badge">
+  <rect x="97.82" y="711" width="54.35" height="18" rx="9" fill="#434C5E" />
+  <text x="125" y="723.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">requests</text>
+</g>
+  <g class="badge">
+  <rect x="254.49" y="741" width="36.01" height="18" rx="9" fill="#434C5E" />
+  <text x="272.5" y="753.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">90%</text>
+</g>
+  <g class="badge">
+  <rect x="254.49" y="836" width="36.01" height="18" rx="9" fill="#434C5E" />
+  <text x="272.5" y="848.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">10%</text>
+</g>
+  <g class="badge">
+  <rect x="559.21" y="876" width="66.59" height="18" rx="9" fill="#434C5E" />
+  <text x="592.5" y="888.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">SLI queries</text>
+</g>
+  <g class="badge">
+  <rect x="665.88" y="946" width="58.24" height="18" rx="9" fill="#434C5E" />
+  <text x="695" y="958.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">pass / fail</text>
+</g>
+  <g class="badge">
+  <rect x="75.87" y="891" width="98.27" height="18" rx="9" fill="#434C5E" />
+  <text x="125" y="903.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">set weight or abort</text>
+</g>
+  <g id="bg_users">
+    <rect x="65" y="120" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(113.6, 129.8) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="125" y="166.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Users</text>
+  </g>
+  <g id="bg_router">
+    <rect x="65" y="260" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-load_balancer" transform="translate(113.6, 263.2) scale(0.95)">
+  <rect x="3" y="10" width="5" height="5" rx="1" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="8" y1="12.5" x2="13" y2="12.5" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="13" y1="6" x2="13" y2="19" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="13" y1="6" x2="16" y2="6" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="13" y1="12.5" x2="16" y2="12.5" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="13" y1="19" x2="16" y2="19" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="16" y="4.5" width="5" height="3" rx="0.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="16" y="11" width="5" height="3" rx="0.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="16" y="17.5" width="5" height="3" rx="0.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="125" y="299.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="125" dy="0">Router / Load</tspan> <tspan x="125" dy="14.4">Balancer</tspan></text>
+  </g>
+  <g id="blue_app">
+    <rect x="360" y="180" width="190" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-container" transform="translate(443.6, 189.8) scale(0.95)">
+  <path d="M 3 7 L 12 2 L 21 7 L 12 12 Z M 3 7 V 16 L 12 21 V 12 M 21 7 V 16 L 12 21" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="455" y="226.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">v1 Application Pods</text>
+  </g>
+  <g id="green_app">
+    <rect x="360" y="370" width="190" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-container" transform="translate(443.6, 379.8) scale(0.95)">
+  <path d="M 3 7 L 12 2 L 21 7 L 12 12 Z M 3 7 V 16 L 12 21 V 12 M 21 7 V 16 L 12 21" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="455" y="416.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">v2 Application Pods</text>
+  </g>
+  <g id="bg_db">
+    <rect x="635" y="255" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-database" transform="translate(683.6, 264.8) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 12 C 4 15 20 15 20 12" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 4 18 C 4 21 20 21 20 18" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="4" y1="6" x2="4" y2="18" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="20" y1="6" x2="20" y2="18" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="695" y="301.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Shared Database</text>
+  </g>
+  <g id="text_4">
+    <text x="65" y="370.66" text-anchor="start" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-style="italic"><tspan x="65" dy="0">Rollback is the same switch,</tspan> <tspan x="65" dy="13.75">flipped back to blue.</tspan></text>
+  </g>
+  <g id="cn_users">
+    <rect x="65" y="620" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(113.6, 629.8) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="125" y="666.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Users</text>
+  </g>
+  <g id="cn_router">
+    <rect x="65" y="760" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-load_balancer" transform="translate(113.6, 763.2) scale(0.95)">
+  <rect x="3" y="10" width="5" height="5" rx="1" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="8" y1="12.5" x2="13" y2="12.5" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="13" y1="6" x2="13" y2="19" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="13" y1="6" x2="16" y2="6" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="13" y1="12.5" x2="16" y2="12.5" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="13" y1="19" x2="16" y2="19" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="16" y="4.5" width="5" height="3" rx="0.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="16" y="11" width="5" height="3" rx="0.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="16" y="17.5" width="5" height="3" rx="0.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="125" y="799.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="125" dy="0">Ingress with</tspan> <tspan x="125" dy="14.4">Weighted Routing</tspan></text>
+  </g>
+  <g id="stable_app">
+    <rect x="360" y="680" width="190" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-container" transform="translate(443.6, 689.8) scale(0.95)">
+  <path d="M 3 7 L 12 2 L 21 7 L 12 12 Z M 3 7 V 16 L 12 21 V 12 M 21 7 V 16 L 12 21" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="455" y="726.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">v1 Pods</text>
+  </g>
+  <g id="canary_app">
+    <rect x="360" y="870" width="190" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-container" transform="translate(443.6, 879.8) scale(0.95)">
+  <path d="M 3 7 L 12 2 L 21 7 L 12 12 Z M 3 7 V 16 L 12 21 V 12 M 21 7 V 16 L 12 21" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="455" y="916.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">v2 Pods</text>
+  </g>
+  <g id="analysis">
+    <rect x="635" y="840" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-analytics" transform="translate(683.6, 849.8) scale(0.95)">
+  <line x1="4" y1="20" x2="20" y2="20" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="4" y1="4" x2="4" y2="20" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <rect x="7" y="12" width="3" height="8" rx="0.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="12" y="8" width="3" height="12" rx="0.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="17" y="4" width="3" height="16" rx="0.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="695" y="886.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Metric Analysis</text>
+  </g>
+  <g id="controller">
+    <rect x="65" y="980" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-kubernetes" transform="translate(113.6, 989.8) scale(0.95)">
+  <circle cx="12" cy="12" r="4" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 12 2 V 8 M 12 16 V 22 M 2 12 H 8 M 16 12 H 22 M 5 5 L 9 9 M 15 15 L 19 19 M 19 5 L 15 9 M 9 15 L 5 19" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="125" y="1026.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Rollout Controller</text>
+  </g>
+</svg>

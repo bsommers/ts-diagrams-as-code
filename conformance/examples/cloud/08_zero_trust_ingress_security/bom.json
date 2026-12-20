@@ -1,0 +1,219 @@
+{
+ "title": "Zero-Trust Perimeter & DMZ Security Ingress",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "internet",
+   "label": "External Traffic",
+   "kind": "box",
+   "group": "Untrusted Zone",
+   "metadata": {
+    "origin": "Public Internet"
+   }
+  },
+  {
+   "id": "waf",
+   "label": "Edge Cloud WAF",
+   "kind": "box",
+   "group": "Perimeter Zone",
+   "metadata": {
+    "ddos": "L3-L7 Defense"
+   }
+  },
+  {
+   "id": "fw_app",
+   "label": "Stateful NGFW Appliance",
+   "kind": "box",
+   "group": "DMZ Boundary",
+   "metadata": {
+    "ips": "Snort Engine"
+   }
+  },
+  {
+   "id": "dmz_proxy",
+   "label": "DMZ Reverse Proxy",
+   "kind": "box",
+   "group": "DMZ Zone",
+   "metadata": {
+    "tls": "Terminate mTLS"
+   }
+  },
+  {
+   "id": "auth_idp",
+   "label": "Enterprise IdP Okta",
+   "kind": "box",
+   "group": "Identity Provider",
+   "metadata": {
+    "mfa": "FIDO2"
+   }
+  },
+  {
+   "id": "backend",
+   "label": "Private App Cluster",
+   "kind": "box",
+   "group": "Internal Trust Zone",
+   "metadata": {
+    "subnet": "10.0.10.0/24"
+   }
+  },
+  {
+   "id": "vault",
+   "label": "HashiCorp Vault",
+   "kind": "box",
+   "group": "Internal Trust Zone",
+   "metadata": {
+    "keys": "Hardware HSM"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "internet",
+   "source_label": "External Traffic",
+   "target": "waf",
+   "target_label": "Edge Cloud WAF",
+   "protocol": "HTTPS Ingress",
+   "label": "HTTPS Ingress",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "waf",
+   "source_label": "Edge Cloud WAF",
+   "target": "fw_app",
+   "target_label": "Stateful NGFW Appliance",
+   "protocol": "Sanitized Packets",
+   "label": "Sanitized Packets",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fw_app",
+   "source_label": "Stateful NGFW Appliance",
+   "target": "dmz_proxy",
+   "target_label": "DMZ Reverse Proxy",
+   "protocol": "Forward to DMZ",
+   "label": "Forward to DMZ",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dmz_proxy",
+   "source_label": "DMZ Reverse Proxy",
+   "target": "auth_idp",
+   "target_label": "Enterprise IdP Okta",
+   "protocol": "Verify JWT",
+   "label": "Verify JWT",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dmz_proxy",
+   "source_label": "DMZ Reverse Proxy",
+   "target": "backend",
+   "target_label": "Private App Cluster",
+   "protocol": "Internal mTLS",
+   "label": "Internal mTLS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "backend",
+   "source_label": "Private App Cluster",
+   "target": "vault",
+   "target_label": "HashiCorp Vault",
+   "protocol": "Fetch Secret",
+   "label": "Fetch Secret",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Untrusted Zone",
+   "children": [
+    "internet"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Perimeter Zone",
+   "children": [
+    "waf"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "DMZ Boundary",
+   "children": [
+    "fw_app"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "DMZ Zone",
+   "children": [
+    "dmz_proxy"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Identity Provider",
+   "children": [
+    "auth_idp"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Internal Trust Zone",
+   "children": [
+    "backend",
+    "vault"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "title": "PCR cycle and thermocycler trace",
+ "total_components": 3,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**1  Denaturation**\n95 °C, 15-30 s",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "**2  Annealing**\n55-65 °C, 15-30 s",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_30",
+   "label": "**3  Extension**\n72 °C, about 1 min per kb",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "point_37",
+   "source_label": "point_37",
+   "target": "point_38",
+   "target_label": "point_38",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#2E6B3F",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_39",
+   "source_label": "point_39",
+   "target": "point_40",
+   "target_label": "point_40",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#2E6B3F",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_1",
+   "source_label": "**1  Denaturation**\n95 °C, 15-30 s",
+   "target": "shape_20",
+   "target_label": "**2  Annealing**\n55-65 °C, 15-30 s",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_20",
+   "source_label": "**2  Annealing**\n55-65 °C, 15-30 s",
+   "target": "shape_30",
+   "target_label": "**3  Extension**\n72 °C, about 1 min per kb",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_30",
+   "source_label": "**3  Extension**\n72 °C, about 1 min per kb",
+   "target": "shape_1",
+   "target_label": "**1  Denaturation**\n95 °C, 15-30 s",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F2F57",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_47",
+   "source_label": "point_47",
+   "target": "point_48",
+   "target_label": "point_48",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_49",
+   "source_label": "point_49",
+   "target": "point_50",
+   "target_label": "point_50",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

@@ -1,0 +1,539 @@
+{
+ "title": "Lakehouse Medallion Architecture, Bronze to Gold",
+ "theme": "emerald",
+ "canvas": {
+  "width": 1770.0,
+  "height": 745.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 210.0,
+   "height": 399.0,
+   "parent": null
+  },
+  {
+   "id": "iot",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 160.0,
+   "height": 78.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "oltp",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 258.0,
+   "width": 160.0,
+   "height": 78.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "saas",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 376.0,
+   "width": 160.0,
+   "height": 78.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 330.0,
+   "y": 80.0,
+   "width": 210.0,
+   "height": 399.0,
+   "parent": null
+  },
+  {
+   "id": "stream",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 140.0,
+   "width": 160.0,
+   "height": 78.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "cdc",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 258.0,
+   "width": 160.0,
+   "height": 78.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "batch",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 376.0,
+   "width": 160.0,
+   "height": 78.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 600.0,
+   "y": 80.0,
+   "width": 230.0,
+   "height": 399.0,
+   "parent": null
+  },
+  {
+   "id": "b_events",
+   "type": "Shape",
+   "x": 625.0,
+   "y": 140.0,
+   "width": 180.0,
+   "height": 78.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "b_orders",
+   "type": "Shape",
+   "x": 625.0,
+   "y": 258.0,
+   "width": 180.0,
+   "height": 78.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "b_crm",
+   "type": "Shape",
+   "x": 625.0,
+   "y": 376.0,
+   "width": 180.0,
+   "height": 78.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 900.0,
+   "y": 80.0,
+   "width": 230.0,
+   "height": 399.0,
+   "parent": null
+  },
+  {
+   "id": "s_events",
+   "type": "Shape",
+   "x": 925.0,
+   "y": 140.0,
+   "width": 180.0,
+   "height": 78.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "s_orders",
+   "type": "Shape",
+   "x": 925.0,
+   "y": 258.0,
+   "width": 180.0,
+   "height": 78.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "s_customers",
+   "type": "Shape",
+   "x": 925.0,
+   "y": 376.0,
+   "width": 180.0,
+   "height": 78.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1200.0,
+   "y": 80.0,
+   "width": 230.0,
+   "height": 281.0,
+   "parent": null
+  },
+  {
+   "id": "g_funnel",
+   "type": "Shape",
+   "x": 1225.0,
+   "y": 140.0,
+   "width": 180.0,
+   "height": 78.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "g_revenue",
+   "type": "Shape",
+   "x": 1225.0,
+   "y": 258.0,
+   "width": 180.0,
+   "height": 78.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 1500.0,
+   "y": 80.0,
+   "width": 210.0,
+   "height": 399.0,
+   "parent": null
+  },
+  {
+   "id": "bi",
+   "type": "Shape",
+   "x": 1525.0,
+   "y": 140.0,
+   "width": 160.0,
+   "height": 78.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "ml",
+   "type": "Shape",
+   "x": 1525.0,
+   "y": 258.0,
+   "width": 160.0,
+   "height": 78.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "retl",
+   "type": "Shape",
+   "x": 1525.0,
+   "y": 376.0,
+   "width": 160.0,
+   "height": 78.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 630.0,
+   "y": 520.0,
+   "width": 770.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "catalog",
+   "type": "Shape",
+   "x": 655.0,
+   "y": 580.0,
+   "width": 200.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "quality",
+   "type": "Shape",
+   "x": 915.0,
+   "y": 580.0,
+   "width": 200.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "orch",
+   "type": "Shape",
+   "x": 1175.0,
+   "y": 580.0,
+   "width": 200.0,
+   "height": 60.0,
+   "parent": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "source": "iot",
+   "target": "stream",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     245.0,
+     179.0
+    ],
+    [
+     355.0,
+     179.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "oltp",
+   "target": "cdc",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     245.0,
+     297.0
+    ],
+    [
+     355.0,
+     297.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "saas",
+   "target": "batch",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     245.0,
+     415.0
+    ],
+    [
+     355.0,
+     415.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "stream",
+   "target": "b_events",
+   "label": "append",
+   "kind": "polyline",
+   "points": [
+    [
+     515.0,
+     179.0
+    ],
+    [
+     625.0,
+     179.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cdc",
+   "target": "b_orders",
+   "label": "append",
+   "kind": "polyline",
+   "points": [
+    [
+     515.0,
+     297.0
+    ],
+    [
+     625.0,
+     297.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "batch",
+   "target": "b_crm",
+   "label": "COPY INTO",
+   "kind": "polyline",
+   "points": [
+    [
+     515.0,
+     415.0
+    ],
+    [
+     625.0,
+     415.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "b_events",
+   "target": "s_events",
+   "label": "dedup",
+   "kind": "polyline",
+   "points": [
+    [
+     805.0,
+     179.0
+    ],
+    [
+     925.0,
+     179.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "b_orders",
+   "target": "s_orders",
+   "label": "MERGE",
+   "kind": "polyline",
+   "points": [
+    [
+     805.0,
+     297.0
+    ],
+    [
+     925.0,
+     297.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "b_crm",
+   "target": "s_customers",
+   "label": "SCD2",
+   "kind": "polyline",
+   "points": [
+    [
+     805.0,
+     415.0
+    ],
+    [
+     925.0,
+     415.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "s_events",
+   "target": "g_funnel",
+   "label": "aggregate",
+   "kind": "polyline",
+   "points": [
+    [
+     1105.0,
+     179.0
+    ],
+    [
+     1225.0,
+     179.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "s_orders",
+   "target": "g_revenue",
+   "label": "aggregate",
+   "kind": "polyline",
+   "points": [
+    [
+     1105.0,
+     297.0
+    ],
+    [
+     1225.0,
+     297.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "s_customers",
+   "target": "g_revenue",
+   "label": "join",
+   "kind": "polyline",
+   "points": [
+    [
+     1105.0,
+     415.0
+    ],
+    [
+     1315.0,
+     415.0
+    ],
+    [
+     1315.0,
+     336.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "g_funnel",
+   "target": "bi",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1405.0,
+     179.0
+    ],
+    [
+     1525.0,
+     179.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "g_revenue",
+   "target": "ml",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1405.0,
+     297.0
+    ],
+    [
+     1525.0,
+     297.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "g_revenue",
+   "target": "retl",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1405.0,
+     316.5
+    ],
+    [
+     1465.0,
+     316.5
+    ],
+    [
+     1465.0,
+     415.0
+    ],
+    [
+     1525.0,
+     415.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "quality",
+   "target": "s_customers",
+   "label": "expectations",
+   "kind": "polyline",
+   "points": [
+    [
+     1015.0,
+     580.0
+    ],
+    [
+     1015.0,
+     454.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

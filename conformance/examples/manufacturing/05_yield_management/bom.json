@@ -1,0 +1,356 @@
+{
+ "title": "Semiconductor Yield Management Data Flow",
+ "total_components": 12,
+ "total_connections": 13,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Inline Metrology",
+   "kind": "box",
+   "group": "Fab Inline Data",
+   "metadata": {
+    "measures": "film thickness, CD"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "Optical Defect\nInspection",
+   "kind": "box",
+   "group": "Fab Inline Data",
+   "metadata": {
+    "mode": "bright / dark field"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "SEM Review + ADC",
+   "kind": "box",
+   "group": "Fab Inline Data",
+   "metadata": {
+    "output": "defect class codes"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "Parametric E-Test\n(scribe line)",
+   "kind": "box",
+   "group": "Electrical Test",
+   "metadata": {
+    "structures": "PCM test keys"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "Wafer Sort\n(probe)",
+   "kind": "box",
+   "group": "Electrical Test",
+   "metadata": {
+    "output": "die bin map"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "Yield Data Warehouse\nlot / wafer / die keyed",
+   "kind": "cylinder",
+   "group": null,
+   "metadata": {
+    "store": "columnar"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "Wafer-Map Spatial\nSignatures",
+   "kind": "box",
+   "group": "Yield Analytics",
+   "metadata": {
+    "method": "zone / cluster"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "Tool Commonality\nAnalysis",
+   "kind": "box",
+   "group": "Yield Analytics",
+   "metadata": {
+    "method": "lot history join"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "Defect Kill Ratio\nby Class",
+   "kind": "box",
+   "group": "Yield Analytics",
+   "metadata": {
+    "method": "defect-to-bin overlay"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "Excursion Alert",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "trigger": "yield below limit"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "Yield Engineer",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "role": "disposition"
+   }
+  },
+  {
+   "id": "shape_15",
+   "label": "MES Lot / Tool Hold",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "action": "hold, scrap, rework"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_3",
+   "source_label": "Optical Defect\nInspection",
+   "target": "shape_4",
+   "target_label": "SEM Review + ADC",
+   "protocol": "defect map",
+   "label": "defect map",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Inline Metrology",
+   "target": "shape_8",
+   "target_label": "Yield Data Warehouse\nlot / wafer / die keyed",
+   "protocol": "measurements",
+   "label": "measurements",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "SEM Review + ADC",
+   "target": "shape_8",
+   "target_label": "Yield Data Warehouse\nlot / wafer / die keyed",
+   "protocol": "classified defects",
+   "label": "classified defects",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Parametric E-Test\n(scribe line)",
+   "target": "shape_8",
+   "target_label": "Yield Data Warehouse\nlot / wafer / die keyed",
+   "protocol": "Vt, Idsat, R",
+   "label": "Vt, Idsat, R",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Wafer Sort\n(probe)",
+   "target": "shape_8",
+   "target_label": "Yield Data Warehouse\nlot / wafer / die keyed",
+   "protocol": "bin maps",
+   "label": "bin maps",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Yield Data Warehouse\nlot / wafer / die keyed",
+   "target": "shape_10",
+   "target_label": "Wafer-Map Spatial\nSignatures",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Yield Data Warehouse\nlot / wafer / die keyed",
+   "target": "shape_11",
+   "target_label": "Tool Commonality\nAnalysis",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Yield Data Warehouse\nlot / wafer / die keyed",
+   "target": "shape_12",
+   "target_label": "Defect Kill Ratio\nby Class",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Wafer-Map Spatial\nSignatures",
+   "target": "shape_13",
+   "target_label": "Excursion Alert",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "Tool Commonality\nAnalysis",
+   "target": "shape_13",
+   "target_label": "Excursion Alert",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "Defect Kill Ratio\nby Class",
+   "target": "shape_13",
+   "target_label": "Excursion Alert",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "Excursion Alert",
+   "target": "shape_14",
+   "target_label": "Yield Engineer",
+   "protocol": "notify",
+   "label": "notify",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_14",
+   "source_label": "Yield Engineer",
+   "target": "shape_15",
+   "target_label": "MES Lot / Tool Hold",
+   "protocol": "disposition",
+   "label": "disposition",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Fab Inline Data",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Electrical Test",
+   "children": [
+    "shape_6",
+    "shape_7"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_9",
+   "label": "Yield Analytics",
+   "children": [
+    "shape_10",
+    "shape_11",
+    "shape_12"
+   ],
+   "metadata": {}
+  }
+ ]
+}

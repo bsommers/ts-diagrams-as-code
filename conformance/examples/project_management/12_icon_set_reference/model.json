@@ -1,0 +1,488 @@
+{
+ "title": "Project management icon set",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 1148.0,
+  "height": 601.0
+ },
+ "elements": [
+  {
+   "id": "polygon_1",
+   "type": "Polygon",
+   "x": 40.0,
+   "y": 40.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_backlog",
+   "type": "Shape",
+   "x": 102.0,
+   "y": 54.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_backlog",
+   "type": "Shape",
+   "x": 210.0,
+   "y": 50.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_2",
+   "type": "Text",
+   "x": 51.1678466796875,
+   "y": 166.0625,
+   "width": 181.664306640625,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_3",
+   "type": "Polygon",
+   "x": 256.0,
+   "y": 40.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_baseline",
+   "type": "Shape",
+   "x": 318.0,
+   "y": 54.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_baseline",
+   "type": "Shape",
+   "x": 426.0,
+   "y": 50.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_4",
+   "type": "Text",
+   "x": 268.227783203125,
+   "y": 166.0625,
+   "width": 179.54443359375,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_5",
+   "type": "Polygon",
+   "x": 472.0,
+   "y": 40.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_deliverable",
+   "type": "Shape",
+   "x": 534.0,
+   "y": 54.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_deliverable",
+   "type": "Shape",
+   "x": 642.0,
+   "y": 50.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_6",
+   "type": "Text",
+   "x": 486.612060546875,
+   "y": 166.0625,
+   "width": 174.77587890625,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_7",
+   "type": "Polygon",
+   "x": 688.0,
+   "y": 40.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_dependency",
+   "type": "Shape",
+   "x": 750.0,
+   "y": 54.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_dependency",
+   "type": "Shape",
+   "x": 858.0,
+   "y": 50.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 712.6455078125,
+   "y": 166.0625,
+   "width": 154.708984375,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_9",
+   "type": "Polygon",
+   "x": 904.0,
+   "y": 40.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_epic",
+   "type": "Shape",
+   "x": 966.0,
+   "y": 54.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_epic",
+   "type": "Shape",
+   "x": 1074.0,
+   "y": 50.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_10",
+   "type": "Text",
+   "x": 937.0902099609375,
+   "y": 166.0625,
+   "width": 137.819580078125,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_11",
+   "type": "Polygon",
+   "x": 40.0,
+   "y": 202.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_gate",
+   "type": "Shape",
+   "x": 102.0,
+   "y": 216.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_gate",
+   "type": "Shape",
+   "x": 210.0,
+   "y": 212.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 65.958251953125,
+   "y": 328.0625,
+   "width": 152.08349609375,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_13",
+   "type": "Polygon",
+   "x": 256.0,
+   "y": 202.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_kanban_card",
+   "type": "Shape",
+   "x": 318.0,
+   "y": 216.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_kanban_card",
+   "type": "Shape",
+   "x": 426.0,
+   "y": 212.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_14",
+   "type": "Text",
+   "x": 283.006591796875,
+   "y": 328.0625,
+   "width": 149.98681640625,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_15",
+   "type": "Polygon",
+   "x": 472.0,
+   "y": 202.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_milestone",
+   "type": "Shape",
+   "x": 534.0,
+   "y": 216.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_milestone",
+   "type": "Shape",
+   "x": 642.0,
+   "y": 212.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_16",
+   "type": "Text",
+   "x": 499.553955078125,
+   "y": 328.0625,
+   "width": 148.89208984375,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_17",
+   "type": "Polygon",
+   "x": 688.0,
+   "y": 202.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_resource",
+   "type": "Shape",
+   "x": 750.0,
+   "y": 216.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_resource",
+   "type": "Shape",
+   "x": 858.0,
+   "y": 212.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_18",
+   "type": "Text",
+   "x": 712.1143798828125,
+   "y": 328.0625,
+   "width": 155.771240234375,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_19",
+   "type": "Polygon",
+   "x": 904.0,
+   "y": 202.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_risk",
+   "type": "Shape",
+   "x": 966.0,
+   "y": 216.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_risk",
+   "type": "Shape",
+   "x": 1074.0,
+   "y": 212.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_20",
+   "type": "Text",
+   "x": 946.072998046875,
+   "y": 328.0625,
+   "width": 119.85400390625,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_21",
+   "type": "Polygon",
+   "x": 40.0,
+   "y": 364.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_sprint",
+   "type": "Shape",
+   "x": 102.0,
+   "y": 378.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_sprint",
+   "type": "Shape",
+   "x": 210.0,
+   "y": 374.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_22",
+   "type": "Text",
+   "x": 70.986572265625,
+   "y": 490.0625,
+   "width": 142.02685546875,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_23",
+   "type": "Polygon",
+   "x": 256.0,
+   "y": 364.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_task",
+   "type": "Shape",
+   "x": 318.0,
+   "y": 378.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_task",
+   "type": "Shape",
+   "x": 426.0,
+   "y": 374.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_24",
+   "type": "Text",
+   "x": 304.4210205078125,
+   "y": 490.0625,
+   "width": 107.157958984375,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "polygon_25",
+   "type": "Polygon",
+   "x": 472.0,
+   "y": 364.0,
+   "width": 204.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "big_timebox",
+   "type": "Shape",
+   "x": 534.0,
+   "y": 378.0,
+   "width": 80.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "small_timebox",
+   "type": "Shape",
+   "x": 642.0,
+   "y": 374.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_26",
+   "type": "Text",
+   "x": 510.111572265625,
+   "y": 490.0625,
+   "width": 127.77685546875,
+   "height": 11.875,
+   "parent": null
+  },
+  {
+   "id": "caption_27",
+   "type": "Caption",
+   "x": 130.652587890625,
+   "y": 542.0,
+   "width": 886.69482421875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

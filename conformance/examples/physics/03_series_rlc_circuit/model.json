@@ -1,0 +1,218 @@
+{
+ "title": "Series RLC circuit",
+ "theme": "paper",
+ "canvas": {
+  "width": 919.0,
+  "height": 508.0
+ },
+ "elements": [
+  {
+   "id": "path_1",
+   "type": "Path",
+   "x": 110.0,
+   "y": 110.0,
+   "width": 460.0,
+   "height": 200.0,
+   "parent": null
+  },
+  {
+   "id": "path_2",
+   "type": "Path",
+   "x": 200.0,
+   "y": 99.0,
+   "width": 90.0,
+   "height": 22.0,
+   "parent": null
+  },
+  {
+   "id": "path_3",
+   "type": "Path",
+   "x": 360.0,
+   "y": 98.0,
+   "width": 120.0,
+   "height": 12.0,
+   "parent": null
+  },
+  {
+   "id": "path_4",
+   "type": "Path",
+   "x": 548.0,
+   "y": 170.0,
+   "width": 44.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "path_5",
+   "type": "Path",
+   "x": 80.0,
+   "y": 180.0,
+   "width": 60.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "path_6",
+   "type": "Path",
+   "x": 97.0,
+   "y": 201.0,
+   "width": 26.0,
+   "height": 18.0,
+   "parent": null
+  },
+  {
+   "id": "text_7",
+   "type": "Text",
+   "x": 41.557,
+   "y": 200.625,
+   "width": 28.442999999999998,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 214.73044444444443,
+   "y": 66.5,
+   "width": 60.53911111111112,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_9",
+   "type": "Text",
+   "x": 387.58844444444446,
+   "y": 66.5,
+   "width": 64.82311111111112,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_10",
+   "type": "Text",
+   "x": 610.0,
+   "y": 201.25,
+   "width": 52.76911111111111,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 237.944,
+   "y": 134.0,
+   "width": 14.112,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 413.1939,
+   "y": 134.0,
+   "width": 13.6122,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_13",
+   "type": "Text",
+   "x": 521.5352,
+   "y": 201.25,
+   "width": 14.4648,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "point_14",
+   "type": "Junction",
+   "x": 150.0,
+   "y": 96.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "point_15",
+   "type": "Junction",
+   "x": 190.0,
+   "y": 96.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_16",
+   "type": "Text",
+   "x": 160.718,
+   "y": 70.5,
+   "width": 18.564,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_17",
+   "type": "Text",
+   "x": 595.912109375,
+   "y": 171.25,
+   "width": 8.17578125,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_18",
+   "type": "Text",
+   "x": 595.912109375,
+   "y": 231.25,
+   "width": 8.17578125,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_19",
+   "type": "Text",
+   "x": 80.0,
+   "y": 346.0,
+   "width": 226.509765625,
+   "height": 48.75,
+   "parent": null
+  },
+  {
+   "id": "text_20",
+   "type": "Text",
+   "x": 610.0,
+   "y": 120.0,
+   "width": 266.5482918402778,
+   "height": 51.285,
+   "parent": null
+  },
+  {
+   "id": "caption_21",
+   "type": "Caption",
+   "x": 111.8451263888889,
+   "y": 422.75,
+   "width": 694.4150390625,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "point_14",
+   "target": "point_15",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     150.0,
+     96.0
+    ],
+    [
+     190.0,
+     96.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

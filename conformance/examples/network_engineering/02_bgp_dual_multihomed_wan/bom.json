@@ -1,0 +1,162 @@
+{
+ "title": "Dual-Homed eBGP Enterprise WAN Peering",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "isp1",
+   "label": "Tier-1 ISP A (AS 174)",
+   "kind": "box",
+   "group": "Upstream Transit Providers",
+   "metadata": {
+    "routes": "Full BGP Table"
+   }
+  },
+  {
+   "id": "isp2",
+   "label": "Tier-1 ISP B (AS 2914)",
+   "kind": "box",
+   "group": "Upstream Transit Providers",
+   "metadata": {
+    "routes": "Full BGP Table"
+   }
+  },
+  {
+   "id": "edge1",
+   "label": "BGP Edge Router 1",
+   "kind": "box",
+   "group": "Enterprise Edge AS 65001",
+   "metadata": {
+    "hardware": "Juniper MX204"
+   }
+  },
+  {
+   "id": "edge2",
+   "label": "BGP Edge Router 2",
+   "kind": "box",
+   "group": "Enterprise Edge AS 65001",
+   "metadata": {
+    "hardware": "Juniper MX204"
+   }
+  },
+  {
+   "id": "core_fabric",
+   "label": "Campus Core Fabric",
+   "kind": "box",
+   "group": "Enterprise Internal Core",
+   "metadata": {
+    "backbone": "ECMP Routing"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "isp1",
+   "source_label": "Tier-1 ISP A (AS 174)",
+   "target": "edge1",
+   "target_label": "BGP Edge Router 1",
+   "protocol": "eBGP Peering",
+   "label": "eBGP Peering",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "isp2",
+   "source_label": "Tier-1 ISP B (AS 2914)",
+   "target": "edge2",
+   "target_label": "BGP Edge Router 2",
+   "protocol": "eBGP Peering",
+   "label": "eBGP Peering",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "edge1",
+   "source_label": "BGP Edge Router 1",
+   "target": "edge2",
+   "target_label": "BGP Edge Router 2",
+   "protocol": "iBGP Full Mesh",
+   "label": "iBGP Full Mesh",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "edge1",
+   "source_label": "BGP Edge Router 1",
+   "target": "core_fabric",
+   "target_label": "Campus Core Fabric",
+   "protocol": "OSPF Internal",
+   "label": "OSPF Internal",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "edge2",
+   "source_label": "BGP Edge Router 2",
+   "target": "core_fabric",
+   "target_label": "Campus Core Fabric",
+   "protocol": "OSPF Internal",
+   "label": "OSPF Internal",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Upstream Transit Providers",
+   "children": [
+    "isp1",
+    "isp2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Enterprise Edge AS 65001",
+   "children": [
+    "edge1",
+    "edge2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Enterprise Internal Core",
+   "children": [
+    "core_fabric"
+   ],
+   "metadata": {}
+  }
+ ]
+}

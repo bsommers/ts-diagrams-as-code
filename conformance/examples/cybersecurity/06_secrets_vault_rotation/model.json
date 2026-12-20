@@ -1,0 +1,178 @@
+{
+ "title": "Automated Secrets Vault & Credential Rotation",
+ "theme": "dracula",
+ "canvas": {
+  "width": 1042.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "k8s_app",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 280.56591796875,
+   "y": 80.0,
+   "width": 228.8681640625,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "vault_srv",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "hsm",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "rotator",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 808.58642578125,
+   "y": 80.0,
+   "width": 172.8271484375,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "prod_db",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "k8s_app",
+   "target": "vault_srv",
+   "label": "Authenticate Pod",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     160.0
+    ],
+    [
+     335.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "vault_srv",
+   "target": "hsm",
+   "label": "Master Key Unwrap",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "vault_srv",
+   "target": "k8s_app",
+   "label": "Dynamic Lease Token",
+   "kind": "polyline",
+   "points": [
+    [
+     335.0,
+     180.0
+    ],
+    [
+     205.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "rotator",
+   "target": "prod_db",
+   "label": "Rotate Password",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "rotator",
+   "target": "vault_srv",
+   "label": "Commit New Secret",
+   "kind": "polyline",
+   "points": [
+    [
+     585.0,
+     170.0
+    ],
+    [
+     455.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

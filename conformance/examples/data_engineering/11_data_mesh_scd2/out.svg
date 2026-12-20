@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1572 577" width="2358" height="865.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#000000"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g id="band_1">
+    <rect x="40" y="16" width="890" height="150" rx="0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4" />
+    <text x="56" y="40" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Domain data products (contract + SLA each)</text>
+  </g>
+  <g id="band_6">
+    <rect x="40" y="206" width="880" height="130" rx="0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4" />
+    <text x="56" y="230" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Self-serve platform</text>
+  </g>
+  <g id="band_11">
+    <rect x="40" y="376" width="880" height="130" rx="0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4" />
+    <text x="56" y="400" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Federated governance (policy as code)</text>
+  </g>
+  <path d="M 210 108 L 292.8 108" fill="none" stroke="#000000" stroke-width="1.5" />
+  <path d="M 300 108 L 291 111.6 L 291 104.4 Z" fill="#000000" />
+  <path d="M 395 146 L 395 203 L 368 203 L 368 252.8" fill="none" stroke="#000000" stroke-width="1.5" />
+  <path d="M 368 260 L 364.4 251 L 371.6 251 Z" fill="#000000" />
+  <path d="M 605 146 L 605 203 L 425 203 L 425 252.8" fill="none" stroke="#000000" stroke-width="1.5" />
+  <path d="M 425 260 L 421.4 251 L 428.6 251 Z" fill="#000000" />
+  <path d="M 815 146 L 815 203 L 482 203 L 482 252.8" fill="none" stroke="#000000" stroke-width="1.5" />
+  <path d="M 482 260 L 478.4 251 L 485.6 251 Z" fill="#000000" />
+  <path d="M 190 288 L 322.8 288" fill="none" stroke="#000000" stroke-width="1.5" />
+  <path d="M 330 288 L 321 291.6 L 321 284.4 Z" fill="#000000" />
+  <path d="M 520 288 L 572.8 288" fill="none" stroke="#000000" stroke-width="1.5" />
+  <path d="M 580 288 L 571 291.6 L 571 284.4 Z" fill="#000000" />
+  <path d="M 730 288 L 762.8 288" fill="none" stroke="#000000" stroke-width="1.5" />
+  <path d="M 770 288 L 761 291.6 L 761 284.4 Z" fill="#000000" />
+  <path d="M 900 288 L 940 288 L 940 448 L 972.8 448" fill="none" stroke="#000000" stroke-width="1.5" />
+  <path d="M 980 448 L 971 451.6 L 971 444.4 Z" fill="#000000" />
+  <g class="badge">
+  <rect x="217.27" y="99" width="75.46" height="18" rx="9" fill="#FFFFFF" />
+  <text x="255" y="111.44" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" text-anchor="middle">CDC / events</text>
+</g>
+  <g id="shape_2">
+    <rect x="60" y="80" width="150" height="56" rx="0" fill="#EEEEEE" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="135" y="104.93" text-anchor="middle" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500"><tspan x="135" dy="0">Operational</tspan> <tspan x="135" dy="14.4">sources</tspan></text>
+  </g>
+  <g id="shape_3">
+    <rect x="300" y="70" width="190" height="76" rx="0" fill="#DCEBFA" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="354.65" y="97.73" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" textLength="39.35" lengthAdjust="spacingAndGlyphs">Orders</text>
+    <text x="394" y="97.73" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" textLength="41.34" lengthAdjust="spacingAndGlyphs"> (Sales)</text>
+    <text x="395" y="112.13" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">fact_orders</text>
+    <text x="395" y="126.53" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">owner: Sales team</text>
+  </g>
+  <g id="shape_4">
+    <rect x="510" y="70" width="190" height="76" rx="0" fill="#DCEBFA" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="549.64" y="97.73" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" textLength="56.7" lengthAdjust="spacingAndGlyphs">Payments</text>
+    <text x="606.34" y="97.73" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" textLength="54.02" lengthAdjust="spacingAndGlyphs"> (Finance)</text>
+    <text x="605" y="112.13" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">fact_payments</text>
+    <text x="605" y="126.53" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">owner: Finance team</text>
+  </g>
+  <g id="shape_5">
+    <rect x="720" y="70" width="190" height="76" rx="0" fill="#DCEBFA" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="764.33" y="97.73" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" textLength="62.68" lengthAdjust="spacingAndGlyphs">Customers</text>
+    <text x="827.01" y="97.73" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" textLength="38.65" lengthAdjust="spacingAndGlyphs"> (CRM)</text>
+    <text x="815" y="112.13" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">dim_customer, SCD Type 2</text>
+    <text x="815" y="126.53" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">owner: CRM team</text>
+  </g>
+  <g id="shape_7">
+    <rect x="60" y="260" width="130" height="56" rx="0" fill="#FBEFCB" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="125" y="284.93" text-anchor="middle" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500"><tspan x="125" dy="0">Ingest</tspan> <tspan x="125" dy="14.4">CDC + streams</tspan></text>
+  </g>
+  <g id="shape_8">
+    <rect x="330" y="260" width="190" height="56" rx="0" fill="#FBEFCB" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="425" y="284.93" text-anchor="middle" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500"><tspan x="425" dy="0">Lakehouse storage</tspan> <tspan x="425" dy="14.4">Iceberg tables</tspan></text>
+  </g>
+  <g id="shape_9">
+    <rect x="580" y="260" width="150" height="56" rx="0" fill="#FBEFCB" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="655" y="284.93" text-anchor="middle" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500"><tspan x="655" dy="0">Catalog + lineage</tspan> <tspan x="655" dy="14.4">search, owners</tspan></text>
+  </g>
+  <g id="shape_10">
+    <rect x="770" y="260" width="130" height="56" rx="0" fill="#FBEFCB" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="835" y="284.93" text-anchor="middle" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500"><tspan x="835" dy="0">Compute</tspan> <tspan x="835" dy="14.4">SQL + Spark</tspan></text>
+  </g>
+  <g id="shape_12">
+    <rect x="60" y="430" width="150" height="56" rx="0" fill="#E9DDF3" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="135" y="454.93" text-anchor="middle" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500"><tspan x="135" dy="0">PII masking</tspan> <tspan x="135" dy="14.4">+ retention</tspan></text>
+  </g>
+  <g id="shape_13">
+    <rect x="290" y="430" width="150" height="56" rx="0" fill="#E9DDF3" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="365" y="454.93" text-anchor="middle" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500"><tspan x="365" dy="0">Schema contracts</tspan> <tspan x="365" dy="14.4">+ quality checks</tspan></text>
+  </g>
+  <g id="shape_14">
+    <rect x="520" y="430" width="150" height="56" rx="0" fill="#E9DDF3" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="595" y="454.93" text-anchor="middle" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500"><tspan x="595" dy="0">Access control</tspan> <tspan x="595" dy="14.4">(per product)</tspan></text>
+  </g>
+  <g id="shape_15">
+    <rect x="750" y="430" width="150" height="56" rx="0" fill="#E9DDF3" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="825" y="454.93" text-anchor="middle" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500"><tspan x="825" dy="0">Interoperability</tspan> <tspan x="825" dy="14.4">standards</tspan></text>
+  </g>
+  <g id="shape_16">
+    <rect x="980" y="420" width="140" height="56" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="1050" y="452.13" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">BI dashboards</text>
+  </g>
+  <g id="shape_17">
+    <rect x="1150" y="420" width="140" height="56" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="1220" y="452.13" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">ML features</text>
+  </g>
+  <g id="shape_18">
+    <rect x="1320" y="420" width="140" height="56" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1.3" />
+    <text x="1390" y="452.13" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Data apps</text>
+  </g>
+  <g id="text_19">
+    <text x="980" y="86.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">Inside the Customers product: `dim_customer`, SCD Type 2</text>
+  </g>
+  <g id="shape_20">
+    <rect x="980" y="110" width="92" height="30" rx="0" fill="#C8D6EC" stroke="#1F2F57" stroke-width="1.1" />
+    <text x="1026" y="128.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">customer_sk</text>
+  </g>
+  <g id="shape_21">
+    <rect x="1072" y="110" width="92" height="30" rx="0" fill="#C8D6EC" stroke="#1F2F57" stroke-width="1.1" />
+    <text x="1118" y="128.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">customer_id</text>
+  </g>
+  <g id="shape_22">
+    <rect x="1164" y="110" width="84" height="30" rx="0" fill="#C8D6EC" stroke="#1F2F57" stroke-width="1.1" />
+    <text x="1206" y="128.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">tier</text>
+  </g>
+  <g id="shape_23">
+    <rect x="1248" y="110" width="100" height="30" rx="0" fill="#C8D6EC" stroke="#1F2F57" stroke-width="1.1" />
+    <text x="1298" y="128.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">valid_from</text>
+  </g>
+  <g id="shape_24">
+    <rect x="1348" y="110" width="100" height="30" rx="0" fill="#C8D6EC" stroke="#1F2F57" stroke-width="1.1" />
+    <text x="1398" y="128.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">valid_to</text>
+  </g>
+  <g id="shape_25">
+    <rect x="1448" y="110" width="84" height="30" rx="0" fill="#C8D6EC" stroke="#1F2F57" stroke-width="1.1" />
+    <text x="1490" y="128.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">is_current</text>
+  </g>
+  <g id="shape_26">
+    <rect x="980" y="140" width="92" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1026" y="158.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">1</text>
+  </g>
+  <g id="shape_27">
+    <rect x="1072" y="140" width="92" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1118" y="158.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">C-1001</text>
+  </g>
+  <g id="shape_28">
+    <rect x="1164" y="140" width="84" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1206" y="158.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">Silver</text>
+  </g>
+  <g id="shape_29">
+    <rect x="1248" y="140" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1298" y="158.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">2023-01-15</text>
+  </g>
+  <g id="shape_30">
+    <rect x="1348" y="140" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1398" y="158.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">2024-03-01</text>
+  </g>
+  <g id="shape_31">
+    <rect x="1448" y="140" width="84" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1490" y="158.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">false</text>
+  </g>
+  <g id="shape_32">
+    <rect x="980" y="170" width="92" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1026" y="188.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">2</text>
+  </g>
+  <g id="shape_33">
+    <rect x="1072" y="170" width="92" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1118" y="188.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">C-1001</text>
+  </g>
+  <g id="shape_34">
+    <rect x="1164" y="170" width="84" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1206" y="188.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">Gold</text>
+  </g>
+  <g id="shape_35">
+    <rect x="1248" y="170" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1298" y="188.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">2024-03-01</text>
+  </g>
+  <g id="shape_36">
+    <rect x="1348" y="170" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1398" y="188.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">2025-06-10</text>
+  </g>
+  <g id="shape_37">
+    <rect x="1448" y="170" width="84" height="30" rx="0" fill="#FFFFFF" stroke="#1F2F57" stroke-width="1" />
+    <text x="1490" y="188.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">false</text>
+  </g>
+  <g id="shape_38">
+    <rect x="980" y="200" width="92" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1026" y="218.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">3</text>
+  </g>
+  <g id="shape_39">
+    <rect x="1072" y="200" width="92" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1118" y="218.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">C-1001</text>
+  </g>
+  <g id="shape_40">
+    <rect x="1164" y="200" width="84" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1206" y="218.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">Platinum</text>
+  </g>
+  <g id="shape_41">
+    <rect x="1248" y="200" width="100" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1298" y="218.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">2025-06-10</text>
+  </g>
+  <g id="shape_42">
+    <rect x="1348" y="200" width="100" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1398" y="218.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">9999-12-31</text>
+  </g>
+  <g id="shape_43">
+    <rect x="1448" y="200" width="84" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1490" y="218.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">true</text>
+  </g>
+  <g id="shape_44">
+    <rect x="980" y="230" width="92" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1026" y="248.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">4</text>
+  </g>
+  <g id="shape_45">
+    <rect x="1072" y="230" width="92" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1118" y="248.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">C-1002</text>
+  </g>
+  <g id="shape_46">
+    <rect x="1164" y="230" width="84" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1206" y="248.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">Silver</text>
+  </g>
+  <g id="shape_47">
+    <rect x="1248" y="230" width="100" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1298" y="248.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">2024-02-20</text>
+  </g>
+  <g id="shape_48">
+    <rect x="1348" y="230" width="100" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1398" y="248.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">9999-12-31</text>
+  </g>
+  <g id="shape_49">
+    <rect x="1448" y="230" width="84" height="30" rx="0" fill="#E2F0E0" stroke="#1F2F57" stroke-width="1" />
+    <text x="1490" y="248.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">true</text>
+  </g>
+  <g id="text_50">
+    <text x="980" y="283.14" text-anchor="start" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11.5"><tspan x="980" dy="0">On a tier change: close the current row (set `valid_to` and</tspan> <tspan x="980" dy="14.38">`is_current` = false), then insert the new row. Green = current.</tspan></text>
+  </g>
+  <g id="text_51">
+    <text x="980" y="329.14" text-anchor="start" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11.5"><tspan x="980" dy="0">As-of join: an order of C-1001 on 2024-09-30 gets tier Gold (sk 2),</tspan> <tspan x="980" dy="14.38">because `valid_from` &lt;= 2024-09-30 &lt; `valid_to`. Today&#x27;s tier is Platinum.</tspan></text>
+  </g>
+  <g id="caption_52">
+    <text x="178" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="9.16" lengthAdjust="spacingAndGlyphs">F</text>
+    <text x="187.17" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" font-weight="700" textLength="38" lengthAdjust="spacingAndGlyphs">IGURE</text>
+    <text x="225.17" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="25.85" lengthAdjust="spacingAndGlyphs"> 11:</text>
+    <text x="251.02" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="18.34" lengthAdjust="spacingAndGlyphs"> A </text>
+    <text x="269.36" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="32" lengthAdjust="spacingAndGlyphs">DATA</text>
+    <text x="301.36" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="305.53" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="34.67" lengthAdjust="spacingAndGlyphs">MESH</text>
+    <text x="340.2" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="9.16" lengthAdjust="spacingAndGlyphs"> (</text>
+    <text x="349.36" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="48" lengthAdjust="spacingAndGlyphs">DOMAIN</text>
+    <text x="397.36" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="5" lengthAdjust="spacingAndGlyphs">-</text>
+    <text x="402.36" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="46" lengthAdjust="spacingAndGlyphs">OWNED</text>
+    <text x="448.35" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="452.52" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="67.34" lengthAdjust="spacingAndGlyphs">PRODUCTS</text>
+    <text x="519.86" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="524.02" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="18" lengthAdjust="spacingAndGlyphs">ON</text>
+    <text x="542.02" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="546.19" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="8" lengthAdjust="spacingAndGlyphs">A</text>
+    <text x="554.19" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="558.36" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="30.01" lengthAdjust="spacingAndGlyphs">SELF</text>
+    <text x="588.37" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="5" lengthAdjust="spacingAndGlyphs">-</text>
+    <text x="593.37" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="40.68" lengthAdjust="spacingAndGlyphs">SERVE</text>
+    <text x="634.05" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="638.22" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="65.34" lengthAdjust="spacingAndGlyphs">PLATFORM</text>
+    <text x="703.56" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="707.72" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="42.67" lengthAdjust="spacingAndGlyphs">UNDER</text>
+    <text x="750.39" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="754.56" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="72.67" lengthAdjust="spacingAndGlyphs">FEDERATED</text>
+    <text x="827.23" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="831.4" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="85.35" lengthAdjust="spacingAndGlyphs">GOVERNANCE</text>
+    <text x="916.75" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="9.16" lengthAdjust="spacingAndGlyphs">) </text>
+    <text x="925.91" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.34" lengthAdjust="spacingAndGlyphs">AND</text>
+    <text x="951.25" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="955.41" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="979.41" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="49.17" lengthAdjust="spacingAndGlyphs"> SCD T</text>
+    <text x="1028.58" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24.01" lengthAdjust="spacingAndGlyphs">YPE</text>
+    <text x="1052.59" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="16.68" lengthAdjust="spacingAndGlyphs"> 2 </text>
+    <text x="1069.27" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="53.34" lengthAdjust="spacingAndGlyphs">HISTORY</text>
+    <text x="1122.61" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="1126.78" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="26" lengthAdjust="spacingAndGlyphs">ONE</text>
+    <text x="1152.78" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="1156.95" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="59.33" lengthAdjust="spacingAndGlyphs">PRODUCT</text>
+    <text x="1216.28" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="1220.45" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="40.02" lengthAdjust="spacingAndGlyphs">KEEPS</text>
+    <text x="1260.47" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="12.5" lengthAdjust="spacingAndGlyphs">. I</text>
+    <text x="1272.97" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="80.69" lengthAdjust="spacingAndGlyphs">LLUSTRATIVE</text>
+    <text x="1353.66" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="1357.83" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="32" lengthAdjust="spacingAndGlyphs">DATA</text>
+    <text x="1389.83" y="548.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs">.</text>
+  </g>
+</svg>

@@ -1,0 +1,186 @@
+{
+ "title": "Continuous SOC2 & ISO 27001 Audit Process",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "cloud_env",
+   "label": "AWS / Azure Infrastructure",
+   "kind": "box",
+   "group": "Audit Boundary",
+   "metadata": {
+    "accounts": "12 Production Accounts"
+   }
+  },
+  {
+   "id": "evidence_bot",
+   "label": "Automated Evidence Collector",
+   "kind": "box",
+   "group": "Evidence Engine",
+   "metadata": {
+    "engine": "Vanta / Drata"
+   }
+  },
+  {
+   "id": "sec_controls",
+   "label": "Access & Encryption Controls",
+   "kind": "box",
+   "group": "Compliance Matrix",
+   "metadata": {
+    "framework": "SOC 2 Type II"
+   }
+  },
+  {
+   "id": "auditor",
+   "label": "Independent External Auditor",
+   "kind": "box",
+   "group": "Audit Team",
+   "metadata": {
+    "firm": "Big 4 Accounting Firm"
+   }
+  },
+  {
+   "id": "remediation",
+   "label": "Engineering Remediation Task",
+   "kind": "box",
+   "group": "Audit Team",
+   "metadata": {
+    "ticket": "Jira Security Task"
+   }
+  },
+  {
+   "id": "attestation",
+   "label": "Formal Attestation Report",
+   "kind": "box",
+   "group": "Final Deliverable",
+   "metadata": {
+    "validity": "12 Months"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "cloud_env",
+   "source_label": "AWS / Azure Infrastructure",
+   "target": "evidence_bot",
+   "target_label": "Automated Evidence Collector",
+   "protocol": "Read API Configs",
+   "label": "Read API Configs",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "evidence_bot",
+   "source_label": "Automated Evidence Collector",
+   "target": "sec_controls",
+   "target_label": "Access & Encryption Controls",
+   "protocol": "Evaluate Pass/Fail",
+   "label": "Evaluate Pass/Fail",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sec_controls",
+   "source_label": "Access & Encryption Controls",
+   "target": "auditor",
+   "target_label": "Independent External Auditor",
+   "protocol": "Present Evidence Log",
+   "label": "Present Evidence Log",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sec_controls",
+   "source_label": "Access & Encryption Controls",
+   "target": "remediation",
+   "target_label": "Engineering Remediation Task",
+   "protocol": "Flag Deviation",
+   "label": "Flag Deviation",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "auditor",
+   "source_label": "Independent External Auditor",
+   "target": "attestation",
+   "target_label": "Formal Attestation Report",
+   "protocol": "Issue Clean Opinion",
+   "label": "Issue Clean Opinion",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Audit Boundary",
+   "children": [
+    "cloud_env"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Evidence Engine",
+   "children": [
+    "evidence_bot"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Compliance Matrix",
+   "children": [
+    "sec_controls"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Audit Team",
+   "children": [
+    "auditor",
+    "remediation"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Final Deliverable",
+   "children": [
+    "attestation"
+   ],
+   "metadata": {}
+  }
+ ]
+}

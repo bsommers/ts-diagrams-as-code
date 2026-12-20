@@ -1,0 +1,163 @@
+{
+ "title": "Plant floor to cloud",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "sensor",
+   "label": "Vibration sensor",
+   "kind": "box",
+   "group": "Line 1",
+   "metadata": {}
+  },
+  {
+   "id": "plc",
+   "label": "PLC",
+   "kind": "box",
+   "group": "Line 1",
+   "metadata": {}
+  },
+  {
+   "id": "gateway",
+   "label": "Edge gateway",
+   "kind": "box",
+   "group": "Plant floor",
+   "metadata": {
+    "software": "Ignition Edge"
+   }
+  },
+  {
+   "id": "broker",
+   "label": "MQTT broker",
+   "kind": "box",
+   "group": "Cloud platform",
+   "metadata": {}
+  },
+  {
+   "id": "historian",
+   "label": "Historian",
+   "kind": "database",
+   "group": "Cloud platform",
+   "metadata": {}
+  },
+  {
+   "id": "dashboard",
+   "label": "OEE dashboard",
+   "kind": "box",
+   "group": "Cloud platform",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "sensor",
+   "source_label": "Vibration sensor",
+   "target": "plc",
+   "target_label": "PLC",
+   "protocol": "4-20 mA",
+   "label": "4-20 mA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "plc",
+   "source_label": "PLC",
+   "target": "gateway",
+   "target_label": "Edge gateway",
+   "protocol": "OPC UA",
+   "label": "OPC UA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gateway",
+   "source_label": "Edge gateway",
+   "target": "broker",
+   "target_label": "MQTT broker",
+   "protocol": "Sparkplug B",
+   "label": "Sparkplug B",
+   "style": "solid",
+   "color": "#1f6feb",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "broker",
+   "source_label": "MQTT broker",
+   "target": "historian",
+   "target_label": "Historian",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "broker",
+   "source_label": "MQTT broker",
+   "target": "dashboard",
+   "target_label": "OEE dashboard",
+   "protocol": "",
+   "label": "",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "plant",
+   "label": "Plant floor",
+   "children": [
+    "line1",
+    "gateway"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "line1",
+   "label": "Line 1",
+   "children": [
+    "sensor",
+    "plc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud platform",
+   "children": [
+    "broker",
+    "historian",
+    "dashboard"
+   ],
+   "metadata": {}
+  }
+ ]
+}

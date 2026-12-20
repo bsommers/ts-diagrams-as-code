@@ -1,0 +1,174 @@
+{
+ "title": "Release gate",
+ "theme": "monochrome",
+ "canvas": {
+  "width": 503.0,
+  "height": 690.0
+ },
+ "elements": [
+  {
+   "id": "commit",
+   "type": "Shape",
+   "x": 145.0,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "tests",
+   "type": "Shape",
+   "x": 135.0,
+   "y": 220.0,
+   "width": 150.0,
+   "height": 90.0,
+   "parent": null
+  },
+  {
+   "id": "stage",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 390.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "fix",
+   "type": "Shape",
+   "x": 230.0,
+   "y": 390.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "prod",
+   "type": "Shape",
+   "x": 130.0,
+   "y": 530.0,
+   "width": 160.0,
+   "height": 80.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "commit",
+   "target": "tests",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     140.0
+    ],
+    [
+     210.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tests",
+   "target": "stage",
+   "label": "yes",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     310.0
+    ],
+    [
+     210.0,
+     350.0
+    ],
+    [
+     125.0,
+     350.0
+    ],
+    [
+     125.0,
+     390.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tests",
+   "target": "fix",
+   "label": "no",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     310.0
+    ],
+    [
+     210.0,
+     350.0
+    ],
+    [
+     295.0,
+     350.0
+    ],
+    [
+     295.0,
+     390.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "fix",
+   "target": "commit",
+   "label": "",
+   "kind": "bezier_chain",
+   "points": [
+    [
+     360.0,
+     420.0
+    ],
+    [
+     515.0,
+     420.0
+    ],
+    [
+     430.0,
+     110.0
+    ],
+    [
+     275.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "stage",
+   "target": "prod",
+   "label": "approve",
+   "kind": "polyline",
+   "points": [
+    [
+     125.0,
+     450.0
+    ],
+    [
+     125.0,
+     490.0
+    ],
+    [
+     210.0,
+     490.0
+    ],
+    [
+     210.0,
+     530.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "title": "ITSM Enterprise Change Advisory Board (CAB)",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "engineer",
+   "label": "Systems Engineer",
+   "kind": "box",
+   "group": "RFC Initiation",
+   "metadata": {
+    "role": "Cloud Platform Lead"
+   }
+  },
+  {
+   "id": "rfc_doc",
+   "label": "Request for Change (RFC)",
+   "kind": "box",
+   "group": "RFC Initiation",
+   "metadata": {
+    "type": "Critical Kernel Patch"
+   }
+  },
+  {
+   "id": "risk_calc",
+   "label": "Risk & Impact Matrix",
+   "kind": "box",
+   "group": "Governance Gates",
+   "metadata": {
+    "score": "Severity High / Low Risk"
+   }
+  },
+  {
+   "id": "cab_board",
+   "label": "Change Advisory Board (CAB)",
+   "kind": "box",
+   "group": "Governance Gates",
+   "metadata": {
+    "quorum": "Security, Network, Product Leads"
+   }
+  },
+  {
+   "id": "maint_window",
+   "label": "Maintenance Window Execution",
+   "kind": "box",
+   "group": "Execution Phase",
+   "metadata": {
+    "schedule": "Sunday 02:00 UTC"
+   }
+  },
+  {
+   "id": "health_verify",
+   "label": "Automated Post-Change Health Check",
+   "kind": "box",
+   "group": "Verification",
+   "metadata": {
+    "test": "Synthetic Smoke Tests"
+   }
+  },
+  {
+   "id": "rollback",
+   "label": "Automated Rollback Safeguard",
+   "kind": "box",
+   "group": "Verification",
+   "metadata": {
+    "trigger": "P99 Latency Regression"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "engineer",
+   "source_label": "Systems Engineer",
+   "target": "rfc_doc",
+   "target_label": "Request for Change (RFC)",
+   "protocol": "Draft RFC Proposal",
+   "label": "Draft RFC Proposal",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rfc_doc",
+   "source_label": "Request for Change (RFC)",
+   "target": "risk_calc",
+   "target_label": "Risk & Impact Matrix",
+   "protocol": "Calculate Impact Score",
+   "label": "Calculate Impact Score",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "risk_calc",
+   "source_label": "Risk & Impact Matrix",
+   "target": "cab_board",
+   "target_label": "Change Advisory Board (CAB)",
+   "protocol": "Present to CAB Review",
+   "label": "Present to CAB Review",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cab_board",
+   "source_label": "Change Advisory Board (CAB)",
+   "target": "maint_window",
+   "target_label": "Maintenance Window Execution",
+   "protocol": "Approve Execution Window",
+   "label": "Approve Execution Window",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "maint_window",
+   "source_label": "Maintenance Window Execution",
+   "target": "health_verify",
+   "target_label": "Automated Post-Change Health Check",
+   "protocol": "Run Post-Change Verification",
+   "label": "Run Post-Change Verification",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "health_verify",
+   "source_label": "Automated Post-Change Health Check",
+   "target": "rollback",
+   "target_label": "Automated Rollback Safeguard",
+   "protocol": "Abnormal Signals Detected",
+   "label": "Abnormal Signals Detected",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "RFC Initiation",
+   "children": [
+    "engineer",
+    "rfc_doc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Governance Gates",
+   "children": [
+    "risk_calc",
+    "cab_board"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Execution Phase",
+   "children": [
+    "maint_window"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Verification",
+   "children": [
+    "health_verify",
+    "rollback"
+   ],
+   "metadata": {}
+  }
+ ]
+}

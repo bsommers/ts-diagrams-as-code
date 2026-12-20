@@ -1,0 +1,376 @@
+{
+ "title": "Auto-Laid-Out ISA-88 Batch Recipe Hierarchy",
+ "total_components": 15,
+ "total_connections": 14,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "General Recipe",
+   "kind": "box",
+   "group": "Recipe Types",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Site Recipe",
+   "kind": "box",
+   "group": "Recipe Types",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Master Recipe",
+   "kind": "box",
+   "group": "Recipe Types",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Control Recipe\n(one batch)",
+   "kind": "box",
+   "group": "Recipe Types",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Procedure\nMake Batch",
+   "kind": "box",
+   "group": "Procedural Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Unit Procedure\nReactor R-101",
+   "kind": "box",
+   "group": "Procedural Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Operation\nCharge",
+   "kind": "box",
+   "group": "Procedural Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "Operation\nReact",
+   "kind": "box",
+   "group": "Procedural Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "Phase\nAdd Solvent",
+   "kind": "box",
+   "group": "Procedural Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "Operation\nTransfer",
+   "kind": "box",
+   "group": "Procedural Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "Phase\nHeat to Setpoint",
+   "kind": "box",
+   "group": "Procedural Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "Phase\nPump to Hold Tank",
+   "kind": "box",
+   "group": "Procedural Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "Equipment Module\nDosing",
+   "kind": "box",
+   "group": "Physical Model",
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "Equipment Module\nJacket Heating",
+   "kind": "box",
+   "group": "Physical Model",
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "Equipment Module\nTransfer Pump",
+   "kind": "box",
+   "group": "Physical Model",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "General Recipe",
+   "target": "shape_3",
+   "target_label": "Site Recipe",
+   "protocol": "localise",
+   "label": "localise",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Site Recipe",
+   "target": "shape_4",
+   "target_label": "Master Recipe",
+   "protocol": "to cell",
+   "label": "to cell",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Master Recipe",
+   "target": "shape_5",
+   "target_label": "Control Recipe\n(one batch)",
+   "protocol": "per batch",
+   "label": "per batch",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Control Recipe\n(one batch)",
+   "target": "shape_7",
+   "target_label": "Procedure\nMake Batch",
+   "protocol": "runs",
+   "label": "runs",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Procedure\nMake Batch",
+   "target": "shape_8",
+   "target_label": "Unit Procedure\nReactor R-101",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Unit Procedure\nReactor R-101",
+   "target": "shape_9",
+   "target_label": "Operation\nCharge",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Unit Procedure\nReactor R-101",
+   "target": "shape_10",
+   "target_label": "Operation\nReact",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Unit Procedure\nReactor R-101",
+   "target": "shape_12",
+   "target_label": "Operation\nTransfer",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "Operation\nCharge",
+   "target": "shape_11",
+   "target_label": "Phase\nAdd Solvent",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "Operation\nTransfer",
+   "target": "shape_14",
+   "target_label": "Phase\nPump to Hold Tank",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Operation\nReact",
+   "target": "shape_13",
+   "target_label": "Phase\nHeat to Setpoint",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "Phase\nAdd Solvent",
+   "target": "shape_16",
+   "target_label": "Equipment Module\nDosing",
+   "protocol": "executes on",
+   "label": "executes on",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "Phase\nHeat to Setpoint",
+   "target": "shape_17",
+   "target_label": "Equipment Module\nJacket Heating",
+   "protocol": "executes on",
+   "label": "executes on",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_14",
+   "source_label": "Phase\nPump to Hold Tank",
+   "target": "shape_18",
+   "target_label": "Equipment Module\nTransfer Pump",
+   "protocol": "executes on",
+   "label": "executes on",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Recipe Types",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "shape_5"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Procedural Control",
+   "children": [
+    "shape_7",
+    "shape_8",
+    "shape_9",
+    "shape_10",
+    "shape_11",
+    "shape_12",
+    "shape_13",
+    "shape_14"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_15",
+   "label": "Physical Model",
+   "children": [
+    "shape_16",
+    "shape_17",
+    "shape_18"
+   ],
+   "metadata": {}
+  }
+ ]
+}

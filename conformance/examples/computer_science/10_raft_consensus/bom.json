@@ -1,0 +1,523 @@
+{
+ "title": "Raft leader election and log replication",
+ "total_components": 40,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**Follower**",
+   "kind": "box",
+   "group": "(a) Leader election: the role of one server",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Candidate**",
+   "kind": "box",
+   "group": "(a) Leader election: the role of one server",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**Leader**",
+   "kind": "box",
+   "group": "(a) Leader election: the role of one server",
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "**S1** leader",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "2",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_19",
+   "label": "3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_21",
+   "label": "S2",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_22",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_23",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_24",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_25",
+   "label": "2",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_26",
+   "label": "3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_27",
+   "label": "3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_28",
+   "label": "3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_29",
+   "label": "S3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_30",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_31",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_32",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_33",
+   "label": "2",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_34",
+   "label": "3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_35",
+   "label": "S4",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_36",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_37",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_38",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_39",
+   "label": "2",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_40",
+   "label": "3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_41",
+   "label": "3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_42",
+   "label": "S5",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_43",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_44",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_45",
+   "label": "1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_46",
+   "label": "2",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_58",
+   "label": "term 1",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_59",
+   "label": "term 2",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  },
+  {
+   "id": "shape_60",
+   "label": "term 3",
+   "kind": "box",
+   "group": "(b) Log replication in term 3",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "point_11",
+   "source_label": "point_11",
+   "target": "shape_2",
+   "target_label": "**Follower**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Follower**",
+   "target": "shape_3",
+   "target_label": "**Candidate**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Candidate**",
+   "target": "shape_4",
+   "target_label": "**Leader**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Candidate**",
+   "target": "shape_3",
+   "target_label": "**Candidate**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "spline",
+   "source_port": "north",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Candidate**",
+   "target": "shape_2",
+   "target_label": "**Follower**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "spline",
+   "source_port": "south",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Leader**",
+   "target": "shape_2",
+   "target_label": "**Follower**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "spline",
+   "source_port": "south",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "**S1** leader",
+   "target": "shape_21",
+   "target_label": "S2",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#88C0D0",
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "**S1** leader",
+   "target": "shape_29",
+   "target_label": "S3",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#88C0D0",
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "**S1** leader",
+   "target": "shape_35",
+   "target_label": "S4",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#88C0D0",
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "**S1** leader",
+   "target": "shape_42",
+   "target_label": "S5",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#88C0D0",
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_1",
+   "label": "(a) Leader election: the role of one server",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "text_5",
+    "text_6",
+    "text_7",
+    "text_8",
+    "text_9",
+    "text_10"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_12",
+   "label": "(b) Log replication in term 3",
+   "children": [
+    "shape_13",
+    "shape_14",
+    "shape_15",
+    "shape_16",
+    "shape_17",
+    "shape_18",
+    "shape_19",
+    "shape_20",
+    "shape_21",
+    "shape_22",
+    "shape_23",
+    "shape_24",
+    "shape_25",
+    "shape_26",
+    "shape_27",
+    "shape_28",
+    "shape_29",
+    "shape_30",
+    "shape_31",
+    "shape_32",
+    "shape_33",
+    "shape_34",
+    "shape_35",
+    "shape_36",
+    "shape_37",
+    "shape_38",
+    "shape_39",
+    "shape_40",
+    "shape_41",
+    "shape_42",
+    "shape_43",
+    "shape_44",
+    "shape_45",
+    "shape_46",
+    "text_47",
+    "text_48",
+    "text_49",
+    "text_50",
+    "text_51",
+    "text_52",
+    "text_53",
+    "text_54",
+    "polyline_55",
+    "text_56",
+    "text_57",
+    "shape_58",
+    "shape_59",
+    "shape_60",
+    "text_61"
+   ],
+   "metadata": {}
+  }
+ ]
+}

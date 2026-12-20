@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1255 420" width="1882.5" height="630">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0066CC"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#0066CC"/>
+    </marker>
+    <marker id="arrow-1f6feb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f6feb"/>
+    </marker>
+    <marker id="arrow-1f6feb-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#1f6feb"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g id="plant">
+    <rect x="60" y="94.72" width="650" height="230" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="76" y="118.72" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Plant floor</text>
+  </g>
+  <g id="cloud">
+    <rect x="804.48" y="80" width="390" height="259.43" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="820.48" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Cloud platform</text>
+  </g>
+  <g id="line1">
+    <rect x="85" y="154.72" width="390" height="145" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="101" y="178.72" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Line 1</text>
+  </g>
+  <path d="M 240 244.72 L 320 244.72" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 450 244.72 L 502.5 244.72 L 502.5 227.22 L 555 227.22" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 685 227.22 L 829.48 227.22" fill="none" stroke="#1f6feb" stroke-width="2" marker-end="url(#arrow-1f6feb)" />
+  <path d="M 959.48 227.22 L 999.48 227.22 L 999.48 177.22 L 1039.48 177.22" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 959.48 227.22 L 999.48 227.22 L 999.48 284.43 L 1039.48 284.43" fill="none" stroke="#0066CC" stroke-width="2" stroke-dasharray="2,2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="253.1" y="235.72" width="53.79" height="18" rx="9" fill="#FFFFFF" />
+  <text x="280" y="248.16" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">4-20 mA</text>
+</g>
+  <g class="badge">
+  <rect x="475.33" y="226.97" width="54.34" height="18" rx="9" fill="#FFFFFF" />
+  <text x="502.5" y="239.41" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">OPC UA</text>
+</g>
+  <g class="badge">
+  <rect x="722" y="218.22" width="70.48" height="18" rx="9" fill="#FFFFFF" />
+  <text x="757.24" y="230.66" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Sparkplug B</text>
+</g>
+  <g id="sensor">
+    <rect x="110" y="214.72" width="130" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-sensor" transform="translate(163.6, 224.52) scale(0.95)">
+  <path d="M 4 4 A 11 11 0 0 1 20 4" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 7 7 A 7 7 0 0 1 17 7" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <rect x="10" y="10" width="4" height="11" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="8" y1="17" x2="16" y2="17" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="175" y="261.59" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Vibration sensor</text>
+  </g>
+  <g id="plc">
+    <rect x="320" y="214.72" width="130" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-plc" transform="translate(373.6, 224.52) scale(0.95)">
+  <rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="4" y1="9" x2="20" y2="9" stroke="#0066CC" stroke-width="2"/>
+  <line x1="8" y1="4" x2="8" y2="9" stroke="#0066CC" stroke-width="2"/>
+  <line x1="12" y1="4" x2="12" y2="9" stroke="#0066CC" stroke-width="2"/>
+  <line x1="16" y1="4" x2="16" y2="9" stroke="#0066CC" stroke-width="2"/>
+  <circle cx="8" cy="15" r="1.5" fill="#0066CC"/>
+  <circle cx="12" cy="15" r="1.5" fill="#0066CC"/>
+  <circle cx="16" cy="15" r="1.5" fill="#0066CC"/>
+</g>
+    <text x="385" y="261.59" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">PLC</text>
+  </g>
+  <g id="gateway">
+    <rect x="555" y="197.22" width="130" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-gateway" transform="translate(608.6, 207.02) scale(0.95)">
+  <line x1="6" y1="9" x2="6" y2="3" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="18" y1="9" x2="18" y2="3" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <rect x="3" y="9" width="18" height="12" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <circle cx="7" cy="15" r="1.5" fill="#0066CC"/>
+  <circle cx="12" cy="15" r="1.5" fill="#0066CC"/>
+  <circle cx="17" cy="15" r="1.5" fill="#0066CC"/>
+</g>
+    <text x="620" y="244.09" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Edge gateway</text>
+  </g>
+  <g id="broker">
+    <rect x="829.48" y="197.22" width="130" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-broker" transform="translate(883.08, 207.02) scale(0.95)">
+  <circle cx="12" cy="12" r="3.5" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <circle cx="12" cy="3.5" r="2" fill="#0066CC"/>
+  <circle cx="12" cy="20.5" r="2" fill="#0066CC"/>
+  <circle cx="3.5" cy="12" r="2" fill="#0066CC"/>
+  <circle cx="20.5" cy="12" r="2" fill="#0066CC"/>
+  <line x1="12" y1="5.5" x2="12" y2="8.5" stroke="#0066CC" stroke-width="2"/>
+  <line x1="12" y1="15.5" x2="12" y2="18.5" stroke="#0066CC" stroke-width="2"/>
+  <line x1="5.5" y1="12" x2="8.5" y2="12" stroke="#0066CC" stroke-width="2"/>
+  <line x1="15.5" y1="12" x2="18.5" y2="12" stroke="#0066CC" stroke-width="2"/>
+</g>
+    <text x="894.48" y="244.09" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">MQTT broker</text>
+  </g>
+  <g id="historian">
+    <path d="M 1039.48 152 L 1039.48 202.43 A 65 12 0 0 0 1169.48 202.43 L 1169.48 152 A 65 12 0 0 1 1039.48 152 Z" fill="#FFFFFF" stroke="#0066CC" stroke-width="2"/>
+<path d="M 1039.48 168.81 A 65 12 0 0 0 1169.48 168.81" fill="none" stroke="#0066CC" stroke-width="2"/>
+<path d="M 1039.48 185.62 A 65 12 0 0 0 1169.48 185.62" fill="none" stroke="#0066CC" stroke-width="2"/>
+<ellipse cx="1104.48" cy="152" rx="65" ry="12" fill="#FFFFFF" stroke="#0066CC" stroke-width="2"/>
+    <rect class="label-plate" x="1078.75" y="164.22" width="51.46" height="44" rx="3" fill="#FFFFFF" />
+    <g class="icon icon-historian" transform="translate(1092.48, 167.22) scale(1)">
+  <ellipse cx="12" cy="5" rx="8" ry="3" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <path d="M 4 5 V 12 C 4 14 20 14 20 12 V 5" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <path d="M 4 12 V 19 C 4 21 20 21 20 19 V 12" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <circle cx="16" cy="16" r="4" fill="none" stroke="#0066CC" stroke-width="1.5"/>
+  <polyline points="16 14 16 16 18 16" fill="none" stroke="#0066CC" stroke-width="2"/>
+</g>
+    <text x="1104.48" y="202.66" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" text-anchor="middle">Historian</text>
+  </g>
+  <g id="dashboard">
+    <rect x="1039.48" y="254.43" width="130" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-dashboard" transform="translate(1093.08, 264.23) scale(0.95)">
+  <rect x="3" y="3" width="18" height="15" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="3" y1="8" x2="21" y2="8" stroke="#0066CC" stroke-width="2"/>
+  <polyline points="6,15 10,11 13,13 17,9" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="9" y1="21" x2="15" y2="21" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="18" x2="12" y2="21" stroke="#0066CC" stroke-width="2"/>
+</g>
+    <text x="1104.48" y="301.31" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">OEE dashboard</text>
+  </g>
+</svg>

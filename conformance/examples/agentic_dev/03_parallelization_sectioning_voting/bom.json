@@ -1,0 +1,257 @@
+{
+ "title": "Parallelization: Sectioning and Voting",
+ "total_components": 9,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Request",
+   "kind": "box",
+   "group": "Sectioning: independent subtasks",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "LLM A\nguardrail screen",
+   "kind": "box",
+   "group": "Sectioning: independent subtasks",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "LLM B\nanswer the query",
+   "kind": "box",
+   "group": "Sectioning: independent subtasks",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Aggregate\nblock or release",
+   "kind": "box",
+   "group": "Sectioning: independent subtasks",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Code to review",
+   "kind": "box",
+   "group": "Voting: same task, N runs",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Run 1\nprompt variant A",
+   "kind": "box",
+   "group": "Voting: same task, N runs",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Run 2\nprompt variant B",
+   "kind": "box",
+   "group": "Voting: same task, N runs",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "Run 3\nprompt variant C",
+   "kind": "box",
+   "group": "Voting: same task, N runs",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "Aggregate\nmajority / threshold",
+   "kind": "box",
+   "group": "Voting: same task, N runs",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Request",
+   "target": "shape_3",
+   "target_label": "LLM A\nguardrail screen",
+   "protocol": "task",
+   "label": "task",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Request",
+   "target": "shape_4",
+   "target_label": "LLM B\nanswer the query",
+   "protocol": "task",
+   "label": "task",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "LLM A\nguardrail screen",
+   "target": "shape_5",
+   "target_label": "Aggregate\nblock or release",
+   "protocol": "safe?",
+   "label": "safe?",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "LLM B\nanswer the query",
+   "target": "shape_5",
+   "target_label": "Aggregate\nblock or release",
+   "protocol": "draft",
+   "label": "draft",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Code to review",
+   "target": "shape_8",
+   "target_label": "Run 1\nprompt variant A",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Code to review",
+   "target": "shape_9",
+   "target_label": "Run 2\nprompt variant B",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Code to review",
+   "target": "shape_10",
+   "target_label": "Run 3\nprompt variant C",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Run 1\nprompt variant A",
+   "target": "shape_11",
+   "target_label": "Aggregate\nmajority / threshold",
+   "protocol": "verdict",
+   "label": "verdict",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "Run 2\nprompt variant B",
+   "target": "shape_11",
+   "target_label": "Aggregate\nmajority / threshold",
+   "protocol": "verdict",
+   "label": "verdict",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Run 3\nprompt variant C",
+   "target": "shape_11",
+   "target_label": "Aggregate\nmajority / threshold",
+   "protocol": "verdict",
+   "label": "verdict",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Sectioning: independent subtasks",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "shape_5"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Voting: same task, N runs",
+   "children": [
+    "shape_7",
+    "shape_8",
+    "shape_9",
+    "shape_10",
+    "shape_11"
+   ],
+   "metadata": {}
+  }
+ ]
+}

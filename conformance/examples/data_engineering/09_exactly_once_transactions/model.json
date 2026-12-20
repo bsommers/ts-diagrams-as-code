@@ -1,0 +1,228 @@
+{
+ "title": "Exactly-Once Semantics with Transactions and Offsets",
+ "theme": "paper",
+ "canvas": {
+  "width": 1160.0,
+  "height": 671.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 40.0,
+   "y": 245.0,
+   "width": 150.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 280.0,
+   "y": 235.0,
+   "width": 190.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 620.0,
+   "y": 60.0,
+   "width": 190.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 620.0,
+   "y": 250.0,
+   "width": 190.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 910.0,
+   "y": 250.0,
+   "width": 200.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 620.0,
+   "y": 430.0,
+   "width": 190.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 910.0,
+   "y": 65.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 40.0,
+   "y": 560.0,
+   "width": 592.330078125,
+   "height": 50.39999999999999,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "1  poll",
+   "kind": "polyline",
+   "points": [
+    [
+     190.0,
+     285.0
+    ],
+    [
+     280.0,
+     285.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "2  produce (in txn)",
+   "kind": "polyline",
+   "points": [
+    [
+     422.5,
+     235.0
+    ],
+    [
+     422.5,
+     100.0
+    ],
+    [
+     620.0,
+     100.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_6",
+   "label": "3  sendOffsetsToTransaction",
+   "kind": "polyline",
+   "points": [
+    [
+     422.5,
+     335.0
+    ],
+    [
+     422.5,
+     470.0
+    ],
+    [
+     620.0,
+     470.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_4",
+   "label": "4  commitTransaction",
+   "kind": "polyline",
+   "points": [
+    [
+     470.0,
+     285.0
+    ],
+    [
+     620.0,
+     285.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "5  log decision",
+   "kind": "polyline",
+   "points": [
+    [
+     810.0,
+     285.0
+    ],
+    [
+     910.0,
+     285.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_3",
+   "label": "6  commit marker",
+   "kind": "polyline",
+   "points": [
+    [
+     715.0,
+     250.0
+    ],
+    [
+     715.0,
+     140.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_6",
+   "label": "6  commit marker",
+   "kind": "polyline",
+   "points": [
+    [
+     715.0,
+     320.0
+    ],
+    [
+     715.0,
+     430.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_7",
+   "label": "7  only committed records",
+   "kind": "polyline",
+   "points": [
+    [
+     810.0,
+     100.0
+    ],
+    [
+     910.0,
+     100.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

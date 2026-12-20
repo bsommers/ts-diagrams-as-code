@@ -1,0 +1,124 @@
+{
+ "title": "Baltimore Plant to Managed Cloud",
+ "total_components": 4,
+ "total_connections": 3,
+ "items": [
+  {
+   "id": "plc",
+   "label": "Automation PLC",
+   "kind": "box",
+   "group": "On-Premise (Baltimore)",
+   "metadata": {
+    "vendor": "Siemens S7-1500",
+    "protocol": "Modbus"
+   }
+  },
+  {
+   "id": "edge",
+   "label": "IIoT Edge Gateway",
+   "kind": "box",
+   "group": "On-Premise (Baltimore)",
+   "metadata": {
+    "runtime": "Node-RED",
+    "specs": "IPC"
+   }
+  },
+  {
+   "id": "broker",
+   "label": "Central MQTT Broker",
+   "kind": "box",
+   "group": "IIoT Cloud (Managed)",
+   "metadata": {
+    "service": "UNS Broker",
+    "qos": "QoS 1"
+   }
+  },
+  {
+   "id": "dashboard",
+   "label": "Grafana Executive View",
+   "kind": "box",
+   "group": "Remote Monitoring",
+   "metadata": {
+    "app": "Grafana Cloud",
+    "kpis": "OEE"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "plc",
+   "source_label": "Automation PLC",
+   "target": "edge",
+   "target_label": "IIoT Edge Gateway",
+   "protocol": "Modbus TCP",
+   "label": "Modbus TCP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "edge",
+   "source_label": "IIoT Edge Gateway",
+   "target": "broker",
+   "target_label": "Central MQTT Broker",
+   "protocol": "MQTT TLS",
+   "label": "MQTT TLS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "broker",
+   "source_label": "Central MQTT Broker",
+   "target": "dashboard",
+   "target_label": "Grafana Executive View",
+   "protocol": "Dashboard Stream",
+   "label": "Dashboard Stream",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "On-Premise (Baltimore)",
+   "children": [
+    "plc",
+    "edge"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "IIoT Cloud (Managed)",
+   "children": [
+    "broker"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Remote Monitoring",
+   "children": [
+    "dashboard"
+   ],
+   "metadata": {}
+  }
+ ]
+}

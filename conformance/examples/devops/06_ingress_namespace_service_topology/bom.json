@@ -1,0 +1,351 @@
+{
+ "title": "Kubernetes Ingress, Namespace and Service Topology",
+ "total_components": 13,
+ "total_connections": 11,
+ "items": [
+  {
+   "id": "internet",
+   "label": "Internet Clients",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "host": "shop.example.com"
+   }
+  },
+  {
+   "id": "dns",
+   "label": "DNS Record",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "type": "A to load balancer"
+   }
+  },
+  {
+   "id": "lb",
+   "label": "Cloud Load Balancer",
+   "kind": "Service type LoadBalancer",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "ctrl",
+   "label": "Ingress Controller Pods",
+   "kind": "box",
+   "group": "Namespace: ingress-nginx",
+   "metadata": {
+    "reads": "Ingress rules, TLS secrets"
+   }
+  },
+  {
+   "id": "svc_web",
+   "label": "Service web (ClusterIP)",
+   "kind": "box",
+   "group": "Namespace: shop",
+   "metadata": {
+    "port": "80"
+   }
+  },
+  {
+   "id": "web",
+   "label": "Deployment web",
+   "kind": "box",
+   "group": "Namespace: shop",
+   "metadata": {
+    "replicas": "3"
+   }
+  },
+  {
+   "id": "svc_api",
+   "label": "Service api (ClusterIP)",
+   "kind": "box",
+   "group": "Namespace: shop",
+   "metadata": {
+    "port": "8080"
+   }
+  },
+  {
+   "id": "api",
+   "label": "Deployment api",
+   "kind": "box",
+   "group": "Namespace: shop",
+   "metadata": {
+    "replicas": "4"
+   }
+  },
+  {
+   "id": "svc_pay",
+   "label": "Service payments",
+   "kind": "box",
+   "group": "Namespace: payments",
+   "metadata": {
+    "port": "9000"
+   }
+  },
+  {
+   "id": "pay",
+   "label": "Deployment payments",
+   "kind": "box",
+   "group": "Namespace: payments",
+   "metadata": {
+    "replicas": "2"
+   }
+  },
+  {
+   "id": "policy",
+   "label": "NetworkPolicy:\nallow from shop only",
+   "kind": "box",
+   "group": "Namespace: payments",
+   "metadata": {
+    "rule": "default deny, allow from shop"
+   }
+  },
+  {
+   "id": "svc_db",
+   "label": "Headless Service db",
+   "kind": "box",
+   "group": "Namespace: data",
+   "metadata": {
+    "port": "5432"
+   }
+  },
+  {
+   "id": "db",
+   "label": "StatefulSet db",
+   "kind": "box",
+   "group": "Namespace: data",
+   "metadata": {
+    "volumes": "PVC per pod"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "internet",
+   "source_label": "Internet Clients",
+   "target": "dns",
+   "target_label": "DNS Record",
+   "protocol": "resolve",
+   "label": "resolve",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "internet",
+   "source_label": "Internet Clients",
+   "target": "lb",
+   "target_label": "Cloud Load Balancer",
+   "protocol": "HTTPS 443",
+   "label": "HTTPS 443",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "lb",
+   "source_label": "Cloud Load Balancer",
+   "target": "ctrl",
+   "target_label": "Ingress Controller Pods",
+   "protocol": "forward",
+   "label": "forward",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ctrl",
+   "source_label": "Ingress Controller Pods",
+   "target": "svc_web",
+   "target_label": "Service web (ClusterIP)",
+   "protocol": "host shop.example.com, path /",
+   "label": "host shop.example.com, path /",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ctrl",
+   "source_label": "Ingress Controller Pods",
+   "target": "svc_api",
+   "target_label": "Service api (ClusterIP)",
+   "protocol": "path /api",
+   "label": "path /api",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "svc_web",
+   "source_label": "Service web (ClusterIP)",
+   "target": "web",
+   "target_label": "Deployment web",
+   "protocol": "selector app=web",
+   "label": "selector app=web",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "svc_api",
+   "source_label": "Service api (ClusterIP)",
+   "target": "api",
+   "target_label": "Deployment api",
+   "protocol": "selector app=api",
+   "label": "selector app=api",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "api",
+   "source_label": "Deployment api",
+   "target": "svc_pay",
+   "target_label": "Service payments",
+   "protocol": "payments.svc.cluster.local",
+   "label": "payments.svc.cluster.local",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "svc_pay",
+   "source_label": "Service payments",
+   "target": "pay",
+   "target_label": "Deployment payments",
+   "protocol": "selector app=payments",
+   "label": "selector app=payments",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "api",
+   "source_label": "Deployment api",
+   "target": "svc_db",
+   "target_label": "Headless Service db",
+   "protocol": "db.data.svc.cluster.local",
+   "label": "db.data.svc.cluster.local",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "svc_db",
+   "source_label": "Headless Service db",
+   "target": "db",
+   "target_label": "StatefulSet db",
+   "protocol": "pod DNS",
+   "label": "pod DNS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Kubernetes cluster",
+   "children": [
+    "group_2",
+    "group_3",
+    "group_4",
+    "group_5"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Namespace: ingress-nginx",
+   "children": [
+    "ctrl"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Namespace: shop",
+   "children": [
+    "svc_web",
+    "web",
+    "svc_api",
+    "api"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Namespace: payments",
+   "children": [
+    "svc_pay",
+    "pay",
+    "policy"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Namespace: data",
+   "children": [
+    "svc_db",
+    "db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

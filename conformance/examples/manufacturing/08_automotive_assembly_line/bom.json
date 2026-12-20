@@ -1,0 +1,460 @@
+{
+ "title": "Automotive Plant Flow: Press, Body, Paint, Assembly",
+ "total_components": 17,
+ "total_connections": 16,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Tandem Press Line",
+   "kind": "box",
+   "group": "Press Shop",
+   "metadata": {
+    "output": "stamped panels"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "Underbody\nWelding",
+   "kind": "box",
+   "group": "Body Shop (Body-in-White)",
+   "metadata": {
+    "joining": "resistance spot weld"
+   }
+  },
+  {
+   "id": "shape_5",
+   "label": "Framing\nGeo Station",
+   "kind": "box",
+   "group": "Body Shop (Body-in-White)",
+   "metadata": {
+    "fixes": "body geometry"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "Closures &\nRespot",
+   "kind": "box",
+   "group": "Body Shop (Body-in-White)",
+   "metadata": {
+    "parts": "doors, hood, liftgate"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "White Body\nStore",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "role": "buffer"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "Pretreat &\nE-Coat",
+   "kind": "box",
+   "group": "Paint Shop",
+   "metadata": {
+    "layer": "corrosion protection"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "Sealer &\nPrimer",
+   "kind": "box",
+   "group": "Paint Shop",
+   "metadata": {
+    "method": "robotic seam seal"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "Basecoat &\nClearcoat",
+   "kind": "box",
+   "group": "Paint Shop",
+   "metadata": {
+    "booths": "robotic bells"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "Paint Inspection",
+   "kind": "box",
+   "group": "Paint Shop",
+   "metadata": {
+    "check": "surface defects"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "Painted Body\nStore",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "role": "resequence to build order"
+   }
+  },
+  {
+   "id": "shape_15",
+   "label": "Trim Line",
+   "kind": "box",
+   "group": "General Assembly",
+   "metadata": {
+    "work": "harness, glass, seats"
+   }
+  },
+  {
+   "id": "shape_16",
+   "label": "Chassis\nMarriage",
+   "kind": "box",
+   "group": "General Assembly",
+   "metadata": {
+    "joins": "body to drivetrain"
+   }
+  },
+  {
+   "id": "shape_17",
+   "label": "Final Line",
+   "kind": "box",
+   "group": "General Assembly",
+   "metadata": {
+    "work": "fluids, wheels, doors back on"
+   }
+  },
+  {
+   "id": "shape_18",
+   "label": "End-of-Line\nTest",
+   "kind": "box",
+   "group": "General Assembly",
+   "metadata": {
+    "checks": "alignment, rolls, water"
+   }
+  },
+  {
+   "id": "shape_19",
+   "label": "Vehicle Yard",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "next": "ship to dealer"
+   }
+  },
+  {
+   "id": "shape_20",
+   "label": "JIS Supplier\nSeats & Cockpit",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "delivery": "just in sequence"
+   }
+  },
+  {
+   "id": "shape_21",
+   "label": "Powertrain /\nBattery Sub-Assy",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "variant": "ICE or EV"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Tandem Press Line",
+   "target": "shape_4",
+   "target_label": "Underbody\nWelding",
+   "protocol": "panels",
+   "label": "panels",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Underbody\nWelding",
+   "target": "shape_5",
+   "target_label": "Framing\nGeo Station",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Framing\nGeo Station",
+   "target": "shape_6",
+   "target_label": "Closures &\nRespot",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Closures &\nRespot",
+   "target": "shape_7",
+   "target_label": "White Body\nStore",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "White Body\nStore",
+   "target": "shape_9",
+   "target_label": "Pretreat &\nE-Coat",
+   "protocol": "BIW",
+   "label": "BIW",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "Pretreat &\nE-Coat",
+   "target": "shape_10",
+   "target_label": "Sealer &\nPrimer",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Sealer &\nPrimer",
+   "target": "shape_11",
+   "target_label": "Basecoat &\nClearcoat",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "Basecoat &\nClearcoat",
+   "target": "shape_12",
+   "target_label": "Paint Inspection",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "Paint Inspection",
+   "target": "shape_13",
+   "target_label": "Painted Body\nStore",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "Painted Body\nStore",
+   "target": "shape_15",
+   "target_label": "Trim Line",
+   "protocol": "sequenced bodies",
+   "label": "sequenced bodies",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_15",
+   "source_label": "Trim Line",
+   "target": "shape_16",
+   "target_label": "Chassis\nMarriage",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_16",
+   "source_label": "Chassis\nMarriage",
+   "target": "shape_17",
+   "target_label": "Final Line",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_17",
+   "source_label": "Final Line",
+   "target": "shape_18",
+   "target_label": "End-of-Line\nTest",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_18",
+   "source_label": "End-of-Line\nTest",
+   "target": "shape_19",
+   "target_label": "Vehicle Yard",
+   "protocol": "pass",
+   "label": "pass",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_20",
+   "source_label": "JIS Supplier\nSeats & Cockpit",
+   "target": "shape_15",
+   "target_label": "Trim Line",
+   "protocol": "seats",
+   "label": "seats",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_21",
+   "source_label": "Powertrain /\nBattery Sub-Assy",
+   "target": "shape_16",
+   "target_label": "Chassis\nMarriage",
+   "protocol": "drivetrain",
+   "label": "drivetrain",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Press Shop",
+   "children": [
+    "shape_2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Body Shop (Body-in-White)",
+   "children": [
+    "shape_4",
+    "shape_5",
+    "shape_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_8",
+   "label": "Paint Shop",
+   "children": [
+    "shape_9",
+    "shape_10",
+    "shape_11",
+    "shape_12"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_14",
+   "label": "General Assembly",
+   "children": [
+    "shape_15",
+    "shape_16",
+    "shape_17",
+    "shape_18"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "title": "Punnett squares",
+ "theme": "paper",
+ "canvas": {
+  "width": 920.0,
+  "height": 659.0
+ },
+ "elements": [
+  {
+   "id": "text_1",
+   "type": "Text",
+   "x": 60.0,
+   "y": 78.0,
+   "width": 184.25383463541667,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "text_2",
+   "type": "Text",
+   "x": 60.0,
+   "y": 100.0,
+   "width": 140.724609375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 135.0,
+   "width": 90.0,
+   "height": 58.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 150.0,
+   "y": 135.0,
+   "width": 90.0,
+   "height": 58.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 240.0,
+   "y": 135.0,
+   "width": 90.0,
+   "height": 58.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 193.0,
+   "width": 90.0,
+   "height": 58.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 150.0,
+   "y": 193.0,
+   "width": 90.0,
+   "height": 58.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 240.0,
+   "y": 193.0,
+   "width": 90.0,
+   "height": 58.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 251.0,
+   "width": 90.0,
+   "height": 58.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 150.0,
+   "y": 251.0,
+   "width": 90.0,
+   "height": 58.0,
+   "parent": null
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 240.0,
+   "y": 251.0,
+   "width": 90.0,
+   "height": 58.0,
+   "parent": null
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 60.0,
+   "y": 319.0,
+   "width": 320.41796875,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "text_13",
+   "type": "Text",
+   "x": 60.0,
+   "y": 353.0,
+   "width": 254.759765625,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_14",
+   "type": "Text",
+   "x": 60.0,
+   "y": 375.0,
+   "width": 234.099609375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 409.0,
+   "width": 16.0,
+   "height": 16.0,
+   "parent": null
+  },
+  {
+   "id": "text_16",
+   "type": "Text",
+   "x": 84.0,
+   "y": 409.5,
+   "width": 58.658203125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "shape_17",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 433.0,
+   "width": 16.0,
+   "height": 16.0,
+   "parent": null
+  },
+  {
+   "id": "text_18",
+   "type": "Text",
+   "x": 84.0,
+   "y": 433.5,
+   "width": 44.671875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_19",
+   "type": "Text",
+   "x": 440.0,
+   "y": 78.0,
+   "width": 195.30092447916667,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "text_20",
+   "type": "Text",
+   "x": 440.0,
+   "y": 100.0,
+   "width": 348.1875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "shape_21",
+   "type": "Shape",
+   "x": 440.0,
+   "y": 135.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_22",
+   "type": "Shape",
+   "x": 524.0,
+   "y": 135.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_23",
+   "type": "Shape",
+   "x": 608.0,
+   "y": 135.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_24",
+   "type": "Shape",
+   "x": 692.0,
+   "y": 135.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_25",
+   "type": "Shape",
+   "x": 776.0,
+   "y": 135.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_26",
+   "type": "Shape",
+   "x": 440.0,
+   "y": 183.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_27",
+   "type": "Shape",
+   "x": 524.0,
+   "y": 183.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_28",
+   "type": "Shape",
+   "x": 608.0,
+   "y": 183.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_29",
+   "type": "Shape",
+   "x": 692.0,
+   "y": 183.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_30",
+   "type": "Shape",
+   "x": 776.0,
+   "y": 183.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_31",
+   "type": "Shape",
+   "x": 440.0,
+   "y": 231.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_32",
+   "type": "Shape",
+   "x": 524.0,
+   "y": 231.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_33",
+   "type": "Shape",
+   "x": 608.0,
+   "y": 231.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_34",
+   "type": "Shape",
+   "x": 692.0,
+   "y": 231.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_35",
+   "type": "Shape",
+   "x": 776.0,
+   "y": 231.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_36",
+   "type": "Shape",
+   "x": 440.0,
+   "y": 279.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_37",
+   "type": "Shape",
+   "x": 524.0,
+   "y": 279.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_38",
+   "type": "Shape",
+   "x": 608.0,
+   "y": 279.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_39",
+   "type": "Shape",
+   "x": 692.0,
+   "y": 279.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_40",
+   "type": "Shape",
+   "x": 776.0,
+   "y": 279.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_41",
+   "type": "Shape",
+   "x": 440.0,
+   "y": 327.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_42",
+   "type": "Shape",
+   "x": 524.0,
+   "y": 327.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_43",
+   "type": "Shape",
+   "x": 608.0,
+   "y": 327.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_44",
+   "type": "Shape",
+   "x": 692.0,
+   "y": 327.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "shape_45",
+   "type": "Shape",
+   "x": 776.0,
+   "y": 327.0,
+   "width": 84.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "text_46",
+   "type": "Text",
+   "x": 440.0,
+   "y": 397.0,
+   "width": 252.1171875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "shape_47",
+   "type": "Shape",
+   "x": 440.0,
+   "y": 427.0,
+   "width": 16.0,
+   "height": 16.0,
+   "parent": null
+  },
+  {
+   "id": "text_48",
+   "type": "Text",
+   "x": 464.0,
+   "y": 427.5,
+   "width": 105.38671875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "shape_49",
+   "type": "Shape",
+   "x": 440.0,
+   "y": 451.0,
+   "width": 16.0,
+   "height": 16.0,
+   "parent": null
+  },
+  {
+   "id": "text_50",
+   "type": "Text",
+   "x": 464.0,
+   "y": 451.5,
+   "width": 102.732421875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "shape_51",
+   "type": "Shape",
+   "x": 440.0,
+   "y": 475.0,
+   "width": 16.0,
+   "height": 16.0,
+   "parent": null
+  },
+  {
+   "id": "text_52",
+   "type": "Text",
+   "x": 464.0,
+   "y": 475.5,
+   "width": 118.7109375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "shape_53",
+   "type": "Shape",
+   "x": 440.0,
+   "y": 499.0,
+   "width": 16.0,
+   "height": 16.0,
+   "parent": null
+  },
+  {
+   "id": "text_54",
+   "type": "Text",
+   "x": 464.0,
+   "y": 499.5,
+   "width": 116.056640625,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "caption_55",
+   "type": "Caption",
+   "x": 40.336181640625,
+   "y": 543.0,
+   "width": 839.32763671875,
+   "height": 37.5,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

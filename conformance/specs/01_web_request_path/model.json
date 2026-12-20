@@ -1,0 +1,176 @@
+{
+ "title": "Web request path",
+ "theme": "paper",
+ "canvas": {
+  "width": 1131.0,
+  "height": 382.0
+ },
+ "elements": [
+  {
+   "id": "user",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 137.2173913043478,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "cdn",
+   "type": "Shape",
+   "x": 280.0146484375,
+   "y": 137.2173913043478,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "lb",
+   "type": "Shape",
+   "x": 500.029296875,
+   "y": 137.2173913043478,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "api",
+   "type": "Shape",
+   "x": 720.0439453125,
+   "y": 137.2173913043478,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "cache",
+   "type": "Shape",
+   "x": 940.05859375,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "db",
+   "type": "Shape",
+   "x": 940.05859375,
+   "y": 180.0,
+   "width": 130.0,
+   "height": 74.43478260869566,
+   "parent": null
+  },
+  {
+   "id": "caption_7",
+   "type": "Caption",
+   "x": 353.6669921875,
+   "y": 282.4347826086956,
+   "width": 422.724609375,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "user",
+   "target": "cdn",
+   "label": "HTTPS",
+   "kind": "polyline",
+   "points": [
+    [
+     190.0,
+     167.2173913043478
+    ],
+    [
+     280.0146484375,
+     167.2173913043478
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cdn",
+   "target": "lb",
+   "label": "cache miss",
+   "kind": "polyline",
+   "points": [
+    [
+     410.0146484375,
+     167.2173913043478
+    ],
+    [
+     500.029296875,
+     167.2173913043478
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "lb",
+   "target": "api",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     630.029296875,
+     167.2173913043478
+    ],
+    [
+     720.0439453125,
+     167.2173913043478
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "api",
+   "target": "cache",
+   "label": "GET",
+   "kind": "polyline",
+   "points": [
+    [
+     850.0439453125,
+     167.2173913043478
+    ],
+    [
+     895.05126953125,
+     167.2173913043478
+    ],
+    [
+     895.05126953125,
+     110.0
+    ],
+    [
+     940.05859375,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "api",
+   "target": "db",
+   "label": "SQL",
+   "kind": "polyline",
+   "points": [
+    [
+     850.0439453125,
+     167.2173913043478
+    ],
+    [
+     895.05126953125,
+     167.2173913043478
+    ],
+    [
+     895.05126953125,
+     217.2173913043478
+    ],
+    [
+     940.05859375,
+     217.2173913043478
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "title": "Web request path",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "user",
+   "label": "Browser",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "cdn",
+   "label": "CDN edge",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "lb",
+   "label": "Load balancer",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "api",
+   "label": "API service",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "cache",
+   "label": "Cache",
+   "kind": "cylinder",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "db",
+   "label": "Orders DB",
+   "kind": "database",
+   "group": null,
+   "metadata": {
+    "engine": "PostgreSQL 16",
+    "replicas": "2"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "user",
+   "source_label": "Browser",
+   "target": "cdn",
+   "target_label": "CDN edge",
+   "protocol": "HTTPS",
+   "label": "HTTPS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cdn",
+   "source_label": "CDN edge",
+   "target": "lb",
+   "target_label": "Load balancer",
+   "protocol": "cache miss",
+   "label": "cache miss",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "lb",
+   "source_label": "Load balancer",
+   "target": "api",
+   "target_label": "API service",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "api",
+   "source_label": "API service",
+   "target": "cache",
+   "target_label": "Cache",
+   "protocol": "GET",
+   "label": "GET",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "api",
+   "source_label": "API service",
+   "target": "db",
+   "target_label": "Orders DB",
+   "protocol": "SQL",
+   "label": "SQL",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

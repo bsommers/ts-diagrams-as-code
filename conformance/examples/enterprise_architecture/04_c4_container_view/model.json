@@ -1,0 +1,367 @@
+{
+ "title": "C4 Container View: Internet Banking System",
+ "theme": "nord",
+ "canvas": {
+  "width": 1590.0,
+  "height": 866.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 755.0,
+   "y": 40.0,
+   "width": 400.0,
+   "height": 84.0,
+   "parent": null
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 368.0,
+   "y": 153.0,
+   "width": 874.0,
+   "height": 673.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 220.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 220.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 380.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 400.0,
+   "y": 540.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 540.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 540.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 400.0,
+   "y": 710.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 700.0,
+   "y": 710.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 710.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 540.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": null
+  },
+  {
+   "id": "shape_13",
+   "type": "Shape",
+   "x": 1320.0,
+   "y": 540.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 1320.0,
+   "y": 710.0,
+   "width": 210.0,
+   "height": 84.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_3",
+   "label": "HTTPS",
+   "kind": "polyline",
+   "points": [
+    [
+     805.0,
+     124.0
+    ],
+    [
+     805.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_1",
+   "target": "shape_4",
+   "label": "HTTPS",
+   "kind": "polyline",
+   "points": [
+    [
+     1105.0,
+     124.0
+    ],
+    [
+     1105.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "JSON / HTTPS",
+   "kind": "polyline",
+   "points": [
+    [
+     805.0,
+     304.0
+    ],
+    [
+     805.0,
+     380.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "JSON / HTTPS",
+   "kind": "polyline",
+   "points": [
+    [
+     1105.0,
+     304.0
+    ],
+    [
+     1105.0,
+     422.0
+    ],
+    [
+     910.0,
+     422.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "REST",
+   "kind": "polyline",
+   "points": [
+    [
+     700.0,
+     422.0
+    ],
+    [
+     505.0,
+     422.0
+    ],
+    [
+     505.0,
+     540.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_7",
+   "label": "REST",
+   "kind": "polyline",
+   "points": [
+    [
+     805.0,
+     464.0
+    ],
+    [
+     805.0,
+     540.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_9",
+   "label": "reads / writes",
+   "kind": "polyline",
+   "points": [
+    [
+     505.0,
+     624.0
+    ],
+    [
+     505.0,
+     710.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_10",
+   "label": "reads / writes",
+   "kind": "polyline",
+   "points": [
+    [
+     805.0,
+     624.0
+    ],
+    [
+     805.0,
+     710.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_12",
+   "label": "MQ",
+   "kind": "polyline",
+   "points": [
+    [
+     400.0,
+     582.0
+    ],
+    [
+     270.0,
+     582.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "publishes",
+   "kind": "polyline",
+   "points": [
+    [
+     910.0,
+     582.0
+    ],
+    [
+     1000.0,
+     582.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_13",
+   "label": "payment events",
+   "kind": "polyline",
+   "points": [
+    [
+     1210.0,
+     582.0
+    ],
+    [
+     1320.0,
+     582.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_11",
+   "label": "subscribes",
+   "kind": "polyline",
+   "points": [
+    [
+     1105.0,
+     624.0
+    ],
+    [
+     1105.0,
+     710.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_14",
+   "label": "SMTP",
+   "kind": "polyline",
+   "points": [
+    [
+     1210.0,
+     752.0
+    ],
+    [
+     1320.0,
+     752.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "title": "RLHF and DPO preference-tuning pipelines",
+ "total_components": 12,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**Base LM**\npre-trained\n$(B, n) \\to (B, n, |V|)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**SFT model**\n$\\pi_{SFT}$\ninstruction data",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "**Preference pairs**\n$(x, y_w, y_l)$\nsampled completions,\n$y_w \\succ y_l$ by human or AI label",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "**Reference** $\\pi_{ref}$\nfrozen copy of $\\pi_{SFT}$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "**Reward model** $r_\\phi(x, y)$\nscalar head, $(B, n) \\to (B, 1)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "**PPO** on $\\pi_\\theta$\nreward $r_\\phi - \\beta\\,\\mathrm{KL}(\\pi_\\theta \\| \\pi_{ref})$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "$L_{RM} = -\\log \\sigma(r_\\phi(x, y_w) - r_\\phi(x, y_l))$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "**DPO step** on $\\pi_\\theta$\nno reward model, no sampling",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "$L_{DPO} = -\\log \\sigma\\left(\\beta \\log \\frac{\\pi_\\theta(y_w \\mid x)}{\\pi_{ref}(y_w \\mid x)} - \\beta \\log \\frac{\\pi_\\theta(y_l \\mid x)}{\\pi_{ref}(y_l \\mid x)}\\right)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "**Aligned policy**\n$\\pi_\\theta$\n$(B, n, |V|)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_5",
+   "source_label": "**Base LM**\npre-trained\n$(B, n) \\to (B, n, |V|)$",
+   "target": "shape_6",
+   "target_label": "**SFT model**\n$\\pi_{SFT}$\ninstruction data",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**SFT model**\n$\\pi_{SFT}$\ninstruction data",
+   "target": "shape_7",
+   "target_label": "**Preference pairs**\n$(x, y_w, y_l)$\nsampled completions,\n$y_w \\succ y_l$ by human or AI label",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Preference pairs**\n$(x, y_w, y_l)$\nsampled completions,\n$y_w \\succ y_l$ by human or AI label",
+   "target": "shape_9",
+   "target_label": "**Reward model** $r_\\phi(x, y)$\nscalar head, $(B, n) \\to (B, 1)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Preference pairs**\n$(x, y_w, y_l)$\nsampled completions,\n$y_w \\succ y_l$ by human or AI label",
+   "target": "shape_12",
+   "target_label": "**DPO step** on $\\pi_\\theta$\nno reward model, no sampling",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "**Reward model** $r_\\phi(x, y)$\nscalar head, $(B, n) \\to (B, 1)$",
+   "target": "shape_10",
+   "target_label": "**PPO** on $\\pi_\\theta$\nreward $r_\\phi - \\beta\\,\\mathrm{KL}(\\pi_\\theta \\| \\pi_{ref})$",
+   "protocol": "reward",
+   "label": "reward",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "**Reference** $\\pi_{ref}$\nfrozen copy of $\\pi_{SFT}$",
+   "target": "shape_10",
+   "target_label": "**PPO** on $\\pi_\\theta$\nreward $r_\\phi - \\beta\\,\\mathrm{KL}(\\pi_\\theta \\| \\pi_{ref})$",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "**Reference** $\\pi_{ref}$\nfrozen copy of $\\pi_{SFT}$",
+   "target": "shape_13",
+   "target_label": "$L_{DPO} = -\\log \\sigma\\left(\\beta \\log \\frac{\\pi_\\theta(y_w \\mid x)}{\\pi_{ref}(y_w \\mid x)} - \\beta \\log \\frac{\\pi_\\theta(y_l \\mid x)}{\\pi_{ref}(y_l \\mid x)}\\right)$",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "**DPO step** on $\\pi_\\theta$\nno reward model, no sampling",
+   "target": "shape_13",
+   "target_label": "$L_{DPO} = -\\log \\sigma\\left(\\beta \\log \\frac{\\pi_\\theta(y_w \\mid x)}{\\pi_{ref}(y_w \\mid x)} - \\beta \\log \\frac{\\pi_\\theta(y_l \\mid x)}{\\pi_{ref}(y_l \\mid x)}\\right)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "**PPO** on $\\pi_\\theta$\nreward $r_\\phi - \\beta\\,\\mathrm{KL}(\\pi_\\theta \\| \\pi_{ref})$",
+   "target": "shape_14",
+   "target_label": "**Aligned policy**\n$\\pi_\\theta$\n$(B, n, |V|)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "$L_{DPO} = -\\log \\sigma\\left(\\beta \\log \\frac{\\pi_\\theta(y_w \\mid x)}{\\pi_{ref}(y_w \\mid x)} - \\beta \\log \\frac{\\pi_\\theta(y_l \\mid x)}{\\pi_{ref}(y_l \\mid x)}\\right)$",
+   "target": "shape_14",
+   "target_label": "**Aligned policy**\n$\\pi_\\theta$\n$(B, n, |V|)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

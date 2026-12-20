@@ -1,0 +1,474 @@
+{
+ "title": "Org chart with dotted-line reports",
+ "theme": "paper",
+ "canvas": {
+  "width": 1118.0,
+  "height": 510.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 70.0,
+   "y": 420.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 70.0,
+   "y": 310.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 238.0,
+   "y": 420.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 406.0,
+   "y": 420.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 322.0,
+   "y": 310.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 196.0,
+   "y": 200.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 574.0,
+   "y": 310.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 742.0,
+   "y": 420.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 742.0,
+   "y": 310.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 658.0,
+   "y": 200.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 910.0,
+   "y": 420.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 910.0,
+   "y": 310.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_13",
+   "type": "Shape",
+   "x": 910.0,
+   "y": 200.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 553.0,
+   "y": 90.0,
+   "width": 148.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "text_15",
+   "type": "Text",
+   "x": 60.0,
+   "y": 40.0,
+   "width": 406.21875,
+   "height": 15.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_1",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     144.0,
+     360.0
+    ],
+    [
+     144.0,
+     420.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     396.0,
+     360.0
+    ],
+    [
+     396.0,
+     390.0
+    ],
+    [
+     312.0,
+     390.0
+    ],
+    [
+     312.0,
+     420.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     396.0,
+     360.0
+    ],
+    [
+     396.0,
+     390.0
+    ],
+    [
+     480.0,
+     390.0
+    ],
+    [
+     480.0,
+     420.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     270.0,
+     250.0
+    ],
+    [
+     270.0,
+     280.0
+    ],
+    [
+     144.0,
+     280.0
+    ],
+    [
+     144.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_5",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     270.0,
+     250.0
+    ],
+    [
+     270.0,
+     280.0
+    ],
+    [
+     396.0,
+     280.0
+    ],
+    [
+     396.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_8",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     816.0,
+     360.0
+    ],
+    [
+     816.0,
+     420.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     732.0,
+     250.0
+    ],
+    [
+     732.0,
+     280.0
+    ],
+    [
+     648.0,
+     280.0
+    ],
+    [
+     648.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_9",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     732.0,
+     250.0
+    ],
+    [
+     732.0,
+     280.0
+    ],
+    [
+     816.0,
+     280.0
+    ],
+    [
+     816.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_11",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     984.0,
+     360.0
+    ],
+    [
+     984.0,
+     420.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_13",
+   "target": "shape_12",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     984.0,
+     250.0
+    ],
+    [
+     984.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_14",
+   "target": "shape_6",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     627.0,
+     140.0
+    ],
+    [
+     627.0,
+     170.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     270.0,
+     200.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_14",
+   "target": "shape_10",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     627.0,
+     140.0
+    ],
+    [
+     627.0,
+     170.0
+    ],
+    [
+     732.0,
+     170.0
+    ],
+    [
+     732.0,
+     200.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_14",
+   "target": "shape_13",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     627.0,
+     140.0
+    ],
+    [
+     627.0,
+     170.0
+    ],
+    [
+     984.0,
+     170.0
+    ],
+    [
+     984.0,
+     200.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_7",
+   "label": "delivery priorities",
+   "kind": "polyline",
+   "points": [
+    [
+     470.0,
+     335.0
+    ],
+    [
+     574.0,
+     335.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_8",
+   "label": "craft standards",
+   "kind": "polyline",
+   "points": [
+    [
+     554.0,
+     445.0
+    ],
+    [
+     742.0,
+     445.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

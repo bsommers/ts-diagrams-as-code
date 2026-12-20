@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "title": "Routing Workflow",
+ "theme": "pastel_light",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "User Request",
+   "icon": "user"
+  },
+  {
+   "id": "shape_2",
+   "label": "Router\nLLM classifier",
+   "icon": "decision"
+  },
+  {
+   "id": "shape_3",
+   "label": "General Q&A\nsmall, fast model",
+   "icon": "model"
+  },
+  {
+   "id": "shape_4",
+   "label": "Refund Handler\nprompt + billing tool",
+   "icon": "workflow"
+  },
+  {
+   "id": "shape_5",
+   "label": "Technical Support\nlarge model + docs search",
+   "icon": "model"
+  },
+  {
+   "id": "shape_6",
+   "label": "Response",
+   "icon": "document"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_2",
+   "label": "input"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_3"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_4"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_5"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_6"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_6"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_6"
+  }
+ ]
+}

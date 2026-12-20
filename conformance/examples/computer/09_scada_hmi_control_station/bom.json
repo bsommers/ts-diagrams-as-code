@@ -1,0 +1,146 @@
+{
+ "title": "SCADA Dual-Console Operator Control Station",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "hmi_left",
+   "label": "Primary Operator Touchscreen",
+   "kind": "box",
+   "group": "Control Room",
+   "metadata": {
+    "display": "32-inch Industrial Touch"
+   }
+  },
+  {
+   "id": "hmi_right",
+   "label": "Secondary Alarm Monitor",
+   "kind": "box",
+   "group": "Control Room",
+   "metadata": {
+    "display": "32-inch High Contrast"
+   }
+  },
+  {
+   "id": "scada_pri",
+   "label": "SCADA Server Primary",
+   "kind": "box",
+   "group": "Server Room",
+   "metadata": {
+    "redundancy": "Active Hot Standby"
+   }
+  },
+  {
+   "id": "scada_sec",
+   "label": "SCADA Server Secondary",
+   "kind": "box",
+   "group": "Server Room",
+   "metadata": {
+    "redundancy": "Warm Standby"
+   }
+  },
+  {
+   "id": "field_rtu",
+   "label": "Remote Terminal Units (RTUs)",
+   "kind": "box",
+   "group": "Substation Field",
+   "metadata": {
+    "protocol": "DNP3 / IEC 60870-5"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "hmi_left",
+   "source_label": "Primary Operator Touchscreen",
+   "target": "scada_pri",
+   "target_label": "SCADA Server Primary",
+   "protocol": "OPC UA Graphics",
+   "label": "OPC UA Graphics",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hmi_right",
+   "source_label": "Secondary Alarm Monitor",
+   "target": "scada_pri",
+   "target_label": "SCADA Server Primary",
+   "protocol": "Live Alarm Feed",
+   "label": "Live Alarm Feed",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "scada_pri",
+   "source_label": "SCADA Server Primary",
+   "target": "scada_sec",
+   "target_label": "SCADA Server Secondary",
+   "protocol": "Heartbeat Sync",
+   "label": "Heartbeat Sync",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "scada_pri",
+   "source_label": "SCADA Server Primary",
+   "target": "field_rtu",
+   "target_label": "Remote Terminal Units (RTUs)",
+   "protocol": "Serial DNP3 Over IP",
+   "label": "Serial DNP3 Over IP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Control Room",
+   "children": [
+    "hmi_left",
+    "hmi_right"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Server Room",
+   "children": [
+    "scada_pri",
+    "scada_sec"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Substation Field",
+   "children": [
+    "field_rtu"
+   ],
+   "metadata": {}
+  }
+ ]
+}

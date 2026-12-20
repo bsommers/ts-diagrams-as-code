@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 395" width="1935" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#268BD2"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#268BD2"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FDF6E3"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#EEE8D5" stroke="#93A1A1" stroke-width="1.5" />
+    <text x="76" y="104" fill="#268BD2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Requisition</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#EEE8D5" stroke="#93A1A1" stroke-width="1.5" />
+    <text x="326" y="104" fill="#268BD2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Approval Gates</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="145" rx="8" fill="#EEE8D5" stroke="#93A1A1" stroke-width="1.5" />
+    <text x="576" y="104" fill="#268BD2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Procurement</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="145" rx="8" fill="#EEE8D5" stroke="#93A1A1" stroke-width="1.5" />
+    <text x="826" y="104" fill="#268BD2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Vendor Domain</text>
+  </g>
+  <g id="group_5">
+    <rect x="1060" y="80" width="170" height="235" rx="8" fill="#EEE8D5" stroke="#93A1A1" stroke-width="1.5" />
+    <text x="1076" y="104" fill="#268BD2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Accounting</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#268BD2" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#268BD2" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 705 170 L 835 170" fill="none" stroke="#268BD2" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 955 170 L 1085 170" fill="none" stroke="#268BD2" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 1145 200 L 1145 230" fill="none" stroke="#268BD2" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="220.31" y="161" width="99.37" height="18" rx="9" fill="#FFFFFF" />
+  <text x="270" y="173.44" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Submit Requisition</text>
+</g>
+  <g class="badge">
+  <rect x="475.03" y="161" width="89.94" height="18" rx="9" fill="#FFFFFF" />
+  <text x="520" y="173.44" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Authorize Spend</text>
+</g>
+  <g class="badge">
+  <rect x="733.94" y="161" width="72.12" height="18" rx="9" fill="#FFFFFF" />
+  <text x="770" y="173.44" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Transmit PO</text>
+</g>
+  <g class="badge">
+  <rect x="958.36" y="161" width="123.27" height="18" rx="9" fill="#FFFFFF" />
+  <text x="1020" y="173.44" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Deliver Goods &amp; Invoice</text>
+</g>
+  <g class="badge">
+  <rect x="1097.26" y="206" width="95.49" height="18" rx="9" fill="#FFFFFF" />
+  <text x="1145" y="218.44" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Approve Payment</text>
+</g>
+  <g id="requester">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#268BD2" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(133.6, 143.2) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#268BD2" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#268BD2" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Internal</tspan> <tspan x="145" dy="14.4">Department Lead</tspan></text>
+  </g>
+  <g id="req_approval">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#268BD2" stroke-width="2" />
+    <g class="icon icon-decision" transform="translate(383.6, 143.2) scale(0.95)">
+  <path d="M 12 2 L 21 12 L 12 22 L 3 12 Z" fill="none" stroke="#268BD2" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="12" y1="8" x2="12" y2="13" stroke="#268BD2" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="12" cy="16" r="1" fill="#268BD2"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Manager Spend</tspan> <tspan x="395" dy="14.4">Approval</tspan></text>
+  </g>
+  <g id="po_dispatch">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#268BD2" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(633.6, 143.2) scale(0.95)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#268BD2" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#268BD2" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#268BD2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#268BD2" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">ERP Purchase</tspan> <tspan x="645" dy="14.4">Order (PO)</tspan></text>
+  </g>
+  <g id="vendor">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#268BD2" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(883.6, 143.2) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#268BD2" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#268BD2" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Approved</tspan> <tspan x="895" dy="14.4">Enterprise Vendor</tspan></text>
+  </g>
+  <g id="match_3way">
+    <rect x="1085" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#268BD2" stroke-width="2" />
+    <g class="icon icon-shield" transform="translate(1133.6, 143.2) scale(0.95)">
+  <path d="M 12 2 L 20 6 V 12 C 20 17 12 22 12 22 C 12 22 4 17 4 12 V 6 Z" fill="none" stroke="#268BD2" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="9,12 11,14 15,10" fill="none" stroke="#268BD2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="1145" y="179.33" text-anchor="middle" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1145" dy="0">3-Way Match</tspan> <tspan x="1145" dy="14.4">Verification</tspan></text>
+  </g>
+  <g id="ap_disburse">
+    <rect x="1085" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#268BD2" stroke-width="2" />
+    <g class="icon icon-storage" transform="translate(1133.6, 233.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#268BD2" stroke-width="2"/>
+  <path d="M 4 6 V 18 C 4 20 20 20 20 18 V 6" fill="none" stroke="#268BD2" stroke-width="2"/>
+  <path d="M 4 12 C 4 14 20 14 20 12" fill="none" stroke="#268BD2" stroke-width="2"/>
+</g>
+    <text x="1145" y="269.33" text-anchor="middle" fill="#073642" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1145" dy="0">Accounts</tspan> <tspan x="1145" dy="14.4">Payable Payment</tspan></text>
+  </g>
+</svg>

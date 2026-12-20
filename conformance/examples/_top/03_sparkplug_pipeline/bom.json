@@ -1,0 +1,176 @@
+{
+ "title": "IIoT Unified Namespace (UNS) with Sparkplug B",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Sensors & PLCs",
+   "kind": "box",
+   "group": "Manufacturing Cell",
+   "metadata": {
+    "data": "Raw Field Telemetry",
+    "bus": "Modbus / OPC UA"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "IIoT Edge",
+   "kind": "box",
+   "group": "Manufacturing Cell",
+   "metadata": {
+    "role": "Sparkplug B Host / EoN",
+    "format": "Protobuf spBv1.0"
+   }
+  },
+  {
+   "id": "shape_5",
+   "label": "IIoT Broker",
+   "kind": "server_rack",
+   "group": "Enterprise UNS (Central IIoT)",
+   "metadata": {
+    "role": "State Provider",
+    "namespace": "spBv1.0/Plant1"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "Kafka",
+   "kind": "box",
+   "group": "State Consumers",
+   "metadata": {
+    "system": "Event Streaming Data Lake"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "InfluxDB",
+   "kind": "cylinder",
+   "group": "State Consumers",
+   "metadata": {
+    "system": "Time-Series Historian"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "Ignition SCADA",
+   "kind": "box",
+   "group": "State Consumers",
+   "metadata": {
+    "system": "Primary Operational HMI/SCADA"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Sensors & PLCs",
+   "target": "shape_3",
+   "target_label": "IIoT Edge",
+   "protocol": "Modbus/OPC UA",
+   "label": "Modbus/OPC UA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "IIoT Edge",
+   "target": "shape_5",
+   "target_label": "IIoT Broker",
+   "protocol": "spBv1.0 Payload",
+   "label": "spBv1.0 Payload",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "IIoT Broker",
+   "target": "shape_7",
+   "target_label": "Kafka",
+   "protocol": "Extension",
+   "label": "Extension",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "IIoT Broker",
+   "target": "shape_8",
+   "target_label": "InfluxDB",
+   "protocol": "Extension",
+   "label": "Extension",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "IIoT Broker",
+   "target": "shape_9",
+   "target_label": "Ignition SCADA",
+   "protocol": "MQTT Subscription",
+   "label": "MQTT Subscription",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Manufacturing Cell",
+   "children": [
+    "shape_2",
+    "shape_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Enterprise UNS (Central IIoT)",
+   "children": [
+    "shape_5",
+    "group_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "State Consumers",
+   "children": [
+    "shape_7",
+    "shape_8",
+    "shape_9"
+   ],
+   "metadata": {}
+  }
+ ]
+}

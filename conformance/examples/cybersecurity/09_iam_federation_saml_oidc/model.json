@@ -1,0 +1,227 @@
+{
+ "title": "Enterprise IAM Federation & SSO Pipeline",
+ "theme": "monochrome",
+ "canvas": {
+  "width": 810.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "user_node",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "fido_mfa",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 318.98291015625,
+   "y": 80.0,
+   "width": 172.0341796875,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "idp_cloud",
+   "type": "Shape",
+   "x": 345.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "directory",
+   "type": "Shape",
+   "x": 345.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 580.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "saas_app",
+   "type": "Shape",
+   "x": 605.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "portal_app",
+   "type": "Shape",
+   "x": 605.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "user_node",
+   "target": "idp_cloud",
+   "label": "SSO Login Request",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     275.0,
+     170.0
+    ],
+    [
+     275.0,
+     160.0
+    ],
+    [
+     345.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "idp_cloud",
+   "target": "fido_mfa",
+   "label": "Challenge MFA",
+   "kind": "polyline",
+   "points": [
+    [
+     345.0,
+     180.0
+    ],
+    [
+     289.0,
+     180.0
+    ],
+    [
+     289.0,
+     270.0
+    ],
+    [
+     205.0,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "fido_mfa",
+   "target": "idp_cloud",
+   "label": "FIDO Attestation",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     250.0
+    ],
+    [
+     275.0,
+     250.0
+    ],
+    [
+     275.0,
+     160.0
+    ],
+    [
+     345.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "idp_cloud",
+   "target": "directory",
+   "label": "Verify Group Membership",
+   "kind": "polyline",
+   "points": [
+    [
+     405.0,
+     200.0
+    ],
+    [
+     405.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "idp_cloud",
+   "target": "saas_app",
+   "label": "SAML Assertion Post",
+   "kind": "polyline",
+   "points": [
+    [
+     465.0,
+     170.0
+    ],
+    [
+     605.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "idp_cloud",
+   "target": "portal_app",
+   "label": "ID Token / PKCE",
+   "kind": "polyline",
+   "points": [
+    [
+     465.0,
+     170.0
+    ],
+    [
+     535.0,
+     170.0
+    ],
+    [
+     535.0,
+     260.0
+    ],
+    [
+     605.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1035 395" width="1552.5" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0066CC"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#0066CC"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g id="group_1">
+    <rect x="54.7" y="80" width="180.59" height="145" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="70.7" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">West Datacenter Node</text>
+  </g>
+  <g id="group_2">
+    <rect x="306.64" y="80" width="176.72" height="145" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="322.64" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">East Datacenter Node</text>
+  </g>
+  <g id="group_3">
+    <rect x="550.46" y="80" width="189.09" height="235" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="566.46" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">South Aggregation Hub</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="145" rx="8" fill="#F4F4F6" stroke="#E0E0E6" stroke-width="1.5" />
+    <text x="826" y="104" fill="#0066CC" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Client Framing Tier</text>
+  </g>
+  <path d="M 205 160 L 270 160 L 270 170 L 335 170" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 520 170 L 520 160 L 585 160" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 585 180 L 498.36 180 L 498.36 240 L 220 240 L 220 180 L 205 180" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 645 200 L 645 230" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 705 260 L 770 260 L 770 170 L 835 170" fill="none" stroke="#0066CC" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="225.05" y="156" width="89.91" height="18" rx="9" fill="#FFFFFF" />
+  <text x="270" y="168.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Dark Fiber 45km</text>
+</g>
+  <g class="badge">
+  <rect x="475.05" y="156" width="89.91" height="18" rx="9" fill="#FFFFFF" />
+  <text x="520" y="168.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Dark Fiber 60km</text>
+</g>
+  <g class="badge">
+  <rect x="314.23" y="231" width="89.91" height="18" rx="9" fill="#FFFFFF" />
+  <text x="359.18" y="243.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Dark Fiber 38km</text>
+</g>
+  <g class="badge">
+  <rect x="593.09" y="206" width="103.83" height="18" rx="9" fill="#FFFFFF" />
+  <text x="645" y="218.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Structured Patching</text>
+</g>
+  <g class="badge">
+  <rect x="728.65" y="206" width="82.7" height="18" rx="9" fill="#FFFFFF" />
+  <text x="770" y="218.44" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Client Hand-off</text>
+</g>
+  <g id="roadm_w">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-fiber_optic" transform="translate(133.6, 143.2) scale(0.95)">
+  <path d="M 2 17 C 8 17 9 7 15 7 H 22" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 2 20 C 10 20 11 12 17 12 H 22" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="21" cy="7" r="1.5" fill="#0066CC"/>
+  <circle cx="21" cy="12" r="1.2" fill="#0066CC"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">ROADM</tspan> <tspan x="145" dy="14.4">Metro West</tspan></text>
+  </g>
+  <g id="roadm_e">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-fiber_optic" transform="translate(383.6, 150.4) scale(0.95)">
+  <path d="M 2 17 C 8 17 9 7 15 7 H 22" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 2 20 C 10 20 11 12 17 12 H 22" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="21" cy="7" r="1.5" fill="#0066CC"/>
+  <circle cx="21" cy="12" r="1.2" fill="#0066CC"/>
+</g>
+    <text x="395" y="186.53" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">ROADM Metro East</text>
+  </g>
+  <g id="roadm_s">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-fiber_optic" transform="translate(633.6, 143.2) scale(0.95)">
+  <path d="M 2 17 C 8 17 9 7 15 7 H 22" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 2 20 C 10 20 11 12 17 12 H 22" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="21" cy="7" r="1.5" fill="#0066CC"/>
+  <circle cx="21" cy="12" r="1.2" fill="#0066CC"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">ROADM</tspan> <tspan x="645" dy="14.4">Metro South</tspan></text>
+  </g>
+  <g id="patch_bay">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-patch_panel" transform="translate(633.6, 240.4) scale(0.95)">
+  <rect x="2" y="7" width="20" height="10" rx="1" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <rect x="4" y="10" width="3" height="4" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <rect x="8.5" y="10" width="3" height="4" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <rect x="13" y="10" width="3" height="4" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <rect x="17" y="10" width="3" height="4" fill="none" stroke="#0066CC" stroke-width="2"/>
+</g>
+    <text x="645" y="276.53" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Optical Patch Panel</text>
+  </g>
+  <g id="transponder">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" />
+    <g class="icon icon-switch" transform="translate(883.6, 149.8) scale(0.95)">
+  <rect x="2" y="6" width="20" height="12" rx="2" fill="none" stroke="#0066CC" stroke-width="2"/>
+  <line x1="6" y1="10" x2="13" y2="10" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="11,8 13,10 11,12" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="18" y1="14" x2="11" y2="14" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="13,12 11,14 13,16" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="895" y="186.87" fill="#111111" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">100G Muxponder</text>
+  </g>
+</svg>

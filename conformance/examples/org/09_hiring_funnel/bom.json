@@ -1,0 +1,41 @@
+{
+ "title": "Hiring funnel",
+ "total_components": 0,
+ "total_connections": 2,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_2",
+   "source_label": "point_2",
+   "target": "point_3",
+   "target_label": "point_3",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_4",
+   "source_label": "point_4",
+   "target": "point_5",
+   "target_label": "point_5",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

@@ -1,0 +1,146 @@
+{
+ "title": "Ransomware Defense & Optical Air-Gapped Vault",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "prod_san",
+   "label": "Production SAN Volume",
+   "kind": "box",
+   "group": "Primary Datacenter",
+   "metadata": {
+    "storage": "NVMe-oF"
+   }
+  },
+  {
+   "id": "backup_mgr",
+   "label": "Backup Master Node",
+   "kind": "box",
+   "group": "Primary Datacenter",
+   "metadata": {
+    "job": "Continuous Snapshot"
+   }
+  },
+  {
+   "id": "diode",
+   "label": "Optical Data Diode",
+   "kind": "box",
+   "group": "Air-Gap Boundary",
+   "metadata": {
+    "physics": "Transmit Only (Tx)"
+   }
+  },
+  {
+   "id": "immutable_vault",
+   "label": "Immutable WORM Vault",
+   "kind": "box",
+   "group": "Isolated Recovery Vault",
+   "metadata": {
+    "retention": "Object Lock Hardened"
+   }
+  },
+  {
+   "id": "clean_vm",
+   "label": "Cleanroom Analysis VM",
+   "kind": "box",
+   "group": "Isolated Recovery Vault",
+   "metadata": {
+    "scan": "YARA Malware Heuristics"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "prod_san",
+   "source_label": "Production SAN Volume",
+   "target": "backup_mgr",
+   "target_label": "Backup Master Node",
+   "protocol": "Snapshot Export",
+   "label": "Snapshot Export",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "backup_mgr",
+   "source_label": "Backup Master Node",
+   "target": "diode",
+   "target_label": "Optical Data Diode",
+   "protocol": "Unidirectional Tx",
+   "label": "Unidirectional Tx",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "diode",
+   "source_label": "Optical Data Diode",
+   "target": "immutable_vault",
+   "target_label": "Immutable WORM Vault",
+   "protocol": "Zero-ACK Pulse",
+   "label": "Zero-ACK Pulse",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "immutable_vault",
+   "source_label": "Immutable WORM Vault",
+   "target": "clean_vm",
+   "target_label": "Cleanroom Analysis VM",
+   "protocol": "Read-Only Mount",
+   "label": "Read-Only Mount",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Primary Datacenter",
+   "children": [
+    "prod_san",
+    "backup_mgr"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Air-Gap Boundary",
+   "children": [
+    "diode"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Isolated Recovery Vault",
+   "children": [
+    "immutable_vault",
+    "clean_vm"
+   ],
+   "metadata": {}
+  }
+ ]
+}

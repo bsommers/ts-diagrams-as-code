@@ -1,0 +1,136 @@
+{
+ "title": "Layer bands",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "API gateway",
+   "kind": "box",
+   "group": "Application layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Auth",
+   "kind": "box",
+   "group": "Application layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Orders",
+   "kind": "box",
+   "group": "Service layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Billing",
+   "kind": "box",
+   "group": "Service layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Order store",
+   "kind": "cylinder",
+   "group": "Data layer",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "API gateway",
+   "target": "shape_3",
+   "target_label": "Auth",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "API gateway",
+   "target": "shape_5",
+   "target_label": "Orders",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Auth",
+   "target": "shape_6",
+   "target_label": "Billing",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Orders",
+   "target": "shape_8",
+   "target_label": "Order store",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_1",
+   "label": "Application layer",
+   "children": [
+    "shape_2",
+    "shape_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_4",
+   "label": "Service layer",
+   "children": [
+    "shape_5",
+    "shape_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_7",
+   "label": "Data layer",
+   "children": [
+    "shape_8"
+   ],
+   "metadata": {}
+  }
+ ]
+}

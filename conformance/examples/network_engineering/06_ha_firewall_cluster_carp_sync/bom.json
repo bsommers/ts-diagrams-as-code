@@ -1,0 +1,178 @@
+{
+ "title": "High-Availability Active/Passive Firewall Cluster",
+ "total_components": 5,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "wan_sw",
+   "label": "WAN Ingress Switch",
+   "kind": "box",
+   "group": "Public Ingress Zone",
+   "metadata": {
+    "vip": "198.51.100.1 VIP"
+   }
+  },
+  {
+   "id": "fw_pri",
+   "label": "Primary Firewall Node",
+   "kind": "box",
+   "group": "HA Cluster Enclave",
+   "metadata": {
+    "role": "MASTER (advbase=1)"
+   }
+  },
+  {
+   "id": "fw_sec",
+   "label": "Standby Firewall Node",
+   "kind": "box",
+   "group": "HA Cluster Enclave",
+   "metadata": {
+    "role": "BACKUP (advskew=100)"
+   }
+  },
+  {
+   "id": "sync_link",
+   "label": "pfsync State Sync",
+   "kind": "box",
+   "group": "HA Cluster Enclave",
+   "metadata": {
+    "speed": "Dedicated 10GbE"
+   }
+  },
+  {
+   "id": "lan_sw",
+   "label": "Protected LAN Switch",
+   "kind": "box",
+   "group": "Internal Core Fabric",
+   "metadata": {
+    "gateway": "10.0.0.1 VIP"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "wan_sw",
+   "source_label": "WAN Ingress Switch",
+   "target": "fw_pri",
+   "target_label": "Primary Firewall Node",
+   "protocol": "Active Ingress",
+   "label": "Active Ingress",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "wan_sw",
+   "source_label": "WAN Ingress Switch",
+   "target": "fw_sec",
+   "target_label": "Standby Firewall Node",
+   "protocol": "Standby Ingress",
+   "label": "Standby Ingress",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fw_pri",
+   "source_label": "Primary Firewall Node",
+   "target": "sync_link",
+   "target_label": "pfsync State Sync",
+   "protocol": "Session States",
+   "label": "Session States",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sync_link",
+   "source_label": "pfsync State Sync",
+   "target": "fw_sec",
+   "target_label": "Standby Firewall Node",
+   "protocol": "Sync Replicate",
+   "label": "Sync Replicate",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fw_pri",
+   "source_label": "Primary Firewall Node",
+   "target": "lan_sw",
+   "target_label": "Protected LAN Switch",
+   "protocol": "Active Gateway",
+   "label": "Active Gateway",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fw_sec",
+   "source_label": "Standby Firewall Node",
+   "target": "lan_sw",
+   "target_label": "Protected LAN Switch",
+   "protocol": "Standby Gateway",
+   "label": "Standby Gateway",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Public Ingress Zone",
+   "children": [
+    "wan_sw"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "HA Cluster Enclave",
+   "children": [
+    "fw_pri",
+    "fw_sec",
+    "sync_link"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Internal Core Fabric",
+   "children": [
+    "lan_sw"
+   ],
+   "metadata": {}
+  }
+ ]
+}

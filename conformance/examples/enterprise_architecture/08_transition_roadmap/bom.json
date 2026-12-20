@@ -1,0 +1,384 @@
+{
+ "title": "Core Systems Transition Roadmap: Baseline to Target",
+ "total_components": 22,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "shape_6",
+   "label": "Siebel CRM 8.1",
+   "kind": "box",
+   "group": "Baseline 2025",
+   "metadata": {
+    "plateau": "Baseline 2025",
+    "domain": "Customer",
+    "state": "retiring"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "Mainframe policy admin",
+   "kind": "box",
+   "group": "Baseline 2025",
+   "metadata": {
+    "plateau": "Baseline 2025",
+    "domain": "Policy core",
+    "state": "kept"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "Nightly ETL to EDW",
+   "kind": "box",
+   "group": "Baseline 2025",
+   "metadata": {
+    "plateau": "Baseline 2025",
+    "domain": "Data",
+    "state": "kept"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "Point-to-point + ESB",
+   "kind": "box",
+   "group": "Baseline 2025",
+   "metadata": {
+    "plateau": "Baseline 2025",
+    "domain": "Integration",
+    "state": "retiring"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "Salesforce CRM",
+   "kind": "box",
+   "group": "Plateau 1: 2026",
+   "metadata": {
+    "plateau": "Plateau 1: 2026",
+    "domain": "Customer",
+    "state": "new"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "Mainframe policy admin",
+   "kind": "box",
+   "group": "Plateau 1: 2026",
+   "metadata": {
+    "plateau": "Plateau 1: 2026",
+    "domain": "Policy core",
+    "state": "retiring"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "EDW + cloud data lake",
+   "kind": "box",
+   "group": "Plateau 1: 2026",
+   "metadata": {
+    "plateau": "Plateau 1: 2026",
+    "domain": "Data",
+    "state": "new"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "API gateway + ESB",
+   "kind": "box",
+   "group": "Plateau 1: 2026",
+   "metadata": {
+    "plateau": "Plateau 1: 2026",
+    "domain": "Integration",
+    "state": "new"
+   }
+  },
+  {
+   "id": "shape_16",
+   "label": "Salesforce CRM",
+   "kind": "box",
+   "group": "Plateau 2: 2027",
+   "metadata": {
+    "plateau": "Plateau 2: 2027",
+    "domain": "Customer",
+    "state": "kept"
+   }
+  },
+  {
+   "id": "shape_17",
+   "label": "Guidewire PolicyCenter",
+   "kind": "box",
+   "group": "Plateau 2: 2027",
+   "metadata": {
+    "plateau": "Plateau 2: 2027",
+    "domain": "Policy core",
+    "state": "new"
+   }
+  },
+  {
+   "id": "shape_18",
+   "label": "Lakehouse (EDW retired)",
+   "kind": "box",
+   "group": "Plateau 2: 2027",
+   "metadata": {
+    "plateau": "Plateau 2: 2027",
+    "domain": "Data",
+    "state": "new"
+   }
+  },
+  {
+   "id": "shape_19",
+   "label": "Event streaming",
+   "kind": "box",
+   "group": "Plateau 2: 2027",
+   "metadata": {
+    "plateau": "Plateau 2: 2027",
+    "domain": "Integration",
+    "state": "new"
+   }
+  },
+  {
+   "id": "shape_21",
+   "label": "Salesforce + service AI",
+   "kind": "box",
+   "group": "Target 2028",
+   "metadata": {
+    "plateau": "Target 2028",
+    "domain": "Customer",
+    "state": "new"
+   }
+  },
+  {
+   "id": "shape_22",
+   "label": "Guidewire Cloud",
+   "kind": "box",
+   "group": "Target 2028",
+   "metadata": {
+    "plateau": "Target 2028",
+    "domain": "Policy core",
+    "state": "new"
+   }
+  },
+  {
+   "id": "shape_23",
+   "label": "Governed lakehouse + MDM",
+   "kind": "box",
+   "group": "Target 2028",
+   "metadata": {
+    "plateau": "Target 2028",
+    "domain": "Data",
+    "state": "new"
+   }
+  },
+  {
+   "id": "shape_24",
+   "label": "Event-driven APIs",
+   "kind": "box",
+   "group": "Target 2028",
+   "metadata": {
+    "plateau": "Target 2028",
+    "domain": "Integration",
+    "state": "kept"
+   }
+  },
+  {
+   "id": "shape_25",
+   "label": "**WP1**\nCRM and API\nfoundation",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "type": "Work Package",
+    "budget": "$4.2M, 9 months"
+   }
+  },
+  {
+   "id": "shape_27",
+   "label": "**WP2**\nPolicy core\nreplacement",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "type": "Work Package",
+    "budget": "$11.8M, 14 months"
+   }
+  },
+  {
+   "id": "shape_29",
+   "label": "**WP3**\nDecommission\nand optimise",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "type": "Work Package",
+    "budget": "$2.6M, 6 months"
+   }
+  },
+  {
+   "id": "shape_31",
+   "label": "Kept",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "legend": "state"
+   }
+  },
+  {
+   "id": "shape_32",
+   "label": "New",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "legend": "state"
+   }
+  },
+  {
+   "id": "shape_33",
+   "label": "Retiring",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "legend": "state"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "group_5",
+   "source_label": "Baseline 2025",
+   "target": "shape_25",
+   "target_label": "**WP1**\nCRM and API\nfoundation",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_25",
+   "source_label": "**WP1**\nCRM and API\nfoundation",
+   "target": "group_10",
+   "target_label": "Plateau 1: 2026",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "group_10",
+   "source_label": "Plateau 1: 2026",
+   "target": "shape_27",
+   "target_label": "**WP2**\nPolicy core\nreplacement",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_27",
+   "source_label": "**WP2**\nPolicy core\nreplacement",
+   "target": "group_15",
+   "target_label": "Plateau 2: 2027",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "group_15",
+   "source_label": "Plateau 2: 2027",
+   "target": "shape_29",
+   "target_label": "**WP3**\nDecommission\nand optimise",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_29",
+   "source_label": "**WP3**\nDecommission\nand optimise",
+   "target": "group_20",
+   "target_label": "Target 2028",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_5",
+   "label": "Baseline 2025",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8",
+    "shape_9"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_10",
+   "label": "Plateau 1: 2026",
+   "children": [
+    "shape_11",
+    "shape_12",
+    "shape_13",
+    "shape_14"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_15",
+   "label": "Plateau 2: 2027",
+   "children": [
+    "shape_16",
+    "shape_17",
+    "shape_18",
+    "shape_19"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_20",
+   "label": "Target 2028",
+   "children": [
+    "shape_21",
+    "shape_22",
+    "shape_23",
+    "shape_24"
+   ],
+   "metadata": {}
+  }
+ ]
+}

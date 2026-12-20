@@ -1,0 +1,561 @@
+{
+ "title": "Five-stage pipeline with hazards and forwarding",
+ "total_components": 33,
+ "total_connections": 20,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**IF**\ninstruction fetch",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**ID**\ndecode, read regs",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**EX**\nALU",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**MEM**\ndata memory",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**WB**\nwrite back",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "**Forwarding unit**\n$rs_1, rs_2$ vs. $rd$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "**Hazard detection**\nload-use check",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_35",
+   "label": "IF",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_36",
+   "label": "ID",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_37",
+   "label": "EX",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_38",
+   "label": "MEM",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_39",
+   "label": "WB",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_41",
+   "label": "IF",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_42",
+   "label": "ID",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_43",
+   "label": "ID",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_44",
+   "label": "EX",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_45",
+   "label": "MEM",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_46",
+   "label": "WB",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_48",
+   "label": "IF",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_49",
+   "label": "IF",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_50",
+   "label": "ID",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_51",
+   "label": "EX",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_52",
+   "label": "MEM",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_53",
+   "label": "WB",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_55",
+   "label": "IF",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_56",
+   "label": "ID",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_57",
+   "label": "EX",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_58",
+   "label": "MEM",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_59",
+   "label": "WB",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "**IF**\ninstruction fetch",
+   "target": "shape_7",
+   "target_label": "shape_7",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "shape_7",
+   "target": "shape_3",
+   "target_label": "**ID**\ndecode, read regs",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**ID**\ndecode, read regs",
+   "target": "shape_9",
+   "target_label": "shape_9",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "shape_9",
+   "target": "shape_4",
+   "target_label": "**EX**\nALU",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**EX**\nALU",
+   "target": "shape_11",
+   "target_label": "shape_11",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "shape_11",
+   "target": "shape_5",
+   "target_label": "**MEM**\ndata memory",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**MEM**\ndata memory",
+   "target": "shape_13",
+   "target_label": "shape_13",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "shape_13",
+   "target": "shape_6",
+   "target_label": "**WB**\nwrite back",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "shape_11",
+   "target": "shape_4",
+   "target_label": "**EX**\nALU",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F5FAD",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "shape_13",
+   "target": "shape_4",
+   "target_label": "**EX**\nALU",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F5FAD",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_17",
+   "source_label": "**Forwarding unit**\n$rs_1, rs_2$ vs. $rd$",
+   "target": "shape_4",
+   "target_label": "**EX**\nALU",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "shape_11",
+   "target": "shape_17",
+   "target_label": "**Forwarding unit**\n$rs_1, rs_2$ vs. $rd$",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "shape_13",
+   "target": "shape_17",
+   "target_label": "**Forwarding unit**\n$rs_1, rs_2$ vs. $rd$",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "shape_9",
+   "target": "shape_18",
+   "target_label": "**Hazard detection**\nload-use check",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_18",
+   "source_label": "**Hazard detection**\nload-use check",
+   "target": "shape_7",
+   "target_label": "shape_7",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_18",
+   "source_label": "**Hazard detection**\nload-use check",
+   "target": "shape_2",
+   "target_label": "**IF**\ninstruction fetch",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_60",
+   "source_label": "point_60",
+   "target": "point_61",
+   "target_label": "point_61",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F5FAD",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_62",
+   "source_label": "point_62",
+   "target": "point_63",
+   "target_label": "point_63",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F5FAD",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_64",
+   "source_label": "point_64",
+   "target": "point_65",
+   "target_label": "point_65",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F5FAD",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_66",
+   "source_label": "point_66",
+   "target": "point_67",
+   "target_label": "point_67",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1F5FAD",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

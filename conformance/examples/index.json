@@ -1,0 +1,2240 @@
+[
+ {
+  "domain": "_top",
+  "stem": "01_mockup_slide",
+  "script": "examples/01_mockup_slide.py",
+  "spec": false
+ },
+ {
+  "domain": "_top",
+  "stem": "02_high_availability",
+  "script": "examples/02_high_availability.py",
+  "spec": false
+ },
+ {
+  "domain": "_top",
+  "stem": "03_sparkplug_pipeline",
+  "script": "examples/03_sparkplug_pipeline.py",
+  "spec": false
+ },
+ {
+  "domain": "_top",
+  "stem": "04_curves_and_fillets",
+  "script": "examples/04_curves_and_fillets.py",
+  "spec": false
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "01_prompt_chaining_gate",
+  "script": "examples/agentic_dev/01_prompt_chaining_gate.py",
+  "spec": true
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "02_routing_workflow",
+  "script": "examples/agentic_dev/02_routing_workflow.py",
+  "spec": true
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "03_parallelization_sectioning_voting",
+  "script": "examples/agentic_dev/03_parallelization_sectioning_voting.py",
+  "spec": true
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "04_orchestrator_workers",
+  "script": "examples/agentic_dev/04_orchestrator_workers.py",
+  "spec": true
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "05_evaluator_optimizer",
+  "script": "examples/agentic_dev/05_evaluator_optimizer.py",
+  "spec": false
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "06_supervisor_vs_swarm",
+  "script": "examples/agentic_dev/06_supervisor_vs_swarm.py",
+  "spec": false
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "07_planner_executor_replan",
+  "script": "examples/agentic_dev/07_planner_executor_replan.py",
+  "spec": false
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "08_agentic_rag_grade_loop",
+  "script": "examples/agentic_dev/08_agentic_rag_grade_loop.py",
+  "spec": false
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "09_spec_driven_development_loop",
+  "script": "examples/agentic_dev/09_spec_driven_development_loop.py",
+  "spec": false
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "10_coding_agent_harness",
+  "script": "examples/agentic_dev/10_coding_agent_harness.py",
+  "spec": false
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "11_mcp_client_server_session",
+  "script": "examples/agentic_dev/11_mcp_client_server_session.py",
+  "spec": false
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "12_agent_evaluation_loop",
+  "script": "examples/agentic_dev/12_agent_evaluation_loop.py",
+  "spec": false
+ },
+ {
+  "domain": "agentic_dev",
+  "stem": "13_otel_agent_trace_waterfall",
+  "script": "examples/agentic_dev/13_otel_agent_trace_waterfall.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "01_simple_rag_pipeline",
+  "script": "examples/ai/01_simple_rag_pipeline.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "02_multimodal_vision_inference",
+  "script": "examples/ai/02_multimodal_vision_inference.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "03_agentic_tool_orchestration",
+  "script": "examples/ai/03_agentic_tool_orchestration.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "04_distributed_training_cluster",
+  "script": "examples/ai/04_distributed_training_cluster.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "05_feature_store_mlops",
+  "script": "examples/ai/05_feature_store_mlops.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "06_fine_tuning_lora_pipeline",
+  "script": "examples/ai/06_fine_tuning_lora_pipeline.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "07_enterprise_knowledge_graph_llm",
+  "script": "examples/ai/07_enterprise_knowledge_graph_llm.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "08_ai_guardrails_safety_eval",
+  "script": "examples/ai/08_ai_guardrails_safety_eval.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "09_autonomous_robotics_slam",
+  "script": "examples/ai/09_autonomous_robotics_slam.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "10_self_hosted_vllm_cluster",
+  "script": "examples/ai/10_self_hosted_vllm_cluster.py",
+  "spec": false
+ },
+ {
+  "domain": "ai",
+  "stem": "11_auto_training_pipeline",
+  "script": "examples/ai/11_auto_training_pipeline.py",
+  "spec": true
+ },
+ {
+  "domain": "ai",
+  "stem": "12_composition_enforcement_architecture",
+  "script": "examples/ai/12_composition_enforcement_architecture.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "01_central_dogma",
+  "script": "examples/biology/01_central_dogma.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "02_translation_ribosome",
+  "script": "examples/biology/02_translation_ribosome.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "03_glycolysis_tca",
+  "script": "examples/biology/03_glycolysis_tca.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "04_mapk_cascade",
+  "script": "examples/biology/04_mapk_cascade.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "05_animal_vs_plant_cell",
+  "script": "examples/biology/05_animal_vs_plant_cell.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "06_phylogenetic_tree",
+  "script": "examples/biology/06_phylogenetic_tree.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "07_food_web_pyramid",
+  "script": "examples/biology/07_food_web_pyramid.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "08_punnett_squares",
+  "script": "examples/biology/08_punnett_squares.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "09_pcr_thermocycling",
+  "script": "examples/biology/09_pcr_thermocycling.py",
+  "spec": false
+ },
+ {
+  "domain": "biology",
+  "stem": "10_population_dynamics",
+  "script": "examples/biology/10_population_dynamics.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "01_order_to_cash",
+  "script": "examples/business_process/01_order_to_cash.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "02_employee_onboarding",
+  "script": "examples/business_process/02_employee_onboarding.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "03_it_incident_escalation",
+  "script": "examples/business_process/03_it_incident_escalation.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "04_procure_to_pay",
+  "script": "examples/business_process/04_procure_to_pay.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "05_regulatory_compliance_audit",
+  "script": "examples/business_process/05_regulatory_compliance_audit.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "06_software_release_gate",
+  "script": "examples/business_process/06_software_release_gate.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "07_customer_loan_origination",
+  "script": "examples/business_process/07_customer_loan_origination.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "08_supply_chain_rfq_fulfillment",
+  "script": "examples/business_process/08_supply_chain_rfq_fulfillment.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "09_claims_processing_fraud_detection",
+  "script": "examples/business_process/09_claims_processing_fraud_detection.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "10_enterprise_change_management",
+  "script": "examples/business_process/10_enterprise_change_management.py",
+  "spec": false
+ },
+ {
+  "domain": "business_process",
+  "stem": "11_auto_order_to_cash",
+  "script": "examples/business_process/11_auto_order_to_cash.py",
+  "spec": true
+ },
+ {
+  "domain": "cad",
+  "stem": "01_third_angle_projection",
+  "script": "examples/cad/01_third_angle_projection.py",
+  "spec": false
+ },
+ {
+  "domain": "cad",
+  "stem": "02_isometric_bracket",
+  "script": "examples/cad/02_isometric_bracket.py",
+  "spec": false
+ },
+ {
+  "domain": "cad",
+  "stem": "03_exploded_assembly",
+  "script": "examples/cad/03_exploded_assembly.py",
+  "spec": false
+ },
+ {
+  "domain": "cad",
+  "stem": "04_fits_tolerances",
+  "script": "examples/cad/04_fits_tolerances.py",
+  "spec": false
+ },
+ {
+  "domain": "cad",
+  "stem": "05_thread_detail",
+  "script": "examples/cad/05_thread_detail.py",
+  "spec": false
+ },
+ {
+  "domain": "cad",
+  "stem": "06_sketch_constraints",
+  "script": "examples/cad/06_sketch_constraints.py",
+  "spec": false
+ },
+ {
+  "domain": "cad",
+  "stem": "07_fillet_chamfer",
+  "script": "examples/cad/07_fillet_chamfer.py",
+  "spec": false
+ },
+ {
+  "domain": "cad",
+  "stem": "08_extrude_revolve_sweep",
+  "script": "examples/cad/08_extrude_revolve_sweep.py",
+  "spec": false
+ },
+ {
+  "domain": "cad",
+  "stem": "09_section_views",
+  "script": "examples/cad/09_section_views.py",
+  "spec": false
+ },
+ {
+  "domain": "cad",
+  "stem": "10_title_block_border",
+  "script": "examples/cad/10_title_block_border.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "01_derivative_limit",
+  "script": "examples/calculus_math/01_derivative_limit.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "02_riemann_sums",
+  "script": "examples/calculus_math/02_riemann_sums.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "03_upper_lower_sums",
+  "script": "examples/calculus_math/03_upper_lower_sums.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "04_area_between_curves",
+  "script": "examples/calculus_math/04_area_between_curves.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "05_taylor_sine",
+  "script": "examples/calculus_math/05_taylor_sine.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "06_epsilon_delta",
+  "script": "examples/calculus_math/06_epsilon_delta.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "07_ivt_mvt",
+  "script": "examples/calculus_math/07_ivt_mvt.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "08_parabola_anatomy",
+  "script": "examples/calculus_math/08_parabola_anatomy.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "09_unit_circle",
+  "script": "examples/calculus_math/09_unit_circle.py",
+  "spec": false
+ },
+ {
+  "domain": "calculus_math",
+  "stem": "10_discriminant",
+  "script": "examples/calculus_math/10_discriminant.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "01_simple_process_flow",
+  "script": "examples/chemical_engineering/01_simple_process_flow.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "02_distillation_column",
+  "script": "examples/chemical_engineering/02_distillation_column.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "03_cstr_jacket_control",
+  "script": "examples/chemical_engineering/03_cstr_jacket_control.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "04_heat_exchanger_network",
+  "script": "examples/chemical_engineering/04_heat_exchanger_network.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "05_mass_balance_blocks",
+  "script": "examples/chemical_engineering/05_mass_balance_blocks.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "06_haber_bosch_loop",
+  "script": "examples/chemical_engineering/06_haber_bosch_loop.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "07_pid_level_control",
+  "script": "examples/chemical_engineering/07_pid_level_control.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "08_pump_system_curve",
+  "script": "examples/chemical_engineering/08_pump_system_curve.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "09_mccabe_thiele",
+  "script": "examples/chemical_engineering/09_mccabe_thiele.py",
+  "spec": false
+ },
+ {
+  "domain": "chemical_engineering",
+  "stem": "10_residence_time_distribution",
+  "script": "examples/chemical_engineering/10_residence_time_distribution.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "01_reaction_energy_profile",
+  "script": "examples/chemistry/01_reaction_energy_profile.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "02_strong_acid_base_titration",
+  "script": "examples/chemistry/02_strong_acid_base_titration.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "03_weak_acid_buffer_titration",
+  "script": "examples/chemistry/03_weak_acid_buffer_titration.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "04_maxwell_boltzmann",
+  "script": "examples/chemistry/04_maxwell_boltzmann.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "05_water_phase_diagram",
+  "script": "examples/chemistry/05_water_phase_diagram.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "06_sn2_mechanism",
+  "script": "examples/chemistry/06_sn2_mechanism.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "07_distillation_apparatus",
+  "script": "examples/chemistry/07_distillation_apparatus.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "08_titration_setup",
+  "script": "examples/chemistry/08_titration_setup.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "09_molecular_orbitals_h2_o2",
+  "script": "examples/chemistry/09_molecular_orbitals_h2_o2.py",
+  "spec": false
+ },
+ {
+  "domain": "chemistry",
+  "stem": "10_reaction_order_kinetics",
+  "script": "examples/chemistry/10_reaction_order_kinetics.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "01_simple_vpc_web",
+  "script": "examples/cloud/01_simple_vpc_web.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "02_serverless_event_pipeline",
+  "script": "examples/cloud/02_serverless_event_pipeline.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "03_cdn_multi_region_edge",
+  "script": "examples/cloud/03_cdn_multi_region_edge.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "04_hybrid_cloud_vpn",
+  "script": "examples/cloud/04_hybrid_cloud_vpn.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "05_microservices_service_mesh",
+  "script": "examples/cloud/05_microservices_service_mesh.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "06_multi_cloud_dr_failover",
+  "script": "examples/cloud/06_multi_cloud_dr_failover.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "07_data_lakehouse_ingest",
+  "script": "examples/cloud/07_data_lakehouse_ingest.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "08_zero_trust_ingress_security",
+  "script": "examples/cloud/08_zero_trust_ingress_security.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "09_iot_cloud_fleet_management",
+  "script": "examples/cloud/09_iot_cloud_fleet_management.py",
+  "spec": true
+ },
+ {
+  "domain": "cloud",
+  "stem": "10_global_enterprise_backbone",
+  "script": "examples/cloud/10_global_enterprise_backbone.py",
+  "spec": false
+ },
+ {
+  "domain": "cloud",
+  "stem": "11_auto_serverless_pipeline",
+  "script": "examples/cloud/11_auto_serverless_pipeline.py",
+  "spec": true
+ },
+ {
+  "domain": "computer",
+  "stem": "01_workstation_peripherals",
+  "script": "examples/computer/01_workstation_peripherals.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "02_home_lab_network",
+  "script": "examples/computer/02_home_lab_network.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "03_plc_industrial_io",
+  "script": "examples/computer/03_plc_industrial_io.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "04_dual_homed_edge_gateway",
+  "script": "examples/computer/04_dual_homed_edge_gateway.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "05_developer_terminal_environment",
+  "script": "examples/computer/05_developer_terminal_environment.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "06_mobile_client_sync",
+  "script": "examples/computer/06_mobile_client_sync.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "07_embedded_rtos_system",
+  "script": "examples/computer/07_embedded_rtos_system.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "08_vdi_thin_client_fleet",
+  "script": "examples/computer/08_vdi_thin_client_fleet.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "09_scada_hmi_control_station",
+  "script": "examples/computer/09_scada_hmi_control_station.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "10_high_performance_workstation_storage",
+  "script": "examples/computer/10_high_performance_workstation_storage.py",
+  "spec": false
+ },
+ {
+  "domain": "computer",
+  "stem": "11_auto_workstation_stack",
+  "script": "examples/computer/11_auto_workstation_stack.py",
+  "spec": true
+ },
+ {
+  "domain": "computer_science",
+  "stem": "01_hash_table_chaining",
+  "script": "examples/computer_science/01_hash_table_chaining.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "02_red_black_tree",
+  "script": "examples/computer_science/02_red_black_tree.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "03_merge_sort_recursion",
+  "script": "examples/computer_science/03_merge_sort_recursion.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "04_dijkstra_shortest_paths",
+  "script": "examples/computer_science/04_dijkstra_shortest_paths.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "05_regex_nfa_to_dfa",
+  "script": "examples/computer_science/05_regex_nfa_to_dfa.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "06_cpu_pipeline_hazards",
+  "script": "examples/computer_science/06_cpu_pipeline_hazards.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "07_virtual_memory_and_caches",
+  "script": "examples/computer_science/07_virtual_memory_and_caches.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "08_tcp_connection_lifecycle",
+  "script": "examples/computer_science/08_tcp_connection_lifecycle.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "09_cpu_scheduling_gantt",
+  "script": "examples/computer_science/09_cpu_scheduling_gantt.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "10_raft_consensus",
+  "script": "examples/computer_science/10_raft_consensus.py",
+  "spec": false
+ },
+ {
+  "domain": "computer_science",
+  "stem": "11_auto_compiler_pass_dag",
+  "script": "examples/computer_science/11_auto_compiler_pass_dag.py",
+  "spec": true
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "01_perimeter_defense_dmz",
+  "script": "examples/cybersecurity/01_perimeter_defense_dmz.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "02_soc_siem_pipeline",
+  "script": "examples/cybersecurity/02_soc_siem_pipeline.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "03_zero_trust_ztna",
+  "script": "examples/cybersecurity/03_zero_trust_ztna.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "04_pki_ca_hierarchy",
+  "script": "examples/cybersecurity/04_pki_ca_hierarchy.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "05_edr_threat_hunting",
+  "script": "examples/cybersecurity/05_edr_threat_hunting.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "06_secrets_vault_rotation",
+  "script": "examples/cybersecurity/06_secrets_vault_rotation.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "07_honeynet_deception_grid",
+  "script": "examples/cybersecurity/07_honeynet_deception_grid.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "08_ids_ips_inline_inspection",
+  "script": "examples/cybersecurity/08_ids_ips_inline_inspection.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "09_iam_federation_saml_oidc",
+  "script": "examples/cybersecurity/09_iam_federation_saml_oidc.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "10_ransomware_containment_airgap",
+  "script": "examples/cybersecurity/10_ransomware_containment_airgap.py",
+  "spec": false
+ },
+ {
+  "domain": "cybersecurity",
+  "stem": "11_auto_soc_pipeline",
+  "script": "examples/cybersecurity/11_auto_soc_pipeline.py",
+  "spec": true
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "01_dbt_model_lineage",
+  "script": "examples/data_engineering/01_dbt_model_lineage.py",
+  "spec": true
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "02_airflow_dag_task_states",
+  "script": "examples/data_engineering/02_airflow_dag_task_states.py",
+  "spec": true
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "03_kafka_partitions_consumer_groups",
+  "script": "examples/data_engineering/03_kafka_partitions_consumer_groups.py",
+  "spec": false
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "04_stream_windows",
+  "script": "examples/data_engineering/04_stream_windows.py",
+  "spec": false
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "05_lambda_vs_kappa",
+  "script": "examples/data_engineering/05_lambda_vs_kappa.py",
+  "spec": false
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "06_column_level_lineage",
+  "script": "examples/data_engineering/06_column_level_lineage.py",
+  "spec": false
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "07_data_contract_schema_registry",
+  "script": "examples/data_engineering/07_data_contract_schema_registry.py",
+  "spec": false
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "08_idempotent_backfill_timeline",
+  "script": "examples/data_engineering/08_idempotent_backfill_timeline.py",
+  "spec": false
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "09_exactly_once_transactions",
+  "script": "examples/data_engineering/09_exactly_once_transactions.py",
+  "spec": false
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "10_auto_ingestion_to_bi",
+  "script": "examples/data_engineering/10_auto_ingestion_to_bi.py",
+  "spec": true
+ },
+ {
+  "domain": "data_engineering",
+  "stem": "11_data_mesh_scd2",
+  "script": "examples/data_engineering/11_data_mesh_scd2.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "01_entity_relationship_model",
+  "script": "examples/database/01_entity_relationship_model.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "02_star_schema_warehouse",
+  "script": "examples/database/02_star_schema_warehouse.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "03_primary_replica_failover",
+  "script": "examples/database/03_primary_replica_failover.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "04_sharded_cluster",
+  "script": "examples/database/04_sharded_cluster.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "05_cdc_pipeline",
+  "script": "examples/database/05_cdc_pipeline.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "06_lakehouse_medallion",
+  "script": "examples/database/06_lakehouse_medallion.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "07_btree_index_pages",
+  "script": "examples/database/07_btree_index_pages.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "08_lsm_tree_compaction",
+  "script": "examples/database/08_lsm_tree_compaction.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "09_query_plan_tree",
+  "script": "examples/database/09_query_plan_tree.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "10_backup_pitr_strategy",
+  "script": "examples/database/10_backup_pitr_strategy.py",
+  "spec": false
+ },
+ {
+  "domain": "database",
+  "stem": "11_auto_cache_aside_read_path",
+  "script": "examples/database/11_auto_cache_aside_read_path.py",
+  "spec": true
+ },
+ {
+  "domain": "datacenter",
+  "stem": "01_single_rack_blade_chassis",
+  "script": "examples/datacenter/01_single_rack_blade_chassis.py",
+  "spec": false
+ },
+ {
+  "domain": "datacenter",
+  "stem": "02_san_storage_fabric",
+  "script": "examples/datacenter/02_san_storage_fabric.py",
+  "spec": false
+ },
+ {
+  "domain": "datacenter",
+  "stem": "03_leaf_spine_clos_network",
+  "script": "examples/datacenter/03_leaf_spine_clos_network.py",
+  "spec": false
+ },
+ {
+  "domain": "datacenter",
+  "stem": "04_power_distribution_ups",
+  "script": "examples/datacenter/04_power_distribution_ups.py",
+  "spec": true
+ },
+ {
+  "domain": "datacenter",
+  "stem": "05_hvac_containment_cooling",
+  "script": "examples/datacenter/05_hvac_containment_cooling.py",
+  "spec": false
+ },
+ {
+  "domain": "datacenter",
+  "stem": "06_kubernetes_bare_metal",
+  "script": "examples/datacenter/06_kubernetes_bare_metal.py",
+  "spec": false
+ },
+ {
+  "domain": "datacenter",
+  "stem": "07_disaster_recovery_datacenter_pair",
+  "script": "examples/datacenter/07_disaster_recovery_datacenter_pair.py",
+  "spec": false
+ },
+ {
+  "domain": "datacenter",
+  "stem": "08_high_density_ai_compute_pod",
+  "script": "examples/datacenter/08_high_density_ai_compute_pod.py",
+  "spec": false
+ },
+ {
+  "domain": "datacenter",
+  "stem": "09_edge_micro_datacenter",
+  "script": "examples/datacenter/09_edge_micro_datacenter.py",
+  "spec": false
+ },
+ {
+  "domain": "datacenter",
+  "stem": "10_tier4_concurrently_maintainable",
+  "script": "examples/datacenter/10_tier4_concurrently_maintainable.py",
+  "spec": false
+ },
+ {
+  "domain": "datacenter",
+  "stem": "11_auto_spine_leaf",
+  "script": "examples/datacenter/11_auto_spine_leaf.py",
+  "spec": true
+ },
+ {
+  "domain": "devops",
+  "stem": "01_gitops_pull_vs_push",
+  "script": "examples/devops/01_gitops_pull_vs_push.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "02_ci_pipeline_quality_gates",
+  "script": "examples/devops/02_ci_pipeline_quality_gates.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "03_trunk_vs_gitflow_commit_graph",
+  "script": "examples/devops/03_trunk_vs_gitflow_commit_graph.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "04_canary_vs_blue_green",
+  "script": "examples/devops/04_canary_vs_blue_green.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "05_kubernetes_control_plane_node",
+  "script": "examples/devops/05_kubernetes_control_plane_node.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "06_ingress_namespace_service_topology",
+  "script": "examples/devops/06_ingress_namespace_service_topology.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "07_observability_otel_stack",
+  "script": "examples/devops/07_observability_otel_stack.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "08_slo_error_budget_burn",
+  "script": "examples/devops/08_slo_error_budget_burn.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "09_incident_timeline",
+  "script": "examples/devops/09_incident_timeline.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "10_terraform_plan_apply_state",
+  "script": "examples/devops/10_terraform_plan_apply_state.py",
+  "spec": false
+ },
+ {
+  "domain": "devops",
+  "stem": "11_container_supply_chain_slsa",
+  "script": "examples/devops/11_container_supply_chain_slsa.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "01_slope_field",
+  "script": "examples/differential_equations/01_slope_field.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "02_exponential",
+  "script": "examples/differential_equations/02_exponential.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "03_logistic",
+  "script": "examples/differential_equations/03_logistic.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "04_damped_oscillator",
+  "script": "examples/differential_equations/04_damped_oscillator.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "05_saddle",
+  "script": "examples/differential_equations/05_saddle.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "06_stable_spiral",
+  "script": "examples/differential_equations/06_stable_spiral.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "07_center",
+  "script": "examples/differential_equations/07_center.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "08_lotka_volterra",
+  "script": "examples/differential_equations/08_lotka_volterra.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "09_pendulum",
+  "script": "examples/differential_equations/09_pendulum.py",
+  "spec": false
+ },
+ {
+  "domain": "differential_equations",
+  "stem": "10_euler_vs_rk4",
+  "script": "examples/differential_equations/10_euler_vs_rk4.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "01_rc_low_pass_bode",
+  "script": "examples/electronics/01_rc_low_pass_bode.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "02_opamp_amplifiers",
+  "script": "examples/electronics/02_opamp_amplifiers.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "03_mosfet_common_source",
+  "script": "examples/electronics/03_mosfet_common_source.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "04_buck_converter",
+  "script": "examples/electronics/04_buck_converter.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "05_bridge_rectifier",
+  "script": "examples/electronics/05_bridge_rectifier.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "06_timer_555_astable",
+  "script": "examples/electronics/06_timer_555_astable.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "07_spi_mode0_timing",
+  "script": "examples/electronics/07_spi_mode0_timing.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "08_i2c_start_ack_stop",
+  "script": "examples/electronics/08_i2c_start_ack_stop.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "09_pcb_stackup",
+  "script": "examples/electronics/09_pcb_stackup.py",
+  "spec": false
+ },
+ {
+  "domain": "electronics",
+  "stem": "10_pdn_impedance",
+  "script": "examples/electronics/10_pdn_impedance.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "01_plate_section_view",
+  "script": "examples/engineering/01_plate_section_view.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "02_shaft_gdt",
+  "script": "examples/engineering/02_shaft_gdt.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "03_beam_shear_moment",
+  "script": "examples/engineering/03_beam_shear_moment.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "04_truss_method_of_joints",
+  "script": "examples/engineering/04_truss_method_of_joints.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "05_stress_strain_curve",
+  "script": "examples/engineering/05_stress_strain_curve.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "06_mohr_circle",
+  "script": "examples/engineering/06_mohr_circle.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "07_spur_gear_pair",
+  "script": "examples/engineering/07_spur_gear_pair.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "08_otto_cycle",
+  "script": "examples/engineering/08_otto_cycle.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "09_feedback_step_response",
+  "script": "examples/engineering/09_feedback_step_response.py",
+  "spec": false
+ },
+ {
+  "domain": "engineering",
+  "stem": "10_bode_second_order",
+  "script": "examples/engineering/10_bode_second_order.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "01_c4_system_context",
+  "script": "examples/enterprise_architecture/01_c4_system_context.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "02_business_capability_map",
+  "script": "examples/enterprise_architecture/02_business_capability_map.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "03_application_portfolio_time",
+  "script": "examples/enterprise_architecture/03_application_portfolio_time.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "04_c4_container_view",
+  "script": "examples/enterprise_architecture/04_c4_container_view.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "05_archimate_layered_view",
+  "script": "examples/enterprise_architecture/05_archimate_layered_view.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "06_integration_architecture",
+  "script": "examples/enterprise_architecture/06_integration_architecture.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "07_value_stream_capability_map",
+  "script": "examples/enterprise_architecture/07_value_stream_capability_map.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "08_transition_roadmap",
+  "script": "examples/enterprise_architecture/08_transition_roadmap.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "09_data_governance_mdm",
+  "script": "examples/enterprise_architecture/09_data_governance_mdm.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "10_cloud_landing_zone_operating_model",
+  "script": "examples/enterprise_architecture/10_cloud_landing_zone_operating_model.py",
+  "spec": false
+ },
+ {
+  "domain": "enterprise_architecture",
+  "stem": "11_auto_application_landscape",
+  "script": "examples/enterprise_architecture/11_auto_application_landscape.py",
+  "spec": true
+ },
+ {
+  "domain": "finance",
+  "stem": "01_candlestick_chart",
+  "script": "examples/finance/01_candlestick_chart.py",
+  "spec": false
+ },
+ {
+  "domain": "finance",
+  "stem": "02_compound_interest",
+  "script": "examples/finance/02_compound_interest.py",
+  "spec": false
+ },
+ {
+  "domain": "finance",
+  "stem": "03_present_value",
+  "script": "examples/finance/03_present_value.py",
+  "spec": false
+ },
+ {
+  "domain": "finance",
+  "stem": "04_yield_curve",
+  "script": "examples/finance/04_yield_curve.py",
+  "spec": false
+ },
+ {
+  "domain": "finance",
+  "stem": "05_option_payoffs",
+  "script": "examples/finance/05_option_payoffs.py",
+  "spec": false
+ },
+ {
+  "domain": "finance",
+  "stem": "06_efficient_frontier",
+  "script": "examples/finance/06_efficient_frontier.py",
+  "spec": false
+ },
+ {
+  "domain": "finance",
+  "stem": "07_amortization",
+  "script": "examples/finance/07_amortization.py",
+  "spec": false
+ },
+ {
+  "domain": "finance",
+  "stem": "08_supply_demand",
+  "script": "examples/finance/08_supply_demand.py",
+  "spec": false
+ },
+ {
+  "domain": "finance",
+  "stem": "09_black_scholes",
+  "script": "examples/finance/09_black_scholes.py",
+  "spec": false
+ },
+ {
+  "domain": "finance",
+  "stem": "10_bond_convexity",
+  "script": "examples/finance/10_bond_convexity.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "01_baltimore_plant_to_cloud",
+  "script": "examples/iiot/01_baltimore_plant_to_cloud.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "02_high_availability_broker",
+  "script": "examples/iiot/02_high_availability_broker.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "03_sparkplug_b_pipeline",
+  "script": "examples/iiot/03_sparkplug_b_pipeline.py",
+  "spec": true
+ },
+ {
+  "domain": "iiot",
+  "stem": "04_predictive_maintenance_vibration",
+  "script": "examples/iiot/04_predictive_maintenance_vibration.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "05_scada_historian_redundancy",
+  "script": "examples/iiot/05_scada_historian_redundancy.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "06_opc_ua_edge_aggregation",
+  "script": "examples/iiot/06_opc_ua_edge_aggregation.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "07_smart_factory_mes_integration",
+  "script": "examples/iiot/07_smart_factory_mes_integration.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "08_automated_guided_vehicle_fleet",
+  "script": "examples/iiot/08_automated_guided_vehicle_fleet.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "09_cold_chain_environmental_telemetry",
+  "script": "examples/iiot/09_cold_chain_environmental_telemetry.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "10_water_wastewater_remote_rtu",
+  "script": "examples/iiot/10_water_wastewater_remote_rtu.py",
+  "spec": false
+ },
+ {
+  "domain": "iiot",
+  "stem": "11_auto_uns_backbone",
+  "script": "examples/iiot/11_auto_uns_backbone.py",
+  "spec": true
+ },
+ {
+  "domain": "logic",
+  "stem": "01_truth_tables",
+  "script": "examples/logic/01_truth_tables.py",
+  "spec": false
+ },
+ {
+  "domain": "logic",
+  "stem": "02_logic_gates",
+  "script": "examples/logic/02_logic_gates.py",
+  "spec": false
+ },
+ {
+  "domain": "logic",
+  "stem": "03_full_adder",
+  "script": "examples/logic/03_full_adder.py",
+  "spec": false
+ },
+ {
+  "domain": "logic",
+  "stem": "04_venn_de_morgan",
+  "script": "examples/logic/04_venn_de_morgan.py",
+  "spec": false
+ },
+ {
+  "domain": "logic",
+  "stem": "05_karnaugh_map",
+  "script": "examples/logic/05_karnaugh_map.py",
+  "spec": false
+ },
+ {
+  "domain": "logic",
+  "stem": "06_latch_flipflop",
+  "script": "examples/logic/06_latch_flipflop.py",
+  "spec": false
+ },
+ {
+  "domain": "logic",
+  "stem": "07_binary_decision_diagram",
+  "script": "examples/logic/07_binary_decision_diagram.py",
+  "spec": false
+ },
+ {
+  "domain": "logic",
+  "stem": "08_proof_tree",
+  "script": "examples/logic/08_proof_tree.py",
+  "spec": false
+ },
+ {
+  "domain": "logic",
+  "stem": "09_syllogism_euler",
+  "script": "examples/logic/09_syllogism_euler.py",
+  "spec": false
+ },
+ {
+  "domain": "logic",
+  "stem": "10_finite_automaton",
+  "script": "examples/logic/10_finite_automaton.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "01_wafer_fab_process_loop",
+  "script": "examples/manufacturing/01_wafer_fab_process_loop.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "02_lithography_cell",
+  "script": "examples/manufacturing/02_lithography_cell.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "03_fab_automation_stack",
+  "script": "examples/manufacturing/03_fab_automation_stack.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "04_apc_run_to_run_fdc",
+  "script": "examples/manufacturing/04_apc_run_to_run_fdc.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "05_yield_management",
+  "script": "examples/manufacturing/05_yield_management.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "06_backend_assembly_test",
+  "script": "examples/manufacturing/06_backend_assembly_test.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "07_isa95_levels",
+  "script": "examples/manufacturing/07_isa95_levels.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "08_automotive_assembly_line",
+  "script": "examples/manufacturing/08_automotive_assembly_line.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "09_oee_loss_waterfall",
+  "script": "examples/manufacturing/09_oee_loss_waterfall.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "10_spc_control_chart_fishbone",
+  "script": "examples/manufacturing/10_spc_control_chart_fishbone.py",
+  "spec": false
+ },
+ {
+  "domain": "manufacturing",
+  "stem": "11_auto_isa88_batch_recipe",
+  "script": "examples/manufacturing/11_auto_isa88_batch_recipe.py",
+  "spec": true
+ },
+ {
+  "domain": "medical",
+  "stem": "01_heart_chambers",
+  "script": "examples/medical/01_heart_chambers.py",
+  "spec": false
+ },
+ {
+  "domain": "medical",
+  "stem": "02_ecg_waveform",
+  "script": "examples/medical/02_ecg_waveform.py",
+  "spec": false
+ },
+ {
+  "domain": "medical",
+  "stem": "03_cardiac_cycle_wiggers",
+  "script": "examples/medical/03_cardiac_cycle_wiggers.py",
+  "spec": false
+ },
+ {
+  "domain": "medical",
+  "stem": "04_pharmacokinetics",
+  "script": "examples/medical/04_pharmacokinetics.py",
+  "spec": false
+ },
+ {
+  "domain": "medical",
+  "stem": "05_dose_response",
+  "script": "examples/medical/05_dose_response.py",
+  "spec": false
+ },
+ {
+  "domain": "medical",
+  "stem": "06_neuron_action_potential",
+  "script": "examples/medical/06_neuron_action_potential.py",
+  "spec": false
+ },
+ {
+  "domain": "medical",
+  "stem": "07_sir_epidemic",
+  "script": "examples/medical/07_sir_epidemic.py",
+  "spec": false
+ },
+ {
+  "domain": "medical",
+  "stem": "08_cell_cycle",
+  "script": "examples/medical/08_cell_cycle.py",
+  "spec": false
+ },
+ {
+  "domain": "medical",
+  "stem": "09_oxygen_dissociation",
+  "script": "examples/medical/09_oxygen_dissociation.py",
+  "spec": false
+ },
+ {
+  "domain": "medical",
+  "stem": "10_michaelis_menten",
+  "script": "examples/medical/10_michaelis_menten.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "01_product_launch_plan",
+  "script": "examples/mind_map/01_product_launch_plan.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "02_startup_idea_brainstorm",
+  "script": "examples/mind_map/02_startup_idea_brainstorm.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "03_operating_systems_study_notes",
+  "script": "examples/mind_map/03_operating_systems_study_notes.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "04_meeting_notes_action_items",
+  "script": "examples/mind_map/04_meeting_notes_action_items.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "05_personal_goals_okrs",
+  "script": "examples/mind_map/05_personal_goals_okrs.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "06_project_risk_register",
+  "script": "examples/mind_map/06_project_risk_register.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "07_book_summary",
+  "script": "examples/mind_map/07_book_summary.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "08_incident_retrospective_five_whys",
+  "script": "examples/mind_map/08_incident_retrospective_five_whys.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "09_system_design_interview",
+  "script": "examples/mind_map/09_system_design_interview.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "10_consistency_concept_map",
+  "script": "examples/mind_map/10_consistency_concept_map.py",
+  "spec": false
+ },
+ {
+  "domain": "mind_map",
+  "stem": "11_auto_cloud_certification_roadmap",
+  "script": "examples/mind_map/11_auto_cloud_certification_roadmap.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "01_decoder_block",
+  "script": "examples/ml_models/01_decoder_block.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "02_multi_head_attention",
+  "script": "examples/ml_models/02_multi_head_attention.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "03_mixture_of_experts",
+  "script": "examples/ml_models/03_mixture_of_experts.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "04_diffusion_unet",
+  "script": "examples/ml_models/04_diffusion_unet.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "05_ppo_actor_critic",
+  "script": "examples/ml_models/05_ppo_actor_critic.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "06_rlhf_dpo_pipeline",
+  "script": "examples/ml_models/06_rlhf_dpo_pipeline.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "07_cnn_feature_pyramid",
+  "script": "examples/ml_models/07_cnn_feature_pyramid.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "08_vae_latent_kl",
+  "script": "examples/ml_models/08_vae_latent_kl.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "09_lora_weight_update",
+  "script": "examples/ml_models/09_lora_weight_update.py",
+  "spec": false
+ },
+ {
+  "domain": "ml_models",
+  "stem": "10_kv_cache_speculative",
+  "script": "examples/ml_models/10_kv_cache_speculative.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "01_three_tier_campus_lan",
+  "script": "examples/network_engineering/01_three_tier_campus_lan.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "02_bgp_dual_multihomed_wan",
+  "script": "examples/network_engineering/02_bgp_dual_multihomed_wan.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "03_mpls_vpn_backbone",
+  "script": "examples/network_engineering/03_mpls_vpn_backbone.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "04_vxlan_evpn_datacenter_fabric",
+  "script": "examples/network_engineering/04_vxlan_evpn_datacenter_fabric.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "05_sd_wan_hub_and_spoke",
+  "script": "examples/network_engineering/05_sd_wan_hub_and_spoke.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "06_ha_firewall_cluster_carp_sync",
+  "script": "examples/network_engineering/06_ha_firewall_cluster_carp_sync.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "07_dwdm_metro_optical_ring",
+  "script": "examples/network_engineering/07_dwdm_metro_optical_ring.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "08_ospf_multi_area_enterprise",
+  "script": "examples/network_engineering/08_ospf_multi_area_enterprise.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "09_radius_802_1x_nac",
+  "script": "examples/network_engineering/09_radius_802_1x_nac.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "10_dns_anycast_authoritative_mesh",
+  "script": "examples/network_engineering/10_dns_anycast_authoritative_mesh.py",
+  "spec": false
+ },
+ {
+  "domain": "network_engineering",
+  "stem": "11_auto_campus_core",
+  "script": "examples/network_engineering/11_auto_campus_core.py",
+  "spec": true
+ },
+ {
+  "domain": "org",
+  "stem": "01_org_chart_dotted_line",
+  "script": "examples/org/01_org_chart_dotted_line.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "02_matrix_organisation",
+  "script": "examples/org/02_matrix_organisation.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "03_team_topologies",
+  "script": "examples/org/03_team_topologies.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "04_decision_rights_raci",
+  "script": "examples/org/04_decision_rights_raci.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "05_squads_tribes_chapters_guilds",
+  "script": "examples/org/05_squads_tribes_chapters_guilds.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "06_span_of_control",
+  "script": "examples/org/06_span_of_control.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "07_stakeholder_power_interest",
+  "script": "examples/org/07_stakeholder_power_interest.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "08_oncall_escalation_rotation",
+  "script": "examples/org/08_oncall_escalation_rotation.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "09_hiring_funnel",
+  "script": "examples/org/09_hiring_funnel.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "10_conways_law",
+  "script": "examples/org/10_conways_law.py",
+  "spec": false
+ },
+ {
+  "domain": "org",
+  "stem": "11_icon_set_reference",
+  "script": "examples/org/11_icon_set_reference.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "01_free_body_incline",
+  "script": "examples/physics/01_free_body_incline.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "02_projectile_motion",
+  "script": "examples/physics/02_projectile_motion.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "03_series_rlc_circuit",
+  "script": "examples/physics/03_series_rlc_circuit.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "04_thin_lens_rays",
+  "script": "examples/physics/04_thin_lens_rays.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "05_refraction_snell",
+  "script": "examples/physics/05_refraction_snell.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "06_standing_waves",
+  "script": "examples/physics/06_standing_waves.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "07_superposition_beats",
+  "script": "examples/physics/07_superposition_beats.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "08_carnot_cycle",
+  "script": "examples/physics/08_carnot_cycle.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "09_dipole_field_lines",
+  "script": "examples/physics/09_dipole_field_lines.py",
+  "spec": false
+ },
+ {
+  "domain": "physics",
+  "stem": "10_hydrogen_energy_levels",
+  "script": "examples/physics/10_hydrogen_energy_levels.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "01_text_caption_bracket",
+  "script": "examples/primitives/01_text_caption_bracket.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "02_polygon_polyline_path",
+  "script": "examples/primitives/02_polygon_polyline_path.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "03_layer_bands",
+  "script": "examples/primitives/03_layer_bands.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "04_nested_and_double_border",
+  "script": "examples/primitives/04_nested_and_double_border.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "05_edge_weights_and_arrowheads",
+  "script": "examples/primitives/05_edge_weights_and_arrowheads.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "06_anchors_leaders_splines",
+  "script": "examples/primitives/06_anchors_leaders_splines.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "07_projected_solids",
+  "script": "examples/primitives/07_projected_solids.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "08_z_order",
+  "script": "examples/primitives/08_z_order.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "09_align_distribute_units",
+  "script": "examples/primitives/09_align_distribute_units.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "10_irregular_polyhedra",
+  "script": "examples/primitives/10_irregular_polyhedra.py",
+  "spec": false
+ },
+ {
+  "domain": "primitives",
+  "stem": "11_clip_and_cutaway",
+  "script": "examples/primitives/11_clip_and_cutaway.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "01_gantt_critical_path",
+  "script": "examples/project_management/01_gantt_critical_path.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "02_release_train_timeline",
+  "script": "examples/project_management/02_release_train_timeline.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "03_incident_timeline",
+  "script": "examples/project_management/03_incident_timeline.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "04_now_next_later_roadmap",
+  "script": "examples/project_management/04_now_next_later_roadmap.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "05_kanban_wip_limits",
+  "script": "examples/project_management/05_kanban_wip_limits.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "06_cumulative_flow",
+  "script": "examples/project_management/06_cumulative_flow.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "07_sprint_burndown",
+  "script": "examples/project_management/07_sprint_burndown.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "08_risk_matrix",
+  "script": "examples/project_management/08_risk_matrix.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "09_raci_matrix",
+  "script": "examples/project_management/09_raci_matrix.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "10_value_stream_map",
+  "script": "examples/project_management/10_value_stream_map.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "11_pert_network",
+  "script": "examples/project_management/11_pert_network.py",
+  "spec": false
+ },
+ {
+  "domain": "project_management",
+  "stem": "12_icon_set_reference",
+  "script": "examples/project_management/12_icon_set_reference.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "01_rtl_to_gdsii_flow",
+  "script": "examples/semiconductor/01_rtl_to_gdsii_flow.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "02_photolithography_steps",
+  "script": "examples/semiconductor/02_photolithography_steps.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "03_cmos_inverter_cross_section",
+  "script": "examples/semiconductor/03_cmos_inverter_cross_section.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "04_finfet_vs_gaa_nanosheet",
+  "script": "examples/semiconductor/04_finfet_vs_gaa_nanosheet.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "05_beol_metal_stack",
+  "script": "examples/semiconductor/05_beol_metal_stack.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "06_damascene_vs_subtractive",
+  "script": "examples/semiconductor/06_damascene_vs_subtractive.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "07_wafer_map_yield",
+  "script": "examples/semiconductor/07_wafer_map_yield.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "08_cowos_s_package_stack",
+  "script": "examples/semiconductor/08_cowos_s_package_stack.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "09_chiplet_soc_floorplan",
+  "script": "examples/semiconductor/09_chiplet_soc_floorplan.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "10_clock_tree_setup_hold",
+  "script": "examples/semiconductor/10_clock_tree_setup_hold.py",
+  "spec": false
+ },
+ {
+  "domain": "semiconductor",
+  "stem": "11_clock_domains_and_cdc",
+  "script": "examples/semiconductor/11_clock_domains_and_cdc.py",
+  "spec": false
+ },
+ {
+  "domain": "sequence",
+  "stem": "01_http_retry",
+  "script": "examples/sequence/01_http_retry.py",
+  "spec": false
+ },
+ {
+  "domain": "sequence",
+  "stem": "02_oauth_authorization_code",
+  "script": "examples/sequence/02_oauth_authorization_code.py",
+  "spec": false
+ },
+ {
+  "domain": "sequence",
+  "stem": "03_mcp_tool_call",
+  "script": "examples/sequence/03_mcp_tool_call.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "02_control_loop",
+  "script": "examples/technical/02_control_loop.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "03_transformer_block",
+  "script": "examples/technical/03_transformer_block.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "04_state_machine",
+  "script": "examples/technical/04_state_machine.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "05_protocol_stack",
+  "script": "examples/technical/05_protocol_stack.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "06_memory_layout",
+  "script": "examples/technical/06_memory_layout.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "07_timing_diagram",
+  "script": "examples/technical/07_timing_diagram.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "08_pipeline_equations",
+  "script": "examples/technical/08_pipeline_equations.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "09_tensor_shapes",
+  "script": "examples/technical/09_tensor_shapes.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "10_geometric_construction",
+  "script": "examples/technical/10_geometric_construction.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "11_constraint_region",
+  "script": "examples/technical/11_constraint_region.py",
+  "spec": false
+ },
+ {
+  "domain": "technical",
+  "stem": "12_cutaway_bearing_block",
+  "script": "examples/technical/12_cutaway_bearing_block.py",
+  "spec": false
+ },
+ {
+  "domain": "_top",
+  "stem": "main",
+  "script": "main.py",
+  "spec": false
+ }
+]

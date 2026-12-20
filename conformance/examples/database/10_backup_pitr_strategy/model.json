@@ -1,0 +1,541 @@
+{
+ "title": "Backup and Point-in-Time Recovery Strategy",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 1310.0,
+  "height": 819.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 220.0,
+   "height": 285.0,
+   "parent": null
+  },
+  {
+   "id": "primary",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "agent",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 280.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 393.810546875,
+   "y": 80.0,
+   "width": 272.37890625,
+   "height": 285.0,
+   "parent": null
+  },
+  {
+   "id": "wal",
+   "type": "Shape",
+   "x": 445.0,
+   "y": 140.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "base",
+   "type": "Shape",
+   "x": 445.0,
+   "y": 280.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 800.0,
+   "y": 80.0,
+   "width": 240.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "copy",
+   "type": "Shape",
+   "x": 825.0,
+   "y": 140.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 390.0,
+   "y": 400.0,
+   "width": 370.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "kms",
+   "type": "Shape",
+   "x": 415.0,
+   "y": 460.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "lock",
+   "type": "Shape",
+   "x": 595.0,
+   "y": 460.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 800.0,
+   "y": 260.0,
+   "width": 450.0,
+   "height": 255.0,
+   "parent": null
+  },
+  {
+   "id": "restore",
+   "type": "Shape",
+   "x": 825.0,
+   "y": 320.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "recovered",
+   "type": "Shape",
+   "x": 1055.0,
+   "y": 320.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "verify",
+   "type": "Shape",
+   "x": 825.0,
+   "y": 430.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 60.0,
+   "y": 400.0,
+   "width": 220.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "monitor",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 460.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "polyline_7",
+   "type": "Polyline",
+   "x": 120.0,
+   "y": 660.0,
+   "width": 1060.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 114.0,
+   "y": 654.0,
+   "width": 12.0,
+   "height": 12.0,
+   "parent": null
+  },
+  {
+   "id": "text_9",
+   "type": "Text",
+   "x": 93.705810546875,
+   "y": 674.0,
+   "width": 52.58837890625,
+   "height": 27.5,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 334.0,
+   "y": 654.0,
+   "width": 12.0,
+   "height": 12.0,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 313.399658203125,
+   "y": 674.0,
+   "width": 53.20068359375,
+   "height": 27.5,
+   "parent": null
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 554.0,
+   "y": 654.0,
+   "width": 12.0,
+   "height": 12.0,
+   "parent": null
+  },
+  {
+   "id": "text_13",
+   "type": "Text",
+   "x": 533.399658203125,
+   "y": 674.0,
+   "width": 53.20068359375,
+   "height": 27.5,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 774.0,
+   "y": 654.0,
+   "width": 12.0,
+   "height": 12.0,
+   "parent": null
+  },
+  {
+   "id": "text_15",
+   "type": "Text",
+   "x": 753.098876953125,
+   "y": 674.0,
+   "width": 53.80224609375,
+   "height": 27.5,
+   "parent": null
+  },
+  {
+   "id": "shape_16",
+   "type": "Shape",
+   "x": 994.0,
+   "y": 654.0,
+   "width": 12.0,
+   "height": 12.0,
+   "parent": null
+  },
+  {
+   "id": "text_17",
+   "type": "Text",
+   "x": 973.399658203125,
+   "y": 674.0,
+   "width": 53.20068359375,
+   "height": 27.5,
+   "parent": null
+  },
+  {
+   "id": "shape_18",
+   "type": "Shape",
+   "x": 1117.75,
+   "y": 654.0,
+   "width": 12.0,
+   "height": 12.0,
+   "parent": null
+  },
+  {
+   "id": "text_19",
+   "type": "Text",
+   "x": 1098.978515625,
+   "y": 674.0,
+   "width": 49.54296875,
+   "height": 27.5,
+   "parent": null
+  },
+  {
+   "id": "polyline_20",
+   "type": "Polyline",
+   "x": 1008.0,
+   "y": 646.0,
+   "width": 107.75,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_21",
+   "type": "Text",
+   "x": 1033.448486328125,
+   "y": 610.5,
+   "width": 56.85302734375,
+   "height": 27.5,
+   "parent": null
+  },
+  {
+   "id": "text_22",
+   "type": "Text",
+   "x": 120.0,
+   "y": 584.0,
+   "width": 770.4375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_23",
+   "type": "Text",
+   "x": 120.0,
+   "y": 724.0,
+   "width": 557.8425,
+   "height": 15.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "primary",
+   "target": "wal",
+   "label": "archive_command",
+   "kind": "polyline",
+   "points": [
+    [
+     255.0,
+     170.0
+    ],
+    [
+     445.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "primary",
+   "target": "agent",
+   "label": "backup stream",
+   "kind": "polyline",
+   "points": [
+    [
+     170.0,
+     200.0
+    ],
+    [
+     170.0,
+     280.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "agent",
+   "target": "base",
+   "label": "zstd + AES-256",
+   "kind": "polyline",
+   "points": [
+    [
+     255.0,
+     310.0
+    ],
+    [
+     445.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "wal",
+   "target": "copy",
+   "label": "replicate",
+   "kind": "polyline",
+   "points": [
+    [
+     615.0,
+     170.0
+    ],
+    [
+     825.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "base",
+   "target": "copy",
+   "label": "replicate",
+   "kind": "polyline",
+   "points": [
+    [
+     615.0,
+     295.0
+    ],
+    [
+     785.0,
+     295.0
+    ],
+    [
+     785.0,
+     215.0
+    ],
+    [
+     920.0,
+     215.0
+    ],
+    [
+     920.0,
+     200.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "kms",
+   "target": "base",
+   "label": "data keys",
+   "kind": "polyline",
+   "points": [
+    [
+     485.0,
+     460.0
+    ],
+    [
+     485.0,
+     400.0
+    ],
+    [
+     487.5,
+     400.0
+    ],
+    [
+     487.5,
+     340.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "lock",
+   "target": "base",
+   "label": "WORM",
+   "kind": "polyline",
+   "points": [
+    [
+     665.0,
+     460.0
+    ],
+    [
+     665.0,
+     400.0
+    ],
+    [
+     572.5,
+     400.0
+    ],
+    [
+     572.5,
+     340.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "base",
+   "target": "restore",
+   "label": "base + WAL",
+   "kind": "polyline",
+   "points": [
+    [
+     615.0,
+     325.0
+    ],
+    [
+     720.0,
+     325.0
+    ],
+    [
+     720.0,
+     350.0
+    ],
+    [
+     825.0,
+     350.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "restore",
+   "target": "recovered",
+   "label": "promote",
+   "kind": "polyline",
+   "points": [
+    [
+     995.0,
+     350.0
+    ],
+    [
+     1055.0,
+     350.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "verify",
+   "target": "restore",
+   "label": "restore + checksums",
+   "kind": "polyline",
+   "points": [
+    [
+     910.0,
+     430.0
+    ],
+    [
+     910.0,
+     380.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "agent",
+   "target": "monitor",
+   "label": "backup + WAL lag",
+   "kind": "polyline",
+   "points": [
+    [
+     170.0,
+     340.0
+    ],
+    [
+     170.0,
+     460.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

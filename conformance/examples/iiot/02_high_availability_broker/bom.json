@@ -1,0 +1,183 @@
+{
+ "title": "High Availability Broker Cluster",
+ "total_components": 5,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "lb",
+   "label": "Load Balancer",
+   "kind": "box",
+   "group": "Production Ingress",
+   "metadata": {
+    "algorithm": "Round Robin",
+    "vip": "10.0.0.10"
+   }
+  },
+  {
+   "id": "node1",
+   "label": "Broker Node 1",
+   "kind": "box",
+   "group": "IIoT HA Cluster",
+   "metadata": {
+    "role": "Active",
+    "zone": "Zone A"
+   }
+  },
+  {
+   "id": "node2",
+   "label": "Broker Node 2",
+   "kind": "box",
+   "group": "IIoT HA Cluster",
+   "metadata": {
+    "role": "Active",
+    "zone": "Zone B"
+   }
+  },
+  {
+   "id": "node3",
+   "label": "Broker Node 3",
+   "kind": "box",
+   "group": "IIoT HA Cluster",
+   "metadata": {
+    "role": "Active",
+    "zone": "Zone C"
+   }
+  },
+  {
+   "id": "db",
+   "label": "Clustered Database",
+   "kind": "box",
+   "group": "Storage & Analytics",
+   "metadata": {
+    "engine": "PostgreSQL 16",
+    "ha": "Multi-AZ"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "lb",
+   "source_label": "Load Balancer",
+   "target": "node1",
+   "target_label": "Broker Node 1",
+   "protocol": "TCP :1883",
+   "label": "TCP :1883",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "lb",
+   "source_label": "Load Balancer",
+   "target": "node2",
+   "target_label": "Broker Node 2",
+   "protocol": "TCP :1883",
+   "label": "TCP :1883",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "lb",
+   "source_label": "Load Balancer",
+   "target": "node3",
+   "target_label": "Broker Node 3",
+   "protocol": "TCP :1883",
+   "label": "TCP :1883",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "node1",
+   "source_label": "Broker Node 1",
+   "target": "db",
+   "target_label": "Clustered Database",
+   "protocol": "Event Store",
+   "label": "Event Store",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "node2",
+   "source_label": "Broker Node 2",
+   "target": "db",
+   "target_label": "Clustered Database",
+   "protocol": "Event Store",
+   "label": "Event Store",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "node3",
+   "source_label": "Broker Node 3",
+   "target": "db",
+   "target_label": "Clustered Database",
+   "protocol": "Event Store",
+   "label": "Event Store",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Production Ingress",
+   "children": [
+    "lb"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "IIoT HA Cluster",
+   "children": [
+    "node1",
+    "node2",
+    "node3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Storage & Analytics",
+   "children": [
+    "db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

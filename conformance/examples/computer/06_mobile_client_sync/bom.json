@@ -1,0 +1,139 @@
+{
+ "title": "Mobile Offline-First Database Sync",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "mobile_app",
+   "label": "Field Technician App",
+   "kind": "box",
+   "group": "Mobile Client",
+   "metadata": {
+    "os": "iOS / Android React Native"
+   }
+  },
+  {
+   "id": "sqlite",
+   "label": "Encrypted SQLite DB (SQLCipher)",
+   "kind": "box",
+   "group": "Mobile Client",
+   "metadata": {
+    "encryption": "256-bit AES"
+   }
+  },
+  {
+   "id": "sync_mgr",
+   "label": "Background Sync Engine",
+   "kind": "box",
+   "group": "Mobile Client",
+   "metadata": {
+    "strategy": "CRDT / Delta Sync"
+   }
+  },
+  {
+   "id": "ws_gateway",
+   "label": "WebSocket Sync Gateway",
+   "kind": "box",
+   "group": "Cloud Endpoint",
+   "metadata": {
+    "protocol": "WSS Secure Sockets"
+   }
+  },
+  {
+   "id": "cloud_db",
+   "label": "Master PostgreSQL DB",
+   "kind": "box",
+   "group": "Cloud Endpoint",
+   "metadata": {
+    "ha": "Multi-Region Read-Write"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "mobile_app",
+   "source_label": "Field Technician App",
+   "target": "sqlite",
+   "target_label": "Encrypted SQLite DB (SQLCipher)",
+   "protocol": "Local CRUD Queries",
+   "label": "Local CRUD Queries",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sqlite",
+   "source_label": "Encrypted SQLite DB (SQLCipher)",
+   "target": "sync_mgr",
+   "target_label": "Background Sync Engine",
+   "protocol": "Queued Mutations",
+   "label": "Queued Mutations",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sync_mgr",
+   "source_label": "Background Sync Engine",
+   "target": "ws_gateway",
+   "target_label": "WebSocket Sync Gateway",
+   "protocol": "TLS WebSocket Sync",
+   "label": "TLS WebSocket Sync",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ws_gateway",
+   "source_label": "WebSocket Sync Gateway",
+   "target": "cloud_db",
+   "target_label": "Master PostgreSQL DB",
+   "protocol": "Commit Resolved Transactions",
+   "label": "Commit Resolved Transactions",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Mobile Client",
+   "children": [
+    "mobile_app",
+    "sqlite",
+    "sync_mgr"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Cloud Endpoint",
+   "children": [
+    "ws_gateway",
+    "cloud_db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

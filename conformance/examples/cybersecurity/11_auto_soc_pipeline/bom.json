@@ -1,0 +1,160 @@
+{
+ "title": "Auto-Laid-Out SOC Detection Pipeline",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Endpoints",
+   "kind": "box",
+   "group": "Sources",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Firewalls",
+   "kind": "box",
+   "group": "Sources",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Log Collector",
+   "kind": "box",
+   "group": "SIEM",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Correlation Engine",
+   "kind": "box",
+   "group": "SIEM",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "SOAR",
+   "kind": "box",
+   "group": "Response",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Analyst Console",
+   "kind": "box",
+   "group": "Response",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Endpoints",
+   "target": "shape_5",
+   "target_label": "Log Collector",
+   "protocol": "EDR",
+   "label": "EDR",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Firewalls",
+   "target": "shape_5",
+   "target_label": "Log Collector",
+   "protocol": "syslog",
+   "label": "syslog",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Log Collector",
+   "target": "shape_6",
+   "target_label": "Correlation Engine",
+   "protocol": "normalize",
+   "label": "normalize",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Correlation Engine",
+   "target": "shape_8",
+   "target_label": "SOAR",
+   "protocol": "alert",
+   "label": "alert",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "SOAR",
+   "target": "shape_9",
+   "target_label": "Analyst Console",
+   "protocol": "case",
+   "label": "case",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Sources",
+   "children": [
+    "shape_2",
+    "shape_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "SIEM",
+   "children": [
+    "shape_5",
+    "shape_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Response",
+   "children": [
+    "shape_8",
+    "shape_9"
+   ],
+   "metadata": {}
+  }
+ ]
+}

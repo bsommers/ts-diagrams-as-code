@@ -1,0 +1,147 @@
+{
+ "title": "Industrial PLC Hardware & IO Subsystem",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "plc_cpu",
+   "label": "Siemens S7-1500 PLC",
+   "kind": "box",
+   "group": "Control CPU",
+   "metadata": {
+    "firmware": "v3.1",
+    "cycle": "2ms Scan"
+   }
+  },
+  {
+   "id": "di_module",
+   "label": "16-Channel Digital Input",
+   "kind": "box",
+   "group": "Signal Modules",
+   "metadata": {
+    "voltage": "24V DC Optical Isolation"
+   }
+  },
+  {
+   "id": "ai_module",
+   "label": "8-Channel Analog Input",
+   "kind": "box",
+   "group": "Signal Modules",
+   "metadata": {
+    "signal": "4-20mA / 0-10V"
+   }
+  },
+  {
+   "id": "relay_out",
+   "label": "Relay Output Driver",
+   "kind": "box",
+   "group": "Actuator Modules",
+   "metadata": {
+    "rating": "250V AC 5A"
+   }
+  },
+  {
+   "id": "stepper",
+   "label": "Stepper Motor Drive Module",
+   "kind": "box",
+   "group": "Actuator Modules",
+   "metadata": {
+    "protocol": "Pulse / Direction 200kHz"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "di_module",
+   "source_label": "16-Channel Digital Input",
+   "target": "plc_cpu",
+   "target_label": "Siemens S7-1500 PLC",
+   "protocol": "Backplane Bus",
+   "label": "Backplane Bus",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ai_module",
+   "source_label": "8-Channel Analog Input",
+   "target": "plc_cpu",
+   "target_label": "Siemens S7-1500 PLC",
+   "protocol": "Backplane Bus",
+   "label": "Backplane Bus",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "plc_cpu",
+   "source_label": "Siemens S7-1500 PLC",
+   "target": "relay_out",
+   "target_label": "Relay Output Driver",
+   "protocol": "Control Signals",
+   "label": "Control Signals",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "plc_cpu",
+   "source_label": "Siemens S7-1500 PLC",
+   "target": "stepper",
+   "target_label": "Stepper Motor Drive Module",
+   "protocol": "PTO Motion Pulses",
+   "label": "PTO Motion Pulses",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Control CPU",
+   "children": [
+    "plc_cpu"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Signal Modules",
+   "children": [
+    "di_module",
+    "ai_module"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Actuator Modules",
+   "children": [
+    "relay_out",
+    "stepper"
+   ],
+   "metadata": {}
+  }
+ ]
+}

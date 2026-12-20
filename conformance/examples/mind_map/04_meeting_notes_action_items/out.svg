@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 360" width="2025" height="540">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrow-A7F3D0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A7F3D0"/>
+    </marker>
+    <marker id="arrow-A7F3D0-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#A7F3D0"/>
+    </marker>
+    <marker id="arrow-FDE68A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FDE68A"/>
+    </marker>
+    <marker id="arrow-FDE68A-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#FDE68A"/>
+    </marker>
+    <marker id="arrow-93C5FD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/>
+    </marker>
+    <marker id="arrow-93C5FD-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#93C5FD"/>
+    </marker>
+    <marker id="arrow-FCA5A5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FCA5A5"/>
+    </marker>
+    <marker id="arrow-FCA5A5-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#FCA5A5"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#0B1713"/>
+  <path d="M 570 180 C 535 180, 535 117, 500 117" fill="none" stroke="#A7F3D0" stroke-width="3.5" />
+  <path d="M 350 117 C 320 117, 320 71, 290 71" fill="none" stroke="#A7F3D0" stroke-width="1.8" />
+  <path d="M 350 117 C 320 117, 320 117, 290 117" fill="none" stroke="#A7F3D0" stroke-width="1.8" />
+  <path d="M 350 117 C 320 117, 320 163, 290 163" fill="none" stroke="#A7F3D0" stroke-width="1.8" />
+  <path d="M 570 180 C 535 180, 535 266, 500 266" fill="none" stroke="#FDE68A" stroke-width="3.5" />
+  <path d="M 350 266 C 320 266, 320 243, 290 243" fill="none" stroke="#FDE68A" stroke-width="1.8" />
+  <path d="M 350 266 C 320 266, 320 289, 290 289" fill="none" stroke="#FDE68A" stroke-width="1.8" />
+  <path d="M 780 180 C 815 180, 815 94, 850 94" fill="none" stroke="#93C5FD" stroke-width="3.5" />
+  <path d="M 1000 94 C 1030 94, 1030 71, 1060 71" fill="none" stroke="#93C5FD" stroke-width="1.8" />
+  <path d="M 1000 94 C 1030 94, 1030 117, 1060 117" fill="none" stroke="#93C5FD" stroke-width="1.8" />
+  <path d="M 780 180 C 815 180, 815 243, 850 243" fill="none" stroke="#FCA5A5" stroke-width="3.5" />
+  <path d="M 1000 243 C 1030 243, 1030 197, 1060 197" fill="none" stroke="#FCA5A5" stroke-width="1.8" />
+  <path d="M 1000 243 C 1030 243, 1030 243, 1060 243" fill="none" stroke="#FCA5A5" stroke-width="1.8" />
+  <path d="M 1000 243 C 1030 243, 1030 289, 1060 289" fill="none" stroke="#FCA5A5" stroke-width="1.8" />
+  <g id="shape_1">
+    <rect x="570" y="143" width="210" height="74" rx="37" fill="#ECFDF5" stroke="#34D399" stroke-width="3" />
+    <text x="675" y="175.65" fill="#064E3B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Sprint 42 Planning</text>
+    <text x="675" y="196.05" fill="#064E3B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="500" text-anchor="middle">14 Nov · 30 min</text>
+  </g>
+  <g id="shape_2">
+    <rect x="350" y="94" width="150" height="46" rx="23" fill="#A7F3D0" stroke="#A7F3D0" stroke-width="2" />
+    <text x="425" y="122.16" fill="#022C22" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Attendees</text>
+  </g>
+  <g id="shape_3">
+    <rect x="60" y="54" width="230" height="34" rx="17" fill="#064E3B" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="175" y="75.47" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Ana (PM)</text>
+  </g>
+  <g id="shape_4">
+    <rect x="60" y="100" width="230" height="34" rx="17" fill="#064E3B" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="175" y="121.47" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Raj (Tech Lead)</text>
+  </g>
+  <g id="shape_5">
+    <rect x="60" y="146" width="230" height="34" rx="17" fill="#064E3B" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="175" y="167.47" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Mei (Design)</text>
+  </g>
+  <g id="shape_6">
+    <rect x="350" y="243" width="150" height="46" rx="23" fill="#FDE68A" stroke="#FDE68A" stroke-width="2" />
+    <text x="425" y="271.16" fill="#022C22" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Open Questions</text>
+  </g>
+  <g id="shape_7">
+    <rect x="60" y="226" width="230" height="34" rx="17" fill="#064E3B" stroke="#FDE68A" stroke-width="1.4" />
+    <text x="175" y="247.47" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Mobile scope in Q1?</text>
+  </g>
+  <g id="shape_8">
+    <rect x="60" y="272" width="230" height="34" rx="17" fill="#064E3B" stroke="#FDE68A" stroke-width="1.4" />
+    <text x="175" y="293.47" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Who owns analytics?</text>
+  </g>
+  <g id="shape_9">
+    <rect x="850" y="71" width="150" height="46" rx="23" fill="#93C5FD" stroke="#93C5FD" stroke-width="2" />
+    <text x="925" y="99.16" fill="#022C22" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Decisions</text>
+  </g>
+  <g id="shape_10">
+    <rect x="1060" y="54" width="230" height="34" rx="17" fill="#064E3B" stroke="#93C5FD" stroke-width="1.4" />
+    <text x="1175" y="75.47" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Ship SSO before billing</text>
+  </g>
+  <g id="shape_11">
+    <rect x="1060" y="100" width="230" height="34" rx="17" fill="#064E3B" stroke="#93C5FD" stroke-width="1.4" />
+    <text x="1175" y="121.47" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Freeze API on Thursday</text>
+  </g>
+  <g id="shape_12">
+    <rect x="850" y="220" width="150" height="46" rx="23" fill="#FCA5A5" stroke="#FCA5A5" stroke-width="2" />
+    <text x="925" y="248.16" fill="#022C22" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Action Items</text>
+  </g>
+  <g id="shape_13">
+    <rect x="1060" y="180" width="230" height="34" rx="17" fill="#064E3B" stroke="#FCA5A5" stroke-width="2.5" />
+    <text x="1102.05" y="201.47" xml:space="preserve" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" textLength="20.23" lengthAdjust="spacingAndGlyphs">Raj</text>
+    <text x="1122.28" y="201.47" xml:space="preserve" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" textLength="125.68" lengthAdjust="spacingAndGlyphs">: fix SSO redirect (Fri)</text>
+  </g>
+  <g id="shape_14">
+    <rect x="1060" y="226" width="230" height="34" rx="17" fill="#064E3B" stroke="#FCA5A5" stroke-width="2.5" />
+    <text x="1094.45" y="247.47" xml:space="preserve" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" textLength="21.67" lengthAdjust="spacingAndGlyphs">Mei</text>
+    <text x="1116.12" y="247.47" xml:space="preserve" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" textLength="139.43" lengthAdjust="spacingAndGlyphs">: billing mock-ups (Wed)</text>
+  </g>
+  <g id="shape_15">
+    <rect x="1060" y="272" width="230" height="34" rx="17" fill="#064E3B" stroke="#FCA5A5" stroke-width="2.5" />
+    <text x="1092.99" y="293.47" xml:space="preserve" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" textLength="24.56" lengthAdjust="spacingAndGlyphs">Ana</text>
+    <text x="1117.55" y="293.47" xml:space="preserve" fill="#ECFDF5" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" textLength="139.46" lengthAdjust="spacingAndGlyphs">: update roadmap (Mon)</text>
+  </g>
+</svg>

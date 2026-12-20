@@ -1,0 +1,119 @@
+{
+ "version": 1,
+ "title": "Plant floor to cloud",
+ "theme": "iiot_light",
+ "layout": "auto",
+ "direction": "LR",
+ "groups": [
+  {
+   "id": "plant",
+   "label": "Plant floor"
+  },
+  {
+   "id": "line1",
+   "label": "Line 1",
+   "parent": "plant"
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud platform"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "sensor",
+   "label": "Vibration sensor",
+   "kind": "box",
+   "icon": "sensor",
+   "group": "line1",
+   "width": 130.0,
+   "height": 60.0
+  },
+  {
+   "id": "plc",
+   "label": "PLC",
+   "kind": "box",
+   "icon": "plc",
+   "group": "line1",
+   "width": 130.0,
+   "height": 60.0
+  },
+  {
+   "id": "gateway",
+   "label": "Edge gateway",
+   "kind": "box",
+   "icon": "gateway",
+   "group": "plant",
+   "width": 130.0,
+   "height": 60.0,
+   "metadata": {
+    "software": "Ignition Edge"
+   }
+  },
+  {
+   "id": "broker",
+   "label": "MQTT broker",
+   "kind": "box",
+   "icon": "broker",
+   "group": "cloud",
+   "width": 130.0,
+   "height": 60.0
+  },
+  {
+   "id": "historian",
+   "label": "Historian",
+   "kind": "database",
+   "icon": "historian",
+   "group": "cloud",
+   "width": 130.0,
+   "height": 60.0
+  },
+  {
+   "id": "dashboard",
+   "label": "OEE dashboard",
+   "kind": "box",
+   "icon": "dashboard",
+   "group": "cloud",
+   "width": 130.0,
+   "height": 60.0
+  }
+ ],
+ "edges": [
+  {
+   "from": "sensor",
+   "to": "plc",
+   "label": "4-20 mA",
+   "style": "solid",
+   "arrow": "forward"
+  },
+  {
+   "from": "plc",
+   "to": "gateway",
+   "label": "OPC UA",
+   "style": "solid",
+   "arrow": "forward"
+  },
+  {
+   "from": "gateway",
+   "to": "broker",
+   "label": "Sparkplug B",
+   "style": "solid",
+   "arrow": "forward",
+   "color": "#1f6feb"
+  },
+  {
+   "from": "broker",
+   "to": "historian",
+   "label": "",
+   "style": "solid",
+   "arrow": "forward"
+  },
+  {
+   "from": "broker",
+   "to": "dashboard",
+   "label": "",
+   "style": "dotted",
+   "arrow": "forward"
+  }
+ ]
+}

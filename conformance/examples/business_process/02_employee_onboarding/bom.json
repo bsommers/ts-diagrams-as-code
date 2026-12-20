@@ -1,0 +1,202 @@
+{
+ "title": "Corporate Employee Onboarding Lifecycle",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "candidate",
+   "label": "New Hire Employee",
+   "kind": "box",
+   "group": "Talent Acquisition",
+   "metadata": {
+    "role": "Software Engineer"
+   }
+  },
+  {
+   "id": "hr_intake",
+   "label": "HR Workday System",
+   "kind": "box",
+   "group": "Human Resources",
+   "metadata": {
+    "record": "Employee ID Creation"
+   }
+  },
+  {
+   "id": "it_provision",
+   "label": "IT Asset Provisioning",
+   "kind": "box",
+   "group": "IT Operations",
+   "metadata": {
+    "device": "MacBook Pro + YubiKey"
+   }
+  },
+  {
+   "id": "iam_setup",
+   "label": "Okta Identity & Groups",
+   "kind": "box",
+   "group": "IT Operations",
+   "metadata": {
+    "rbac": "Engineering Team Role"
+   }
+  },
+  {
+   "id": "badge_access",
+   "label": "Facilities Physical Badge",
+   "kind": "box",
+   "group": "Physical Security",
+   "metadata": {
+    "zones": "HQ Access Granted"
+   }
+  },
+  {
+   "id": "payroll",
+   "label": "ADP Payroll Enrolment",
+   "kind": "box",
+   "group": "Finance & Payroll",
+   "metadata": {
+    "direct_deposit": "Active"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "candidate",
+   "source_label": "New Hire Employee",
+   "target": "hr_intake",
+   "target_label": "HR Workday System",
+   "protocol": "Signed Offer Letter",
+   "label": "Signed Offer Letter",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hr_intake",
+   "source_label": "HR Workday System",
+   "target": "it_provision",
+   "target_label": "IT Asset Provisioning",
+   "protocol": "Trigger Equipment Dispatch",
+   "label": "Trigger Equipment Dispatch",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hr_intake",
+   "source_label": "HR Workday System",
+   "target": "iam_setup",
+   "target_label": "Okta Identity & Groups",
+   "protocol": "Create Cloud Account",
+   "label": "Create Cloud Account",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hr_intake",
+   "source_label": "HR Workday System",
+   "target": "badge_access",
+   "target_label": "Facilities Physical Badge",
+   "protocol": "Issue Security Card",
+   "label": "Issue Security Card",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hr_intake",
+   "source_label": "HR Workday System",
+   "target": "payroll",
+   "target_label": "ADP Payroll Enrolment",
+   "protocol": "Enroll Benefits",
+   "label": "Enroll Benefits",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "it_provision",
+   "source_label": "IT Asset Provisioning",
+   "target": "candidate",
+   "target_label": "New Hire Employee",
+   "protocol": "Deliver Workstation",
+   "label": "Deliver Workstation",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Talent Acquisition",
+   "children": [
+    "candidate"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Human Resources",
+   "children": [
+    "hr_intake"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "IT Operations",
+   "children": [
+    "it_provision",
+    "iam_setup"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Physical Security",
+   "children": [
+    "badge_access"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Finance & Payroll",
+   "children": [
+    "payroll"
+   ],
+   "metadata": {}
+  }
+ ]
+}

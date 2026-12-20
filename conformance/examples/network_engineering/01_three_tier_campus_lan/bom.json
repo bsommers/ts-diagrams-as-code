@@ -1,0 +1,204 @@
+{
+ "title": "Three-Tier Hierarchical Campus LAN",
+ "total_components": 6,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "core1",
+   "label": "Core Switch Alpha",
+   "kind": "box",
+   "group": "Campus Core Layer",
+   "metadata": {
+    "model": "Catalyst 9600"
+   }
+  },
+  {
+   "id": "core2",
+   "label": "Core Switch Beta",
+   "kind": "box",
+   "group": "Campus Core Layer",
+   "metadata": {
+    "model": "Catalyst 9600"
+   }
+  },
+  {
+   "id": "dist1",
+   "label": "Distribution Switch 1",
+   "kind": "box",
+   "group": "Distribution Aggregation",
+   "metadata": {
+    "routing": "OSPF / HSRP"
+   }
+  },
+  {
+   "id": "dist2",
+   "label": "Distribution Switch 2",
+   "kind": "box",
+   "group": "Distribution Aggregation",
+   "metadata": {
+    "routing": "OSPF / HSRP"
+   }
+  },
+  {
+   "id": "acc1",
+   "label": "Floor 1 Access Switch",
+   "kind": "box",
+   "group": "Access Edge Layer",
+   "metadata": {
+    "poe": "802.3bt PoE++"
+   }
+  },
+  {
+   "id": "acc2",
+   "label": "Floor 2 Access Switch",
+   "kind": "box",
+   "group": "Access Edge Layer",
+   "metadata": {
+    "poe": "802.3bt PoE++"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "core1",
+   "source_label": "Core Switch Alpha",
+   "target": "core2",
+   "target_label": "Core Switch Beta",
+   "protocol": "100G Interconnect",
+   "label": "100G Interconnect",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "core1",
+   "source_label": "Core Switch Alpha",
+   "target": "dist1",
+   "target_label": "Distribution Switch 1",
+   "protocol": "40G Uplink",
+   "label": "40G Uplink",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "core2",
+   "source_label": "Core Switch Beta",
+   "target": "dist2",
+   "target_label": "Distribution Switch 2",
+   "protocol": "40G Uplink",
+   "label": "40G Uplink",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dist1",
+   "source_label": "Distribution Switch 1",
+   "target": "core2",
+   "target_label": "Core Switch Beta",
+   "protocol": "Cross-Link",
+   "label": "Cross-Link",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dist2",
+   "source_label": "Distribution Switch 2",
+   "target": "core1",
+   "target_label": "Core Switch Alpha",
+   "protocol": "Cross-Link",
+   "label": "Cross-Link",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dist1",
+   "source_label": "Distribution Switch 1",
+   "target": "acc1",
+   "target_label": "Floor 1 Access Switch",
+   "protocol": "10G Trunk",
+   "label": "10G Trunk",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dist2",
+   "source_label": "Distribution Switch 2",
+   "target": "acc2",
+   "target_label": "Floor 2 Access Switch",
+   "protocol": "10G Trunk",
+   "label": "10G Trunk",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Campus Core Layer",
+   "children": [
+    "core1",
+    "core2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Distribution Aggregation",
+   "children": [
+    "dist1",
+    "dist2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Access Edge Layer",
+   "children": [
+    "acc1",
+    "acc2"
+   ],
+   "metadata": {}
+  }
+ ]
+}

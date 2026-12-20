@@ -1,0 +1,377 @@
+{
+ "title": "Continuous Integration Pipeline with Quality Gates",
+ "total_components": 13,
+ "total_connections": 13,
+ "items": [
+  {
+   "id": "pr",
+   "label": "Pull Request",
+   "kind": "box",
+   "group": "1 Commit stage",
+   "metadata": {
+    "trigger": "push to feature branch"
+   }
+  },
+  {
+   "id": "lint",
+   "label": "Lint and Format",
+   "kind": "box",
+   "group": "1 Commit stage",
+   "metadata": {
+    "tools": "ruff, eslint"
+   }
+  },
+  {
+   "id": "unit",
+   "label": "Unit Tests",
+   "kind": "box",
+   "group": "1 Commit stage",
+   "metadata": {
+    "budget": "under 5 min"
+   }
+  },
+  {
+   "id": "compile",
+   "label": "Compile and Package",
+   "kind": "box",
+   "group": "2 Build stage",
+   "metadata": {
+    "cache": "remote build cache"
+   }
+  },
+  {
+   "id": "image",
+   "label": "Build Container Image",
+   "kind": "box",
+   "group": "2 Build stage",
+   "metadata": {
+    "tag": "git SHA"
+   }
+  },
+  {
+   "id": "integ",
+   "label": "Integration Tests",
+   "kind": "box",
+   "group": "3 Verify stage",
+   "metadata": {
+    "env": "ephemeral compose stack"
+   }
+  },
+  {
+   "id": "sast",
+   "label": "Static Analysis (SAST)",
+   "kind": "box",
+   "group": "3 Verify stage",
+   "metadata": {
+    "tools": "Semgrep, SonarQube"
+   }
+  },
+  {
+   "id": "deps",
+   "label": "Dependency and Image Scan",
+   "kind": "box",
+   "group": "3 Verify stage",
+   "metadata": {
+    "tools": "Trivy, Snyk"
+   }
+  },
+  {
+   "id": "gate_cov",
+   "label": "Coverage at least 80%\nand tests green?",
+   "kind": "diamond",
+   "group": "4 Quality gates",
+   "metadata": {}
+  },
+  {
+   "id": "gate_sec",
+   "label": "No critical CVEs\nor code smells?",
+   "kind": "diamond",
+   "group": "4 Quality gates",
+   "metadata": {}
+  },
+  {
+   "id": "registry",
+   "label": "Artifact Registry",
+   "kind": "box",
+   "group": "5 Publish",
+   "metadata": {
+    "state": "immutable tag"
+   }
+  },
+  {
+   "id": "deploy",
+   "label": "Deploy to Staging",
+   "kind": "box",
+   "group": "5 Publish",
+   "metadata": {
+    "handoff": "CD pipeline"
+   }
+  },
+  {
+   "id": "blocked",
+   "label": "Merge Blocked\nauthor notified in the PR",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "pr",
+   "source_label": "Pull Request",
+   "target": "lint",
+   "target_label": "Lint and Format",
+   "protocol": "trigger",
+   "label": "trigger",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "lint",
+   "source_label": "Lint and Format",
+   "target": "unit",
+   "target_label": "Unit Tests",
+   "protocol": "pass",
+   "label": "pass",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "unit",
+   "source_label": "Unit Tests",
+   "target": "compile",
+   "target_label": "Compile and Package",
+   "protocol": "pass",
+   "label": "pass",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "compile",
+   "source_label": "Compile and Package",
+   "target": "image",
+   "target_label": "Build Container Image",
+   "protocol": "artifact",
+   "label": "artifact",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "image",
+   "source_label": "Build Container Image",
+   "target": "integ",
+   "target_label": "Integration Tests",
+   "protocol": "image",
+   "label": "image",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "integ",
+   "source_label": "Integration Tests",
+   "target": "sast",
+   "target_label": "Static Analysis (SAST)",
+   "protocol": "report",
+   "label": "report",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "sast",
+   "source_label": "Static Analysis (SAST)",
+   "target": "deps",
+   "target_label": "Dependency and Image Scan",
+   "protocol": "report",
+   "label": "report",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "deps",
+   "source_label": "Dependency and Image Scan",
+   "target": "gate_cov",
+   "target_label": "Coverage at least 80%\nand tests green?",
+   "protocol": "all reports",
+   "label": "all reports",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gate_cov",
+   "source_label": "Coverage at least 80%\nand tests green?",
+   "target": "gate_sec",
+   "target_label": "No critical CVEs\nor code smells?",
+   "protocol": "yes",
+   "label": "yes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gate_sec",
+   "source_label": "No critical CVEs\nor code smells?",
+   "target": "registry",
+   "target_label": "Artifact Registry",
+   "protocol": "yes",
+   "label": "yes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "registry",
+   "source_label": "Artifact Registry",
+   "target": "deploy",
+   "target_label": "Deploy to Staging",
+   "protocol": "promote",
+   "label": "promote",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gate_cov",
+   "source_label": "Coverage at least 80%\nand tests green?",
+   "target": "blocked",
+   "target_label": "Merge Blocked\nauthor notified in the PR",
+   "protocol": "no",
+   "label": "no",
+   "style": "dashed",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gate_sec",
+   "source_label": "No critical CVEs\nor code smells?",
+   "target": "blocked",
+   "target_label": "Merge Blocked\nauthor notified in the PR",
+   "protocol": "no",
+   "label": "no",
+   "style": "dashed",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "1 Commit stage",
+   "children": [
+    "pr",
+    "lint",
+    "unit"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "2 Build stage",
+   "children": [
+    "compile",
+    "image"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "3 Verify stage",
+   "children": [
+    "integ",
+    "sast",
+    "deps"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "4 Quality gates",
+   "children": [
+    "gate_cov",
+    "gate_sec"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "5 Publish",
+   "children": [
+    "registry",
+    "deploy"
+   ],
+   "metadata": {}
+  }
+ ]
+}

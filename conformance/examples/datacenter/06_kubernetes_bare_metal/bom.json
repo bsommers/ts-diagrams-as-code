@@ -1,0 +1,221 @@
+{
+ "title": "Bare-Metal Kubernetes High Availability",
+ "total_components": 7,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "vip_lb",
+   "label": "Keepalived / HAProxy VIP",
+   "kind": "box",
+   "group": "Load Balancers",
+   "metadata": {
+    "virtual_ip": "10.0.0.10:6443"
+   }
+  },
+  {
+   "id": "master1",
+   "label": "Control Plane 01 (etcd)",
+   "kind": "box",
+   "group": "Control Plane",
+   "metadata": {
+    "quorum": "Member 1/3"
+   }
+  },
+  {
+   "id": "master2",
+   "label": "Control Plane 02 (etcd)",
+   "kind": "box",
+   "group": "Control Plane",
+   "metadata": {
+    "quorum": "Member 2/3"
+   }
+  },
+  {
+   "id": "master3",
+   "label": "Control Plane 03 (etcd)",
+   "kind": "box",
+   "group": "Control Plane",
+   "metadata": {
+    "quorum": "Member 3/3"
+   }
+  },
+  {
+   "id": "worker1",
+   "label": "Worker Node 01",
+   "kind": "box",
+   "group": "Worker Nodes",
+   "metadata": {
+    "cni": "Calico BGP"
+   }
+  },
+  {
+   "id": "worker2",
+   "label": "Worker Node 02",
+   "kind": "box",
+   "group": "Worker Nodes",
+   "metadata": {
+    "cni": "Calico BGP"
+   }
+  },
+  {
+   "id": "ceph",
+   "label": "Ceph Rook Distributed CSI",
+   "kind": "box",
+   "group": "Persistent Storage",
+   "metadata": {
+    "type": "NVMe Block Pool"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "vip_lb",
+   "source_label": "Keepalived / HAProxy VIP",
+   "target": "master1",
+   "target_label": "Control Plane 01 (etcd)",
+   "protocol": "API Request",
+   "label": "API Request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vip_lb",
+   "source_label": "Keepalived / HAProxy VIP",
+   "target": "master2",
+   "target_label": "Control Plane 02 (etcd)",
+   "protocol": "API Request",
+   "label": "API Request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "master1",
+   "source_label": "Control Plane 01 (etcd)",
+   "target": "master2",
+   "target_label": "Control Plane 02 (etcd)",
+   "protocol": "etcd Raft Consensus",
+   "label": "etcd Raft Consensus",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "master2",
+   "source_label": "Control Plane 02 (etcd)",
+   "target": "master3",
+   "target_label": "Control Plane 03 (etcd)",
+   "protocol": "etcd Raft Consensus",
+   "label": "etcd Raft Consensus",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "master1",
+   "source_label": "Control Plane 01 (etcd)",
+   "target": "worker1",
+   "target_label": "Worker Node 01",
+   "protocol": "Kubelet Instruction",
+   "label": "Kubelet Instruction",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "master1",
+   "source_label": "Control Plane 01 (etcd)",
+   "target": "worker2",
+   "target_label": "Worker Node 02",
+   "protocol": "Kubelet Instruction",
+   "label": "Kubelet Instruction",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "worker1",
+   "source_label": "Worker Node 01",
+   "target": "ceph",
+   "target_label": "Ceph Rook Distributed CSI",
+   "protocol": "RBD Mount",
+   "label": "RBD Mount",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Load Balancers",
+   "children": [
+    "vip_lb"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Control Plane",
+   "children": [
+    "master1",
+    "master2",
+    "master3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Worker Nodes",
+   "children": [
+    "worker1",
+    "worker2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Persistent Storage",
+   "children": [
+    "ceph"
+   ],
+   "metadata": {}
+  }
+ ]
+}

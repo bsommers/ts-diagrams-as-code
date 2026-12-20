@@ -1,0 +1,169 @@
+{
+ "title": "Simple Retrieval Augmented Generation (RAG)",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "user",
+   "label": "User Query Client",
+   "kind": "box",
+   "group": "Interface Tier",
+   "metadata": {
+    "channel": "Chat UI"
+   }
+  },
+  {
+   "id": "embed",
+   "label": "Embedding Model",
+   "kind": "box",
+   "group": "Vectorization Tier",
+   "metadata": {
+    "model": "text-embedding-3-small"
+   }
+  },
+  {
+   "id": "vectordb",
+   "label": "Milvus Vector DB",
+   "kind": "box",
+   "group": "Search Tier",
+   "metadata": {
+    "index": "HNSW / Cosine"
+   }
+  },
+  {
+   "id": "retriever",
+   "label": "Context Retriever",
+   "kind": "box",
+   "group": "Search Tier",
+   "metadata": {
+    "top_k": "5 Chunks"
+   }
+  },
+  {
+   "id": "llm",
+   "label": "Foundation Model LLM",
+   "kind": "box",
+   "group": "Generation Tier",
+   "metadata": {
+    "model": "Claude 3.5 Sonnet"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "user",
+   "source_label": "User Query Client",
+   "target": "embed",
+   "target_label": "Embedding Model",
+   "protocol": "Input Query",
+   "label": "Input Query",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "embed",
+   "source_label": "Embedding Model",
+   "target": "vectordb",
+   "target_label": "Milvus Vector DB",
+   "protocol": "Embedding Vector",
+   "label": "Embedding Vector",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vectordb",
+   "source_label": "Milvus Vector DB",
+   "target": "retriever",
+   "target_label": "Context Retriever",
+   "protocol": "K-NN Neighbors",
+   "label": "K-NN Neighbors",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "retriever",
+   "source_label": "Context Retriever",
+   "target": "llm",
+   "target_label": "Foundation Model LLM",
+   "protocol": "Augmented Prompt",
+   "label": "Augmented Prompt",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "llm",
+   "source_label": "Foundation Model LLM",
+   "target": "user",
+   "target_label": "User Query Client",
+   "protocol": "Synthesized Answer",
+   "label": "Synthesized Answer",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Interface Tier",
+   "children": [
+    "user"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Vectorization Tier",
+   "children": [
+    "embed"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Search Tier",
+   "children": [
+    "vectordb",
+    "retriever"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Generation Tier",
+   "children": [
+    "llm"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "title": "DFA for multiples of three",
+ "total_components": 3,
+ "total_connections": 0,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "$q_0$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "$q_1$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "$q_2$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [],
+ "groups": []
+}

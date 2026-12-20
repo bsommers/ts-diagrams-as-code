@@ -1,0 +1,195 @@
+{
+ "title": "Digital Consumer Loan Origination",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "applicant",
+   "label": "Loan Applicant",
+   "kind": "box",
+   "group": "Customer Portal",
+   "metadata": {
+    "credit": "Consumer Retail"
+   }
+  },
+  {
+   "id": "kyc_aml",
+   "label": "Identity Verification (KYC)",
+   "kind": "box",
+   "group": "Underwriting Core",
+   "metadata": {
+    "api": "Socure / Persona"
+   }
+  },
+  {
+   "id": "credit_score",
+   "label": "Credit Bureau Pull",
+   "kind": "box",
+   "group": "Underwriting Core",
+   "metadata": {
+    "bureau": "FICO 8 Pull"
+   }
+  },
+  {
+   "id": "rule_engine",
+   "label": "Automated Decision Engine",
+   "kind": "box",
+   "group": "Underwriting Core",
+   "metadata": {
+    "dti": "Max 40% Debt-to-Income"
+   }
+  },
+  {
+   "id": "esign",
+   "label": "DocuSign Digital Promissory Note",
+   "kind": "box",
+   "group": "Contract Stage",
+   "metadata": {
+    "signature": "Cryptographic E-Sign"
+   }
+  },
+  {
+   "id": "ach_wire",
+   "label": "Core Banking ACH Disbursement",
+   "kind": "box",
+   "group": "Disbursement",
+   "metadata": {
+    "rail": "Same-Day ACH"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "applicant",
+   "source_label": "Loan Applicant",
+   "target": "kyc_aml",
+   "target_label": "Identity Verification (KYC)",
+   "protocol": "Submit Application",
+   "label": "Submit Application",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "kyc_aml",
+   "source_label": "Identity Verification (KYC)",
+   "target": "credit_score",
+   "target_label": "Credit Bureau Pull",
+   "protocol": "Verify Identity",
+   "label": "Verify Identity",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "credit_score",
+   "source_label": "Credit Bureau Pull",
+   "target": "rule_engine",
+   "target_label": "Automated Decision Engine",
+   "protocol": "Feed Credit Data",
+   "label": "Feed Credit Data",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rule_engine",
+   "source_label": "Automated Decision Engine",
+   "target": "esign",
+   "target_label": "DocuSign Digital Promissory Note",
+   "protocol": "Generate Approved Terms",
+   "label": "Generate Approved Terms",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "esign",
+   "source_label": "DocuSign Digital Promissory Note",
+   "target": "ach_wire",
+   "target_label": "Core Banking ACH Disbursement",
+   "protocol": "Executed Signature",
+   "label": "Executed Signature",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ach_wire",
+   "source_label": "Core Banking ACH Disbursement",
+   "target": "applicant",
+   "target_label": "Loan Applicant",
+   "protocol": "Fund Account",
+   "label": "Fund Account",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Customer Portal",
+   "children": [
+    "applicant"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Underwriting Core",
+   "children": [
+    "kyc_aml",
+    "credit_score",
+    "rule_engine"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Contract Stage",
+   "children": [
+    "esign"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Disbursement",
+   "children": [
+    "ach_wire"
+   ],
+   "metadata": {}
+  }
+ ]
+}

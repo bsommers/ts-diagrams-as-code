@@ -1,0 +1,195 @@
+{
+ "title": "Global Anycast Authoritative DNS Network",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "client_query",
+   "label": "Global DNS Clients",
+   "kind": "box",
+   "group": "Global Client Query Ingress",
+   "metadata": {
+    "ip": "Query 192.0.2.1"
+   }
+  },
+  {
+   "id": "rtr_us",
+   "label": "BGP Router US-East",
+   "kind": "box",
+   "group": "US-East PoP",
+   "metadata": {
+    "asn": "AS 64512 Anycast"
+   }
+  },
+  {
+   "id": "dns_us",
+   "label": "Authoritative BIND US",
+   "kind": "box",
+   "group": "US-East PoP",
+   "metadata": {
+    "engine": "Knot / BIND9"
+   }
+  },
+  {
+   "id": "rtr_eu",
+   "label": "BGP Router EU-Central",
+   "kind": "box",
+   "group": "EU-Central PoP",
+   "metadata": {
+    "asn": "AS 64512 Anycast"
+   }
+  },
+  {
+   "id": "dns_eu",
+   "label": "Authoritative BIND EU",
+   "kind": "box",
+   "group": "EU-Central PoP",
+   "metadata": {
+    "engine": "Knot / BIND9"
+   }
+  },
+  {
+   "id": "master_db",
+   "label": "Hidden Master Database",
+   "kind": "box",
+   "group": "Control Plane",
+   "metadata": {
+    "sync": "TSIG AXFR / IXFR"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "client_query",
+   "source_label": "Global DNS Clients",
+   "target": "rtr_us",
+   "target_label": "BGP Router US-East",
+   "protocol": "Lowest Latency Route",
+   "label": "Lowest Latency Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "client_query",
+   "source_label": "Global DNS Clients",
+   "target": "rtr_eu",
+   "target_label": "BGP Router EU-Central",
+   "protocol": "Lowest Latency Route",
+   "label": "Lowest Latency Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rtr_us",
+   "source_label": "BGP Router US-East",
+   "target": "dns_us",
+   "target_label": "Authoritative BIND US",
+   "protocol": "Local Forward",
+   "label": "Local Forward",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rtr_eu",
+   "source_label": "BGP Router EU-Central",
+   "target": "dns_eu",
+   "target_label": "Authoritative BIND EU",
+   "protocol": "Local Forward",
+   "label": "Local Forward",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "master_db",
+   "source_label": "Hidden Master Database",
+   "target": "dns_us",
+   "target_label": "Authoritative BIND US",
+   "protocol": "Zone Replication",
+   "label": "Zone Replication",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "master_db",
+   "source_label": "Hidden Master Database",
+   "target": "dns_eu",
+   "target_label": "Authoritative BIND EU",
+   "protocol": "Zone Replication",
+   "label": "Zone Replication",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Global Client Query Ingress",
+   "children": [
+    "client_query"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "US-East PoP",
+   "children": [
+    "rtr_us",
+    "dns_us"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "EU-Central PoP",
+   "children": [
+    "rtr_eu",
+    "dns_eu"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Control Plane",
+   "children": [
+    "master_db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "title": "Modern Developer Terminal Toolchain",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "terminal",
+   "label": "GPU Accelerated Terminal",
+   "kind": "box",
+   "group": "User Shell",
+   "metadata": {
+    "emulator": "Alacritty / WezTerm"
+   }
+  },
+  {
+   "id": "tmux",
+   "label": "Tmux Session Multiplexer",
+   "kind": "box",
+   "group": "User Shell",
+   "metadata": {
+    "panes": "Dev / Logs / Build"
+   }
+  },
+  {
+   "id": "neovim",
+   "label": "Neovim IDE Engine",
+   "kind": "box",
+   "group": "Developer Tools",
+   "metadata": {
+    "lsp": "Pyright / Rust-Analyzer"
+   }
+  },
+  {
+   "id": "git_daemon",
+   "label": "Git Version Control",
+   "kind": "box",
+   "group": "Developer Tools",
+   "metadata": {
+    "signing": "SSH Key Signed"
+   }
+  },
+  {
+   "id": "docker_sock",
+   "label": "Docker Daemon Socket",
+   "kind": "box",
+   "group": "Runtime Environment",
+   "metadata": {
+    "socket": "/var/run/docker.sock"
+   }
+  },
+  {
+   "id": "local_db",
+   "label": "Local PostgreSQL Container",
+   "kind": "box",
+   "group": "Runtime Environment",
+   "metadata": {
+    "port": "5432"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "terminal",
+   "source_label": "GPU Accelerated Terminal",
+   "target": "tmux",
+   "target_label": "Tmux Session Multiplexer",
+   "protocol": "Launch Terminal",
+   "label": "Launch Terminal",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tmux",
+   "source_label": "Tmux Session Multiplexer",
+   "target": "neovim",
+   "target_label": "Neovim IDE Engine",
+   "protocol": "Active Pane",
+   "label": "Active Pane",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "neovim",
+   "source_label": "Neovim IDE Engine",
+   "target": "git_daemon",
+   "target_label": "Git Version Control",
+   "protocol": "Git Blame / Commit",
+   "label": "Git Blame / Commit",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "neovim",
+   "source_label": "Neovim IDE Engine",
+   "target": "docker_sock",
+   "target_label": "Docker Daemon Socket",
+   "protocol": "Test Containers",
+   "label": "Test Containers",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "docker_sock",
+   "source_label": "Docker Daemon Socket",
+   "target": "local_db",
+   "target_label": "Local PostgreSQL Container",
+   "protocol": "Spin Up DB",
+   "label": "Spin Up DB",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "User Shell",
+   "children": [
+    "terminal",
+    "tmux"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Developer Tools",
+   "children": [
+    "neovim",
+    "git_daemon"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Runtime Environment",
+   "children": [
+    "docker_sock",
+    "local_db"
+   ],
+   "metadata": {}
+  }
+ ]
+}

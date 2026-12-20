@@ -1,0 +1,214 @@
+{
+ "title": "SOC & SIEM Telemetry Analytics Pipeline",
+ "total_components": 7,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "edr",
+   "label": "Endpoint EDR Fleet",
+   "kind": "box",
+   "group": "Telemetry Sources",
+   "metadata": {
+    "agents": "5000 Nodes"
+   }
+  },
+  {
+   "id": "net_fw",
+   "label": "Firewall Syslog",
+   "kind": "box",
+   "group": "Telemetry Sources",
+   "metadata": {
+    "protocol": "Syslog/TLS"
+   }
+  },
+  {
+   "id": "cloud_trail",
+   "label": "Cloud Audit Trail",
+   "kind": "box",
+   "group": "Telemetry Sources",
+   "metadata": {
+    "source": "API Events"
+   }
+  },
+  {
+   "id": "aggregator",
+   "label": "Log Aggregator",
+   "kind": "box",
+   "group": "SIEM Analytics Core",
+   "metadata": {
+    "throughput": "100k EPS"
+   }
+  },
+  {
+   "id": "siem",
+   "label": "SIEM Correlation Engine",
+   "kind": "box",
+   "group": "SIEM Analytics Core",
+   "metadata": {
+    "engine": "Realtime ML"
+   }
+  },
+  {
+   "id": "soar",
+   "label": "SOAR Automated Playbook",
+   "kind": "box",
+   "group": "Incident Response",
+   "metadata": {
+    "action": "Auto-Containment"
+   }
+  },
+  {
+   "id": "soc",
+   "label": "SOC Analyst Console",
+   "kind": "box",
+   "group": "Incident Response",
+   "metadata": {
+    "tier": "Tier 2 SOC"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "edr",
+   "source_label": "Endpoint EDR Fleet",
+   "target": "aggregator",
+   "target_label": "Log Aggregator",
+   "protocol": "gRPC Telemetry",
+   "label": "gRPC Telemetry",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "net_fw",
+   "source_label": "Firewall Syslog",
+   "target": "aggregator",
+   "target_label": "Log Aggregator",
+   "protocol": "Syslog",
+   "label": "Syslog",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cloud_trail",
+   "source_label": "Cloud Audit Trail",
+   "target": "aggregator",
+   "target_label": "Log Aggregator",
+   "protocol": "Event Bridge",
+   "label": "Event Bridge",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "aggregator",
+   "source_label": "Log Aggregator",
+   "target": "siem",
+   "target_label": "SIEM Correlation Engine",
+   "protocol": "Enriched Stream",
+   "label": "Enriched Stream",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "siem",
+   "source_label": "SIEM Correlation Engine",
+   "target": "soar",
+   "target_label": "SOAR Automated Playbook",
+   "protocol": "High Priority Alert",
+   "label": "High Priority Alert",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "siem",
+   "source_label": "SIEM Correlation Engine",
+   "target": "soc",
+   "target_label": "SOC Analyst Console",
+   "protocol": "Case Escalation",
+   "label": "Case Escalation",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "soar",
+   "source_label": "SOAR Automated Playbook",
+   "target": "soc",
+   "target_label": "SOC Analyst Console",
+   "protocol": "Status Report",
+   "label": "Status Report",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Telemetry Sources",
+   "children": [
+    "edr",
+    "net_fw",
+    "cloud_trail"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "SIEM Analytics Core",
+   "children": [
+    "aggregator",
+    "siem"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Incident Response",
+   "children": [
+    "soar",
+    "soc"
+   ],
+   "metadata": {}
+  }
+ ]
+}

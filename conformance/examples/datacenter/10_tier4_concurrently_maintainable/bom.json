@@ -1,0 +1,219 @@
+{
+ "title": "Tier IV Concurrently Maintainable Datacenter",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "grid_a",
+   "label": "Substation Grid Line A",
+   "kind": "box",
+   "group": "Utility Service",
+   "metadata": {
+    "feed": "34.5kV Dedicated Feed"
+   }
+  },
+  {
+   "id": "grid_b",
+   "label": "Substation Grid Line B",
+   "kind": "box",
+   "group": "Utility Service",
+   "metadata": {
+    "feed": "34.5kV Diverse Path"
+   }
+  },
+  {
+   "id": "ups_train_a",
+   "label": "UPS 2(N+1) Train A",
+   "kind": "box",
+   "group": "Power Path A",
+   "metadata": {
+    "efficiency": "97% Double Conversion"
+   }
+  },
+  {
+   "id": "ups_train_b",
+   "label": "UPS 2(N+1) Train B",
+   "kind": "box",
+   "group": "Power Path B",
+   "metadata": {
+    "efficiency": "97% Double Conversion"
+   }
+  },
+  {
+   "id": "crac_loop_a",
+   "label": "Chilled Water Path A",
+   "kind": "box",
+   "group": "Cooling Path A",
+   "metadata": {
+    "pumps": "Variable Secondary"
+   }
+  },
+  {
+   "id": "crac_loop_b",
+   "label": "Chilled Water Path B",
+   "kind": "box",
+   "group": "Cooling Path B",
+   "metadata": {
+    "pumps": "Variable Secondary"
+   }
+  },
+  {
+   "id": "mission_rack",
+   "label": "Mission-Critical Server Cabinets",
+   "kind": "box",
+   "group": "White Space Floor",
+   "metadata": {
+    "sla": "99.995% Availability"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "grid_a",
+   "source_label": "Substation Grid Line A",
+   "target": "ups_train_a",
+   "target_label": "UPS 2(N+1) Train A",
+   "protocol": "Source Feed 1",
+   "label": "Source Feed 1",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "grid_b",
+   "source_label": "Substation Grid Line B",
+   "target": "ups_train_b",
+   "target_label": "UPS 2(N+1) Train B",
+   "protocol": "Source Feed 2",
+   "label": "Source Feed 2",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ups_train_a",
+   "source_label": "UPS 2(N+1) Train A",
+   "target": "mission_rack",
+   "target_label": "Mission-Critical Server Cabinets",
+   "protocol": "Power Bus Duct A",
+   "label": "Power Bus Duct A",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ups_train_b",
+   "source_label": "UPS 2(N+1) Train B",
+   "target": "mission_rack",
+   "target_label": "Mission-Critical Server Cabinets",
+   "protocol": "Power Bus Duct B",
+   "label": "Power Bus Duct B",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "crac_loop_a",
+   "source_label": "Chilled Water Path A",
+   "target": "mission_rack",
+   "target_label": "Mission-Critical Server Cabinets",
+   "protocol": "Underfloor Supply A",
+   "label": "Underfloor Supply A",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "crac_loop_b",
+   "source_label": "Chilled Water Path B",
+   "target": "mission_rack",
+   "target_label": "Mission-Critical Server Cabinets",
+   "protocol": "Underfloor Supply B",
+   "label": "Underfloor Supply B",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Utility Service",
+   "children": [
+    "grid_a",
+    "grid_b"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Power Path A",
+   "children": [
+    "ups_train_a"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Power Path B",
+   "children": [
+    "ups_train_b"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Cooling Path A",
+   "children": [
+    "crac_loop_a"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Cooling Path B",
+   "children": [
+    "crac_loop_b"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "White Space Floor",
+   "children": [
+    "mission_rack"
+   ],
+   "metadata": {}
+  }
+ ]
+}

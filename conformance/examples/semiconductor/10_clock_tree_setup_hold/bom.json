@@ -1,0 +1,194 @@
+{
+ "title": "Clock tree skew and setup / hold timing (schematic, illustrative numbers)",
+ "total_components": 8,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Clock root\n(PLL output)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Buffer L1a",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Buffer L1b",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "FF1  (launch)\nt = 0.40 ns",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "FF2  (capture)\nt = 0.46 ns",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "FF3\nt = 0.43 ns",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "FF4\nt = 0.45 ns",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "combinational\nlogic",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "Clock root\n(PLL output)",
+   "target": "shape_2",
+   "target_label": "Buffer L1a",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#555555",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_1",
+   "source_label": "Clock root\n(PLL output)",
+   "target": "shape_3",
+   "target_label": "Buffer L1b",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#555555",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Buffer L1a",
+   "target": "shape_4",
+   "target_label": "FF1  (launch)\nt = 0.40 ns",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#555555",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Buffer L1a",
+   "target": "shape_5",
+   "target_label": "FF2  (capture)\nt = 0.46 ns",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#555555",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Buffer L1b",
+   "target": "shape_6",
+   "target_label": "FF3\nt = 0.43 ns",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#555555",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Buffer L1b",
+   "target": "shape_7",
+   "target_label": "FF4\nt = 0.45 ns",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#555555",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "FF1  (launch)\nt = 0.40 ns",
+   "target": "shape_8",
+   "target_label": "combinational\nlogic",
+   "protocol": "Q",
+   "label": "Q",
+   "style": "solid",
+   "color": "#B03060",
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "combinational\nlogic",
+   "target": "shape_5",
+   "target_label": "FF2  (capture)\nt = 0.46 ns",
+   "protocol": "D",
+   "label": "D",
+   "style": "solid",
+   "color": "#B03060",
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

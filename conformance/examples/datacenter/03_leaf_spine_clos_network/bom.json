@@ -1,0 +1,230 @@
+{
+ "title": "Leaf-Spine Clos Datacenter Network",
+ "total_components": 7,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "spine1",
+   "label": "Core Spine Switch 01",
+   "kind": "box",
+   "group": "Spine Layer",
+   "metadata": {
+    "throughput": "32x 400GbE Ports"
+   }
+  },
+  {
+   "id": "spine2",
+   "label": "Core Spine Switch 02",
+   "kind": "box",
+   "group": "Spine Layer",
+   "metadata": {
+    "throughput": "32x 400GbE Ports"
+   }
+  },
+  {
+   "id": "leaf1",
+   "label": "Leaf Switch 01 (Rack A)",
+   "kind": "box",
+   "group": "Leaf Layer",
+   "metadata": {
+    "uplink": "2x 100GbE to Spines"
+   }
+  },
+  {
+   "id": "leaf2",
+   "label": "Leaf Switch 02 (Rack B)",
+   "kind": "box",
+   "group": "Leaf Layer",
+   "metadata": {
+    "uplink": "2x 100GbE to Spines"
+   }
+  },
+  {
+   "id": "leaf3",
+   "label": "Leaf Switch 03 (Rack C)",
+   "kind": "box",
+   "group": "Leaf Layer",
+   "metadata": {
+    "uplink": "2x 100GbE to Spines"
+   }
+  },
+  {
+   "id": "pod1",
+   "label": "Compute Pod 01",
+   "kind": "box",
+   "group": "Server Pods",
+   "metadata": {
+    "density": "40 Compute Nodes"
+   }
+  },
+  {
+   "id": "pod2",
+   "label": "Compute Pod 02",
+   "kind": "box",
+   "group": "Server Pods",
+   "metadata": {
+    "density": "40 Compute Nodes"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "leaf1",
+   "source_label": "Leaf Switch 01 (Rack A)",
+   "target": "spine1",
+   "target_label": "Core Spine Switch 01",
+   "protocol": "ECMP Route",
+   "label": "ECMP Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "leaf1",
+   "source_label": "Leaf Switch 01 (Rack A)",
+   "target": "spine2",
+   "target_label": "Core Spine Switch 02",
+   "protocol": "ECMP Route",
+   "label": "ECMP Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "leaf2",
+   "source_label": "Leaf Switch 02 (Rack B)",
+   "target": "spine1",
+   "target_label": "Core Spine Switch 01",
+   "protocol": "ECMP Route",
+   "label": "ECMP Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "leaf2",
+   "source_label": "Leaf Switch 02 (Rack B)",
+   "target": "spine2",
+   "target_label": "Core Spine Switch 02",
+   "protocol": "ECMP Route",
+   "label": "ECMP Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "leaf3",
+   "source_label": "Leaf Switch 03 (Rack C)",
+   "target": "spine1",
+   "target_label": "Core Spine Switch 01",
+   "protocol": "ECMP Route",
+   "label": "ECMP Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "leaf3",
+   "source_label": "Leaf Switch 03 (Rack C)",
+   "target": "spine2",
+   "target_label": "Core Spine Switch 02",
+   "protocol": "ECMP Route",
+   "label": "ECMP Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pod1",
+   "source_label": "Compute Pod 01",
+   "target": "leaf1",
+   "target_label": "Leaf Switch 01 (Rack A)",
+   "protocol": "TOR Trunk",
+   "label": "TOR Trunk",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pod2",
+   "source_label": "Compute Pod 02",
+   "target": "leaf2",
+   "target_label": "Leaf Switch 02 (Rack B)",
+   "protocol": "TOR Trunk",
+   "label": "TOR Trunk",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Spine Layer",
+   "children": [
+    "spine1",
+    "spine2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Leaf Layer",
+   "children": [
+    "leaf1",
+    "leaf2",
+    "leaf3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Server Pods",
+   "children": [
+    "pod1",
+    "pod2"
+   ],
+   "metadata": {}
+  }
+ ]
+}

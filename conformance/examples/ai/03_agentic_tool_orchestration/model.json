@@ -1,0 +1,236 @@
+{
+ "title": "Autonomous Agent Tool Orchestration",
+ "theme": "dracula",
+ "canvas": {
+  "width": 1040.0,
+  "height": 461.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "user",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "agent",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 325.0,
+   "parent": null
+  },
+  {
+   "id": "tool_repl",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "tool_search",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "tool_sql",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 320.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "memory",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "user",
+   "target": "agent",
+   "label": "Task Request",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     160.0
+    ],
+    [
+     335.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "agent",
+   "target": "memory",
+   "label": "Recall History",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     545.0,
+     170.0
+    ],
+    [
+     545.0,
+     65.0
+    ],
+    [
+     820.0,
+     65.0
+    ],
+    [
+     820.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "agent",
+   "target": "tool_repl",
+   "label": "Execute Code",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "agent",
+   "target": "tool_search",
+   "label": "Semantic Lookup",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     520.0,
+     170.0
+    ],
+    [
+     520.0,
+     260.0
+    ],
+    [
+     585.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "agent",
+   "target": "tool_sql",
+   "label": "Run Query",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     520.0,
+     170.0
+    ],
+    [
+     520.0,
+     350.0
+    ],
+    [
+     585.0,
+     350.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "agent",
+   "target": "user",
+   "label": "Verified Plan & Result",
+   "kind": "polyline",
+   "points": [
+    [
+     335.0,
+     180.0
+    ],
+    [
+     205.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

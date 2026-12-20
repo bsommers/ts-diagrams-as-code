@@ -1,0 +1,370 @@
+{
+ "title": "ArchiMate Layered View: Insurance Claims Handling",
+ "total_components": 13,
+ "total_connections": 13,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "*Business actor*\n**Customer**",
+   "kind": "box",
+   "group": "Business layer",
+   "metadata": {
+    "archimate": "Business Actor"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "*Business service*\n**Claim Settlement**",
+   "kind": "box",
+   "group": "Business layer",
+   "metadata": {
+    "archimate": "Business Service"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "*Process step*\n**Register**",
+   "kind": "box",
+   "group": "Business layer",
+   "metadata": {
+    "archimate": "Business Process"
+   }
+  },
+  {
+   "id": "shape_5",
+   "label": "*Process step*\n**Assess**",
+   "kind": "box",
+   "group": "Business layer",
+   "metadata": {
+    "archimate": "Business Process"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "*Process step*\n**Pay**",
+   "kind": "box",
+   "group": "Business layer",
+   "metadata": {
+    "archimate": "Business Process"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "*Data object*\n**Claim File**",
+   "kind": "box",
+   "group": "Application layer",
+   "metadata": {
+    "archimate": "Data Object"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "*App component*\n**Customer Portal**",
+   "kind": "box",
+   "group": "Application layer",
+   "metadata": {
+    "archimate": "Application Component"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "*App component*\n**Claims Admin System**",
+   "kind": "box",
+   "group": "Application layer",
+   "metadata": {
+    "archimate": "Application Component"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "*App component*\n**Payment Engine**",
+   "kind": "box",
+   "group": "Application layer",
+   "metadata": {
+    "archimate": "Application Component"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "*Network*\n**Internet / CDN**",
+   "kind": "box",
+   "group": "Technology layer",
+   "metadata": {
+    "archimate": "Communication Network"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "*Node*\n**Kubernetes Cluster**",
+   "kind": "box",
+   "group": "Technology layer",
+   "metadata": {
+    "archimate": "Node"
+   }
+  },
+  {
+   "id": "shape_15",
+   "label": "*System software*\n**Oracle 19c RAC**",
+   "kind": "box",
+   "group": "Technology layer",
+   "metadata": {
+    "archimate": "System Software"
+   }
+  },
+  {
+   "id": "shape_16",
+   "label": "*Node*\n**SWIFT Gateway**",
+   "kind": "box",
+   "group": "Technology layer",
+   "metadata": {
+    "archimate": "Node"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "*Business actor*\n**Customer**",
+   "target": "shape_3",
+   "target_label": "*Business service*\n**Claim Settlement**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "*Process step*\n**Register**",
+   "target": "shape_3",
+   "target_label": "*Business service*\n**Claim Settlement**",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "*Process step*\n**Register**",
+   "target": "shape_5",
+   "target_label": "*Process step*\n**Assess**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "*Process step*\n**Assess**",
+   "target": "shape_6",
+   "target_label": "*Process step*\n**Pay**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "*App component*\n**Customer Portal**",
+   "target": "shape_3",
+   "target_label": "*Business service*\n**Claim Settlement**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "*App component*\n**Customer Portal**",
+   "target": "shape_8",
+   "target_label": "*Data object*\n**Claim File**",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "*App component*\n**Claims Admin System**",
+   "target": "shape_4",
+   "target_label": "*Process step*\n**Register**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "*App component*\n**Claims Admin System**",
+   "target": "shape_5",
+   "target_label": "*Process step*\n**Assess**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "*App component*\n**Payment Engine**",
+   "target": "shape_6",
+   "target_label": "*Process step*\n**Pay**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_14",
+   "source_label": "*Node*\n**Kubernetes Cluster**",
+   "target": "shape_9",
+   "target_label": "*App component*\n**Customer Portal**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "*Network*\n**Internet / CDN**",
+   "target": "shape_14",
+   "target_label": "*Node*\n**Kubernetes Cluster**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_15",
+   "source_label": "*System software*\n**Oracle 19c RAC**",
+   "target": "shape_10",
+   "target_label": "*App component*\n**Claims Admin System**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_16",
+   "source_label": "*Node*\n**SWIFT Gateway**",
+   "target": "shape_11",
+   "target_label": "*App component*\n**Payment Engine**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_1",
+   "label": "Business layer",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "shape_5",
+    "shape_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_7",
+   "label": "Application layer",
+   "children": [
+    "shape_8",
+    "shape_9",
+    "shape_10",
+    "shape_11"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_12",
+   "label": "Technology layer",
+   "children": [
+    "shape_13",
+    "shape_14",
+    "shape_15",
+    "shape_16"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "title": "Serverless Event Processing Pipeline",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "app",
+   "label": "Mobile App Client",
+   "kind": "box",
+   "group": "Client Tier",
+   "metadata": {
+    "sdk": "Amplify SDK"
+   }
+  },
+  {
+   "id": "apigw",
+   "label": "REST API Gateway",
+   "kind": "box",
+   "group": "Ingress Layer",
+   "metadata": {
+    "throttling": "10k req/s"
+   }
+  },
+  {
+   "id": "worker",
+   "label": "Lambda Ingest Worker",
+   "kind": "box",
+   "group": "Compute Tier",
+   "metadata": {
+    "runtime": "Python 3.12"
+   }
+  },
+  {
+   "id": "queue",
+   "label": "SQS Buffer Queue",
+   "kind": "box",
+   "group": "Messaging Tier",
+   "metadata": {
+    "retention": "14 Days"
+   }
+  },
+  {
+   "id": "dynamo",
+   "label": "DynamoDB Real-Time State",
+   "kind": "box",
+   "group": "Data Layer",
+   "metadata": {
+    "billing": "On-Demand"
+   }
+  },
+  {
+   "id": "s3",
+   "label": "S3 Archive Lake",
+   "kind": "box",
+   "group": "Data Layer",
+   "metadata": {
+    "tier": "Intelligent-Tiering"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "app",
+   "source_label": "Mobile App Client",
+   "target": "apigw",
+   "target_label": "REST API Gateway",
+   "protocol": "HTTPS REST",
+   "label": "HTTPS REST",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "apigw",
+   "source_label": "REST API Gateway",
+   "target": "worker",
+   "target_label": "Lambda Ingest Worker",
+   "protocol": "Event Dispatch",
+   "label": "Event Dispatch",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "worker",
+   "source_label": "Lambda Ingest Worker",
+   "target": "queue",
+   "target_label": "SQS Buffer Queue",
+   "protocol": "Enqueue Event",
+   "label": "Enqueue Event",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "queue",
+   "source_label": "SQS Buffer Queue",
+   "target": "dynamo",
+   "target_label": "DynamoDB Real-Time State",
+   "protocol": "Write State",
+   "label": "Write State",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "queue",
+   "source_label": "SQS Buffer Queue",
+   "target": "s3",
+   "target_label": "S3 Archive Lake",
+   "protocol": "Parquet Dump",
+   "label": "Parquet Dump",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Client Tier",
+   "children": [
+    "app"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Ingress Layer",
+   "children": [
+    "apigw"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Compute Tier",
+   "children": [
+    "worker"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Messaging Tier",
+   "children": [
+    "queue"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Data Layer",
+   "children": [
+    "dynamo",
+    "s3"
+   ],
+   "metadata": {}
+  }
+ ]
+}

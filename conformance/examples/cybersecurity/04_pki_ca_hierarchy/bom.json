@@ -1,0 +1,180 @@
+{
+ "title": "Public Key Infrastructure (PKI) Certificate Hierarchy",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "root_ca",
+   "label": "Offline Root CA",
+   "kind": "box",
+   "group": "Tier 0 Root Trust",
+   "metadata": {
+    "key": "RSA 4096 / HSM",
+    "state": "Air-Gapped"
+   }
+  },
+  {
+   "id": "tls_ca",
+   "label": "TLS Issuing CA",
+   "kind": "box",
+   "group": "Tier 1 Issuing Sub-CAs",
+   "metadata": {
+    "validity": "3 Years"
+   }
+  },
+  {
+   "id": "code_ca",
+   "label": "Code Signing CA",
+   "kind": "box",
+   "group": "Tier 1 Issuing Sub-CAs",
+   "metadata": {
+    "validity": "2 Years"
+   }
+  },
+  {
+   "id": "ocsp",
+   "label": "OCSP Responder",
+   "kind": "box",
+   "group": "Revocation Services",
+   "metadata": {
+    "protocol": "OCSP / RFC 6960"
+   }
+  },
+  {
+   "id": "web_svr",
+   "label": "Production Web Host",
+   "kind": "box",
+   "group": "Tier 2 End Entities",
+   "metadata": {
+    "cert": "Leaf TLS"
+   }
+  },
+  {
+   "id": "dev_ws",
+   "label": "Developer Workstation",
+   "kind": "box",
+   "group": "Tier 2 End Entities",
+   "metadata": {
+    "cert": "Developer Identity"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "root_ca",
+   "source_label": "Offline Root CA",
+   "target": "tls_ca",
+   "target_label": "TLS Issuing CA",
+   "protocol": "Signs Sub-CA",
+   "label": "Signs Sub-CA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "root_ca",
+   "source_label": "Offline Root CA",
+   "target": "code_ca",
+   "target_label": "Code Signing CA",
+   "protocol": "Signs Sub-CA",
+   "label": "Signs Sub-CA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tls_ca",
+   "source_label": "TLS Issuing CA",
+   "target": "ocsp",
+   "target_label": "OCSP Responder",
+   "protocol": "Publishes CRL",
+   "label": "Publishes CRL",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tls_ca",
+   "source_label": "TLS Issuing CA",
+   "target": "web_svr",
+   "target_label": "Production Web Host",
+   "protocol": "Issues TLS Cert",
+   "label": "Issues TLS Cert",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "code_ca",
+   "source_label": "Code Signing CA",
+   "target": "dev_ws",
+   "target_label": "Developer Workstation",
+   "protocol": "Issues Signing Cert",
+   "label": "Issues Signing Cert",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Tier 0 Root Trust",
+   "children": [
+    "root_ca"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Tier 1 Issuing Sub-CAs",
+   "children": [
+    "tls_ca",
+    "code_ca"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Revocation Services",
+   "children": [
+    "ocsp"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Tier 2 End Entities",
+   "children": [
+    "web_svr",
+    "dev_ws"
+   ],
+   "metadata": {}
+  }
+ ]
+}

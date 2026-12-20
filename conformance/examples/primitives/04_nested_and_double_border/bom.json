@@ -1,0 +1,107 @@
+{
+ "title": "Nesting and double borders",
+ "total_components": 7,
+ "total_connections": 3,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Processor**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Core 0",
+   "kind": "box",
+   "group": "**Processor**",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Core 1",
+   "kind": "box",
+   "group": "**Processor**",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "L1",
+   "kind": "box",
+   "group": "Core 0",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "L1",
+   "kind": "box",
+   "group": "Core 1",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Shared L3 cache",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Secure\nenclave",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_4",
+   "source_label": "L1",
+   "target": "shape_6",
+   "target_label": "Shared L3 cache",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "L1",
+   "target": "shape_6",
+   "target_label": "Shared L3 cache",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Core 1",
+   "target": "shape_7",
+   "target_label": "Secure\nenclave",
+   "protocol": "attest",
+   "label": "attest",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

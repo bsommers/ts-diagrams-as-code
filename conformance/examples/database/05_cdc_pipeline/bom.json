@@ -1,0 +1,309 @@
+{
+ "title": "Change Data Capture Pipeline from WAL to Kafka",
+ "total_components": 11,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "app",
+   "label": "Checkout Service",
+   "kind": "box",
+   "group": "Source OLTP",
+   "metadata": {
+    "lang": "Go"
+   }
+  },
+  {
+   "id": "db",
+   "label": "PostgreSQL 16 Primary",
+   "kind": "box",
+   "group": "Source OLTP",
+   "metadata": {
+    "wal_level": "logical"
+   }
+  },
+  {
+   "id": "wal",
+   "label": "WAL + Replication Slot",
+   "kind": "box",
+   "group": "Source OLTP",
+   "metadata": {
+    "plugin": "pgoutput"
+   }
+  },
+  {
+   "id": "debezium",
+   "label": "Debezium Source Connector",
+   "kind": "box",
+   "group": "Capture (Kafka Connect)",
+   "metadata": {
+    "snapshot": "initial, then streaming"
+   }
+  },
+  {
+   "id": "registry",
+   "label": "Schema Registry",
+   "kind": "box",
+   "group": "Capture (Kafka Connect)",
+   "metadata": {
+    "compatibility": "BACKWARD"
+   }
+  },
+  {
+   "id": "topic",
+   "label": "orders.public.orders",
+   "kind": "box",
+   "group": "Event Streaming",
+   "metadata": {
+    "partitions": "12, key = order_id"
+   }
+  },
+  {
+   "id": "dlq",
+   "label": "Dead-Letter Topic",
+   "kind": "box",
+   "group": "Event Streaming",
+   "metadata": {
+    "retention": "14 d"
+   }
+  },
+  {
+   "id": "search",
+   "label": "Search Index",
+   "kind": "box",
+   "group": "Sink Connectors",
+   "metadata": {
+    "mode": "upsert by key"
+   }
+  },
+  {
+   "id": "dwh",
+   "label": "Cloud Warehouse",
+   "kind": "box",
+   "group": "Sink Connectors",
+   "metadata": {
+    "load": "micro-batch 1 min"
+   }
+  },
+  {
+   "id": "lake",
+   "label": "Data Lake (Iceberg)",
+   "kind": "box",
+   "group": "Sink Connectors",
+   "metadata": {
+    "format": "Parquet"
+   }
+  },
+  {
+   "id": "cache",
+   "label": "Cache Invalidator",
+   "kind": "box",
+   "group": "Sink Connectors",
+   "metadata": {
+    "target": "Redis"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "app",
+   "source_label": "Checkout Service",
+   "target": "db",
+   "target_label": "PostgreSQL 16 Primary",
+   "protocol": "INSERT / UPDATE",
+   "label": "INSERT / UPDATE",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "db",
+   "source_label": "PostgreSQL 16 Primary",
+   "target": "wal",
+   "target_label": "WAL + Replication Slot",
+   "protocol": "commit",
+   "label": "commit",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "wal",
+   "source_label": "WAL + Replication Slot",
+   "target": "debezium",
+   "target_label": "Debezium Source Connector",
+   "protocol": "logical decoding",
+   "label": "logical decoding",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "debezium",
+   "source_label": "Debezium Source Connector",
+   "target": "registry",
+   "target_label": "Schema Registry",
+   "protocol": "register schema",
+   "label": "register schema",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "debezium",
+   "source_label": "Debezium Source Connector",
+   "target": "topic",
+   "target_label": "orders.public.orders",
+   "protocol": "change events",
+   "label": "change events",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "topic",
+   "source_label": "orders.public.orders",
+   "target": "search",
+   "target_label": "Search Index",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "topic",
+   "source_label": "orders.public.orders",
+   "target": "dwh",
+   "target_label": "Cloud Warehouse",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "topic",
+   "source_label": "orders.public.orders",
+   "target": "lake",
+   "target_label": "Data Lake (Iceberg)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "topic",
+   "source_label": "orders.public.orders",
+   "target": "cache",
+   "target_label": "Cache Invalidator",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "topic",
+   "source_label": "orders.public.orders",
+   "target": "dlq",
+   "target_label": "Dead-Letter Topic",
+   "protocol": "poison records",
+   "label": "poison records",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Source OLTP",
+   "children": [
+    "app",
+    "db",
+    "wal"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Capture (Kafka Connect)",
+   "children": [
+    "debezium",
+    "registry"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Event Streaming",
+   "children": [
+    "topic",
+    "dlq"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Sink Connectors",
+   "children": [
+    "search",
+    "dwh",
+    "lake",
+    "cache"
+   ],
+   "metadata": {}
+  }
+ ]
+}

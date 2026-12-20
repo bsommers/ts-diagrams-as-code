@@ -1,0 +1,205 @@
+{
+ "title": "Autonomous Mobile Robot (AMR) SLAM Engine",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "lidar",
+   "label": "3D Flash LiDAR",
+   "kind": "box",
+   "group": "Sensor Array",
+   "metadata": {
+    "frequency": "20Hz 128-Beam"
+   }
+  },
+  {
+   "id": "camera",
+   "label": "Stereo Depth Camera",
+   "kind": "box",
+   "group": "Sensor Array",
+   "metadata": {
+    "fov": "120 Degree FOV"
+   }
+  },
+  {
+   "id": "imu",
+   "label": "High-Precision IMU",
+   "kind": "box",
+   "group": "Sensor Array",
+   "metadata": {
+    "axes": "6-DOF Accelerometer/Gyro"
+   }
+  },
+  {
+   "id": "ekf",
+   "label": "Sensor Fusion EKF",
+   "kind": "box",
+   "group": "Perception Compute",
+   "metadata": {
+    "algorithm": "Extended Kalman Filter"
+   }
+  },
+  {
+   "id": "slam",
+   "label": "Cartographer 3D SLAM",
+   "kind": "box",
+   "group": "Navigation Core",
+   "metadata": {
+    "map": "Occupancy Grid Map"
+   }
+  },
+  {
+   "id": "planner",
+   "label": "TEB Local Planner",
+   "kind": "box",
+   "group": "Navigation Core",
+   "metadata": {
+    "obstacle_avoidance": "Dynamic"
+   }
+  },
+  {
+   "id": "motors",
+   "label": "CAN Motor Controller",
+   "kind": "box",
+   "group": "Actuation Tier",
+   "metadata": {
+    "bus": "CANopen 1Mbps"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "lidar",
+   "source_label": "3D Flash LiDAR",
+   "target": "ekf",
+   "target_label": "Sensor Fusion EKF",
+   "protocol": "Point Cloud Data",
+   "label": "Point Cloud Data",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "camera",
+   "source_label": "Stereo Depth Camera",
+   "target": "ekf",
+   "target_label": "Sensor Fusion EKF",
+   "protocol": "Depth Frames",
+   "label": "Depth Frames",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "imu",
+   "source_label": "High-Precision IMU",
+   "target": "ekf",
+   "target_label": "Sensor Fusion EKF",
+   "protocol": "Inertial Odometry",
+   "label": "Inertial Odometry",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ekf",
+   "source_label": "Sensor Fusion EKF",
+   "target": "slam",
+   "target_label": "Cartographer 3D SLAM",
+   "protocol": "Fused State Vector",
+   "label": "Fused State Vector",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "slam",
+   "source_label": "Cartographer 3D SLAM",
+   "target": "planner",
+   "target_label": "TEB Local Planner",
+   "protocol": "Robot Pose & Global Map",
+   "label": "Robot Pose & Global Map",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "planner",
+   "source_label": "TEB Local Planner",
+   "target": "motors",
+   "target_label": "CAN Motor Controller",
+   "protocol": "Velocity Commands (Twist)",
+   "label": "Velocity Commands (Twist)",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Sensor Array",
+   "children": [
+    "lidar",
+    "camera",
+    "imu"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Perception Compute",
+   "children": [
+    "ekf"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Navigation Core",
+   "children": [
+    "slam",
+    "planner"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Actuation Tier",
+   "children": [
+    "motors"
+   ],
+   "metadata": {}
+  }
+ ]
+}

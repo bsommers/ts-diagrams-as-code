@@ -1,0 +1,119 @@
+{
+ "version": 1,
+ "title": "Airflow DAG with Task States and Retries",
+ "theme": "paper",
+ "caption": "Task-instance colours for run 2026-11-22: success, running, up_for_retry, failed, upstream_failed, skipped, queued.\nextract_orders is up_for_retry (retries=3, retry_delay=5 min); tasks below the running load stay queued or upstream_failed until it finishes.",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "wait_for_file\nS3KeySensor",
+   "width": 160.0,
+   "height": 54.0
+  },
+  {
+   "id": "shape_2",
+   "label": "extract_orders\nretry 2 of 3",
+   "width": 160.0,
+   "height": 54.0
+  },
+  {
+   "id": "shape_3",
+   "label": "extract_customers",
+   "width": 160.0,
+   "height": 54.0
+  },
+  {
+   "id": "shape_4",
+   "label": "is_full_refresh?",
+   "kind": "diamond",
+   "width": 160.0,
+   "height": 54.0
+  },
+  {
+   "id": "shape_5",
+   "label": "load_incremental",
+   "width": 160.0,
+   "height": 54.0
+  },
+  {
+   "id": "shape_6",
+   "label": "load_full_refresh",
+   "width": 160.0,
+   "height": 54.0
+  },
+  {
+   "id": "shape_7",
+   "label": "dbt_run",
+   "width": 160.0,
+   "height": 54.0
+  },
+  {
+   "id": "shape_8",
+   "label": "quality_checks",
+   "width": 160.0,
+   "height": 54.0
+  },
+  {
+   "id": "shape_9",
+   "label": "publish_marts",
+   "width": 160.0,
+   "height": 54.0
+  },
+  {
+   "id": "shape_10",
+   "label": "slack_alert\ntrigger_rule=one_failed",
+   "width": 190.0,
+   "height": 54.0
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_2"
+  },
+  {
+   "from": "shape_1",
+   "to": "shape_3"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_4"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_4"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_6",
+   "label": "yes"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_5",
+   "label": "no"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_7"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_7"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_8"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_9"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_10",
+   "label": "on failure",
+   "style": "dashed"
+  }
+ ]
+}

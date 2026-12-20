@@ -1,0 +1,330 @@
+{
+ "title": "GitOps: Push-Based CD vs Pull-Based Reconciliation (Argo CD / Flux)",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 850.0,
+  "height": 905.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 40.0,
+   "y": 60.0,
+   "width": 753.59130859375,
+   "height": 255.0,
+   "parent": null
+  },
+  {
+   "id": "p_dev",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 120.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "p_repo",
+   "type": "Shape",
+   "x": 245.0,
+   "y": 120.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "p_ci",
+   "type": "Shape",
+   "x": 425.0,
+   "y": 120.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "p_reg",
+   "type": "Shape",
+   "x": 605.0,
+   "y": 120.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "p_cluster",
+   "type": "Shape",
+   "x": 425.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "text_2",
+   "type": "Text",
+   "x": 565.0,
+   "y": 246.25,
+   "width": 203.59130859375,
+   "height": 27.5,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 40.0,
+   "y": 400.0,
+   "width": 770.0,
+   "height": 445.0,
+   "parent": null
+  },
+  {
+   "id": "q_dev",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 460.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "q_app",
+   "type": "Shape",
+   "x": 245.0,
+   "y": 460.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "q_ci",
+   "type": "Shape",
+   "x": 425.0,
+   "y": 460.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "q_reg",
+   "type": "Shape",
+   "x": 605.0,
+   "y": 460.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "q_cfg",
+   "type": "Shape",
+   "x": 425.0,
+   "y": 570.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 425.0,
+   "y": 675.0,
+   "width": 360.0,
+   "height": 145.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "q_agent",
+   "type": "Shape",
+   "x": 640.0,
+   "y": 735.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "q_work",
+   "type": "Shape",
+   "x": 450.0,
+   "y": 735.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "p_dev",
+   "target": "p_repo",
+   "label": "commit",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     150.0
+    ],
+    [
+     245.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "p_repo",
+   "target": "p_ci",
+   "label": "webhook",
+   "kind": "polyline",
+   "points": [
+    [
+     365.0,
+     150.0
+    ],
+    [
+     425.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "p_ci",
+   "target": "p_reg",
+   "label": "push image",
+   "kind": "polyline",
+   "points": [
+    [
+     545.0,
+     150.0
+    ],
+    [
+     605.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "p_ci",
+   "target": "p_cluster",
+   "label": "kubectl apply / helm upgrade",
+   "kind": "polyline",
+   "points": [
+    [
+     485.0,
+     180.0
+    ],
+    [
+     485.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "q_dev",
+   "target": "q_app",
+   "label": "commit",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     490.0
+    ],
+    [
+     245.0,
+     490.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "q_app",
+   "target": "q_ci",
+   "label": "webhook",
+   "kind": "polyline",
+   "points": [
+    [
+     365.0,
+     490.0
+    ],
+    [
+     425.0,
+     490.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "q_ci",
+   "target": "q_reg",
+   "label": "push image",
+   "kind": "polyline",
+   "points": [
+    [
+     545.0,
+     490.0
+    ],
+    [
+     605.0,
+     490.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "q_ci",
+   "target": "q_cfg",
+   "label": "bump image tag",
+   "kind": "polyline",
+   "points": [
+    [
+     485.0,
+     520.0
+    ],
+    [
+     485.0,
+     570.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "q_agent",
+   "target": "q_cfg",
+   "label": "pull + diff",
+   "kind": "polyline",
+   "points": [
+    [
+     700.0,
+     735.0
+    ],
+    [
+     700.0,
+     600.0
+    ],
+    [
+     545.0,
+     600.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "q_agent",
+   "target": "q_work",
+   "label": "apply",
+   "kind": "polyline",
+   "points": [
+    [
+     640.0,
+     765.0
+    ],
+    [
+     570.0,
+     765.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

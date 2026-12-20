@@ -1,0 +1,253 @@
+{
+ "title": "Insurance Claims Processing & AI Fraud Scoring",
+ "theme": "emerald",
+ "canvas": {
+  "width": 1040.0,
+  "height": 419.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "claimant",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "ocr_docs",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "fraud_ai",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "siu_review",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "adjuster",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "payment",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "claimant",
+   "target": "ocr_docs",
+   "label": "Upload Police Report & Photos",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     160.0
+    ],
+    [
+     270.0,
+     160.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ocr_docs",
+   "target": "fraud_ai",
+   "label": "Structured Claim Features",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "fraud_ai",
+   "target": "siu_review",
+   "label": "High Risk Anomaly Flag (>0.85)",
+   "kind": "polyline",
+   "points": [
+    [
+     645.0,
+     200.0
+    ],
+    [
+     645.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "fraud_ai",
+   "target": "adjuster",
+   "label": "Normal Risk Clearance (<0.20)",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "siu_review",
+   "target": "adjuster",
+   "label": "Cleared Post Investigation",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     260.0
+    ],
+    [
+     742.0,
+     260.0
+    ],
+    [
+     742.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "adjuster",
+   "target": "payment",
+   "label": "Approve Settlement Amount",
+   "kind": "polyline",
+   "points": [
+    [
+     895.0,
+     200.0
+    ],
+    [
+     895.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "payment",
+   "target": "claimant",
+   "label": "Disburse Funds",
+   "kind": "polyline",
+   "points": [
+    [
+     835.0,
+     260.0
+    ],
+    [
+     745.0,
+     260.0
+    ],
+    [
+     745.0,
+     330.0
+    ],
+    [
+     220.0,
+     330.0
+    ],
+    [
+     220.0,
+     180.0
+    ],
+    [
+     205.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

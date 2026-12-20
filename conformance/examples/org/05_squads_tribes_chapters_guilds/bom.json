@@ -1,0 +1,293 @@
+{
+ "title": "Squads, tribes, chapters and guilds",
+ "total_components": 19,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "shape_3",
+   "label": "3 backend",
+   "kind": "box",
+   "group": "Checkout squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "2 frontend",
+   "kind": "box",
+   "group": "Checkout squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "1 QA",
+   "kind": "box",
+   "group": "Checkout squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "2 backend",
+   "kind": "box",
+   "group": "Billing squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "1 frontend",
+   "kind": "box",
+   "group": "Billing squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "1 QA",
+   "kind": "box",
+   "group": "Billing squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "3 backend",
+   "kind": "box",
+   "group": "Fraud squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "none yet",
+   "kind": "box",
+   "group": "Fraud squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "1 QA",
+   "kind": "box",
+   "group": "Fraud squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "1 backend",
+   "kind": "box",
+   "group": "Onboarding squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "3 frontend",
+   "kind": "box",
+   "group": "Onboarding squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "1 QA",
+   "kind": "box",
+   "group": "Onboarding squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "1 backend",
+   "kind": "box",
+   "group": "Referrals squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_21",
+   "label": "2 frontend",
+   "kind": "box",
+   "group": "Referrals squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_22",
+   "label": "1 QA",
+   "kind": "box",
+   "group": "Referrals squad",
+   "metadata": {}
+  },
+  {
+   "id": "shape_23",
+   "label": "Backend chapter",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_24",
+   "label": "Frontend chapter",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_25",
+   "label": "QA chapter",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_26",
+   "label": "Test Automation guild: open to anyone, any squad, any tribe",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_26",
+   "source_label": "Test Automation guild: open to anyone, any squad, any tribe",
+   "target": "shape_5",
+   "target_label": "1 QA",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#6B3F95",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_26",
+   "source_label": "Test Automation guild: open to anyone, any squad, any tribe",
+   "target": "shape_9",
+   "target_label": "1 QA",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#6B3F95",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_26",
+   "source_label": "Test Automation guild: open to anyone, any squad, any tribe",
+   "target": "shape_13",
+   "target_label": "1 QA",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#6B3F95",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_26",
+   "source_label": "Test Automation guild: open to anyone, any squad, any tribe",
+   "target": "shape_18",
+   "target_label": "1 QA",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#6B3F95",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_26",
+   "source_label": "Test Automation guild: open to anyone, any squad, any tribe",
+   "target": "shape_22",
+   "target_label": "1 QA",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#6B3F95",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Payments tribe",
+   "children": [
+    "group_2",
+    "group_6",
+    "group_10"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Checkout squad",
+   "children": [
+    "shape_3",
+    "shape_4",
+    "shape_5"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Billing squad",
+   "children": [
+    "shape_7",
+    "shape_8",
+    "shape_9"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_10",
+   "label": "Fraud squad",
+   "children": [
+    "shape_11",
+    "shape_12",
+    "shape_13"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_14",
+   "label": "Growth tribe",
+   "children": [
+    "group_15",
+    "group_19"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_15",
+   "label": "Onboarding squad",
+   "children": [
+    "shape_16",
+    "shape_17",
+    "shape_18"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_19",
+   "label": "Referrals squad",
+   "children": [
+    "shape_20",
+    "shape_21",
+    "shape_22"
+   ],
+   "metadata": {}
+  }
+ ]
+}

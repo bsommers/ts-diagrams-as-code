@@ -1,0 +1,77 @@
+{
+ "version": 1,
+ "title": "Prompt Chaining with a Gate",
+ "theme": "paper",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "Input",
+   "icon": "user"
+  },
+  {
+   "id": "shape_2",
+   "label": "LLM Call 1\nOutline",
+   "icon": "model"
+  },
+  {
+   "id": "shape_3",
+   "label": "Gate\nprogrammatic check",
+   "kind": "diamond",
+   "width": 170.0,
+   "height": 100.0
+  },
+  {
+   "id": "shape_4",
+   "label": "LLM Call 2\nDraft from outline",
+   "icon": "model"
+  },
+  {
+   "id": "shape_5",
+   "label": "LLM Call 3\nTranslate / polish",
+   "icon": "model"
+  },
+  {
+   "id": "shape_6",
+   "label": "Output",
+   "icon": "document"
+  },
+  {
+   "id": "shape_7",
+   "label": "Exit early\nreturn error",
+   "icon": "shield"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_2",
+   "label": "task"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_3",
+   "label": "outline"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_4",
+   "label": "pass"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_5",
+   "label": "draft"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_6",
+   "label": "final text"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_7",
+   "label": "fail",
+   "style": "dashed"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "title": "OSPF Multi-Area Enterprise Routing",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "bb_rtr1",
+   "label": "Backbone Router A",
+   "kind": "box",
+   "group": "Area 0 Backbone",
+   "metadata": {
+    "role": "Backbone Router"
+   }
+  },
+  {
+   "id": "bb_rtr2",
+   "label": "Backbone Router B",
+   "kind": "box",
+   "group": "Area 0 Backbone",
+   "metadata": {
+    "role": "Backbone Router"
+   }
+  },
+  {
+   "id": "abr_campus",
+   "label": "Area 10 ABR",
+   "kind": "box",
+   "group": "Area 10 Campus Spoke",
+   "metadata": {
+    "lsa": "Type 3 Summary LSA"
+   }
+  },
+  {
+   "id": "campus_sw",
+   "label": "Campus Distribution",
+   "kind": "box",
+   "group": "Area 10 Campus Spoke",
+   "metadata": {
+    "area": "Totally Stubby"
+   }
+  },
+  {
+   "id": "asbr_dc",
+   "label": "Datacenter ASBR",
+   "kind": "box",
+   "group": "Area 20 Datacenter",
+   "metadata": {
+    "redist": "BGP External -> Type 5 LSA"
+   }
+  },
+  {
+   "id": "bgp_peer",
+   "label": "External BGP Peer",
+   "kind": "box",
+   "group": "External Autonomous System",
+   "metadata": {
+    "asn": "AS 65100"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "bb_rtr1",
+   "source_label": "Backbone Router A",
+   "target": "bb_rtr2",
+   "target_label": "Backbone Router B",
+   "protocol": "Area 0 Mesh",
+   "label": "Area 0 Mesh",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "bb_rtr1",
+   "source_label": "Backbone Router A",
+   "target": "abr_campus",
+   "target_label": "Area 10 ABR",
+   "protocol": "Area 0 Trunk",
+   "label": "Area 0 Trunk",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "abr_campus",
+   "source_label": "Area 10 ABR",
+   "target": "campus_sw",
+   "target_label": "Campus Distribution",
+   "protocol": "Area 10 Internal",
+   "label": "Area 10 Internal",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "bb_rtr2",
+   "source_label": "Backbone Router B",
+   "target": "asbr_dc",
+   "target_label": "Datacenter ASBR",
+   "protocol": "Area 0 Trunk",
+   "label": "Area 0 Trunk",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "asbr_dc",
+   "source_label": "Datacenter ASBR",
+   "target": "bgp_peer",
+   "target_label": "External BGP Peer",
+   "protocol": "eBGP Redistribution",
+   "label": "eBGP Redistribution",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Area 0 Backbone",
+   "children": [
+    "bb_rtr1",
+    "bb_rtr2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Area 10 Campus Spoke",
+   "children": [
+    "abr_campus",
+    "campus_sw"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Area 20 Datacenter",
+   "children": [
+    "asbr_dc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "External Autonomous System",
+   "children": [
+    "bgp_peer"
+   ],
+   "metadata": {}
+  }
+ ]
+}

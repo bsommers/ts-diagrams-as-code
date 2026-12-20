@@ -1,0 +1,358 @@
+{
+ "title": "PPO actor-critic agent-environment loop",
+ "theme": "paper",
+ "canvas": {
+  "width": 1100.0,
+  "height": 648.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 35.0,
+   "y": 75.0,
+   "width": 590.0,
+   "height": 270.0,
+   "parent": null
+  },
+  {
+   "id": "text_2",
+   "type": "Text",
+   "x": 60.0,
+   "y": 86.25,
+   "width": 90.234375,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 75.0,
+   "y": 175.0,
+   "width": 170.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 315.0,
+   "y": 120.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 315.0,
+   "y": 260.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 545.0,
+   "y": 122.0,
+   "width": 110.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 855.0,
+   "y": 165.0,
+   "width": 210.0,
+   "height": 90.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 855.0,
+   "y": 435.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 435.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 285.0,
+   "y": 435.0,
+   "width": 250.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 90.0,
+   "y": 435.0,
+   "width": 140.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 626.4459333333333,
+   "y": 520.0,
+   "width": 127.10813333333336,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_13",
+   "type": "Text",
+   "x": 293.45793333333336,
+   "y": 520.0,
+   "width": 233.08413333333326,
+   "height": 15.975599999999998,
+   "parent": null
+  },
+  {
+   "id": "text_14",
+   "type": "Text",
+   "x": 341.6092,
+   "y": 550.0,
+   "width": 136.7816,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_15",
+   "type": "Text",
+   "x": 111.2464,
+   "y": 520.0,
+   "width": 97.5072,
+   "height": 17.3844,
+   "parent": null
+  },
+  {
+   "id": "caption_16",
+   "type": "Caption",
+   "x": 237.885009765625,
+   "y": 593.0,
+   "width": 624.22998046875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     245.0,
+     192.5
+    ],
+    [
+     280.0,
+     192.5
+    ],
+    [
+     280.0,
+     150.0
+    ],
+    [
+     315.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 6.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     245.0,
+     227.5
+    ],
+    [
+     280.0,
+     227.5
+    ],
+    [
+     280.0,
+     290.0
+    ],
+    [
+     315.0,
+     290.0
+    ]
+   ],
+   "corner_radius": 6.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_6",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     485.0,
+     150.0
+    ],
+    [
+     545.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_7",
+   "label": "action $a_t$",
+   "kind": "polyline",
+   "points": [
+    [
+     655.0,
+     150.0
+    ],
+    [
+     755.0,
+     150.0
+    ],
+    [
+     755.0,
+     183.0
+    ],
+    [
+     855.0,
+     183.0
+    ]
+   ],
+   "corner_radius": 8.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_3",
+   "label": "state $s_{t+1}$, reward $r_t$",
+   "kind": "polyline",
+   "points": [
+    [
+     960.0,
+     165.0
+    ],
+    [
+     960.0,
+     45.0
+    ],
+    [
+     160.0,
+     45.0
+    ],
+    [
+     160.0,
+     175.0
+    ]
+   ],
+   "corner_radius": 8.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "transitions",
+   "kind": "polyline",
+   "points": [
+    [
+     960.0,
+     255.0
+    ],
+    [
+     960.0,
+     435.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_9",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     855.0,
+     470.0
+    ],
+    [
+     795.0,
+     470.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_10",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     585.0,
+     470.0
+    ],
+    [
+     535.0,
+     470.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_11",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     285.0,
+     470.0
+    ],
+    [
+     230.0,
+     470.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_3",
+   "label": "new $\\theta, \\phi$",
+   "kind": "polyline",
+   "points": [
+    [
+     160.0,
+     435.0
+    ],
+    [
+     160.0,
+     245.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

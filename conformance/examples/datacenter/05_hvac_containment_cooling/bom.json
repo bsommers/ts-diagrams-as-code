@@ -1,0 +1,195 @@
+{
+ "title": "Datacenter In-Row CRAC & Cooling Loops",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "hot_aisle",
+   "label": "Hot Aisle Enclosure (38°C)",
+   "kind": "box",
+   "group": "Containment Zone",
+   "metadata": {
+    "exhaust": "Encapsulated Airflow"
+   }
+  },
+  {
+   "id": "crac1",
+   "label": "In-Row CRAC Unit 01",
+   "kind": "box",
+   "group": "Cooling Units",
+   "metadata": {
+    "fan": "Variable Speed EC Fans"
+   }
+  },
+  {
+   "id": "crac2",
+   "label": "In-Row CRAC Unit 02",
+   "kind": "box",
+   "group": "Cooling Units",
+   "metadata": {
+    "fan": "Variable Speed EC Fans"
+   }
+  },
+  {
+   "id": "water_loop",
+   "label": "Chilled Water Primary Loop",
+   "kind": "box",
+   "group": "Central Plant",
+   "metadata": {
+    "temperature": "7°C Supply / 14°C Return"
+   }
+  },
+  {
+   "id": "chiller",
+   "label": "Variable Speed Centrifugal Chiller",
+   "kind": "box",
+   "group": "Central Plant",
+   "metadata": {
+    "cop": "6.2 COP Efficiency"
+   }
+  },
+  {
+   "id": "towers",
+   "label": "Rooftop Evaporative Cooling Towers",
+   "kind": "box",
+   "group": "External Plant",
+   "metadata": {
+    "wet_bulb": "24°C Design"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "hot_aisle",
+   "source_label": "Hot Aisle Enclosure (38°C)",
+   "target": "crac1",
+   "target_label": "In-Row CRAC Unit 01",
+   "protocol": "Duct Intake",
+   "label": "Duct Intake",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hot_aisle",
+   "source_label": "Hot Aisle Enclosure (38°C)",
+   "target": "crac2",
+   "target_label": "In-Row CRAC Unit 02",
+   "protocol": "Duct Intake",
+   "label": "Duct Intake",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "crac1",
+   "source_label": "In-Row CRAC Unit 01",
+   "target": "water_loop",
+   "target_label": "Chilled Water Primary Loop",
+   "protocol": "Heat Exchange",
+   "label": "Heat Exchange",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "crac2",
+   "source_label": "In-Row CRAC Unit 02",
+   "target": "water_loop",
+   "target_label": "Chilled Water Primary Loop",
+   "protocol": "Heat Exchange",
+   "label": "Heat Exchange",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "water_loop",
+   "source_label": "Chilled Water Primary Loop",
+   "target": "chiller",
+   "target_label": "Variable Speed Centrifugal Chiller",
+   "protocol": "Chilled Water Feed",
+   "label": "Chilled Water Feed",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "chiller",
+   "source_label": "Variable Speed Centrifugal Chiller",
+   "target": "towers",
+   "target_label": "Rooftop Evaporative Cooling Towers",
+   "protocol": "Condenser Water Loop",
+   "label": "Condenser Water Loop",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Containment Zone",
+   "children": [
+    "hot_aisle"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Cooling Units",
+   "children": [
+    "crac1",
+    "crac2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Central Plant",
+   "children": [
+    "water_loop",
+    "chiller"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "External Plant",
+   "children": [
+    "towers"
+   ],
+   "metadata": {}
+  }
+ ]
+}

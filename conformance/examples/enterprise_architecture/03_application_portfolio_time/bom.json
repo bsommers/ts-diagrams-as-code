@@ -1,0 +1,299 @@
+{
+ "title": "Application Portfolio Rationalisation (TIME Model)",
+ "total_components": 15,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**Siebel CRM 8.1**\nend of support 2026",
+   "kind": "box",
+   "group": "MIGRATE: high value, poor fit",
+   "metadata": {
+    "lifecycle": "Migrate",
+    "owner": "Sales",
+    "cost": "$1.4M/yr"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "**AS/400 Order Entry**\nRPG, 2 SMEs left",
+   "kind": "box",
+   "group": "MIGRATE: high value, poor fit",
+   "metadata": {
+    "lifecycle": "Migrate",
+    "owner": "Operations",
+    "cost": "$0.9M/yr"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "**Lotus Notes Workflows**\n140 databases",
+   "kind": "box",
+   "group": "MIGRATE: high value, poor fit",
+   "metadata": {
+    "lifecycle": "Migrate",
+    "owner": "Shared Services",
+    "cost": "$0.3M/yr"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "**Salesforce Sales Cloud**",
+   "kind": "box",
+   "group": "INVEST: high value, good fit",
+   "metadata": {
+    "lifecycle": "Invest",
+    "owner": "Sales",
+    "cost": "$2.1M/yr"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "**SAP S/4HANA**",
+   "kind": "box",
+   "group": "INVEST: high value, good fit",
+   "metadata": {
+    "lifecycle": "Invest",
+    "owner": "Finance",
+    "cost": "$3.8M/yr"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "**ServiceNow Platform**",
+   "kind": "box",
+   "group": "INVEST: high value, good fit",
+   "metadata": {
+    "lifecycle": "Invest",
+    "owner": "IT",
+    "cost": "$1.2M/yr"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "**Snowflake Data Cloud**",
+   "kind": "box",
+   "group": "INVEST: high value, good fit",
+   "metadata": {
+    "lifecycle": "Invest",
+    "owner": "Data Office",
+    "cost": "$0.8M/yr"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "**Workday HCM**",
+   "kind": "box",
+   "group": "INVEST: high value, good fit",
+   "metadata": {
+    "lifecycle": "Invest",
+    "owner": "HR",
+    "cost": "$1.0M/yr"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "**Access Pricing Tool**\nshadow IT",
+   "kind": "box",
+   "group": "ELIMINATE: low value, poor fit",
+   "metadata": {
+    "lifecycle": "Eliminate",
+    "owner": "Marketing",
+    "cost": "$0.05M/yr"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "**Crystal Reports Server**\n2,300 reports",
+   "kind": "box",
+   "group": "ELIMINATE: low value, poor fit",
+   "metadata": {
+    "lifecycle": "Eliminate",
+    "owner": "Finance",
+    "cost": "$0.2M/yr"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "**Custom FTP Gateway**\nunpatched",
+   "kind": "box",
+   "group": "ELIMINATE: low value, poor fit",
+   "metadata": {
+    "lifecycle": "Eliminate",
+    "owner": "IT",
+    "cost": "$0.1M/yr"
+   }
+  },
+  {
+   "id": "shape_16",
+   "label": "**Pricing Rules Engine**",
+   "kind": "box",
+   "group": "TOLERATE: low value, good fit",
+   "metadata": {
+    "lifecycle": "Tolerate",
+    "owner": "Marketing",
+    "cost": "$0.2M/yr"
+   }
+  },
+  {
+   "id": "shape_17",
+   "label": "**OpenText Archive**",
+   "kind": "box",
+   "group": "TOLERATE: low value, good fit",
+   "metadata": {
+    "lifecycle": "Tolerate",
+    "owner": "Records",
+    "cost": "$0.4M/yr"
+   }
+  },
+  {
+   "id": "shape_18",
+   "label": "**SharePoint 2019**",
+   "kind": "box",
+   "group": "TOLERATE: low value, good fit",
+   "metadata": {
+    "lifecycle": "Tolerate",
+    "owner": "Workplace",
+    "cost": "$0.3M/yr"
+   }
+  },
+  {
+   "id": "shape_19",
+   "label": "**Kronos Timekeeping**",
+   "kind": "box",
+   "group": "TOLERATE: low value, good fit",
+   "metadata": {
+    "lifecycle": "Tolerate",
+    "owner": "HR",
+    "cost": "$0.2M/yr"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "**Siebel CRM 8.1**\nend of support 2026",
+   "target": "shape_6",
+   "target_label": "**Salesforce Sales Cloud**",
+   "protocol": "replace",
+   "label": "replace",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**AS/400 Order Entry**\nRPG, 2 SMEs left",
+   "target": "shape_7",
+   "target_label": "**SAP S/4HANA**",
+   "protocol": "re-platform",
+   "label": "re-platform",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Lotus Notes Workflows**\n140 databases",
+   "target": "shape_8",
+   "target_label": "**ServiceNow Platform**",
+   "protocol": "rebuild",
+   "label": "rebuild",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "**Access Pricing Tool**\nshadow IT",
+   "target": "shape_16",
+   "target_label": "**Pricing Rules Engine**",
+   "protocol": "absorb",
+   "label": "absorb",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "**Crystal Reports Server**\n2,300 reports",
+   "target": "shape_17",
+   "target_label": "**OpenText Archive**",
+   "protocol": "archive",
+   "label": "archive",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "MIGRATE: high value, poor fit",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "INVEST: high value, good fit",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8",
+    "shape_9",
+    "shape_10"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_11",
+   "label": "ELIMINATE: low value, poor fit",
+   "children": [
+    "shape_12",
+    "shape_13",
+    "shape_14"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_15",
+   "label": "TOLERATE: low value, good fit",
+   "children": [
+    "shape_16",
+    "shape_17",
+    "shape_18",
+    "shape_19"
+   ],
+   "metadata": {}
+  }
+ ]
+}

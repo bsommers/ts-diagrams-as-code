@@ -1,0 +1,109 @@
+{
+ "title": "Online Store Entity-Relationship Model",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "tbl_customers",
+   "label": "**customers**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tbl_orders",
+   "label": "**orders**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tbl_order_items",
+   "label": "**order_items**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tbl_addresses",
+   "label": "**addresses**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tbl_products",
+   "label": "**products**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "tbl_customers",
+   "source_label": "**customers**",
+   "target": "tbl_orders",
+   "target_label": "**orders**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tbl_orders",
+   "source_label": "**orders**",
+   "target": "tbl_order_items",
+   "target_label": "**order_items**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tbl_order_items",
+   "source_label": "**order_items**",
+   "target": "tbl_products",
+   "target_label": "**products**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tbl_customers",
+   "source_label": "**customers**",
+   "target": "tbl_addresses",
+   "target_label": "**addresses**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

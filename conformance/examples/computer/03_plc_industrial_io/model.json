@@ -1,0 +1,200 @@
+{
+ "title": "Industrial PLC Hardware & IO Subsystem",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 790.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "plc_cpu",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "di_module",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "ai_module",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "relay_out",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "stepper",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "di_module",
+   "target": "plc_cpu",
+   "label": "Backplane Bus",
+   "kind": "polyline",
+   "points": [
+    [
+     335.0,
+     170.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     270.0,
+     160.0
+    ],
+    [
+     205.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ai_module",
+   "target": "plc_cpu",
+   "label": "Backplane Bus",
+   "kind": "polyline",
+   "points": [
+    [
+     335.0,
+     260.0
+    ],
+    [
+     270.0,
+     260.0
+    ],
+    [
+     270.0,
+     160.0
+    ],
+    [
+     205.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "plc_cpu",
+   "target": "relay_out",
+   "label": "Control Signals",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     180.0
+    ],
+    [
+     295.0,
+     180.0
+    ],
+    [
+     295.0,
+     65.0
+    ],
+    [
+     570.0,
+     65.0
+    ],
+    [
+     570.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "plc_cpu",
+   "target": "stepper",
+   "label": "PTO Motion Pulses",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     180.0
+    ],
+    [
+     295.0,
+     180.0
+    ],
+    [
+     295.0,
+     330.0
+    ],
+    [
+     570.0,
+     330.0
+    ],
+    [
+     570.0,
+     260.0
+    ],
+    [
+     585.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

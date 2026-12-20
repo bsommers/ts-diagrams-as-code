@@ -1,0 +1,187 @@
+{
+ "title": "Agentic RAG: Rewrite and Grade Loop",
+ "total_components": 7,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "User Question",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Agent: retrieve\nor answer directly?",
+   "kind": "diamond",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Retriever",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Relevance Grader\nLLM judge",
+   "kind": "diamond",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Answer Generator\ngrounded in passages",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Answer + citations",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Query Rewriter\nLLM",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "User Question",
+   "target": "shape_2",
+   "target_label": "Agent: retrieve\nor answer directly?",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Agent: retrieve\nor answer directly?",
+   "target": "shape_3",
+   "target_label": "Retriever",
+   "protocol": "needs facts",
+   "label": "needs facts",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Retriever",
+   "target": "shape_4",
+   "target_label": "Relevance Grader\nLLM judge",
+   "protocol": "top-k passages",
+   "label": "top-k passages",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Relevance Grader\nLLM judge",
+   "target": "shape_5",
+   "target_label": "Answer Generator\ngrounded in passages",
+   "protocol": "relevant",
+   "label": "relevant",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Relevance Grader\nLLM judge",
+   "target": "shape_7",
+   "target_label": "Query Rewriter\nLLM",
+   "protocol": "not relevant",
+   "label": "not relevant",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Query Rewriter\nLLM",
+   "target": "shape_3",
+   "target_label": "Retriever",
+   "protocol": "new query",
+   "label": "new query",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Agent: retrieve\nor answer directly?",
+   "target": "shape_5",
+   "target_label": "Answer Generator\ngrounded in passages",
+   "protocol": "no retrieval",
+   "label": "no retrieval",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Answer Generator\ngrounded in passages",
+   "target": "shape_6",
+   "target_label": "Answer + citations",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

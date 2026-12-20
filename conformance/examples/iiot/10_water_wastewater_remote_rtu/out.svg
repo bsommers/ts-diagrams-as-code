@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 395" width="1191" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00E5A3"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00E5A3"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#181B20"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="235" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="76" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Remote Lift Stations</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="326" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Cellular Network</text>
+  </g>
+  <g id="group_3">
+    <rect x="556.66" y="80" width="176.68" height="235" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="572.66" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Central Utility SCADA</text>
+  </g>
+  <path d="M 145 200 L 145 230" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 260 L 270 260 L 270 170 L 335 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 645 200 L 645 230" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="108.92" y="206" width="72.16" height="18" rx="9" fill="#2B313B" />
+  <text x="145" y="218.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Analog Input</text>
+</g>
+  <g class="badge">
+  <rect x="232.27" y="206" width="75.45" height="18" rx="9" fill="#2B313B" />
+  <text x="270" y="218.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">DNP3 LTE-M</text>
+</g>
+  <g class="badge">
+  <rect x="470.31" y="161" width="99.37" height="18" rx="9" fill="#2B313B" />
+  <text x="520" y="173.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">IPSec VPN Tunnel</text>
+</g>
+  <g class="badge">
+  <rect x="595.04" y="206" width="99.91" height="18" rx="9" fill="#2B313B" />
+  <text x="645" y="218.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">High Alarm Trigger</text>
+</g>
+  <g id="pump_sens">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-sensor" transform="translate(133.6, 143.2) scale(0.95)">
+  <path d="M 4 4 A 11 11 0 0 1 20 4" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 7 7 A 7 7 0 0 1 17 7" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <rect x="10" y="10" width="4" height="11" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="8" y1="17" x2="16" y2="17" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Well Level &amp;</tspan> <tspan x="145" dy="14.4">Flow Sensor</tspan></text>
+  </g>
+  <g id="solar_rtu">
+    <rect x="85" y="230" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-plc" transform="translate(133.6, 240.4) scale(0.95)">
+  <rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="4" y1="9" x2="20" y2="9" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="8" y1="4" x2="8" y2="9" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="12" y1="4" x2="12" y2="9" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="16" y1="4" x2="16" y2="9" stroke="#00E5A3" stroke-width="2"/>
+  <circle cx="8" cy="15" r="1.5" fill="#00E5A3"/>
+  <circle cx="12" cy="15" r="1.5" fill="#00E5A3"/>
+  <circle cx="16" cy="15" r="1.5" fill="#00E5A3"/>
+</g>
+    <text x="145" y="276.53" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Solar Powered RTU</text>
+  </g>
+  <g id="cell_tower">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#00E5A3"/>
+  <circle cx="17" cy="4" r="1.2" fill="#00E5A3"/>
+  <circle cx="8" cy="16" r="1.2" fill="#00E5A3"/>
+  <circle cx="12" cy="16" r="1.2" fill="#00E5A3"/>
+  <circle cx="16" cy="16" r="1.2" fill="#00E5A3"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Cellular</tspan> <tspan x="395" dy="14.4">LTE-M Tower</tspan></text>
+  </g>
+  <g id="scada_hub">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-scada" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="2" y="3" width="20" height="14" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="8" y1="21" x2="16" y2="21" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="17" x2="12" y2="21" stroke="#00E5A3" stroke-width="2"/>
+  <polyline points="5 11 8 8 12 12 16 7 19 10" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Central Utility</tspan> <tspan x="645" dy="14.4">SCADA</tspan></text>
+  </g>
+  <g id="alert_sys">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-mobile" transform="translate(633.6, 233.2) scale(0.95)">
+  <rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="10" y1="18" x2="14" y2="18" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="10" y1="5" x2="14" y2="5" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="645" y="269.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Emergency</tspan> <tspan x="645" dy="14.4">Dialout System</tspan></text>
+  </g>
+</svg>

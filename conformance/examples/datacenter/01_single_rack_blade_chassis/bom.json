@@ -1,0 +1,181 @@
+{
+ "title": "High-Density Blade Server Enclosure",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "tor1",
+   "label": "Top-of-Rack Switch A",
+   "kind": "box",
+   "group": "Rack Enclosure 42U",
+   "metadata": {
+    "speed": "100GbE Uplinks"
+   }
+  },
+  {
+   "id": "tor2",
+   "label": "Top-of-Rack Switch B",
+   "kind": "box",
+   "group": "Rack Enclosure 42U",
+   "metadata": {
+    "speed": "100GbE Uplinks"
+   }
+  },
+  {
+   "id": "chassis_mgmt",
+   "label": "Chassis Management Module",
+   "kind": "box",
+   "group": "Blade Chassis 10U",
+   "metadata": {
+    "interface": "IPMI / Redfish"
+   }
+  },
+  {
+   "id": "blade1",
+   "label": "Blade Compute Node 01",
+   "kind": "box",
+   "group": "Blade Chassis 10U",
+   "metadata": {
+    "specs": "2x Xeon Gold, 512GB"
+   }
+  },
+  {
+   "id": "blade2",
+   "label": "Blade Compute Node 02",
+   "kind": "box",
+   "group": "Blade Chassis 10U",
+   "metadata": {
+    "specs": "2x Xeon Gold, 512GB"
+   }
+  },
+  {
+   "id": "blade3",
+   "label": "Blade Compute Node 03",
+   "kind": "box",
+   "group": "Blade Chassis 10U",
+   "metadata": {
+    "specs": "2x Xeon Gold, 512GB"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "tor1",
+   "source_label": "Top-of-Rack Switch A",
+   "target": "blade1",
+   "target_label": "Blade Compute Node 01",
+   "protocol": "10GbE Fabric",
+   "label": "10GbE Fabric",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tor2",
+   "source_label": "Top-of-Rack Switch B",
+   "target": "blade1",
+   "target_label": "Blade Compute Node 01",
+   "protocol": "10GbE Fabric Redundant",
+   "label": "10GbE Fabric Redundant",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tor1",
+   "source_label": "Top-of-Rack Switch A",
+   "target": "blade2",
+   "target_label": "Blade Compute Node 02",
+   "protocol": "10GbE Fabric",
+   "label": "10GbE Fabric",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tor2",
+   "source_label": "Top-of-Rack Switch B",
+   "target": "blade2",
+   "target_label": "Blade Compute Node 02",
+   "protocol": "10GbE Fabric Redundant",
+   "label": "10GbE Fabric Redundant",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "chassis_mgmt",
+   "source_label": "Chassis Management Module",
+   "target": "blade1",
+   "target_label": "Blade Compute Node 01",
+   "protocol": "Telemetry Bus",
+   "label": "Telemetry Bus",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "chassis_mgmt",
+   "source_label": "Chassis Management Module",
+   "target": "blade2",
+   "target_label": "Blade Compute Node 02",
+   "protocol": "Telemetry Bus",
+   "label": "Telemetry Bus",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Rack Enclosure 42U",
+   "children": [
+    "tor1",
+    "tor2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Blade Chassis 10U",
+   "children": [
+    "chassis_mgmt",
+    "blade1",
+    "blade2",
+    "blade3"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,494 @@
+{
+ "title": "Virtual memory translation and cache hierarchy",
+ "total_components": 31,
+ "total_connections": 15,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**directory**\nbits 31-22",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**table**\nbits 21-12",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**page offset**\nbits 11-0",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**CR3**\ndirectory base",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "PTE",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "...",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_19",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_21",
+   "label": "PTE",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_22",
+   "label": "...",
+   "kind": "box",
+   "group": "On a TLB miss: two-level page walk",
+   "metadata": {}
+  },
+  {
+   "id": "shape_25",
+   "label": "**TLB**\nfully associative, 64 entries",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_26",
+   "label": "VPN 0x00C3A  →  PPN 0x1F2B0",
+   "kind": "box",
+   "group": "**TLB**\nfully associative, 64 entries",
+   "metadata": {}
+  },
+  {
+   "id": "shape_27",
+   "label": "VPN 0x00401  →  PPN 0x07730",
+   "kind": "box",
+   "group": "**TLB**\nfully associative, 64 entries",
+   "metadata": {}
+  },
+  {
+   "id": "shape_28",
+   "label": "...",
+   "kind": "box",
+   "group": "**TLB**\nfully associative, 64 entries",
+   "metadata": {}
+  },
+  {
+   "id": "shape_33",
+   "label": "**PPN**\n20 bits",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_34",
+   "label": "**page offset**\n12 bits",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_38",
+   "label": "tag",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_39",
+   "label": "set (6)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_40",
+   "label": "byte (6)",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_42",
+   "label": "**L1-D** 32 KiB, 8-way",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_44",
+   "label": "**L2** 1 MiB, 16-way",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_46",
+   "label": "**L3** 32 MiB, shared",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_48",
+   "label": "**DRAM**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_6",
+   "source_label": "**CR3**\ndirectory base",
+   "target": "shape_7",
+   "target_label": "shape_7",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#FFC857",
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**directory**\nbits 31-22",
+   "target": "shape_7",
+   "target_label": "shape_7",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#FFC857",
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**table**\nbits 21-12",
+   "target": "shape_16",
+   "target_label": "shape_16",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#FFC857",
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "PTE",
+   "target": "shape_16",
+   "target_label": "shape_16",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#FFC857",
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_29",
+   "source_label": "point_29",
+   "target": "shape_25",
+   "target_label": "**TLB**\nfully associative, 64 entries",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_21",
+   "source_label": "PTE",
+   "target": "point_31",
+   "target_label": "point_31",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#FFC857",
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_25",
+   "source_label": "**TLB**\nfully associative, 64 entries",
+   "target": "shape_33",
+   "target_label": "**PPN**\n20 bits",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**page offset**\nbits 11-0",
+   "target": "shape_34",
+   "target_label": "**page offset**\n12 bits",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_38",
+   "source_label": "tag",
+   "target": "shape_42",
+   "target_label": "**L1-D** 32 KiB, 8-way",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_42",
+   "source_label": "**L1-D** 32 KiB, 8-way",
+   "target": "shape_44",
+   "target_label": "**L2** 1 MiB, 16-way",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_44",
+   "source_label": "**L2** 1 MiB, 16-way",
+   "target": "shape_42",
+   "target_label": "**L1-D** 32 KiB, 8-way",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_44",
+   "source_label": "**L2** 1 MiB, 16-way",
+   "target": "shape_46",
+   "target_label": "**L3** 32 MiB, shared",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_46",
+   "source_label": "**L3** 32 MiB, shared",
+   "target": "shape_44",
+   "target_label": "**L2** 1 MiB, 16-way",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_46",
+   "source_label": "**L3** 32 MiB, shared",
+   "target": "shape_48",
+   "target_label": "**DRAM**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_48",
+   "source_label": "**DRAM**",
+   "target": "shape_46",
+   "target_label": "**L3** 32 MiB, shared",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_5",
+   "label": "On a TLB miss: two-level page walk",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8",
+    "shape_9",
+    "shape_10",
+    "shape_11",
+    "shape_12",
+    "shape_13",
+    "text_14",
+    "text_15",
+    "shape_16",
+    "shape_17",
+    "shape_18",
+    "shape_19",
+    "shape_20",
+    "shape_21",
+    "shape_22",
+    "text_23",
+    "text_24"
+   ],
+   "metadata": {}
+  }
+ ]
+}

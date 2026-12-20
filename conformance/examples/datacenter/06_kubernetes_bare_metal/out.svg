@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 485" width="1560" height="727.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-81A1C1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#81A1C1"/>
+    </marker>
+    <marker id="arrow-81A1C1-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#81A1C1"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#2E3440"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="76" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Load Balancers</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="325" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="326" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Control Plane</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="235" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="576" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Worker Nodes</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="145" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="826" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Persistent Storage</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 205 170 L 270 170 L 270 260 L 335 260" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 395 200 L 395 230" fill="none" stroke="#81A1C1" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 395 290 L 395 320" fill="none" stroke="#81A1C1" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 455 170 L 520 170 L 520 260 L 585 260" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 705 170 L 835 170" fill="none" stroke="#81A1C1" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-81A1C1)" />
+  <g class="badge">
+  <rect x="233.93" y="161" width="72.14" height="18" rx="9" fill="#434C5E" />
+  <text x="270" y="173.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">API Request</text>
+</g>
+  <g class="badge">
+  <rect x="340.59" y="206" width="108.83" height="18" rx="9" fill="#434C5E" />
+  <text x="395" y="218.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">etcd Raft Consensus</text>
+</g>
+  <g class="badge">
+  <rect x="340.59" y="296" width="108.83" height="18" rx="9" fill="#434C5E" />
+  <text x="395" y="308.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">etcd Raft Consensus</text>
+</g>
+  <g class="badge">
+  <rect x="470.59" y="161" width="98.83" height="18" rx="9" fill="#434C5E" />
+  <text x="520" y="173.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Kubelet Instruction</text>
+</g>
+  <g class="badge">
+  <rect x="736.16" y="161" width="67.68" height="18" rx="9" fill="#434C5E" />
+  <text x="770" y="173.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">RBD Mount</text>
+</g>
+  <g id="vip_lb">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-api_gateway" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 8 12 H 16 M 13 9 L 16 12 L 13 15" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Keepalived /</tspan> <tspan x="145" dy="14.4">HAProxy VIP</tspan></text>
+  </g>
+  <g id="master1">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="6" cy="17" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="17" r="1" fill="#88C0D0"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Control Plane</tspan> <tspan x="395" dy="14.4">01 (etcd)</tspan></text>
+  </g>
+  <g id="master2">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(383.6, 233.2) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="6" cy="17" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="17" r="1" fill="#88C0D0"/>
+</g>
+    <text x="395" y="269.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Control Plane</tspan> <tspan x="395" dy="14.4">02 (etcd)</tspan></text>
+  </g>
+  <g id="master3">
+    <rect x="335" y="320" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(383.6, 323.2) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="6" cy="17" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="17" r="1" fill="#88C0D0"/>
+</g>
+    <text x="395" y="359.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Control Plane</tspan> <tspan x="395" dy="14.4">03 (etcd)</tspan></text>
+  </g>
+  <g id="worker1">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-container" transform="translate(633.6, 149.8) scale(0.95)">
+  <path d="M 3 7 L 12 2 L 21 7 L 12 12 Z M 3 7 V 16 L 12 21 V 12 M 21 7 V 16 L 12 21" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="645" y="186.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Worker Node 01</text>
+  </g>
+  <g id="worker2">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-container" transform="translate(633.6, 239.8) scale(0.95)">
+  <path d="M 3 7 L 12 2 L 21 7 L 12 12 Z M 3 7 V 16 L 12 21 V 12 M 21 7 V 16 L 12 21" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="645" y="276.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Worker Node 02</text>
+  </g>
+  <g id="ceph">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-storage_array" transform="translate(883.6, 143.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="3" y1="9" x2="21" y2="9" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="3" y1="15" x2="21" y2="15" stroke="#88C0D0" stroke-width="2"/>
+  <circle cx="6" cy="6" r="1.2" fill="#88C0D0"/>
+  <circle cx="6" cy="12" r="1.2" fill="#88C0D0"/>
+  <circle cx="6" cy="18" r="1.2" fill="#88C0D0"/>
+  <line x1="10" y1="6" x2="18" y2="6" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="10" y1="12" x2="18" y2="12" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="10" y1="18" x2="18" y2="18" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Ceph Rook</tspan> <tspan x="895" dy="14.4">Distributed CSI</tspan></text>
+  </g>
+</svg>

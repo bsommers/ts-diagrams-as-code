@@ -1,0 +1,172 @@
+{
+ "title": "Microservices Service Mesh Architecture",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "ingress",
+   "label": "Ingress Envoy Gateway",
+   "kind": "box",
+   "group": "Edge Routing",
+   "metadata": {
+    "protocol": "HTTP/2 gRPC"
+   }
+  },
+  {
+   "id": "auth_svc",
+   "label": "Auth Microservice",
+   "kind": "box",
+   "group": "Services Mesh",
+   "metadata": {
+    "framework": "Go / Gin"
+   }
+  },
+  {
+   "id": "catalog_svc",
+   "label": "Catalog Service",
+   "kind": "box",
+   "group": "Services Mesh",
+   "metadata": {
+    "framework": "NestJS"
+   }
+  },
+  {
+   "id": "order_svc",
+   "label": "Order Service",
+   "kind": "box",
+   "group": "Services Mesh",
+   "metadata": {
+    "framework": "Spring Boot"
+   }
+  },
+  {
+   "id": "redis",
+   "label": "Redis Session Cache",
+   "kind": "box",
+   "group": "Data Layer",
+   "metadata": {
+    "cluster": "Redis 7"
+   }
+  },
+  {
+   "id": "db_orders",
+   "label": "Orders Database",
+   "kind": "box",
+   "group": "Data Layer",
+   "metadata": {
+    "engine": "Aurora Postgres"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "ingress",
+   "source_label": "Ingress Envoy Gateway",
+   "target": "auth_svc",
+   "target_label": "Auth Microservice",
+   "protocol": "Validate JWT",
+   "label": "Validate JWT",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ingress",
+   "source_label": "Ingress Envoy Gateway",
+   "target": "catalog_svc",
+   "target_label": "Catalog Service",
+   "protocol": "mTLS Route",
+   "label": "mTLS Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ingress",
+   "source_label": "Ingress Envoy Gateway",
+   "target": "order_svc",
+   "target_label": "Order Service",
+   "protocol": "mTLS Route",
+   "label": "mTLS Route",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "auth_svc",
+   "source_label": "Auth Microservice",
+   "target": "redis",
+   "target_label": "Redis Session Cache",
+   "protocol": "Cache Session",
+   "label": "Cache Session",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "order_svc",
+   "source_label": "Order Service",
+   "target": "db_orders",
+   "target_label": "Orders Database",
+   "protocol": "Persist Order",
+   "label": "Persist Order",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Edge Routing",
+   "children": [
+    "ingress"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Services Mesh",
+   "children": [
+    "auth_svc",
+    "catalog_svc",
+    "order_svc"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Data Layer",
+   "children": [
+    "redis",
+    "db_orders"
+   ],
+   "metadata": {}
+  }
+ ]
+}

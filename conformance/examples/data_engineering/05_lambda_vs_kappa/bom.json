@@ -1,0 +1,363 @@
+{
+ "title": "Lambda versus Kappa Architecture",
+ "total_components": 14,
+ "total_connections": 14,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Event sources",
+   "kind": "box",
+   "group": "Lambda: batch layer + speed layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Master dataset**\nimmutable, object store",
+   "kind": "box",
+   "group": "Lambda: batch layer + speed layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**Batch views**\nSpark, recomputed nightly",
+   "kind": "box",
+   "group": "Lambda: batch layer + speed layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**Speed layer**\nFlink, incremental",
+   "kind": "box",
+   "group": "Lambda: batch layer + speed layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**Realtime views**\nlast few hours only",
+   "kind": "box",
+   "group": "Lambda: batch layer + speed layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "**Serving layer**\nmerge batch + realtime",
+   "kind": "box",
+   "group": "Lambda: batch layer + speed layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Queries",
+   "kind": "box",
+   "group": "Lambda: batch layer + speed layer",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "Event sources",
+   "kind": "box",
+   "group": "Kappa: one log, one stream job",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "**Kafka log**\nretained or tiered",
+   "kind": "box",
+   "group": "Kappa: one log, one stream job",
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "**Stream job v1**\nserving traffic",
+   "kind": "box",
+   "group": "Kappa: one log, one stream job",
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "**Stream job v2**\nreplay from offset 0",
+   "kind": "box",
+   "group": "Kappa: one log, one stream job",
+   "metadata": {
+    "dash": "5,3"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "Table v1",
+   "kind": "cylinder",
+   "group": "Kappa: one log, one stream job",
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "Table v2",
+   "kind": "cylinder",
+   "group": "Kappa: one log, one stream job",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "Queries",
+   "kind": "box",
+   "group": "Kappa: one log, one stream job",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Event sources",
+   "target": "shape_3",
+   "target_label": "**Master dataset**\nimmutable, object store",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Event sources",
+   "target": "shape_5",
+   "target_label": "**Speed layer**\nFlink, incremental",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Master dataset**\nimmutable, object store",
+   "target": "shape_4",
+   "target_label": "**Batch views**\nSpark, recomputed nightly",
+   "protocol": "batch",
+   "label": "batch",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**Speed layer**\nFlink, incremental",
+   "target": "shape_6",
+   "target_label": "**Realtime views**\nlast few hours only",
+   "protocol": "stream",
+   "label": "stream",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Batch views**\nSpark, recomputed nightly",
+   "target": "shape_7",
+   "target_label": "**Serving layer**\nmerge batch + realtime",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**Realtime views**\nlast few hours only",
+   "target": "shape_7",
+   "target_label": "**Serving layer**\nmerge batch + realtime",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Serving layer**\nmerge batch + realtime",
+   "target": "shape_8",
+   "target_label": "Queries",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Event sources",
+   "target": "shape_11",
+   "target_label": "**Kafka log**\nretained or tiered",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "**Kafka log**\nretained or tiered",
+   "target": "shape_12",
+   "target_label": "**Stream job v1**\nserving traffic",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "**Kafka log**\nretained or tiered",
+   "target": "shape_13",
+   "target_label": "**Stream job v2**\nreplay from offset 0",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "**Stream job v1**\nserving traffic",
+   "target": "shape_14",
+   "target_label": "Table v1",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "**Stream job v2**\nreplay from offset 0",
+   "target": "shape_15",
+   "target_label": "Table v2",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_14",
+   "source_label": "Table v1",
+   "target": "shape_16",
+   "target_label": "Queries",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_15",
+   "source_label": "Table v2",
+   "target": "shape_16",
+   "target_label": "Queries",
+   "protocol": "swap when caught up",
+   "label": "swap when caught up",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_1",
+   "label": "Lambda: batch layer + speed layer",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "shape_5",
+    "shape_6",
+    "shape_7",
+    "shape_8"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_9",
+   "label": "Kappa: one log, one stream job",
+   "children": [
+    "shape_10",
+    "shape_11",
+    "shape_12",
+    "shape_13",
+    "shape_14",
+    "shape_15",
+    "shape_16"
+   ],
+   "metadata": {}
+  }
+ ]
+}

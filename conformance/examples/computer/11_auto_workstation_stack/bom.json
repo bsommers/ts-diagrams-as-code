@@ -1,0 +1,109 @@
+{
+ "title": "Auto-Laid-Out Workstation Stack",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Applications",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Runtime",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Kernel",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Drivers",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Hardware",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "Applications",
+   "target": "shape_2",
+   "target_label": "Runtime",
+   "protocol": "syscalls",
+   "label": "syscalls",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Runtime",
+   "target": "shape_3",
+   "target_label": "Kernel",
+   "protocol": "ABI",
+   "label": "ABI",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Kernel",
+   "target": "shape_4",
+   "target_label": "Drivers",
+   "protocol": "I/O",
+   "label": "I/O",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Drivers",
+   "target": "shape_5",
+   "target_label": "Hardware",
+   "protocol": "MMIO",
+   "label": "MMIO",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

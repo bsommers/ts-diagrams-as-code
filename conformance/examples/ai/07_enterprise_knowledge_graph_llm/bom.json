@@ -1,0 +1,202 @@
+{
+ "title": "GraphRAG & Knowledge Graph Augmented LLM",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "raw_corpus",
+   "label": "Unstructured PDF / Confluence",
+   "kind": "box",
+   "group": "Source Corpus",
+   "metadata": {
+    "volume": "100,000 Documents"
+   }
+  },
+  {
+   "id": "extractor",
+   "label": "Entity/Relation Extractor",
+   "kind": "box",
+   "group": "Graph Construction",
+   "metadata": {
+    "model": "GPT-4o NER"
+   }
+  },
+  {
+   "id": "neo4j",
+   "label": "Neo4j Knowledge Graph",
+   "kind": "box",
+   "group": "Graph Store",
+   "metadata": {
+    "nodes": "2M Entities, 8M Edges"
+   }
+  },
+  {
+   "id": "graph_retriever",
+   "label": "Multi-Hop Cypher Retriever",
+   "kind": "box",
+   "group": "Query Layer",
+   "metadata": {
+    "hops": "3-Hop Expansion"
+   }
+  },
+  {
+   "id": "synth_llm",
+   "label": "Synthesis LLM Engine",
+   "kind": "box",
+   "group": "Query Layer",
+   "metadata": {
+    "prompt": "Graph Context Injected"
+   }
+  },
+  {
+   "id": "analyst",
+   "label": "Intelligence Analyst",
+   "kind": "box",
+   "group": "End Consumer",
+   "metadata": {
+    "role": "Investigative Research"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "raw_corpus",
+   "source_label": "Unstructured PDF / Confluence",
+   "target": "extractor",
+   "target_label": "Entity/Relation Extractor",
+   "protocol": "Document Chunks",
+   "label": "Document Chunks",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "extractor",
+   "source_label": "Entity/Relation Extractor",
+   "target": "neo4j",
+   "target_label": "Neo4j Knowledge Graph",
+   "protocol": "Merge Cypher Triples",
+   "label": "Merge Cypher Triples",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "analyst",
+   "source_label": "Intelligence Analyst",
+   "target": "graph_retriever",
+   "target_label": "Multi-Hop Cypher Retriever",
+   "protocol": "Natural Language Query",
+   "label": "Natural Language Query",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "graph_retriever",
+   "source_label": "Multi-Hop Cypher Retriever",
+   "target": "neo4j",
+   "target_label": "Neo4j Knowledge Graph",
+   "protocol": "Execute Graph Traversal",
+   "label": "Execute Graph Traversal",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "graph_retriever",
+   "source_label": "Multi-Hop Cypher Retriever",
+   "target": "synth_llm",
+   "target_label": "Synthesis LLM Engine",
+   "protocol": "Sub-graph Context",
+   "label": "Sub-graph Context",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "synth_llm",
+   "source_label": "Synthesis LLM Engine",
+   "target": "analyst",
+   "target_label": "Intelligence Analyst",
+   "protocol": "Grounded Graph Synthesis",
+   "label": "Grounded Graph Synthesis",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Source Corpus",
+   "children": [
+    "raw_corpus"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Graph Construction",
+   "children": [
+    "extractor"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Graph Store",
+   "children": [
+    "neo4j"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Query Layer",
+   "children": [
+    "graph_retriever",
+    "synth_llm"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "End Consumer",
+   "children": [
+    "analyst"
+   ],
+   "metadata": {}
+  }
+ ]
+}

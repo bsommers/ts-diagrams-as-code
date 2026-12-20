@@ -1,0 +1,228 @@
+{
+ "title": "Three-Tier Hierarchical Campus LAN",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 790.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "core1",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "core2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 296.56201171875,
+   "y": 80.0,
+   "width": 196.8759765625,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "dist1",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "dist2",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "acc1",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "acc2",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "core1",
+   "target": "core2",
+   "label": "100G Interconnect",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     200.0
+    ],
+    [
+     145.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "core1",
+   "target": "dist1",
+   "label": "40G Uplink",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     160.0
+    ],
+    [
+     335.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "core2",
+   "target": "dist2",
+   "label": "40G Uplink",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     270.0
+    ],
+    [
+     335.0,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "dist1",
+   "target": "core2",
+   "label": "Cross-Link",
+   "kind": "polyline",
+   "points": [
+    [
+     335.0,
+     180.0
+    ],
+    [
+     284.0,
+     180.0
+    ],
+    [
+     284.0,
+     264.0
+    ],
+    [
+     205.0,
+     264.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "dist2",
+   "target": "core1",
+   "label": "Cross-Link",
+   "kind": "polyline",
+   "points": [
+    [
+     335.0,
+     250.0
+    ],
+    [
+     270.0,
+     250.0
+    ],
+    [
+     270.0,
+     180.0
+    ],
+    [
+     205.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "dist1",
+   "target": "acc1",
+   "label": "10G Trunk",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "dist2",
+   "target": "acc2",
+   "label": "10G Trunk",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     260.0
+    ],
+    [
+     585.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

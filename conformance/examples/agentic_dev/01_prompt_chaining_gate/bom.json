@@ -1,0 +1,155 @@
+{
+ "title": "Prompt Chaining with a Gate",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Input",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "LLM Call 1\nOutline",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Gate\nprogrammatic check",
+   "kind": "diamond",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "LLM Call 2\nDraft from outline",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "LLM Call 3\nTranslate / polish",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Output",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Exit early\nreturn error",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "Input",
+   "target": "shape_2",
+   "target_label": "LLM Call 1\nOutline",
+   "protocol": "task",
+   "label": "task",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "LLM Call 1\nOutline",
+   "target": "shape_3",
+   "target_label": "Gate\nprogrammatic check",
+   "protocol": "outline",
+   "label": "outline",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Gate\nprogrammatic check",
+   "target": "shape_4",
+   "target_label": "LLM Call 2\nDraft from outline",
+   "protocol": "pass",
+   "label": "pass",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "LLM Call 2\nDraft from outline",
+   "target": "shape_5",
+   "target_label": "LLM Call 3\nTranslate / polish",
+   "protocol": "draft",
+   "label": "draft",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "LLM Call 3\nTranslate / polish",
+   "target": "shape_6",
+   "target_label": "Output",
+   "protocol": "final text",
+   "label": "final text",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Gate\nprogrammatic check",
+   "target": "shape_7",
+   "target_label": "Exit early\nreturn error",
+   "protocol": "fail",
+   "label": "fail",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

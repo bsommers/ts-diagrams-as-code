@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out SOC Detection Pipeline",
+ "theme": "cyber_slate",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Sources"
+  },
+  {
+   "id": "group_4",
+   "label": "SIEM"
+  },
+  {
+   "id": "group_7",
+   "label": "Response"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "shape_2",
+   "label": "Endpoints",
+   "icon": "laptop",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "label": "Firewalls",
+   "icon": "firewall",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "label": "Log Collector",
+   "icon": "server",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "label": "Correlation Engine",
+   "icon": "shield",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_8",
+   "label": "SOAR",
+   "icon": "server",
+   "group": "group_7"
+  },
+  {
+   "id": "shape_9",
+   "label": "Analyst Console",
+   "icon": "dashboard",
+   "group": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_2",
+   "to": "shape_5",
+   "label": "EDR"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_5",
+   "label": "syslog"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_6",
+   "label": "normalize"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_8",
+   "label": "alert"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_9",
+   "label": "case"
+  }
+ ]
+}

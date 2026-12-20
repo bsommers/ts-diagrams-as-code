@@ -1,0 +1,240 @@
+{
+ "title": "Front-End Wafer Fab Re-entrant Process Loop",
+ "total_components": 10,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**1 Deposit film**\nCVD, ALD or oxidation",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "**2 Coat resist**\ntrack: spin, soft bake",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**3 Expose**\nscanner: DUV / EUV",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**4 Develop**\ntrack: PEB, develop",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**5 Etch**\nplasma RIE",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**6 Strip resist**\nO$_2$ plasma ash",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_33",
+   "label": "**Wet clean**\nparticle / metal removal",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_34",
+   "label": "**Metrology & inspection**\nCD, overlay, defects",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_35",
+   "label": "**Ion implant + anneal**\ndoping layers only",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_36",
+   "label": "**CMP**\nplanarise before next film",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**1 Deposit film**\nCVD, ALD or oxidation",
+   "target": "shape_2",
+   "target_label": "**2 Coat resist**\ntrack: spin, soft bake",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**2 Coat resist**\ntrack: spin, soft bake",
+   "target": "shape_3",
+   "target_label": "**3 Expose**\nscanner: DUV / EUV",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**3 Expose**\nscanner: DUV / EUV",
+   "target": "shape_4",
+   "target_label": "**4 Develop**\ntrack: PEB, develop",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**4 Develop**\ntrack: PEB, develop",
+   "target": "shape_5",
+   "target_label": "**5 Etch**\nplasma RIE",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**5 Etch**\nplasma RIE",
+   "target": "shape_6",
+   "target_label": "**6 Strip resist**\nO$_2$ plasma ash",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**6 Strip resist**\nO$_2$ plasma ash",
+   "target": "shape_33",
+   "target_label": "**Wet clean**\nparticle / metal removal",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_33",
+   "source_label": "**Wet clean**\nparticle / metal removal",
+   "target": "shape_34",
+   "target_label": "**Metrology & inspection**\nCD, overlay, defects",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_34",
+   "source_label": "**Metrology & inspection**\nCD, overlay, defects",
+   "target": "shape_35",
+   "target_label": "**Ion implant + anneal**\ndoping layers only",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_35",
+   "source_label": "**Ion implant + anneal**\ndoping layers only",
+   "target": "shape_36",
+   "target_label": "**CMP**\nplanarise before next film",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_36",
+   "source_label": "**CMP**\nplanarise before next film",
+   "target": "shape_1",
+   "target_label": "**1 Deposit film**\nCVD, ALD or oxidation",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

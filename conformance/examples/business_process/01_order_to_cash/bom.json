@@ -1,0 +1,195 @@
+{
+ "title": "Order-to-Cash (O2C) Business Process",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "customer",
+   "label": "Purchasing Customer",
+   "kind": "box",
+   "group": "Customer Realm",
+   "metadata": {
+    "channel": "B2B Ecommerce"
+   }
+  },
+  {
+   "id": "order_entry",
+   "label": "Order Intake & Validation",
+   "kind": "box",
+   "group": "Sales Processing",
+   "metadata": {
+    "validation": "SKU Availability"
+   }
+  },
+  {
+   "id": "credit_check",
+   "label": "Credit Limit Approval",
+   "kind": "box",
+   "group": "Finance & Risk",
+   "metadata": {
+    "rule": "Automated Scorecard"
+   }
+  },
+  {
+   "id": "invoice",
+   "label": "ERP Accounts Receivable",
+   "kind": "box",
+   "group": "Finance & Risk",
+   "metadata": {
+    "terms": "Net 30 Invoicing"
+   }
+  },
+  {
+   "id": "warehouse",
+   "label": "Warehouse Pick & Pack",
+   "kind": "box",
+   "group": "Fulfillment",
+   "metadata": {
+    "wms": "Robotic Automated Storage"
+   }
+  },
+  {
+   "id": "shipping",
+   "label": "Freight Logistics Carrier",
+   "kind": "box",
+   "group": "Fulfillment",
+   "metadata": {
+    "tracking": "EDI 214 Carrier Status"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "customer",
+   "source_label": "Purchasing Customer",
+   "target": "order_entry",
+   "target_label": "Order Intake & Validation",
+   "protocol": "Submit Purchase Order",
+   "label": "Submit Purchase Order",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "order_entry",
+   "source_label": "Order Intake & Validation",
+   "target": "credit_check",
+   "target_label": "Credit Limit Approval",
+   "protocol": "Credit Request",
+   "label": "Credit Request",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "credit_check",
+   "source_label": "Credit Limit Approval",
+   "target": "warehouse",
+   "target_label": "Warehouse Pick & Pack",
+   "protocol": "Release Order",
+   "label": "Release Order",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "warehouse",
+   "source_label": "Warehouse Pick & Pack",
+   "target": "shipping",
+   "target_label": "Freight Logistics Carrier",
+   "protocol": "Dispatch Cargo",
+   "label": "Dispatch Cargo",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shipping",
+   "source_label": "Freight Logistics Carrier",
+   "target": "invoice",
+   "target_label": "ERP Accounts Receivable",
+   "protocol": "Proof of Delivery",
+   "label": "Proof of Delivery",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "invoice",
+   "source_label": "ERP Accounts Receivable",
+   "target": "customer",
+   "target_label": "Purchasing Customer",
+   "protocol": "Send Invoice",
+   "label": "Send Invoice",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Customer Realm",
+   "children": [
+    "customer"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Sales Processing",
+   "children": [
+    "order_entry"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Finance & Risk",
+   "children": [
+    "credit_check",
+    "invoice"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Fulfillment",
+   "children": [
+    "warehouse",
+    "shipping"
+   ],
+   "metadata": {}
+  }
+ ]
+}

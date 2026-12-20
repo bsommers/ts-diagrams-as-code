@@ -1,0 +1,381 @@
+{
+ "title": "Kubernetes Control Plane and Worker Node Anatomy",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 1600.0,
+  "height": 695.0
+ },
+ "elements": [
+  {
+   "id": "user",
+   "type": "Shape",
+   "x": 400.0,
+   "y": 30.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 40.0,
+   "y": 160.0,
+   "width": 510.0,
+   "height": 505.0,
+   "parent": null
+  },
+  {
+   "id": "sched",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 235.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "ctrl",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 340.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "cloud",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 445.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "api",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 220.0,
+   "width": 170.0,
+   "height": 300.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "etcd",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 580.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 900.0,
+   "y": 160.0,
+   "width": 660.0,
+   "height": 435.0,
+   "parent": null
+  },
+  {
+   "id": "kubelet",
+   "type": "Shape",
+   "x": 925.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "proxy",
+   "type": "Shape",
+   "x": 925.0,
+   "y": 380.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "runtime",
+   "type": "Shape",
+   "x": 1215.0,
+   "y": 220.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 1195.0,
+   "y": 425.0,
+   "width": 340.0,
+   "height": 145.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "pod_a",
+   "type": "Shape",
+   "x": 1220.0,
+   "y": 485.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "pod_b",
+   "type": "Shape",
+   "x": 1380.0,
+   "y": 485.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "user",
+   "target": "api",
+   "label": "HTTPS API calls",
+   "kind": "polyline",
+   "points": [
+    [
+     460.0,
+     90.0
+    ],
+    [
+     460.0,
+     155.0
+    ],
+    [
+     440.0,
+     155.0
+    ],
+    [
+     440.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "api",
+   "target": "etcd",
+   "label": "gRPC read / write",
+   "kind": "polyline",
+   "points": [
+    [
+     440.0,
+     520.0
+    ],
+    [
+     440.0,
+     580.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "sched",
+   "target": "api",
+   "label": "watch, bind",
+   "kind": "polyline",
+   "points": [
+    [
+     255.0,
+     265.0
+    ],
+    [
+     355.0,
+     265.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ctrl",
+   "target": "api",
+   "label": "watch, update",
+   "kind": "polyline",
+   "points": [
+    [
+     255.0,
+     370.0
+    ],
+    [
+     355.0,
+     370.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cloud",
+   "target": "api",
+   "label": "sync cloud",
+   "kind": "polyline",
+   "points": [
+    [
+     255.0,
+     475.0
+    ],
+    [
+     355.0,
+     475.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "kubelet",
+   "target": "api",
+   "label": "watch pods, post status",
+   "kind": "polyline",
+   "points": [
+    [
+     925.0,
+     260.0
+    ],
+    [
+     725.0,
+     260.0
+    ],
+    [
+     725.0,
+     295.0
+    ],
+    [
+     525.0,
+     295.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "proxy",
+   "target": "api",
+   "label": "watch Services",
+   "kind": "polyline",
+   "points": [
+    [
+     925.0,
+     410.0
+    ],
+    [
+     725.0,
+     410.0
+    ],
+    [
+     725.0,
+     445.0
+    ],
+    [
+     525.0,
+     445.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "kubelet",
+   "target": "runtime",
+   "label": "CRI gRPC",
+   "kind": "polyline",
+   "points": [
+    [
+     1045.0,
+     260.0
+    ],
+    [
+     1130.0,
+     260.0
+    ],
+    [
+     1130.0,
+     250.0
+    ],
+    [
+     1215.0,
+     250.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "runtime",
+   "target": "pod_a",
+   "label": "OCI runtime (runc)",
+   "kind": "polyline",
+   "points": [
+    [
+     1300.0,
+     280.0
+    ],
+    [
+     1300.0,
+     382.5
+    ],
+    [
+     1285.0,
+     382.5
+    ],
+    [
+     1285.0,
+     485.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "runtime",
+   "target": "pod_b",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1300.0,
+     280.0
+    ],
+    [
+     1300.0,
+     382.5
+    ],
+    [
+     1445.0,
+     382.5
+    ],
+    [
+     1445.0,
+     485.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "proxy",
+   "target": "group_3",
+   "label": "route Service traffic",
+   "kind": "polyline",
+   "points": [
+    [
+     1045.0,
+     410.0
+    ],
+    [
+     1120.0,
+     410.0
+    ],
+    [
+     1120.0,
+     497.5
+    ],
+    [
+     1195.0,
+     497.5
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

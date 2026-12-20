@@ -1,0 +1,228 @@
+{
+ "title": "Self-Hosted vLLM Ray Cluster with PagedAttention",
+ "total_components": 7,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "ingress_lb",
+   "label": "Traefik Ingress Router",
+   "kind": "box",
+   "group": "Load Balancing",
+   "metadata": {
+    "rate_limiting": "Token Bucket"
+   }
+  },
+  {
+   "id": "vllm_router",
+   "label": "vLLM Request Coordinator",
+   "kind": "box",
+   "group": "Cluster Control",
+   "metadata": {
+    "scheduling": "Continuous Batching"
+   }
+  },
+  {
+   "id": "ray_head",
+   "label": "Ray Cluster Head Node",
+   "kind": "box",
+   "group": "Cluster Control",
+   "metadata": {
+    "nodes": "4 Worker Pods"
+   }
+  },
+  {
+   "id": "worker1",
+   "label": "GPU Pod 01 (8x H100)",
+   "kind": "box",
+   "group": "Tensor Parallel Workers",
+   "metadata": {
+    "tp": "TP=8 / FP8 Cache"
+   }
+  },
+  {
+   "id": "worker2",
+   "label": "GPU Pod 02 (8x H100)",
+   "kind": "box",
+   "group": "Tensor Parallel Workers",
+   "metadata": {
+    "tp": "TP=8 / FP8 Cache"
+   }
+  },
+  {
+   "id": "kv_cache",
+   "label": "PagedAttention RAM Buffer",
+   "kind": "box",
+   "group": "Memory Management",
+   "metadata": {
+    "allocation": "Dynamic Block Pool"
+   }
+  },
+  {
+   "id": "metrics",
+   "label": "Prometheus Performance Metrics",
+   "kind": "box",
+   "group": "Observability",
+   "metadata": {
+    "kpi": "Tokens/sec, TTFT, ITL"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "ingress_lb",
+   "source_label": "Traefik Ingress Router",
+   "target": "vllm_router",
+   "target_label": "vLLM Request Coordinator",
+   "protocol": "OpenAI Compatible /chat",
+   "label": "OpenAI Compatible /chat",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vllm_router",
+   "source_label": "vLLM Request Coordinator",
+   "target": "ray_head",
+   "target_label": "Ray Cluster Head Node",
+   "protocol": "Dispatch Batch",
+   "label": "Dispatch Batch",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ray_head",
+   "source_label": "Ray Cluster Head Node",
+   "target": "worker1",
+   "target_label": "GPU Pod 01 (8x H100)",
+   "protocol": "Tensor Parallel Rank 0-7",
+   "label": "Tensor Parallel Rank 0-7",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ray_head",
+   "source_label": "Ray Cluster Head Node",
+   "target": "worker2",
+   "target_label": "GPU Pod 02 (8x H100)",
+   "protocol": "Tensor Parallel Rank 8-15",
+   "label": "Tensor Parallel Rank 8-15",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "worker1",
+   "source_label": "GPU Pod 01 (8x H100)",
+   "target": "kv_cache",
+   "target_label": "PagedAttention RAM Buffer",
+   "protocol": "Paged Attention Blocks",
+   "label": "Paged Attention Blocks",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "worker2",
+   "source_label": "GPU Pod 02 (8x H100)",
+   "target": "kv_cache",
+   "target_label": "PagedAttention RAM Buffer",
+   "protocol": "Paged Attention Blocks",
+   "label": "Paged Attention Blocks",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vllm_router",
+   "source_label": "vLLM Request Coordinator",
+   "target": "metrics",
+   "target_label": "Prometheus Performance Metrics",
+   "protocol": "Report Latency & TTFT",
+   "label": "Report Latency & TTFT",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Load Balancing",
+   "children": [
+    "ingress_lb"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Cluster Control",
+   "children": [
+    "vllm_router",
+    "ray_head"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Tensor Parallel Workers",
+   "children": [
+    "worker1",
+    "worker2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Memory Management",
+   "children": [
+    "kv_cache"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Observability",
+   "children": [
+    "metrics"
+   ],
+   "metadata": {}
+  }
+ ]
+}

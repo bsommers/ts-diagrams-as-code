@@ -1,0 +1,187 @@
+{
+ "title": "Planner-Executor with Re-planning",
+ "total_components": 7,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Goal",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Planner LLM\nwrite step list",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Plan\nstep 1..n",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Executor\nrun next step",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Tools\nsearch, code, APIs",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Step done.\nPlan still valid?",
+   "kind": "diamond",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Final Answer",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "Goal",
+   "target": "shape_2",
+   "target_label": "Planner LLM\nwrite step list",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Planner LLM\nwrite step list",
+   "target": "shape_3",
+   "target_label": "Plan\nstep 1..n",
+   "protocol": "emit",
+   "label": "emit",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Plan\nstep 1..n",
+   "target": "shape_4",
+   "target_label": "Executor\nrun next step",
+   "protocol": "next step",
+   "label": "next step",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Executor\nrun next step",
+   "target": "shape_5",
+   "target_label": "Tools\nsearch, code, APIs",
+   "protocol": "call",
+   "label": "call",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Tools\nsearch, code, APIs",
+   "target": "shape_6",
+   "target_label": "Step done.\nPlan still valid?",
+   "protocol": "observation",
+   "label": "observation",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Step done.\nPlan still valid?",
+   "target": "shape_4",
+   "target_label": "Executor\nrun next step",
+   "protocol": "more steps",
+   "label": "more steps",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Step done.\nPlan still valid?",
+   "target": "shape_2",
+   "target_label": "Planner LLM\nwrite step list",
+   "protocol": "replan with observations",
+   "label": "replan with observations",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Step done.\nPlan still valid?",
+   "target": "shape_7",
+   "target_label": "Final Answer",
+   "protocol": "all steps done",
+   "label": "all steps done",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

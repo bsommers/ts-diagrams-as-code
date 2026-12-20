@@ -1,0 +1,389 @@
+{
+ "title": "Organisation icon set",
+ "total_components": 38,
+ "total_connections": 0,
+ "items": [
+  {
+   "id": "big_approval",
+   "label": "approval",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_approval",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_budget",
+   "label": "budget",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_budget",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_committee",
+   "label": "committee",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_committee",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_customer",
+   "label": "customer",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_customer",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_department",
+   "label": "department",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_department",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_escalation",
+   "label": "escalation",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_escalation",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_handoff",
+   "label": "handoff",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_handoff",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_headcount",
+   "label": "headcount",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_headcount",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_inspection",
+   "label": "inspection",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_inspection",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_manager",
+   "label": "manager",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_manager",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_objective",
+   "label": "objective",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_objective",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_onboarding",
+   "label": "onboarding",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_onboarding",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_org_chart",
+   "label": "org_chart",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_org_chart",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_policy",
+   "label": "policy",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_policy",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_raci",
+   "label": "raci",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_raci",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_reporting_line",
+   "label": "reporting_line",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_reporting_line",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_role",
+   "label": "role",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_role",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_team",
+   "label": "team",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_team",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  },
+  {
+   "id": "big_vendor",
+   "label": "vendor",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 56,
+    "icon_color": "#2F3B52"
+   }
+  },
+  {
+   "id": "small_vendor",
+   "label": "",
+   "kind": "icon",
+   "group": null,
+   "metadata": {
+    "icon_size": 24,
+    "icon_color": "#6B7280"
+   }
+  }
+ ],
+ "connections": [],
+ "groups": []
+}

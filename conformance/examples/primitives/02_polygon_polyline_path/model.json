@@ -1,0 +1,74 @@
+{
+ "title": "Polygons, polylines and paths",
+ "theme": "paper",
+ "canvas": {
+  "width": 590.0,
+  "height": 372.0
+ },
+ "elements": [
+  {
+   "id": "polygon_1",
+   "type": "Polygon",
+   "x": 60.0,
+   "y": 60.0,
+   "width": 120.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_2",
+   "type": "Polygon",
+   "x": 230.0,
+   "y": 55.0,
+   "width": 120.0,
+   "height": 90.0,
+   "parent": null
+  },
+  {
+   "id": "polyline_3",
+   "type": "Polyline",
+   "x": 400.0,
+   "y": 70.0,
+   "width": 110.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "path_4",
+   "type": "Path",
+   "x": 60.0,
+   "y": 190.0,
+   "width": 160.0,
+   "height": 80.0,
+   "parent": null
+  },
+  {
+   "id": "path_5",
+   "type": "Path",
+   "x": 280.0,
+   "y": 185.0,
+   "width": 100.0,
+   "height": 53.66750419289201,
+   "parent": null
+  },
+  {
+   "id": "path_6",
+   "type": "Path",
+   "x": 430.0,
+   "y": 181.833752096446,
+   "width": 100.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "caption_7",
+   "type": "Caption",
+   "x": 114.571533203125,
+   "y": 298.0,
+   "width": 360.85693359375,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

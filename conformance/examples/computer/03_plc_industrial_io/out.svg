@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 395" width="1185" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00D2FF"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#0B1E36"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="76" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Control CPU</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="235" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="326" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Signal Modules</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="235" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="576" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Actuator Modules</text>
+  </g>
+  <path d="M 335 170 L 270 170 L 270 160 L 205 160" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 335 260 L 270 260 L 270 160 L 205 160" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 180 L 295 180 L 295 65 L 570 65 L 570 170 L 585 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 180 L 295 180 L 295 330 L 570 330 L 570 260 L 585 260" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="207.65" y="151" width="82.71" height="18" rx="9" fill="#133663" />
+  <text x="249" y="163.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Backplane Bus</text>
+</g>
+  <g class="badge">
+  <rect x="390.59" y="56" width="83.81" height="18" rx="9" fill="#133663" />
+  <text x="432.5" y="68.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Control Signals</text>
+</g>
+  <g class="badge">
+  <rect x="381.43" y="321" width="102.14" height="18" rx="9" fill="#133663" />
+  <text x="432.5" y="333.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">PTO Motion Pulses</text>
+</g>
+  <g id="plc_cpu">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-plc" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="4" y1="9" x2="20" y2="9" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="8" y1="4" x2="8" y2="9" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="12" y1="4" x2="12" y2="9" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="16" y1="4" x2="16" y2="9" stroke="#00D2FF" stroke-width="2"/>
+  <circle cx="8" cy="15" r="1.5" fill="#00D2FF"/>
+  <circle cx="12" cy="15" r="1.5" fill="#00D2FF"/>
+  <circle cx="16" cy="15" r="1.5" fill="#00D2FF"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Siemens</tspan> <tspan x="145" dy="14.4">S7-1500 PLC</tspan></text>
+  </g>
+  <g id="di_module">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-sensor" transform="translate(383.6, 143.2) scale(0.95)">
+  <path d="M 4 4 A 11 11 0 0 1 20 4" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 7 7 A 7 7 0 0 1 17 7" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="10" y="10" width="4" height="11" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="8" y1="17" x2="16" y2="17" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">16-Channel</tspan> <tspan x="395" dy="14.4">Digital Input</tspan></text>
+  </g>
+  <g id="ai_module">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-sensor" transform="translate(383.6, 233.2) scale(0.95)">
+  <path d="M 4 4 A 11 11 0 0 1 20 4" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 7 7 A 7 7 0 0 1 17 7" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="10" y="10" width="4" height="11" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="8" y1="17" x2="16" y2="17" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="395" y="269.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">8-Channel</tspan> <tspan x="395" dy="14.4">Analog Input</tspan></text>
+  </g>
+  <g id="relay_out">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-terminal" transform="translate(633.6, 150.4) scale(0.95)">
+  <rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <polyline points="7,9 10,12 7,15" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="12" y1="15" x2="17" y2="15" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="645" y="186.53" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Relay Output Driver</text>
+  </g>
+  <g id="stepper">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-chip" transform="translate(633.6, 233.2) scale(0.95)">
+  <rect x="5" y="5" width="14" height="14" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <rect x="9" y="9" width="6" height="6" rx="1" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="9" y1="2" x2="9" y2="5" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="15" y1="2" x2="15" y2="5" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="9" y1="19" x2="9" y2="22" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="15" y1="19" x2="15" y2="22" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="9" x2="5" y2="9" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="15" x2="5" y2="15" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="19" y1="9" x2="22" y2="9" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="19" y1="15" x2="22" y2="15" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="645" y="269.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Stepper Motor</tspan> <tspan x="645" dy="14.4">Drive Module</tspan></text>
+  </g>
+</svg>

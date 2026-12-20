@@ -1,0 +1,287 @@
+{
+ "title": "Tier IV Concurrently Maintainable Datacenter",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 1540.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "grid_a",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "grid_b",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "ups_train_a",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "ups_train_b",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "crac_loop_a",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1060.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "crac_loop_b",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 1310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "mission_rack",
+   "type": "Shape",
+   "x": 1335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_6"
+  }
+ ],
+ "edges": [
+  {
+   "source": "grid_a",
+   "target": "ups_train_a",
+   "label": "Source Feed 1",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "grid_b",
+   "target": "ups_train_b",
+   "label": "Source Feed 2",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     570.0,
+     260.0
+    ],
+    [
+     570.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ups_train_a",
+   "target": "mission_rack",
+   "label": "Power Bus Duct A",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     545.0,
+     170.0
+    ],
+    [
+     545.0,
+     240.0
+    ],
+    [
+     1320.0,
+     240.0
+    ],
+    [
+     1320.0,
+     170.0
+    ],
+    [
+     1335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ups_train_b",
+   "target": "mission_rack",
+   "label": "Power Bus Duct B",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     795.0,
+     170.0
+    ],
+    [
+     795.0,
+     240.0
+    ],
+    [
+     1320.0,
+     240.0
+    ],
+    [
+     1320.0,
+     170.0
+    ],
+    [
+     1335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "crac_loop_a",
+   "target": "mission_rack",
+   "label": "Underfloor Supply A",
+   "kind": "polyline",
+   "points": [
+    [
+     955.0,
+     170.0
+    ],
+    [
+     1045.0,
+     170.0
+    ],
+    [
+     1045.0,
+     240.0
+    ],
+    [
+     1320.0,
+     240.0
+    ],
+    [
+     1320.0,
+     170.0
+    ],
+    [
+     1335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "crac_loop_b",
+   "target": "mission_rack",
+   "label": "Underfloor Supply B",
+   "kind": "polyline",
+   "points": [
+    [
+     1205.0,
+     170.0
+    ],
+    [
+     1335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

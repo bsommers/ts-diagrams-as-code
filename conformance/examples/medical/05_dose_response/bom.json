@@ -1,0 +1,41 @@
+{
+ "title": "Dose-response curves (Hill equation)",
+ "total_components": 0,
+ "total_connections": 2,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_6",
+   "source_label": "point_6",
+   "target": "point_7",
+   "target_label": "point_7",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_8",
+   "source_label": "point_8",
+   "target": "point_9",
+   "target_label": "point_9",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

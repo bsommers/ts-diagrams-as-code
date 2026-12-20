@@ -1,0 +1,186 @@
+{
+ "title": "Procure-to-Pay (P2P) Sourcing Process",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "requester",
+   "label": "Internal Department Lead",
+   "kind": "box",
+   "group": "Requisition",
+   "metadata": {
+    "dept": "Engineering"
+   }
+  },
+  {
+   "id": "req_approval",
+   "label": "Manager Spend Approval",
+   "kind": "box",
+   "group": "Approval Gates",
+   "metadata": {
+    "threshold": "Under $50k Budget"
+   }
+  },
+  {
+   "id": "po_dispatch",
+   "label": "ERP Purchase Order (PO)",
+   "kind": "box",
+   "group": "Procurement",
+   "metadata": {
+    "system": "SAP S/4HANA"
+   }
+  },
+  {
+   "id": "vendor",
+   "label": "Approved Enterprise Vendor",
+   "kind": "box",
+   "group": "Vendor Domain",
+   "metadata": {
+    "terms": "Net 45"
+   }
+  },
+  {
+   "id": "match_3way",
+   "label": "3-Way Match Verification",
+   "kind": "box",
+   "group": "Accounting",
+   "metadata": {
+    "match": "PO vs Receipt vs Invoice"
+   }
+  },
+  {
+   "id": "ap_disburse",
+   "label": "Accounts Payable Payment",
+   "kind": "box",
+   "group": "Accounting",
+   "metadata": {
+    "method": "Automated ACH Transfer"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "requester",
+   "source_label": "Internal Department Lead",
+   "target": "req_approval",
+   "target_label": "Manager Spend Approval",
+   "protocol": "Submit Requisition",
+   "label": "Submit Requisition",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "req_approval",
+   "source_label": "Manager Spend Approval",
+   "target": "po_dispatch",
+   "target_label": "ERP Purchase Order (PO)",
+   "protocol": "Authorize Spend",
+   "label": "Authorize Spend",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "po_dispatch",
+   "source_label": "ERP Purchase Order (PO)",
+   "target": "vendor",
+   "target_label": "Approved Enterprise Vendor",
+   "protocol": "Transmit PO",
+   "label": "Transmit PO",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vendor",
+   "source_label": "Approved Enterprise Vendor",
+   "target": "match_3way",
+   "target_label": "3-Way Match Verification",
+   "protocol": "Deliver Goods & Invoice",
+   "label": "Deliver Goods & Invoice",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "match_3way",
+   "source_label": "3-Way Match Verification",
+   "target": "ap_disburse",
+   "target_label": "Accounts Payable Payment",
+   "protocol": "Approve Payment",
+   "label": "Approve Payment",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Requisition",
+   "children": [
+    "requester"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Approval Gates",
+   "children": [
+    "req_approval"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Procurement",
+   "children": [
+    "po_dispatch"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Vendor Domain",
+   "children": [
+    "vendor"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Accounting",
+   "children": [
+    "match_3way",
+    "ap_disburse"
+   ],
+   "metadata": {}
+  }
+ ]
+}

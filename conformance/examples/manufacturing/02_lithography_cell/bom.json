@@ -1,0 +1,332 @@
+{
+ "title": "Lithography Cell with Overlay & CD Feedback",
+ "total_components": 11,
+ "total_connections": 11,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "FOUP Load Port",
+   "kind": "box",
+   "group": "Coater / Developer Track",
+   "metadata": {
+    "carrier": "25-wafer FOUP"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "Prime, Spin Coat\n& Soft Bake",
+   "kind": "box",
+   "group": "Coater / Developer Track",
+   "metadata": {
+    "modules": "HMDS / coat / bake"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "PEB & Develop",
+   "kind": "box",
+   "group": "Coater / Developer Track",
+   "metadata": {
+    "modules": "PEB / develop / hard bake"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "Reticle Stage",
+   "kind": "box",
+   "group": "Exposure Scanner",
+   "metadata": {
+    "motion": "synchronous scan"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "Wafer Stage\nAlign, Level, Expose",
+   "kind": "box",
+   "group": "Exposure Scanner",
+   "metadata": {
+    "source": "ArF immersion or EUV"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "Reticle Particle\nInspection",
+   "kind": "box",
+   "group": "Reticle Handling",
+   "metadata": {
+    "check": "before load"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "Reticle Stocker",
+   "kind": "box",
+   "group": "Reticle Handling",
+   "metadata": {
+    "carrier": "reticle pod"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "Run-to-Run\nController",
+   "kind": "box",
+   "group": "Litho APC",
+   "metadata": {
+    "model": "EWMA per context"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "MES / Recipe\nManagement",
+   "kind": "box",
+   "group": "Litho APC",
+   "metadata": {
+    "role": "lot dispatch"
+   }
+  },
+  {
+   "id": "shape_15",
+   "label": "CD-SEM",
+   "kind": "box",
+   "group": "Litho Metrology",
+   "metadata": {
+    "measures": "critical dimension"
+   }
+  },
+  {
+   "id": "shape_16",
+   "label": "Overlay Metrology",
+   "kind": "box",
+   "group": "Litho Metrology",
+   "metadata": {
+    "method": "image or diffraction based"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "FOUP Load Port",
+   "target": "shape_3",
+   "target_label": "Prime, Spin Coat\n& Soft Bake",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Prime, Spin Coat\n& Soft Bake",
+   "target": "shape_7",
+   "target_label": "Wafer Stage\nAlign, Level, Expose",
+   "protocol": "interface",
+   "label": "interface",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Wafer Stage\nAlign, Level, Expose",
+   "target": "shape_4",
+   "target_label": "PEB & Develop",
+   "protocol": "exposed",
+   "label": "exposed",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Reticle Stocker",
+   "target": "shape_9",
+   "target_label": "Reticle Particle\nInspection",
+   "protocol": "pod",
+   "label": "pod",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "Reticle Particle\nInspection",
+   "target": "shape_6",
+   "target_label": "Reticle Stage",
+   "protocol": "load",
+   "label": "load",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "PEB & Develop",
+   "target": "shape_15",
+   "target_label": "CD-SEM",
+   "protocol": "developed lot",
+   "label": "developed lot",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_15",
+   "source_label": "CD-SEM",
+   "target": "shape_16",
+   "target_label": "Overlay Metrology",
+   "protocol": "sampled wafers",
+   "label": "sampled wafers",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_15",
+   "source_label": "CD-SEM",
+   "target": "shape_12",
+   "target_label": "Run-to-Run\nController",
+   "protocol": "CD",
+   "label": "CD",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_16",
+   "source_label": "Overlay Metrology",
+   "target": "shape_12",
+   "target_label": "Run-to-Run\nController",
+   "protocol": "overlay",
+   "label": "overlay",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "Run-to-Run\nController",
+   "target": "shape_7",
+   "target_label": "Wafer Stage\nAlign, Level, Expose",
+   "protocol": "dose, focus, alignment",
+   "label": "dose, focus, alignment",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_13",
+   "source_label": "MES / Recipe\nManagement",
+   "target": "shape_12",
+   "target_label": "Run-to-Run\nController",
+   "protocol": "lot context",
+   "label": "lot context",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Coater / Developer Track",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Exposure Scanner",
+   "children": [
+    "shape_6",
+    "shape_7"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_8",
+   "label": "Reticle Handling",
+   "children": [
+    "shape_9",
+    "shape_10"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_11",
+   "label": "Litho APC",
+   "children": [
+    "shape_12",
+    "shape_13"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_14",
+   "label": "Litho Metrology",
+   "children": [
+    "shape_15",
+    "shape_16"
+   ],
+   "metadata": {}
+  }
+ ]
+}

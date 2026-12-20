@@ -1,0 +1,377 @@
+{
+ "title": "Online Store Entity-Relationship Model",
+ "theme": "iiot_light",
+ "canvas": {
+  "width": 1022.0,
+  "height": 518.0
+ },
+ "elements": [
+  {
+   "id": "tbl_customers",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 90.0,
+   "width": 222.0,
+   "height": 116.0,
+   "parent": null
+  },
+  {
+   "id": "text_2",
+   "type": "Text",
+   "x": 70.0,
+   "y": 124.0,
+   "width": 18.0,
+   "height": 72.0,
+   "parent": "tbl_customers"
+  },
+  {
+   "id": "text_3",
+   "type": "Text",
+   "x": 116.0,
+   "y": 124.0,
+   "width": 65.361328125,
+   "height": 72.0,
+   "parent": "tbl_customers"
+  },
+  {
+   "id": "text_4",
+   "type": "Text",
+   "x": 198.0,
+   "y": 124.0,
+   "width": 68.02734375,
+   "height": 72.0,
+   "parent": "tbl_customers"
+  },
+  {
+   "id": "tbl_orders",
+   "type": "Shape",
+   "x": 400.0,
+   "y": 72.0,
+   "width": 222.0,
+   "height": 134.0,
+   "parent": null
+  },
+  {
+   "id": "text_6",
+   "type": "Text",
+   "x": 410.0,
+   "y": 106.0,
+   "width": 16.669921875,
+   "height": 90.0,
+   "parent": "tbl_orders"
+  },
+  {
+   "id": "text_7",
+   "type": "Text",
+   "x": 456.0,
+   "y": 106.0,
+   "width": 65.361328125,
+   "height": 90.0,
+   "parent": "tbl_orders"
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 538.0,
+   "y": 106.0,
+   "width": 66.703125,
+   "height": 90.0,
+   "parent": "tbl_orders"
+  },
+  {
+   "id": "tbl_order_items",
+   "type": "Shape",
+   "x": 740.0,
+   "y": 72.0,
+   "width": 222.0,
+   "height": 134.0,
+   "parent": null
+  },
+  {
+   "id": "text_10",
+   "type": "Text",
+   "x": 750.0,
+   "y": 106.0,
+   "width": 36.0,
+   "height": 90.0,
+   "parent": "tbl_order_items"
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 796.0,
+   "y": 106.0,
+   "width": 56.0390625,
+   "height": 90.0,
+   "parent": "tbl_order_items"
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 878.0,
+   "y": 106.0,
+   "width": 40.67578125,
+   "height": 90.0,
+   "parent": "tbl_order_items"
+  },
+  {
+   "id": "tbl_addresses",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 330.0,
+   "width": 222.0,
+   "height": 116.0,
+   "parent": null
+  },
+  {
+   "id": "text_14",
+   "type": "Text",
+   "x": 70.0,
+   "y": 364.0,
+   "width": 16.669921875,
+   "height": 72.0,
+   "parent": "tbl_addresses"
+  },
+  {
+   "id": "text_15",
+   "type": "Text",
+   "x": 116.0,
+   "y": 364.0,
+   "width": 65.361328125,
+   "height": 72.0,
+   "parent": "tbl_addresses"
+  },
+  {
+   "id": "text_16",
+   "type": "Text",
+   "x": 198.0,
+   "y": 364.0,
+   "width": 68.02734375,
+   "height": 72.0,
+   "parent": "tbl_addresses"
+  },
+  {
+   "id": "tbl_products",
+   "type": "Shape",
+   "x": 740.0,
+   "y": 330.0,
+   "width": 222.0,
+   "height": 116.0,
+   "parent": null
+  },
+  {
+   "id": "text_18",
+   "type": "Text",
+   "x": 750.0,
+   "y": 364.0,
+   "width": 18.0,
+   "height": 72.0,
+   "parent": "tbl_products"
+  },
+  {
+   "id": "text_19",
+   "type": "Text",
+   "x": 796.0,
+   "y": 364.0,
+   "width": 61.365234375,
+   "height": 72.0,
+   "parent": "tbl_products"
+  },
+  {
+   "id": "text_20",
+   "type": "Text",
+   "x": 878.0,
+   "y": 364.0,
+   "width": 68.02734375,
+   "height": 72.0,
+   "parent": "tbl_products"
+  },
+  {
+   "id": "text_21",
+   "type": "Text",
+   "x": 288.0,
+   "y": 119.0,
+   "width": 6.673828125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_22",
+   "type": "Text",
+   "x": 371.9921875,
+   "y": 119.0,
+   "width": 22.0078125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_23",
+   "type": "Text",
+   "x": 323.65625,
+   "y": 141.0,
+   "width": 34.6875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_24",
+   "type": "Text",
+   "x": 628.0,
+   "y": 101.0,
+   "width": 6.673828125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_25",
+   "type": "Text",
+   "x": 711.9921875,
+   "y": 101.0,
+   "width": 22.0078125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_26",
+   "type": "Text",
+   "x": 658.65234375,
+   "y": 123.0,
+   "width": 44.6953125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_27",
+   "type": "Text",
+   "x": 862.0,
+   "y": 212.0,
+   "width": 22.0078125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_28",
+   "type": "Text",
+   "x": 862.0,
+   "y": 309.0,
+   "width": 6.673828125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_29",
+   "type": "Text",
+   "x": 810.978515625,
+   "y": 260.5,
+   "width": 38.021484375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_30",
+   "type": "Text",
+   "x": 182.0,
+   "y": 212.0,
+   "width": 6.673828125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_31",
+   "type": "Text",
+   "x": 182.0,
+   "y": 309.0,
+   "width": 22.0078125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_32",
+   "type": "Text",
+   "x": 127.64453125,
+   "y": 260.5,
+   "width": 41.35546875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_33",
+   "type": "Text",
+   "x": 345.0,
+   "y": 300.0,
+   "width": 264.814453125,
+   "height": 50.39999999999999,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "tbl_customers",
+   "target": "tbl_orders",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     282.0,
+     137.0
+    ],
+    [
+     400.0,
+     137.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tbl_orders",
+   "target": "tbl_order_items",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     622.0,
+     119.0
+    ],
+    [
+     740.0,
+     119.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tbl_order_items",
+   "target": "tbl_products",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     851.0,
+     206.0
+    ],
+    [
+     851.0,
+     330.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "tbl_customers",
+   "target": "tbl_addresses",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     171.0,
+     206.0
+    ],
+    [
+     171.0,
+     330.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

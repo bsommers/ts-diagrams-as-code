@@ -1,0 +1,73 @@
+{
+ "title": "Euler versus RK4",
+ "total_components": 0,
+ "total_connections": 4,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_2",
+   "source_label": "point_2",
+   "target": "point_3",
+   "target_label": "point_3",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_4",
+   "source_label": "point_4",
+   "target": "point_5",
+   "target_label": "point_5",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_45",
+   "source_label": "point_45",
+   "target": "point_46",
+   "target_label": "point_46",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_47",
+   "source_label": "point_47",
+   "target": "point_48",
+   "target_label": "point_48",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

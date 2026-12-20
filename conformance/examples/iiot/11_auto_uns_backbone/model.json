@@ -1,0 +1,210 @@
+{
+ "title": "Auto-Laid-Out UNS Backbone",
+ "theme": "iiot_dark_gold",
+ "canvas": {
+  "width": 1062.0,
+  "height": 405.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 180.0,
+   "height": 245.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 240.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 334.4775390625,
+   "y": 130.0,
+   "width": 180.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 359.4775390625,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 608.955078125,
+   "y": 80.0,
+   "width": 392.7978515625,
+   "height": 245.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 633.955078125,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 846.7529296875,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 846.7529296875,
+   "y": 240.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_6"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_5",
+   "label": "OPC UA",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     170.0
+    ],
+    [
+     287.23876953125,
+     170.0
+    ],
+    [
+     287.23876953125,
+     220.0
+    ],
+    [
+     359.4775390625,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "Modbus",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     270.0
+    ],
+    [
+     287.23876953125,
+     270.0
+    ],
+    [
+     287.23876953125,
+     220.0
+    ],
+    [
+     359.4775390625,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_7",
+   "label": "Sparkplug B",
+   "kind": "polyline",
+   "points": [
+    [
+     489.4775390625,
+     220.0
+    ],
+    [
+     633.955078125,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "ingest",
+   "kind": "polyline",
+   "points": [
+    [
+     763.955078125,
+     220.0
+    ],
+    [
+     805.35400390625,
+     220.0
+    ],
+    [
+     805.35400390625,
+     170.0
+    ],
+    [
+     846.7529296875,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_9",
+   "label": "subscribe",
+   "kind": "polyline",
+   "points": [
+    [
+     763.955078125,
+     220.0
+    ],
+    [
+     805.35400390625,
+     220.0
+    ],
+    [
+     805.35400390625,
+     270.0
+    ],
+    [
+     846.7529296875,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

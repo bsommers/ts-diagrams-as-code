@@ -1,0 +1,211 @@
+{
+ "title": "Deception Technology Honeynet Grid",
+ "total_components": 6,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "adversary",
+   "label": "Adversary Terminal",
+   "kind": "box",
+   "group": "Attacker Vector",
+   "metadata": {
+    "origin": "Compromised Node"
+   }
+  },
+  {
+   "id": "decoy_ssh",
+   "label": "Decoy SSH Bastion",
+   "kind": "box",
+   "group": "Decoy VLAN Subnet",
+   "metadata": {
+    "service": "OpenSSH 8.2 Decoy"
+   }
+  },
+  {
+   "id": "decoy_web",
+   "label": "Decoy Admin Portal",
+   "kind": "box",
+   "group": "Decoy VLAN Subnet",
+   "metadata": {
+    "service": "Fake Jenkins UI"
+   }
+  },
+  {
+   "id": "decoy_db",
+   "label": "Honeytoken SQL DB",
+   "kind": "box",
+   "group": "Decoy VLAN Subnet",
+   "metadata": {
+    "data": "Canary Records"
+   }
+  },
+  {
+   "id": "honey_siem",
+   "label": "Deception Telemetry",
+   "kind": "box",
+   "group": "Deception Controller",
+   "metadata": {
+    "analysis": "Session Recording"
+   }
+  },
+  {
+   "id": "blackhole",
+   "label": "BGP Flowspec Sinkhole",
+   "kind": "box",
+   "group": "Automated Defense",
+   "metadata": {
+    "action": "Null-Route IP"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "adversary",
+   "source_label": "Adversary Terminal",
+   "target": "decoy_ssh",
+   "target_label": "Decoy SSH Bastion",
+   "protocol": "Brute Force Attempt",
+   "label": "Brute Force Attempt",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "adversary",
+   "source_label": "Adversary Terminal",
+   "target": "decoy_web",
+   "target_label": "Decoy Admin Portal",
+   "protocol": "HTTP Exploit Attempt",
+   "label": "HTTP Exploit Attempt",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "adversary",
+   "source_label": "Adversary Terminal",
+   "target": "decoy_db",
+   "target_label": "Honeytoken SQL DB",
+   "protocol": "SQL Injection",
+   "label": "SQL Injection",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "decoy_ssh",
+   "source_label": "Decoy SSH Bastion",
+   "target": "honey_siem",
+   "target_label": "Deception Telemetry",
+   "protocol": "Session PCAP",
+   "label": "Session PCAP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "decoy_web",
+   "source_label": "Decoy Admin Portal",
+   "target": "honey_siem",
+   "target_label": "Deception Telemetry",
+   "protocol": "Payload Dump",
+   "label": "Payload Dump",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "decoy_db",
+   "source_label": "Honeytoken SQL DB",
+   "target": "honey_siem",
+   "target_label": "Deception Telemetry",
+   "protocol": "Honeytoken Tripwire",
+   "label": "Honeytoken Tripwire",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "honey_siem",
+   "source_label": "Deception Telemetry",
+   "target": "blackhole",
+   "target_label": "BGP Flowspec Sinkhole",
+   "protocol": "Trigger Block",
+   "label": "Trigger Block",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Attacker Vector",
+   "children": [
+    "adversary"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Decoy VLAN Subnet",
+   "children": [
+    "decoy_ssh",
+    "decoy_web",
+    "decoy_db"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Deception Controller",
+   "children": [
+    "honey_siem"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Automated Defense",
+   "children": [
+    "blackhole"
+   ],
+   "metadata": {}
+  }
+ ]
+}

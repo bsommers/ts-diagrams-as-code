@@ -1,0 +1,125 @@
+{
+ "title": "Release gate",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "commit",
+   "label": "Commit",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tests",
+   "label": "Tests pass?",
+   "kind": "diamond",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "stage",
+   "label": "Deploy to staging",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "fix",
+   "label": "Fix and retry",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "prod",
+   "label": "Production",
+   "kind": "cloud",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "commit",
+   "source_label": "Commit",
+   "target": "tests",
+   "target_label": "Tests pass?",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tests",
+   "source_label": "Tests pass?",
+   "target": "stage",
+   "target_label": "Deploy to staging",
+   "protocol": "yes",
+   "label": "yes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tests",
+   "source_label": "Tests pass?",
+   "target": "fix",
+   "target_label": "Fix and retry",
+   "protocol": "no",
+   "label": "no",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fix",
+   "source_label": "Fix and retry",
+   "target": "commit",
+   "target_label": "Commit",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "curve",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "stage",
+   "source_label": "Deploy to staging",
+   "target": "prod",
+   "target_label": "Production",
+   "protocol": "approve",
+   "label": "approve",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

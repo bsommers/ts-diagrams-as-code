@@ -1,0 +1,173 @@
+{
+ "title": "Run-to-Run Control with Fault Detection",
+ "total_components": 5,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**R2R controller**\n$u_{k+1} = (T - a_k) / b$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "**Process tool**\n$y_k = b\\,u_k + a_k + \\varepsilon_k$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Metrology**\nthickness, CD or overlay",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**EWMA estimator**\n$a_k = \\lambda (y_k - b\\,u_k) + (1 - \\lambda)\\, a_{k-1}$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**FDC model**\n$T^2 = (x - \\mu)' S^{-1} (x - \\mu) \\leq T^2_{\\mathrm{lim}}$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "point_6",
+   "source_label": "point_6",
+   "target": "shape_1",
+   "target_label": "**R2R controller**\n$u_{k+1} = (T - a_k) / b$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_1",
+   "source_label": "**R2R controller**\n$u_{k+1} = (T - a_k) / b$",
+   "target": "shape_2",
+   "target_label": "**Process tool**\n$y_k = b\\,u_k + a_k + \\varepsilon_k$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Process tool**\n$y_k = b\\,u_k + a_k + \\varepsilon_k$",
+   "target": "shape_3",
+   "target_label": "**Metrology**\nthickness, CD or overlay",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Metrology**\nthickness, CD or overlay",
+   "target": "shape_4",
+   "target_label": "**EWMA estimator**\n$a_k = \\lambda (y_k - b\\,u_k) + (1 - \\lambda)\\, a_{k-1}$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**EWMA estimator**\n$a_k = \\lambda (y_k - b\\,u_k) + (1 - \\lambda)\\, a_{k-1}$",
+   "target": "shape_1",
+   "target_label": "**R2R controller**\n$u_{k+1} = (T - a_k) / b$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_12",
+   "source_label": "point_12",
+   "target": "shape_2",
+   "target_label": "**Process tool**\n$y_k = b\\,u_k + a_k + \\varepsilon_k$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Process tool**\n$y_k = b\\,u_k + a_k + \\varepsilon_k$",
+   "target": "shape_5",
+   "target_label": "**FDC model**\n$T^2 = (x - \\mu)' S^{-1} (x - \\mu) \\leq T^2_{\\mathrm{lim}}$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**FDC model**\n$T^2 = (x - \\mu)' S^{-1} (x - \\mu) \\leq T^2_{\\mathrm{lim}}$",
+   "target": "shape_4",
+   "target_label": "**EWMA estimator**\n$a_k = \\lambda (y_k - b\\,u_k) + (1 - \\lambda)\\, a_{k-1}$",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "east",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

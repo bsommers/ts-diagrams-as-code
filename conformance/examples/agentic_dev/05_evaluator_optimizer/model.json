@@ -1,0 +1,192 @@
+{
+ "title": "Evaluator-Optimizer Loop",
+ "theme": "solarized_light",
+ "canvas": {
+  "width": 1223.0,
+  "height": 320.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 298.0859375,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 536.171875,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 774.2578125,
+   "y": 115.0,
+   "width": 150.0,
+   "height": 90.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 1032.34375,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 1032.34375,
+   "y": 180.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     190.0,
+     160.0
+    ],
+    [
+     298.0859375,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "candidate",
+   "kind": "polyline",
+   "points": [
+    [
+     428.0859375,
+     160.0
+    ],
+    [
+     536.171875,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "score + critique",
+   "kind": "polyline",
+   "points": [
+    [
+     666.171875,
+     160.0
+    ],
+    [
+     774.2578125,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "yes",
+   "kind": "polyline",
+   "points": [
+    [
+     924.2578125,
+     160.0
+    ],
+    [
+     978.30078125,
+     160.0
+    ],
+    [
+     978.30078125,
+     110.0
+    ],
+    [
+     1032.34375,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_2",
+   "label": "no: feedback",
+   "kind": "polyline",
+   "points": [
+    [
+     849.2578125,
+     205.0
+    ],
+    [
+     849.2578125,
+     220.0
+    ],
+    [
+     363.0859375,
+     220.0
+    ],
+    [
+     363.0859375,
+     190.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_6",
+   "label": "max rounds",
+   "kind": "polyline",
+   "points": [
+    [
+     924.2578125,
+     160.0
+    ],
+    [
+     978.30078125,
+     160.0
+    ],
+    [
+     978.30078125,
+     210.0
+    ],
+    [
+     1032.34375,
+     210.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

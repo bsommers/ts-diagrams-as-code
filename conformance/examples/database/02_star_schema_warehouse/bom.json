@@ -1,0 +1,132 @@
+{
+ "title": "Retail Sales Star Schema Data Warehouse",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "tbl_dim_date",
+   "label": "**dim_date**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tbl_dim_product",
+   "label": "**dim_product**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tbl_fact_sales",
+   "label": "**fact_sales** *fact, grain = sales line*",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tbl_dim_store",
+   "label": "**dim_store**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tbl_dim_customer",
+   "label": "**dim_customer**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "tbl_dim_promotion",
+   "label": "**dim_promotion**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "tbl_dim_date",
+   "source_label": "**dim_date**",
+   "target": "tbl_fact_sales",
+   "target_label": "**fact_sales** *fact, grain = sales line*",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tbl_dim_store",
+   "source_label": "**dim_store**",
+   "target": "tbl_fact_sales",
+   "target_label": "**fact_sales** *fact, grain = sales line*",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tbl_dim_product",
+   "source_label": "**dim_product**",
+   "target": "tbl_fact_sales",
+   "target_label": "**fact_sales** *fact, grain = sales line*",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "east",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tbl_dim_customer",
+   "source_label": "**dim_customer**",
+   "target": "tbl_fact_sales",
+   "target_label": "**fact_sales** *fact, grain = sales line*",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "west",
+   "target_port": "east",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tbl_fact_sales",
+   "source_label": "**fact_sales** *fact, grain = sales line*",
+   "target": "tbl_dim_promotion",
+   "target_label": "**dim_promotion**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

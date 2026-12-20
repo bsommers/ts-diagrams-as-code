@@ -1,0 +1,155 @@
+{
+ "title": "Physical Query Plan Tree for a Join and Top-N",
+ "total_components": 7,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Limit**\nrows = 10 · cost 4210",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "**Sort  (top-N heapsort)**\nkey: sum DESC · cost 4209",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**HashAggregate**\ngroup by c.region · cost 4190",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**Hash Join**\no.customer_id = c.customer_id",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**Index Scan on orders**\nidx_orders_placed_at",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**Hash**\nbuild side, 12 MB",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "**Seq Scan on customers**\n50 000 rows, 640 pages",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "**Sort  (top-N heapsort)**\nkey: sum DESC · cost 4209",
+   "target": "shape_1",
+   "target_label": "**Limit**\nrows = 10 · cost 4210",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**HashAggregate**\ngroup by c.region · cost 4190",
+   "target": "shape_2",
+   "target_label": "**Sort  (top-N heapsort)**\nkey: sum DESC · cost 4209",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Hash Join**\no.customer_id = c.customer_id",
+   "target": "shape_3",
+   "target_label": "**HashAggregate**\ngroup by c.region · cost 4190",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**Index Scan on orders**\nidx_orders_placed_at",
+   "target": "shape_4",
+   "target_label": "**Hash Join**\no.customer_id = c.customer_id",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**Hash**\nbuild side, 12 MB",
+   "target": "shape_4",
+   "target_label": "**Hash Join**\no.customer_id = c.customer_id",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Seq Scan on customers**\n50 000 rows, 640 pages",
+   "target": "shape_6",
+   "target_label": "**Hash**\nbuild side, 12 MB",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

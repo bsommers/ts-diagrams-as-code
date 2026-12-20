@@ -1,0 +1,366 @@
+{
+ "title": "Change Data Capture Pipeline from WAL to Kafka",
+ "theme": "dracula",
+ "canvas": {
+  "width": 1340.0,
+  "height": 605.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 210.0,
+   "height": 405.0,
+   "parent": null
+  },
+  {
+   "id": "app",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 160.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "db",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 270.0,
+   "width": 160.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "wal",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 400.0,
+   "width": 160.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 380.0,
+   "y": 160.0,
+   "width": 240.0,
+   "height": 275.0,
+   "parent": null
+  },
+  {
+   "id": "debezium",
+   "type": "Shape",
+   "x": 405.0,
+   "y": 220.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "registry",
+   "type": "Shape",
+   "x": 405.0,
+   "y": 350.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 720.0,
+   "y": 160.0,
+   "width": 240.0,
+   "height": 275.0,
+   "parent": null
+  },
+  {
+   "id": "topic",
+   "type": "Shape",
+   "x": 745.0,
+   "y": 220.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "dlq",
+   "type": "Shape",
+   "x": 745.0,
+   "y": 350.0,
+   "width": 190.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 1060.0,
+   "y": 80.0,
+   "width": 220.0,
+   "height": 445.0,
+   "parent": null
+  },
+  {
+   "id": "search",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 140.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "dwh",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 240.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "lake",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 340.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "cache",
+   "type": "Shape",
+   "x": 1085.0,
+   "y": 440.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "text_5",
+   "type": "Text",
+   "x": 380.0,
+   "y": 470.0,
+   "width": 552.275390625,
+   "height": 33.599999999999994,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "app",
+   "target": "db",
+   "label": "INSERT / UPDATE",
+   "kind": "polyline",
+   "points": [
+    [
+     165.0,
+     200.0
+    ],
+    [
+     165.0,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "db",
+   "target": "wal",
+   "label": "commit",
+   "kind": "polyline",
+   "points": [
+    [
+     165.0,
+     330.0
+    ],
+    [
+     165.0,
+     400.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "wal",
+   "target": "debezium",
+   "label": "logical decoding",
+   "kind": "polyline",
+   "points": [
+    [
+     245.0,
+     430.0
+    ],
+    [
+     325.0,
+     430.0
+    ],
+    [
+     325.0,
+     250.0
+    ],
+    [
+     405.0,
+     250.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "debezium",
+   "target": "registry",
+   "label": "register schema",
+   "kind": "polyline",
+   "points": [
+    [
+     500.0,
+     280.0
+    ],
+    [
+     500.0,
+     350.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "debezium",
+   "target": "topic",
+   "label": "change events",
+   "kind": "polyline",
+   "points": [
+    [
+     595.0,
+     250.0
+    ],
+    [
+     745.0,
+     250.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "topic",
+   "target": "search",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     935.0,
+     250.0
+    ],
+    [
+     985.0,
+     250.0
+    ],
+    [
+     985.0,
+     170.0
+    ],
+    [
+     1085.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "topic",
+   "target": "dwh",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     935.0,
+     250.0
+    ],
+    [
+     985.0,
+     250.0
+    ],
+    [
+     985.0,
+     270.0
+    ],
+    [
+     1085.0,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "topic",
+   "target": "lake",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     935.0,
+     250.0
+    ],
+    [
+     985.0,
+     250.0
+    ],
+    [
+     985.0,
+     370.0
+    ],
+    [
+     1085.0,
+     370.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "topic",
+   "target": "cache",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     935.0,
+     250.0
+    ],
+    [
+     985.0,
+     250.0
+    ],
+    [
+     985.0,
+     470.0
+    ],
+    [
+     1085.0,
+     470.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "topic",
+   "target": "dlq",
+   "label": "poison records",
+   "kind": "polyline",
+   "points": [
+    [
+     840.0,
+     280.0
+    ],
+    [
+     840.0,
+     350.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

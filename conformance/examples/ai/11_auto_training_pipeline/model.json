@@ -1,0 +1,194 @@
+{
+ "title": "Auto-Laid-Out Training Pipeline",
+ "theme": "dracula",
+ "canvas": {
+  "width": 1450.0,
+  "height": 305.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 390.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 295.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 530.0,
+   "y": 80.0,
+   "width": 390.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 555.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 765.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 1000.0,
+   "y": 80.0,
+   "width": 390.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 1025.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 1235.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "ETL",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     170.0
+    ],
+    [
+     295.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "features",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     170.0
+    ],
+    [
+     555.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "metrics",
+   "kind": "polyline",
+   "points": [
+    [
+     685.0,
+     170.0
+    ],
+    [
+     765.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_8",
+   "label": "register",
+   "kind": "polyline",
+   "points": [
+    [
+     685.0,
+     170.0
+    ],
+    [
+     750.0,
+     170.0
+    ],
+    [
+     750.0,
+     125.0
+    ],
+    [
+     1010.0,
+     125.0
+    ],
+    [
+     1010.0,
+     170.0
+    ],
+    [
+     1025.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_9",
+   "label": "deploy",
+   "kind": "polyline",
+   "points": [
+    [
+     1155.0,
+     170.0
+    ],
+    [
+     1235.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

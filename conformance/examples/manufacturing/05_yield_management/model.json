@@ -1,0 +1,396 @@
+{
+ "title": "Semiconductor Yield Management Data Flow",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 1210.0,
+  "height": 824.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 35.0,
+   "y": 70.0,
+   "width": 680.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 130.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 290.0,
+   "y": 130.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 520.0,
+   "y": 130.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 725.0,
+   "y": 70.0,
+   "width": 450.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 750.0,
+   "y": 130.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 980.0,
+   "y": 130.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 340.0,
+   "width": 860.0,
+   "height": 89.6,
+   "parent": null
+  },
+  {
+   "id": "group_9",
+   "type": "Group",
+   "x": 35.0,
+   "y": 470.0,
+   "width": 680.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 530.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 290.0,
+   "y": 530.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 520.0,
+   "y": 530.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_13",
+   "type": "Shape",
+   "x": 750.0,
+   "y": 530.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 980.0,
+   "y": 530.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 980.0,
+   "y": 690.0,
+   "width": 170.0,
+   "height": 64.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "defect map",
+   "kind": "polyline",
+   "points": [
+    [
+     460.0,
+     162.0
+    ],
+    [
+     520.0,
+     162.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_8",
+   "label": "measurements",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     194.0
+    ],
+    [
+     145.0,
+     340.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_8",
+   "label": "classified defects",
+   "kind": "polyline",
+   "points": [
+    [
+     605.0,
+     194.0
+    ],
+    [
+     605.0,
+     340.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_8",
+   "label": "Vt, Idsat, R",
+   "kind": "polyline",
+   "points": [
+    [
+     835.0,
+     194.0
+    ],
+    [
+     835.0,
+     340.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "bin maps",
+   "kind": "polyline",
+   "points": [
+    [
+     1065.0,
+     194.0
+    ],
+    [
+     1065.0,
+     384.8
+    ],
+    [
+     920.0,
+     384.8
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_10",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     196.0,
+     429.6
+    ],
+    [
+     196.0,
+     530.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_11",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     426.0,
+     429.6
+    ],
+    [
+     426.0,
+     530.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_12",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     656.0,
+     429.6
+    ],
+    [
+     656.0,
+     530.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_13",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     594.0
+    ],
+    [
+     145.0,
+     634.0
+    ],
+    [
+     835.0,
+     634.0
+    ],
+    [
+     835.0,
+     594.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_13",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     375.0,
+     594.0
+    ],
+    [
+     375.0,
+     634.0
+    ],
+    [
+     835.0,
+     634.0
+    ],
+    [
+     835.0,
+     594.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_13",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     605.0,
+     594.0
+    ],
+    [
+     605.0,
+     634.0
+    ],
+    [
+     835.0,
+     634.0
+    ],
+    [
+     835.0,
+     594.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_13",
+   "target": "shape_14",
+   "label": "notify",
+   "kind": "polyline",
+   "points": [
+    [
+     920.0,
+     562.0
+    ],
+    [
+     980.0,
+     562.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_14",
+   "target": "shape_15",
+   "label": "disposition",
+   "kind": "polyline",
+   "points": [
+    [
+     1065.0,
+     594.0
+    ],
+    [
+     1065.0,
+     690.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

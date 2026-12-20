@@ -1,0 +1,179 @@
+{
+ "title": "Home Lab Self-Hosted Infrastructure",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "ont",
+   "label": "Fiber ONT Internet",
+   "kind": "box",
+   "group": "WAN Demarcation",
+   "metadata": {
+    "speed": "1 Gbps Symmetrical"
+   }
+  },
+  {
+   "id": "opnsense",
+   "label": "OPNsense Firewall Router",
+   "kind": "box",
+   "group": "Network Core",
+   "metadata": {
+    "hardware": "Intel N100 4x2.5GbE"
+   }
+  },
+  {
+   "id": "poe_switch",
+   "label": "2.5GbE Managed PoE Switch",
+   "kind": "box",
+   "group": "Network Core",
+   "metadata": {
+    "ports": "8-Port PoE+ 2.5G"
+   }
+  },
+  {
+   "id": "ap_wifi",
+   "label": "Wi-Fi 7 Access Point",
+   "kind": "box",
+   "group": "Wireless Mesh",
+   "metadata": {
+    "ssids": "Trusted, IoT, Guest"
+   }
+  },
+  {
+   "id": "truenas",
+   "label": "TrueNAS SCALE Storage",
+   "kind": "box",
+   "group": "Compute & Storage",
+   "metadata": {
+    "zpool": "4x 16TB ZFS RAIDZ2"
+   }
+  },
+  {
+   "id": "proxmox",
+   "label": "Proxmox VE Hypervisor",
+   "kind": "box",
+   "group": "Compute & Storage",
+   "metadata": {
+    "vms": "Home Assistant, AdGuard, Plex"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "ont",
+   "source_label": "Fiber ONT Internet",
+   "target": "opnsense",
+   "target_label": "OPNsense Firewall Router",
+   "protocol": "PPPoE 1Gbps",
+   "label": "PPPoE 1Gbps",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "opnsense",
+   "source_label": "OPNsense Firewall Router",
+   "target": "poe_switch",
+   "target_label": "2.5GbE Managed PoE Switch",
+   "protocol": "Trunk VLAN (802.1q)",
+   "label": "Trunk VLAN (802.1q)",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "poe_switch",
+   "source_label": "2.5GbE Managed PoE Switch",
+   "target": "ap_wifi",
+   "target_label": "Wi-Fi 7 Access Point",
+   "protocol": "PoE+ Ethernet",
+   "label": "PoE+ Ethernet",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "poe_switch",
+   "source_label": "2.5GbE Managed PoE Switch",
+   "target": "truenas",
+   "target_label": "TrueNAS SCALE Storage",
+   "protocol": "2.5GbE LAN",
+   "label": "2.5GbE LAN",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "poe_switch",
+   "source_label": "2.5GbE Managed PoE Switch",
+   "target": "proxmox",
+   "target_label": "Proxmox VE Hypervisor",
+   "protocol": "2.5GbE LAN",
+   "label": "2.5GbE LAN",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "WAN Demarcation",
+   "children": [
+    "ont"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Network Core",
+   "children": [
+    "opnsense",
+    "poe_switch"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Wireless Mesh",
+   "children": [
+    "ap_wifi"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Compute & Storage",
+   "children": [
+    "truenas",
+    "proxmox"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "title": "Metro DWDM Optical Transport Ring",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "roadm_w",
+   "label": "ROADM Metro West",
+   "kind": "box",
+   "group": "West Datacenter Node",
+   "metadata": {
+    "waves": "96 C-Band Channels"
+   }
+  },
+  {
+   "id": "roadm_e",
+   "label": "ROADM Metro East",
+   "kind": "box",
+   "group": "East Datacenter Node",
+   "metadata": {
+    "waves": "96 C-Band Channels"
+   }
+  },
+  {
+   "id": "roadm_s",
+   "label": "ROADM Metro South",
+   "kind": "box",
+   "group": "South Aggregation Hub",
+   "metadata": {
+    "amp": "EDFA In-Line Amp"
+   }
+  },
+  {
+   "id": "patch_bay",
+   "label": "Optical Patch Panel",
+   "kind": "box",
+   "group": "South Aggregation Hub",
+   "metadata": {
+    "capacity": "144-Fiber LC/APC"
+   }
+  },
+  {
+   "id": "transponder",
+   "label": "100G Muxponder",
+   "kind": "box",
+   "group": "Client Framing Tier",
+   "metadata": {
+    "client": "10x 10GbE into 100G OTU4"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "roadm_w",
+   "source_label": "ROADM Metro West",
+   "target": "roadm_e",
+   "target_label": "ROADM Metro East",
+   "protocol": "Dark Fiber 45km",
+   "label": "Dark Fiber 45km",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "roadm_e",
+   "source_label": "ROADM Metro East",
+   "target": "roadm_s",
+   "target_label": "ROADM Metro South",
+   "protocol": "Dark Fiber 60km",
+   "label": "Dark Fiber 60km",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "roadm_s",
+   "source_label": "ROADM Metro South",
+   "target": "roadm_w",
+   "target_label": "ROADM Metro West",
+   "protocol": "Dark Fiber 38km",
+   "label": "Dark Fiber 38km",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "roadm_s",
+   "source_label": "ROADM Metro South",
+   "target": "patch_bay",
+   "target_label": "Optical Patch Panel",
+   "protocol": "Structured Patching",
+   "label": "Structured Patching",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "patch_bay",
+   "source_label": "Optical Patch Panel",
+   "target": "transponder",
+   "target_label": "100G Muxponder",
+   "protocol": "Client Hand-off",
+   "label": "Client Hand-off",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "West Datacenter Node",
+   "children": [
+    "roadm_w"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "East Datacenter Node",
+   "children": [
+    "roadm_e"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "South Aggregation Hub",
+   "children": [
+    "roadm_s",
+    "patch_bay"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Client Framing Tier",
+   "children": [
+    "transponder"
+   ],
+   "metadata": {}
+  }
+ ]
+}

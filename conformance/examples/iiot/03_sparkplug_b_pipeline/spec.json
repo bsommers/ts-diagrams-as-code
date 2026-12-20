@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "title": "Sparkplug B Unified Namespace",
+ "theme": "blueprint",
+ "layout": "manual",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Field Sensors"
+  },
+  {
+   "id": "group_2",
+   "label": "Edge Node"
+  },
+  {
+   "id": "group_3",
+   "label": "Unified Namespace"
+  },
+  {
+   "id": "group_4",
+   "label": "Consumer Applications"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "sensors",
+   "label": "Sensors & PLCs",
+   "width": 120.0,
+   "icon": "sensor",
+   "group": "group_1",
+   "metadata": {
+    "io": "4-20mA / Modbus"
+   }
+  },
+  {
+   "id": "eon",
+   "label": "Sparkplug B Edge Node",
+   "width": 120.0,
+   "icon": "gateway",
+   "group": "group_2",
+   "metadata": {
+    "compression": "Gzip",
+    "payload": "Protobuf"
+   }
+  },
+  {
+   "id": "broker",
+   "label": "UNS Central Broker",
+   "width": 120.0,
+   "icon": "broker",
+   "group": "group_3",
+   "metadata": {
+    "namespace": "spBv1.0/Plant1"
+   }
+  },
+  {
+   "id": "scada",
+   "label": "Host SCADA Application",
+   "width": 120.0,
+   "icon": "scada",
+   "group": "group_4",
+   "metadata": {
+    "role": "Primary Application"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "sensors",
+   "to": "eon",
+   "label": "Modbus RTU"
+  },
+  {
+   "from": "eon",
+   "to": "broker",
+   "label": "NBIRTH / NDATA"
+  },
+  {
+   "from": "broker",
+   "to": "scada",
+   "label": "MQTT Subscription"
+  }
+ ]
+}

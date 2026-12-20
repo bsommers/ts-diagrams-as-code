@@ -1,0 +1,56 @@
+{
+ "title": "Clipping and cutaways",
+ "theme": "paper",
+ "canvas": {
+  "width": 1011.0,
+  "height": 343.0
+ },
+ "elements": [
+  {
+   "id": "solid_1",
+   "type": "SolidShape",
+   "x": 60.0,
+   "y": 60.0,
+   "width": 190.52558883257652,
+   "height": 172.49999999999997,
+   "parent": null
+  },
+  {
+   "id": "solid_2",
+   "type": "SolidShape",
+   "x": 310.52558883257655,
+   "y": 42.49999999999997,
+   "width": 190.52558883257652,
+   "height": 190.0,
+   "parent": null
+  },
+  {
+   "id": "solid_3",
+   "type": "SolidShape",
+   "x": 561.0511776651531,
+   "y": 79.99999999999997,
+   "width": 168.87495373796554,
+   "height": 152.5,
+   "parent": null
+  },
+  {
+   "id": "solid_4",
+   "type": "SolidShape",
+   "x": 789.9261314031187,
+   "y": 124.10796640062318,
+   "width": 160.5480261923051,
+   "height": 108.39203359937679,
+   "parent": null
+  },
+  {
+   "id": "caption_5",
+   "type": "Caption",
+   "x": 207.1853209852119,
+   "y": 281.5,
+   "width": 596.103515625,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

@@ -1,0 +1,235 @@
+{
+ "title": "Auto-Laid-Out Serverless Pipeline",
+ "theme": "nord",
+ "canvas": {
+  "width": 1032.0,
+  "height": 405.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 130.0,
+   "width": 390.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 295.0,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 530.576171875,
+   "y": 80.0,
+   "width": 180.0,
+   "height": 245.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 555.576171875,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 555.576171875,
+   "y": 240.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 791.15234375,
+   "y": 80.0,
+   "width": 180.0,
+   "height": 245.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 816.15234375,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 816.15234375,
+   "y": 240.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "HTTPS",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     220.0
+    ],
+    [
+     295.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "invoke",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     220.0
+    ],
+    [
+     490.2880859375,
+     220.0
+    ],
+    [
+     490.2880859375,
+     170.0
+    ],
+    [
+     555.576171875,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_6",
+   "label": "invoke",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     220.0
+    ],
+    [
+     490.2880859375,
+     220.0
+    ],
+    [
+     490.2880859375,
+     270.0
+    ],
+    [
+     555.576171875,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_8",
+   "label": "publish",
+   "kind": "polyline",
+   "points": [
+    [
+     685.576171875,
+     170.0
+    ],
+    [
+     750.8642578125,
+     170.0
+    ],
+    [
+     750.8642578125,
+     160.0
+    ],
+    [
+     816.15234375,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_9",
+   "label": "write",
+   "kind": "polyline",
+   "points": [
+    [
+     685.576171875,
+     280.0
+    ],
+    [
+     750.8642578125,
+     280.0
+    ],
+    [
+     750.8642578125,
+     270.0
+    ],
+    [
+     816.15234375,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_6",
+   "label": "consume",
+   "kind": "polyline",
+   "points": [
+    [
+     816.15234375,
+     180.0
+    ],
+    [
+     750.8642578125,
+     180.0
+    ],
+    [
+     750.8642578125,
+     260.0
+    ],
+    [
+     685.576171875,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

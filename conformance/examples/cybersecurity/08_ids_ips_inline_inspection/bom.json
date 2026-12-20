@@ -1,0 +1,162 @@
+{
+ "title": "Inline IDS/IPS Deep Packet Inspection",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "border_rtr",
+   "label": "Border Transit Router",
+   "kind": "box",
+   "group": "Perimeter Ingress",
+   "metadata": {
+    "bandwidth": "100 Gbps"
+   }
+  },
+  {
+   "id": "npb",
+   "label": "Packet Broker TAP",
+   "kind": "box",
+   "group": "Inspection Network",
+   "metadata": {
+    "mode": "Hardware Bypass"
+   }
+  },
+  {
+   "id": "decryptor",
+   "label": "SSL/TLS Decryptor",
+   "kind": "box",
+   "group": "Inspection Network",
+   "metadata": {
+    "hardware": "ASIC Accelerator"
+   }
+  },
+  {
+   "id": "suricata_ips",
+   "label": "Suricata IPS Cluster",
+   "kind": "box",
+   "group": "Inspection Network",
+   "metadata": {
+    "engine": "Inline Drop Mode"
+   }
+  },
+  {
+   "id": "core_sw",
+   "label": "Campus Core Switch",
+   "kind": "box",
+   "group": "Internal Core Fabric",
+   "metadata": {
+    "segment": "Clean Corporate LAN"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "border_rtr",
+   "source_label": "Border Transit Router",
+   "target": "npb",
+   "target_label": "Packet Broker TAP",
+   "protocol": "Raw Ingress",
+   "label": "Raw Ingress",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "npb",
+   "source_label": "Packet Broker TAP",
+   "target": "decryptor",
+   "target_label": "SSL/TLS Decryptor",
+   "protocol": "Encrypted Copy",
+   "label": "Encrypted Copy",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "decryptor",
+   "source_label": "SSL/TLS Decryptor",
+   "target": "suricata_ips",
+   "target_label": "Suricata IPS Cluster",
+   "protocol": "Decrypted Stream",
+   "label": "Decrypted Stream",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "suricata_ips",
+   "source_label": "Suricata IPS Cluster",
+   "target": "npb",
+   "target_label": "Packet Broker TAP",
+   "protocol": "Scrubbed Flow",
+   "label": "Scrubbed Flow",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "npb",
+   "source_label": "Packet Broker TAP",
+   "target": "core_sw",
+   "target_label": "Campus Core Switch",
+   "protocol": "Permitted Packets",
+   "label": "Permitted Packets",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Perimeter Ingress",
+   "children": [
+    "border_rtr"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Inspection Network",
+   "children": [
+    "npb",
+    "decryptor",
+    "suricata_ips"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Internal Core Fabric",
+   "children": [
+    "core_sw"
+   ],
+   "metadata": {}
+  }
+ ]
+}

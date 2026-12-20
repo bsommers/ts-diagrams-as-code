@@ -1,0 +1,288 @@
+{
+ "title": "Multi-Agent Topologies: Supervisor vs Swarm",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 1220.0,
+  "height": 655.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 30.0,
+   "y": 60.0,
+   "width": 600.0,
+   "height": 535.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 265.0,
+   "y": 120.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 235.0,
+   "y": 295.0,
+   "width": 190.0,
+   "height": 70.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 55.0,
+   "y": 510.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 265.0,
+   "y": 510.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 475.0,
+   "y": 510.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 750.0,
+   "y": 60.0,
+   "width": 440.0,
+   "height": 395.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 775.0,
+   "y": 120.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 1035.0,
+   "y": 120.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 1035.0,
+   "y": 370.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 775.0,
+   "y": 370.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "request",
+   "kind": "polyline",
+   "points": [
+    [
+     330.0,
+     180.0
+    ],
+    [
+     330.0,
+     295.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "delegate / result",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     330.0
+    ],
+    [
+     210.0,
+     330.0
+    ],
+    [
+     210.0,
+     540.0
+    ],
+    [
+     185.0,
+     540.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "delegate / result",
+   "kind": "polyline",
+   "points": [
+    [
+     330.0,
+     365.0
+    ],
+    [
+     330.0,
+     510.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_6",
+   "label": "delegate / result",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     330.0
+    ],
+    [
+     450.0,
+     330.0
+    ],
+    [
+     450.0,
+     540.0
+    ],
+    [
+     475.0,
+     540.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_2",
+   "label": "answer",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     330.0
+    ],
+    [
+     220.0,
+     330.0
+    ],
+    [
+     220.0,
+     150.0
+    ],
+    [
+     265.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_9",
+   "label": "request",
+   "kind": "polyline",
+   "points": [
+    [
+     905.0,
+     150.0
+    ],
+    [
+     1035.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_10",
+   "label": "handoff",
+   "kind": "polyline",
+   "points": [
+    [
+     1100.0,
+     180.0
+    ],
+    [
+     1100.0,
+     370.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_11",
+   "label": "handoff",
+   "kind": "polyline",
+   "points": [
+    [
+     1035.0,
+     400.0
+    ],
+    [
+     905.0,
+     400.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_8",
+   "label": "answer",
+   "kind": "polyline",
+   "points": [
+    [
+     840.0,
+     370.0
+    ],
+    [
+     840.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

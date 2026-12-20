@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "title": "Web request path",
+ "theme": "paper",
+ "layout": "auto",
+ "direction": "LR",
+ "caption": "**Figure 1:** a request reaches the database only on a cache miss",
+ "groups": [],
+ "nodes": [
+  {
+   "id": "user",
+   "label": "Browser",
+   "kind": "box",
+   "icon": "laptop",
+   "width": 130.0,
+   "height": 60.0
+  },
+  {
+   "id": "cdn",
+   "label": "CDN edge",
+   "kind": "box",
+   "icon": "cdn",
+   "width": 130.0,
+   "height": 60.0
+  },
+  {
+   "id": "lb",
+   "label": "Load balancer",
+   "kind": "box",
+   "icon": "load_balancer",
+   "width": 130.0,
+   "height": 60.0
+  },
+  {
+   "id": "api",
+   "label": "API service",
+   "kind": "box",
+   "icon": "server",
+   "width": 130.0,
+   "height": 60.0
+  },
+  {
+   "id": "cache",
+   "label": "Cache",
+   "kind": "cylinder",
+   "width": 130.0,
+   "height": 60.0
+  },
+  {
+   "id": "db",
+   "label": "Orders DB",
+   "kind": "database",
+   "icon": "database",
+   "width": 130.0,
+   "height": 60.0,
+   "metadata": {
+    "engine": "PostgreSQL 16",
+    "replicas": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "user",
+   "to": "cdn",
+   "label": "HTTPS",
+   "style": "solid",
+   "arrow": "forward"
+  },
+  {
+   "from": "cdn",
+   "to": "lb",
+   "label": "cache miss",
+   "style": "solid",
+   "arrow": "forward"
+  },
+  {
+   "from": "lb",
+   "to": "api",
+   "label": "",
+   "style": "solid",
+   "arrow": "forward"
+  },
+  {
+   "from": "api",
+   "to": "cache",
+   "label": "GET",
+   "style": "dashed",
+   "arrow": "forward"
+  },
+  {
+   "from": "api",
+   "to": "db",
+   "label": "SQL",
+   "style": "solid",
+   "arrow": "forward"
+  }
+ ]
+}

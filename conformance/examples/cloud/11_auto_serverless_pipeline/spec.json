@@ -1,0 +1,89 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Serverless Pipeline",
+ "theme": "nord",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Ingress"
+  },
+  {
+   "id": "group_4",
+   "label": "Compute"
+  },
+  {
+   "id": "group_7",
+   "label": "Data"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "shape_2",
+   "label": "Client",
+   "icon": "mobile",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "label": "API Gateway",
+   "icon": "api_gateway",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "label": "Order Function",
+   "icon": "server",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "label": "Billing Function",
+   "icon": "server",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_8",
+   "label": "Event Queue",
+   "icon": "queue",
+   "group": "group_7"
+  },
+  {
+   "id": "shape_9",
+   "label": "Orders DB",
+   "icon": "database",
+   "group": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_2",
+   "to": "shape_3",
+   "label": "HTTPS"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_5",
+   "label": "invoke"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_6",
+   "label": "invoke"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_8",
+   "label": "publish"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_9",
+   "label": "write"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_6",
+   "label": "consume"
+  }
+ ]
+}

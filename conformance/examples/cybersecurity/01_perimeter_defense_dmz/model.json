@@ -1,0 +1,229 @@
+{
+ "title": "Enterprise DMZ Perimeter Defense",
+ "theme": "crimson",
+ "canvas": {
+  "width": 1040.0,
+  "height": 485.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "client",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 325.0,
+   "parent": null
+  },
+  {
+   "id": "ext_fw",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "proxy",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "waf",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 320.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 550.044921875,
+   "y": 80.0,
+   "width": 189.91015625,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "int_fw",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "app",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "db",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "client",
+   "target": "ext_fw",
+   "label": "HTTPS :443",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ext_fw",
+   "target": "proxy",
+   "label": "Clean Traffic",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "proxy",
+   "target": "waf",
+   "label": "Deep Inspect",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     290.0
+    ],
+    [
+     395.0,
+     320.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "waf",
+   "target": "int_fw",
+   "label": "Sanitized Forward",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     350.0
+    ],
+    [
+     520.0,
+     350.0
+    ],
+    [
+     520.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "int_fw",
+   "target": "app",
+   "label": "mTLS :8443",
+   "kind": "polyline",
+   "points": [
+    [
+     645.0,
+     200.0
+    ],
+    [
+     645.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "app",
+   "target": "db",
+   "label": "TCP TLS :5432",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     260.0
+    ],
+    [
+     770.0,
+     260.0
+    ],
+    [
+     770.0,
+     170.0
+    ],
+    [
+     835.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "title": "RC low-pass filter with its Bode plot",
+ "total_components": 0,
+ "total_connections": 4,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_14",
+   "source_label": "point_14",
+   "target": "point_15",
+   "target_label": "point_15",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_16",
+   "source_label": "point_16",
+   "target": "point_17",
+   "target_label": "point_17",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_40",
+   "source_label": "point_40",
+   "target": "point_41",
+   "target_label": "point_41",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_42",
+   "source_label": "point_42",
+   "target": "point_43",
+   "target_label": "point_43",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

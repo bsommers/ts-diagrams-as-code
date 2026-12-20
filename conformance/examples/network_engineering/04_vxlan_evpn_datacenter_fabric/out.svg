@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 783 395" width="1174.5" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-81A1C1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#81A1C1"/>
+    </marker>
+    <marker id="arrow-81A1C1-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#81A1C1"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#2E3440"/>
+  <g id="group_1">
+    <rect x="52.76" y="80" width="184.49" height="235" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="68.76" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Spine Layer (Underlay)</text>
+  </g>
+  <g id="group_2">
+    <rect x="287.57" y="80" width="214.86" height="235" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="303.57" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Leaf Layer (Overlay VTEPs)</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="235" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="576" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Compute Workloads</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 205 170 L 270 170 L 270 260 L 335 260" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 205 260 L 270 260 L 270 170 L 335 170" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 205 260 L 335 260" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 455 260 L 585 260" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <g class="badge">
+  <rect x="228.37" y="161" width="83.26" height="18" rx="9" fill="#434C5E" />
+  <text x="270" y="173.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">100G Underlay</text>
+</g>
+  <g class="badge">
+  <rect x="228.37" y="251" width="83.26" height="18" rx="9" fill="#434C5E" />
+  <text x="270" y="263.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">100G Underlay</text>
+</g>
+  <g class="badge">
+  <rect x="486.99" y="161" width="66.02" height="18" rx="9" fill="#434C5E" />
+  <text x="520" y="173.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">25G MLAG</text>
+</g>
+  <g class="badge">
+  <rect x="486.99" y="251" width="66.02" height="18" rx="9" fill="#434C5E" />
+  <text x="520" y="263.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">25G MLAG</text>
+</g>
+  <g id="spine1">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-switch" transform="translate(133.6, 149.8) scale(0.95)">
+  <rect x="2" y="6" width="20" height="12" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="6" y1="10" x2="13" y2="10" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="11,8 13,10 11,12" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="18" y1="14" x2="11" y2="14" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="13,12 11,14 13,16" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="145" y="186.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Spine Switch 01</text>
+  </g>
+  <g id="spine2">
+    <rect x="85" y="230" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-switch" transform="translate(133.6, 239.8) scale(0.95)">
+  <rect x="2" y="6" width="20" height="12" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="6" y1="10" x2="13" y2="10" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="11,8 13,10 11,12" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="18" y1="14" x2="11" y2="14" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="13,12 11,14 13,16" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="145" y="276.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Spine Switch 02</text>
+  </g>
+  <g id="leaf1">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-switch" transform="translate(383.6, 149.8) scale(0.95)">
+  <rect x="2" y="6" width="20" height="12" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="6" y1="10" x2="13" y2="10" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="11,8 13,10 11,12" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="18" y1="14" x2="11" y2="14" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="13,12 11,14 13,16" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="186.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Leaf 01 (VTEP A)</text>
+  </g>
+  <g id="leaf2">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-switch" transform="translate(383.6, 239.8) scale(0.95)">
+  <rect x="2" y="6" width="20" height="12" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="6" y1="10" x2="13" y2="10" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="11,8 13,10 11,12" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="18" y1="14" x2="11" y2="14" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="13,12 11,14 13,16" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="276.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Leaf 02 (VTEP B)</text>
+  </g>
+  <g id="host1">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(633.6, 149.8) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="6" cy="17" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="17" r="1" fill="#88C0D0"/>
+</g>
+    <text x="645" y="186.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Compute Host 01</text>
+  </g>
+  <g id="host2">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(633.6, 239.8) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="7" r="1" fill="#88C0D0"/>
+  <circle cx="6" cy="17" r="1" fill="#88C0D0"/>
+  <circle cx="9" cy="17" r="1" fill="#88C0D0"/>
+</g>
+    <text x="645" y="276.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Compute Host 02</text>
+  </g>
+</svg>

@@ -1,0 +1,145 @@
+{
+ "title": "Z-order",
+ "theme": "paper",
+ "canvas": {
+  "width": 720.0,
+  "height": 576.0
+ },
+ "elements": [
+  {
+   "id": "polygon_1",
+   "type": "Polygon",
+   "x": 40.0,
+   "y": 50.0,
+   "width": 390.0,
+   "height": 180.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 70.0,
+   "y": 115.0,
+   "width": 110.0,
+   "height": 46.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 290.0,
+   "y": 115.0,
+   "width": 110.0,
+   "height": 46.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 560.0,
+   "y": 126.0,
+   "width": 120.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 480.0,
+   "y": 70.0,
+   "width": 120.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 520.0,
+   "y": 98.0,
+   "width": 120.0,
+   "height": 70.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 190.0,
+   "y": 300.0,
+   "width": 60.0,
+   "height": 150.0,
+   "parent": null
+  },
+  {
+   "id": "point_8",
+   "type": "Junction",
+   "x": 70.0,
+   "y": 375.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "point_9",
+   "type": "Junction",
+   "x": 400.0,
+   "y": 375.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_10",
+   "type": "Text",
+   "x": 70.0,
+   "y": 465.0,
+   "width": 194.13818359375,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "caption_11",
+   "type": "Caption",
+   "x": 163.975341796875,
+   "y": 506.75,
+   "width": 392.04931640625,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     180.0,
+     138.0
+    ],
+    [
+     290.0,
+     138.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "point_8",
+   "target": "point_9",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     70.0,
+     375.0
+    ],
+    [
+     400.0,
+     375.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

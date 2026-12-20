@@ -1,0 +1,128 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Ingestion to BI",
+ "theme": "pastel_light",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "SaaS API",
+   "icon": "cloud"
+  },
+  {
+   "id": "shape_2",
+   "label": "Orders DB",
+   "kind": "cylinder"
+  },
+  {
+   "id": "shape_3",
+   "label": "Partner SFTP drop",
+   "icon": "document"
+  },
+  {
+   "id": "shape_4",
+   "label": "Managed Connector",
+   "icon": "workflow"
+  },
+  {
+   "id": "shape_5",
+   "label": "CDC Connector",
+   "icon": "workflow"
+  },
+  {
+   "id": "shape_6",
+   "label": "Batch Loader",
+   "icon": "workflow"
+  },
+  {
+   "id": "shape_7",
+   "label": "Raw Zone (object store)",
+   "icon": "storage"
+  },
+  {
+   "id": "shape_8",
+   "label": "Warehouse",
+   "kind": "cylinder"
+  },
+  {
+   "id": "shape_9",
+   "label": "dbt Transformations",
+   "icon": "workflow"
+  },
+  {
+   "id": "shape_10",
+   "label": "Marts",
+   "kind": "cylinder"
+  },
+  {
+   "id": "shape_11",
+   "label": "Semantic Layer",
+   "icon": "analytics"
+  },
+  {
+   "id": "shape_12",
+   "label": "BI Dashboards",
+   "icon": "dashboard"
+  },
+  {
+   "id": "shape_13",
+   "label": "Analyst Notebooks",
+   "icon": "laptop"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_4",
+   "label": "REST"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_5",
+   "label": "log stream"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_6",
+   "label": "CSV"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_7"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_7"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_7"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_8",
+   "label": "COPY INTO"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_9"
+  },
+  {
+   "from": "shape_9",
+   "to": "shape_10",
+   "label": "models"
+  },
+  {
+   "from": "shape_10",
+   "to": "shape_11"
+  },
+  {
+   "from": "shape_11",
+   "to": "shape_12"
+  },
+  {
+   "from": "shape_10",
+   "to": "shape_13",
+   "label": "SQL"
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "title": "Syllogisms as Euler diagrams",
+ "theme": "paper",
+ "canvas": {
+  "width": 960.0,
+  "height": 547.0
+ },
+ "elements": [
+  {
+   "id": "path_1",
+   "type": "Path",
+   "x": 86.0,
+   "y": 116.0,
+   "width": 168.0,
+   "height": 168.0,
+   "parent": null
+  },
+  {
+   "id": "path_2",
+   "type": "Path",
+   "x": 114.0,
+   "y": 158.0,
+   "width": 112.0,
+   "height": 112.0,
+   "parent": null
+  },
+  {
+   "id": "path_3",
+   "type": "Path",
+   "x": 142.0,
+   "y": 198.0,
+   "width": 56.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "text_4",
+   "type": "Text",
+   "x": 165.448,
+   "y": 124.0,
+   "width": 9.104000000000001,
+   "height": 20.0,
+   "parent": null
+  },
+  {
+   "id": "text_5",
+   "type": "Text",
+   "x": 163.048,
+   "y": 160.0,
+   "width": 13.904,
+   "height": 20.0,
+   "parent": null
+  },
+  {
+   "id": "text_6",
+   "type": "Text",
+   "x": 165.728,
+   "y": 216.0,
+   "width": 8.544,
+   "height": 20.0,
+   "parent": null
+  },
+  {
+   "id": "text_7",
+   "type": "Text",
+   "x": 116.70361328125,
+   "y": 35.25,
+   "width": 106.5927734375,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 70.0,
+   "y": 316.25,
+   "width": 71.4835625,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_9",
+   "type": "Text",
+   "x": 70.0,
+   "y": 340.25,
+   "width": 70.9935625,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "polyline_10",
+   "type": "Polyline",
+   "x": 60.0,
+   "y": 365.0,
+   "width": 220.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 70.0,
+   "y": 374.25,
+   "width": 86.25547656250001,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "path_12",
+   "type": "Path",
+   "x": 366.0,
+   "y": 148.0,
+   "width": 104.0,
+   "height": 104.0,
+   "parent": null
+  },
+  {
+   "id": "path_13",
+   "type": "Path",
+   "x": 482.0,
+   "y": 144.0,
+   "width": 112.0,
+   "height": 112.0,
+   "parent": null
+  },
+  {
+   "id": "path_14",
+   "type": "Path",
+   "x": 512.0,
+   "y": 186.0,
+   "width": 52.0,
+   "height": 52.0,
+   "parent": null
+  },
+  {
+   "id": "text_15",
+   "type": "Text",
+   "x": 413.448,
+   "y": 190.0,
+   "width": 9.104000000000001,
+   "height": 20.0,
+   "parent": null
+  },
+  {
+   "id": "text_16",
+   "type": "Text",
+   "x": 531.048,
+   "y": 152.0,
+   "width": 13.904,
+   "height": 20.0,
+   "parent": null
+  },
+  {
+   "id": "text_17",
+   "type": "Text",
+   "x": 533.728,
+   "y": 202.0,
+   "width": 8.544,
+   "height": 20.0,
+   "parent": null
+  },
+  {
+   "id": "text_18",
+   "type": "Text",
+   "x": 425.15185546875,
+   "y": 35.25,
+   "width": 109.6962890625,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_19",
+   "type": "Text",
+   "x": 380.0,
+   "y": 316.25,
+   "width": 63.6974296875,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_20",
+   "type": "Text",
+   "x": 380.0,
+   "y": 340.25,
+   "width": 70.9935625,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "polyline_21",
+   "type": "Polyline",
+   "x": 370.0,
+   "y": 365.0,
+   "width": 220.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_22",
+   "type": "Text",
+   "x": 380.0,
+   "y": 374.25,
+   "width": 77.69688281250001,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "path_23",
+   "type": "Path",
+   "x": 698.0,
+   "y": 114.0,
+   "width": 172.0,
+   "height": 172.0,
+   "parent": null
+  },
+  {
+   "id": "path_24",
+   "type": "Path",
+   "x": 714.0,
+   "y": 150.0,
+   "width": 100.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "path_25",
+   "type": "Path",
+   "x": 788.0,
+   "y": 152.0,
+   "width": 96.0,
+   "height": 96.0,
+   "parent": null
+  },
+  {
+   "id": "text_26",
+   "type": "Text",
+   "x": 779.448,
+   "y": 120.0,
+   "width": 9.104000000000001,
+   "height": 20.0,
+   "parent": null
+  },
+  {
+   "id": "text_27",
+   "type": "Text",
+   "x": 729.048,
+   "y": 190.0,
+   "width": 13.904,
+   "height": 20.0,
+   "parent": null
+  },
+  {
+   "id": "text_28",
+   "type": "Text",
+   "x": 875.728,
+   "y": 134.0,
+   "width": 8.544,
+   "height": 20.0,
+   "parent": null
+  },
+  {
+   "id": "text_29",
+   "type": "Text",
+   "x": 790.92,
+   "y": 182.5,
+   "width": 20.16,
+   "height": 35.0,
+   "parent": null
+  },
+  {
+   "id": "text_30",
+   "type": "Text",
+   "x": 753.04833984375,
+   "y": 35.25,
+   "width": 73.9033203125,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_31",
+   "type": "Text",
+   "x": 690.0,
+   "y": 316.25,
+   "width": 71.4835625,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_32",
+   "type": "Text",
+   "x": 690.0,
+   "y": 340.25,
+   "width": 92.007234375,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "polyline_33",
+   "type": "Polyline",
+   "x": 680.0,
+   "y": 365.0,
+   "width": 220.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_34",
+   "type": "Text",
+   "x": 690.0,
+   "y": 374.25,
+   "width": 106.48301562500001,
+   "height": 17.5,
+   "parent": null
+  },
+  {
+   "id": "text_35",
+   "type": "Text",
+   "x": 60.0,
+   "y": 450.0,
+   "width": 450.216796875,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "caption_36",
+   "type": "Caption",
+   "x": 140.203125,
+   "y": 493.0,
+   "width": 679.59375,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

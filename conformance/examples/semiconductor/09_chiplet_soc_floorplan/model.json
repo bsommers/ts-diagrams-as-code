@@ -1,0 +1,304 @@
+{
+ "title": "Chiplet SoC floorplan with UCIe links (schematic, not to scale)",
+ "theme": "paper",
+ "canvas": {
+  "width": 940.0,
+  "height": 797.0
+ },
+ "elements": [
+  {
+   "id": "polygon_1",
+   "type": "Polygon",
+   "x": 40.0,
+   "y": 70.0,
+   "width": 860.0,
+   "height": 530.0,
+   "parent": null
+  },
+  {
+   "id": "text_2",
+   "type": "Text",
+   "x": 54.0,
+   "y": 80.0,
+   "width": 162.755859375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 70.0,
+   "y": 130.0,
+   "width": 100.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 70.0,
+   "y": 250.0,
+   "width": 100.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 770.0,
+   "y": 130.0,
+   "width": 100.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 770.0,
+   "y": 250.0,
+   "width": 100.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 230.0,
+   "y": 120.0,
+   "width": 190.0,
+   "height": 230.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 500.0,
+   "y": 120.0,
+   "width": 190.0,
+   "height": 230.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 320.0,
+   "y": 440.0,
+   "width": 280.0,
+   "height": 110.0,
+   "parent": null
+  },
+  {
+   "id": "point_10",
+   "type": "Junction",
+   "x": 460.0,
+   "y": 640.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 207.611328125,
+   "y": 665.0,
+   "width": 524.77734375,
+   "height": 14.375,
+   "parent": null
+  },
+  {
+   "id": "caption_12",
+   "type": "Caption",
+   "x": 198.455322265625,
+   "y": 707.375,
+   "width": 543.08935546875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_3",
+   "target": "shape_7",
+   "label": "HBM PHY",
+   "kind": "polyline",
+   "points": [
+    [
+     170.0,
+     180.0
+    ],
+    [
+     200.0,
+     180.0
+    ],
+    [
+     200.0,
+     180.03
+    ],
+    [
+     230.0,
+     180.03
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     170.0,
+     300.0
+    ],
+    [
+     200.0,
+     300.0
+    ],
+    [
+     200.0,
+     300.09000000000003
+    ],
+    [
+     230.0,
+     300.09000000000003
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_5",
+   "label": "HBM PHY",
+   "kind": "polyline",
+   "points": [
+    [
+     690.0,
+     180.03
+    ],
+    [
+     730.0,
+     180.03
+    ],
+    [
+     730.0,
+     180.0
+    ],
+    [
+     770.0,
+     180.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_6",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     690.0,
+     300.09000000000003
+    ],
+    [
+     730.0,
+     300.09000000000003
+    ],
+    [
+     730.0,
+     300.0
+    ],
+    [
+     770.0,
+     300.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "UCIe",
+   "kind": "polyline",
+   "points": [
+    [
+     420.0,
+     235.0
+    ],
+    [
+     500.0,
+     235.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_9",
+   "label": "UCIe",
+   "kind": "polyline",
+   "points": [
+    [
+     363.0,
+     350.0
+    ],
+    [
+     363.0,
+     395.0
+    ],
+    [
+     390.0,
+     395.0
+    ],
+    [
+     390.0,
+     440.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_9",
+   "label": "UCIe",
+   "kind": "polyline",
+   "points": [
+    [
+     557.0,
+     350.0
+    ],
+    [
+     557.0,
+     395.0
+    ],
+    [
+     530.0,
+     395.0
+    ],
+    [
+     530.0,
+     440.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "point_10",
+   "label": "PCIe / CXL / DDR / Ethernet",
+   "kind": "polyline",
+   "points": [
+    [
+     460.0,
+     550.0
+    ],
+    [
+     460.0,
+     640.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

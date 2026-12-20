@@ -1,0 +1,111 @@
+{
+ "title": "Mass-Balance Blocks with Stream Table",
+ "total_components": 3,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Mixer** M-101",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "**Reactor** R-101\nX = 25% per pass",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Separator** V-101\nsharp split",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**Mixer** M-101",
+   "target": "shape_2",
+   "target_label": "**Reactor** R-101\nX = 25% per pass",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1A1A1A",
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Reactor** R-101\nX = 25% per pass",
+   "target": "shape_3",
+   "target_label": "**Separator** V-101\nsharp split",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1A1A1A",
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_4",
+   "source_label": "point_4",
+   "target": "point_5",
+   "target_label": "point_5",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1A1A1A",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_6",
+   "source_label": "point_6",
+   "target": "point_7",
+   "target_label": "point_7",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1A1A1A",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_8",
+   "source_label": "point_8",
+   "target": "point_9",
+   "target_label": "point_9",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1A1A1A",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

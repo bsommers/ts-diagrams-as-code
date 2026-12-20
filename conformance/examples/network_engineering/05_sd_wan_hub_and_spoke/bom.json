@@ -1,0 +1,162 @@
+{
+ "title": "Enterprise SD-WAN Hub-and-Spoke Topology",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "vmanage",
+   "label": "SD-WAN Orchestrator",
+   "kind": "box",
+   "group": "SD-WAN Control Plane",
+   "metadata": {
+    "role": "vManage NMS"
+   }
+  },
+  {
+   "id": "vsmart",
+   "label": "SD-WAN Route Controller",
+   "kind": "box",
+   "group": "SD-WAN Control Plane",
+   "metadata": {
+    "protocol": "OMP Policy"
+   }
+  },
+  {
+   "id": "hub",
+   "label": "Headquarters Hub Router",
+   "kind": "box",
+   "group": "Headquarters Hub",
+   "metadata": {
+    "throughput": "10 Gbps IPsec"
+   }
+  },
+  {
+   "id": "branch1",
+   "label": "Branch 01 Appliance",
+   "kind": "box",
+   "group": "Remote Branch Sites",
+   "metadata": {
+    "uplink": "Broadband + LTE"
+   }
+  },
+  {
+   "id": "branch2",
+   "label": "Branch 02 Appliance",
+   "kind": "box",
+   "group": "Remote Branch Sites",
+   "metadata": {
+    "uplink": "Dual Fiber Broadband"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "vsmart",
+   "source_label": "SD-WAN Route Controller",
+   "target": "hub",
+   "target_label": "Headquarters Hub Router",
+   "protocol": "OMP Routing",
+   "label": "OMP Routing",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vsmart",
+   "source_label": "SD-WAN Route Controller",
+   "target": "branch1",
+   "target_label": "Branch 01 Appliance",
+   "protocol": "OMP Policy",
+   "label": "OMP Policy",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "vsmart",
+   "source_label": "SD-WAN Route Controller",
+   "target": "branch2",
+   "target_label": "Branch 02 Appliance",
+   "protocol": "OMP Policy",
+   "label": "OMP Policy",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hub",
+   "source_label": "Headquarters Hub Router",
+   "target": "branch1",
+   "target_label": "Branch 01 Appliance",
+   "protocol": "IPsec Tunnel",
+   "label": "IPsec Tunnel",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "hub",
+   "source_label": "Headquarters Hub Router",
+   "target": "branch2",
+   "target_label": "Branch 02 Appliance",
+   "protocol": "IPsec Tunnel",
+   "label": "IPsec Tunnel",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "SD-WAN Control Plane",
+   "children": [
+    "vmanage",
+    "vsmart"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Headquarters Hub",
+   "children": [
+    "hub"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Remote Branch Sites",
+   "children": [
+    "branch1",
+    "branch2"
+   ],
+   "metadata": {}
+  }
+ ]
+}

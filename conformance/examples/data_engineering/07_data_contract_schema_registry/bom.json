@@ -1,0 +1,241 @@
+{
+ "title": "Data Contract and Schema Registry Flow",
+ "total_components": 9,
+ "total_connections": 9,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**Contract in git**\norders.v3.yaml, owner, SLA",
+   "kind": "box",
+   "group": "Design time (pull request)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**CI contract check**\nBACKWARD compatible?",
+   "kind": "diamond",
+   "group": "Design time (pull request)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**Schema Registry**\nsubject orders-value, v3 = ID 42",
+   "kind": "box",
+   "group": "Design time (pull request)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Producer\norders-service",
+   "kind": "box",
+   "group": "Run time (Kafka)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Avro serializer\nwrites magic byte + ID 42",
+   "kind": "box",
+   "group": "Run time (Kafka)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Topic: orders",
+   "kind": "box",
+   "group": "Run time (Kafka)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Avro deserializer\ncaches ID 42",
+   "kind": "box",
+   "group": "Run time (Kafka)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "Consumer\nwarehouse sink",
+   "kind": "box",
+   "group": "Run time (Kafka)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "Dead-letter topic\nschema violations",
+   "kind": "box",
+   "group": "Run time (Kafka)",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "**Contract in git**\norders.v3.yaml, owner, SLA",
+   "target": "shape_3",
+   "target_label": "**CI contract check**\nBACKWARD compatible?",
+   "protocol": "PR",
+   "label": "PR",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**CI contract check**\nBACKWARD compatible?",
+   "target": "shape_4",
+   "target_label": "**Schema Registry**\nsubject orders-value, v3 = ID 42",
+   "protocol": "register on merge",
+   "label": "register on merge",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Producer\norders-service",
+   "target": "shape_7",
+   "target_label": "Avro serializer\nwrites magic byte + ID 42",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Avro serializer\nwrites magic byte + ID 42",
+   "target": "shape_8",
+   "target_label": "Topic: orders",
+   "protocol": "ID + payload",
+   "label": "ID + payload",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Topic: orders",
+   "target": "shape_9",
+   "target_label": "Avro deserializer\ncaches ID 42",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "Avro deserializer\ncaches ID 42",
+   "target": "shape_10",
+   "target_label": "Consumer\nwarehouse sink",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_9",
+   "source_label": "Avro deserializer\ncaches ID 42",
+   "target": "shape_11",
+   "target_label": "Dead-letter topic\nschema violations",
+   "protocol": "fails validation",
+   "label": "fails validation",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Schema Registry**\nsubject orders-value, v3 = ID 42",
+   "target": "shape_9",
+   "target_label": "Avro deserializer\ncaches ID 42",
+   "protocol": "get ID 42 (first use)",
+   "label": "get ID 42 (first use)",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Avro serializer\nwrites magic byte + ID 42",
+   "target": "shape_4",
+   "target_label": "**Schema Registry**\nsubject orders-value, v3 = ID 42",
+   "protocol": "register / look up",
+   "label": "register / look up",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_1",
+   "label": "Design time (pull request)",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_5",
+   "label": "Run time (Kafka)",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8",
+    "shape_9",
+    "shape_10",
+    "shape_11"
+   ],
+   "metadata": {}
+  }
+ ]
+}

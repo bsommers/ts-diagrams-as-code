@@ -1,0 +1,374 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 968 542" width="1452" height="813">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7287FD"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#7287FD"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#EFF1F5"/>
+  <g id="polygon_1">
+    <path d="M 40 40 L 320 40 L 320 402 L 40 402 Z" fill="#F7F8FA" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_37">
+    <path d="M 344 40 L 624 40 L 624 402 L 344 402 Z" fill="#F7F8FA" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_73">
+    <path d="M 648 40 L 928 40 L 928 402 L 648 402 Z" fill="#F7F8FA" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_2">
+    <path d="M 40 40 L 320 40 L 320 94 L 40 94 Z" fill="#2E8B57" />
+  </g>
+  <g id="polygon_38">
+    <path d="M 344 40 L 624 40 L 624 94 L 344 94 Z" fill="#9A7209" />
+  </g>
+  <g id="polygon_74">
+    <path d="M 648 40 L 928 40 L 928 94 L 648 94 Z" fill="#6B7280" />
+  </g>
+  <g id="text_3">
+    <text x="54" y="63.5" xml:space="preserve" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" textLength="39.1" lengthAdjust="spacingAndGlyphs">NOW</text>
+    <text x="93.1" y="63.5" xml:space="preserve" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" textLength="28.45" lengthAdjust="spacingAndGlyphs">  (4)</text>
+  </g>
+  <g id="text_4">
+    <text x="54" y="83.13" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="start">In flight, committed</text>
+  </g>
+  <g id="polygon_5">
+    <path d="M 52 106 L 308 106 L 308 168 L 52 168 Z" fill="#DCE8F5" stroke="#4F81BD" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_7">
+    <text x="68" y="132.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">Guided onboarding checklist</text>
+  </g>
+  <g id="text_8">
+    <text x="68" y="155.78" fill="#4F81BD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Grow activation</text>
+  </g>
+  <g id="text_12">
+    <text x="235.09" y="155.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">high</text>
+  </g>
+  <g id="polygon_13">
+    <path d="M 52 180 L 308 180 L 308 242 L 52 242 Z" fill="#DDF0E4" stroke="#2E8B57" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_15">
+    <text x="68" y="206.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">Zero-downtime schema migrations</text>
+  </g>
+  <g id="text_16">
+    <text x="68" y="229.78" fill="#2E8B57" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Platform reliability</text>
+  </g>
+  <g id="text_20">
+    <text x="235.09" y="229.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">high</text>
+  </g>
+  <g id="polygon_21">
+    <path d="M 52 254 L 308 254 L 308 316 L 52 316 Z" fill="#EBDDF3" stroke="#8E44AD" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_23">
+    <text x="68" y="280.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">SSO with SAML and OIDC</text>
+  </g>
+  <g id="text_24">
+    <text x="68" y="303.78" fill="#8E44AD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Security and trust</text>
+  </g>
+  <g id="text_28">
+    <text x="235.09" y="303.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">high</text>
+  </g>
+  <g id="polygon_29">
+    <path d="M 52 328 L 308 328 L 308 390 L 52 390 Z" fill="#F7EBCB" stroke="#B8860B" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_31">
+    <text x="68" y="354.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">Usage-based billing meter</text>
+  </g>
+  <g id="text_32">
+    <text x="68" y="377.78" fill="#B8860B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Expand revenue</text>
+  </g>
+  <g id="text_36">
+    <text x="218.43" y="377.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">medium</text>
+  </g>
+  <g id="text_39">
+    <text x="358" y="63.5" xml:space="preserve" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" textLength="42.67" lengthAdjust="spacingAndGlyphs">NEXT</text>
+    <text x="400.67" y="63.5" xml:space="preserve" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" textLength="28.45" lengthAdjust="spacingAndGlyphs">  (4)</text>
+  </g>
+  <g id="text_40">
+    <text x="358" y="83.13" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="start">Shaped, not started</text>
+  </g>
+  <g id="polygon_41">
+    <path d="M 356 106 L 612 106 L 612 168 L 356 168 Z" fill="#DCE8F5" stroke="#4F81BD" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_43">
+    <text x="372" y="132.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">In-app templates gallery</text>
+  </g>
+  <g id="text_44">
+    <text x="372" y="155.78" fill="#4F81BD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Grow activation</text>
+  </g>
+  <g id="text_48">
+    <text x="522.43" y="155.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">medium</text>
+  </g>
+  <g id="polygon_49">
+    <path d="M 356 180 L 612 180 L 612 242 L 356 242 Z" fill="#DDF0E4" stroke="#2E8B57" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_51">
+    <text x="372" y="206.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">Multi-region failover</text>
+  </g>
+  <g id="text_52">
+    <text x="372" y="229.78" fill="#2E8B57" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Platform reliability</text>
+  </g>
+  <g id="text_56">
+    <text x="522.43" y="229.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">medium</text>
+  </g>
+  <g id="polygon_57">
+    <path d="M 356 254 L 612 254 L 612 316 L 356 316 Z" fill="#EBDDF3" stroke="#8E44AD" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_59">
+    <text x="372" y="280.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">Audit log export API</text>
+  </g>
+  <g id="text_60">
+    <text x="372" y="303.78" fill="#8E44AD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Security and trust</text>
+  </g>
+  <g id="text_64">
+    <text x="522.43" y="303.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">medium</text>
+  </g>
+  <g id="polygon_65">
+    <path d="M 356 328 L 612 328 L 612 390 L 356 390 Z" fill="#F7EBCB" stroke="#B8860B" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_67">
+    <text x="372" y="354.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">Team plan with seat management</text>
+  </g>
+  <g id="text_68">
+    <text x="372" y="377.78" fill="#B8860B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Expand revenue</text>
+  </g>
+  <g id="text_72">
+    <text x="522.43" y="377.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">medium</text>
+  </g>
+  <g id="text_75">
+    <text x="662" y="63.5" xml:space="preserve" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" textLength="53.33" lengthAdjust="spacingAndGlyphs">LATER</text>
+    <text x="715.33" y="63.5" xml:space="preserve" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" textLength="28.45" lengthAdjust="spacingAndGlyphs">  (3)</text>
+  </g>
+  <g id="text_76">
+    <text x="662" y="83.13" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="start">Direction, may change</text>
+  </g>
+  <g id="polygon_77">
+    <path d="M 660 106 L 916 106 L 916 168 L 660 168 Z" fill="#DCE8F5" stroke="#4F81BD" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_79">
+    <text x="676" y="132.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">Workspace analytics</text>
+  </g>
+  <g id="text_80">
+    <text x="676" y="155.78" fill="#4F81BD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Grow activation</text>
+  </g>
+  <g id="text_84">
+    <text x="847" y="155.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">low</text>
+  </g>
+  <g id="polygon_85">
+    <path d="M 660 180 L 916 180 L 916 242 L 660 242 Z" fill="#EBDDF3" stroke="#8E44AD" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_87">
+    <text x="676" y="206.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">Self-serve data residency</text>
+  </g>
+  <g id="text_88">
+    <text x="676" y="229.78" fill="#8E44AD" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Security and trust</text>
+  </g>
+  <g id="text_92">
+    <text x="847" y="229.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">low</text>
+  </g>
+  <g id="polygon_93">
+    <path d="M 660 254 L 916 254 L 916 316 L 660 316 Z" fill="#F7EBCB" stroke="#B8860B" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="text_95">
+    <text x="676" y="280.47" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" text-anchor="start">Partner marketplace</text>
+  </g>
+  <g id="text_96">
+    <text x="676" y="303.78" fill="#B8860B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Expand revenue</text>
+  </g>
+  <g id="text_100">
+    <text x="847" y="303.44" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" text-anchor="start">low</text>
+  </g>
+  <g id="text_102">
+    <text x="64" y="428.13" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="start">Grow activation (3)</text>
+  </g>
+  <g id="text_104">
+    <text x="216.7" y="428.13" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="start">Platform reliability (2)</text>
+  </g>
+  <g id="text_106">
+    <text x="381.39" y="428.13" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="start">Expand revenue (3)</text>
+  </g>
+  <g id="text_108">
+    <text x="538.79" y="428.13" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" text-anchor="start">Security and trust (3)</text>
+  </g>
+  <g id="text_109">
+    <text x="40" y="451.78" fill="#4B5563" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="start">Confidence pips: 3 = high, 2 = medium, 1 = low</text>
+  </g>
+  <g id="caption_110">
+    <text x="86.52" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="9.16" lengthAdjust="spacingAndGlyphs">F</text>
+    <text x="95.69" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" font-weight="700" textLength="38" lengthAdjust="spacingAndGlyphs">IGURE</text>
+    <text x="133.69" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="17.5" lengthAdjust="spacingAndGlyphs"> 4:</text>
+    <text x="151.2" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="15" lengthAdjust="spacingAndGlyphs"> N</text>
+    <text x="166.2" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="20.66" lengthAdjust="spacingAndGlyphs">OW</text>
+    <text x="186.86" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="12.5" lengthAdjust="spacingAndGlyphs"> / </text>
+    <text x="199.36" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="32" lengthAdjust="spacingAndGlyphs">NEXT</text>
+    <text x="231.36" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="12.5" lengthAdjust="spacingAndGlyphs"> / </text>
+    <text x="243.86" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="38.68" lengthAdjust="spacingAndGlyphs">LATER</text>
+    <text x="282.54" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="286.71" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="60.67" lengthAdjust="spacingAndGlyphs">ROADMAP</text>
+    <text x="347.38" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="29.19" lengthAdjust="spacingAndGlyphs">: 11 </text>
+    <text x="376.57" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="68.68" lengthAdjust="spacingAndGlyphs">INITIATIVES</text>
+    <text x="445.25" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="449.42" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="50.68" lengthAdjust="spacingAndGlyphs">ACROSS</text>
+    <text x="500.09" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="16.68" lengthAdjust="spacingAndGlyphs"> 4 </text>
+    <text x="516.77" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="74.68" lengthAdjust="spacingAndGlyphs">OBJECTIVES</text>
+    <text x="591.45" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="20.84" lengthAdjust="spacingAndGlyphs">; 3 </text>
+    <text x="612.3" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="16.66" lengthAdjust="spacingAndGlyphs">OF</text>
+    <text x="628.96" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="16.68" lengthAdjust="spacingAndGlyphs"> 3 </text>
+    <text x="645.64" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="30" lengthAdjust="spacingAndGlyphs">HIGH</text>
+    <text x="675.64" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="5" lengthAdjust="spacingAndGlyphs">-</text>
+    <text x="680.64" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="79.34" lengthAdjust="spacingAndGlyphs">CONFIDENCE</text>
+    <text x="759.97" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="764.14" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="36.67" lengthAdjust="spacingAndGlyphs">ITEMS</text>
+    <text x="800.81" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="804.97" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24.67" lengthAdjust="spacingAndGlyphs">ARE</text>
+    <text x="829.65" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="833.82" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="12" lengthAdjust="spacingAndGlyphs">IN</text>
+    <text x="845.82" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="15" lengthAdjust="spacingAndGlyphs"> N</text>
+    <text x="860.82" y="497.41" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="20.66" lengthAdjust="spacingAndGlyphs">OW</text>
+  </g>
+  <g id="polygon_6">
+    <path d="M 52 106 L 58 106 L 58 168 L 52 168 Z" fill="#4F81BD" />
+  </g>
+  <g id="polygon_9">
+    <path d="M 262 148 L 270 148 L 270 156 L 262 156 Z" fill="#4F81BD" stroke="#4F81BD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_10">
+    <path d="M 274 148 L 282 148 L 282 156 L 274 156 Z" fill="#4F81BD" stroke="#4F81BD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_11">
+    <path d="M 286 148 L 294 148 L 294 156 L 286 156 Z" fill="#4F81BD" stroke="#4F81BD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_14">
+    <path d="M 52 180 L 58 180 L 58 242 L 52 242 Z" fill="#2E8B57" />
+  </g>
+  <g id="polygon_17">
+    <path d="M 262 222 L 270 222 L 270 230 L 262 230 Z" fill="#2E8B57" stroke="#2E8B57" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_18">
+    <path d="M 274 222 L 282 222 L 282 230 L 274 230 Z" fill="#2E8B57" stroke="#2E8B57" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_19">
+    <path d="M 286 222 L 294 222 L 294 230 L 286 230 Z" fill="#2E8B57" stroke="#2E8B57" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_22">
+    <path d="M 52 254 L 58 254 L 58 316 L 52 316 Z" fill="#8E44AD" />
+  </g>
+  <g id="polygon_25">
+    <path d="M 262 296 L 270 296 L 270 304 L 262 304 Z" fill="#8E44AD" stroke="#8E44AD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_26">
+    <path d="M 274 296 L 282 296 L 282 304 L 274 304 Z" fill="#8E44AD" stroke="#8E44AD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_27">
+    <path d="M 286 296 L 294 296 L 294 304 L 286 304 Z" fill="#8E44AD" stroke="#8E44AD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_30">
+    <path d="M 52 328 L 58 328 L 58 390 L 52 390 Z" fill="#B8860B" />
+  </g>
+  <g id="polygon_33">
+    <path d="M 262 370 L 270 370 L 270 378 L 262 378 Z" fill="#B8860B" stroke="#B8860B" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_34">
+    <path d="M 274 370 L 282 370 L 282 378 L 274 378 Z" fill="#B8860B" stroke="#B8860B" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_35">
+    <path d="M 286 370 L 294 370 L 294 378 L 286 378 Z" fill="#FFFFFF" stroke="#B8860B" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_42">
+    <path d="M 356 106 L 362 106 L 362 168 L 356 168 Z" fill="#4F81BD" />
+  </g>
+  <g id="polygon_45">
+    <path d="M 566 148 L 574 148 L 574 156 L 566 156 Z" fill="#4F81BD" stroke="#4F81BD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_46">
+    <path d="M 578 148 L 586 148 L 586 156 L 578 156 Z" fill="#4F81BD" stroke="#4F81BD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_47">
+    <path d="M 590 148 L 598 148 L 598 156 L 590 156 Z" fill="#FFFFFF" stroke="#4F81BD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_50">
+    <path d="M 356 180 L 362 180 L 362 242 L 356 242 Z" fill="#2E8B57" />
+  </g>
+  <g id="polygon_53">
+    <path d="M 566 222 L 574 222 L 574 230 L 566 230 Z" fill="#2E8B57" stroke="#2E8B57" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_54">
+    <path d="M 578 222 L 586 222 L 586 230 L 578 230 Z" fill="#2E8B57" stroke="#2E8B57" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_55">
+    <path d="M 590 222 L 598 222 L 598 230 L 590 230 Z" fill="#FFFFFF" stroke="#2E8B57" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_58">
+    <path d="M 356 254 L 362 254 L 362 316 L 356 316 Z" fill="#8E44AD" />
+  </g>
+  <g id="polygon_61">
+    <path d="M 566 296 L 574 296 L 574 304 L 566 304 Z" fill="#8E44AD" stroke="#8E44AD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_62">
+    <path d="M 578 296 L 586 296 L 586 304 L 578 304 Z" fill="#8E44AD" stroke="#8E44AD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_63">
+    <path d="M 590 296 L 598 296 L 598 304 L 590 304 Z" fill="#FFFFFF" stroke="#8E44AD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_66">
+    <path d="M 356 328 L 362 328 L 362 390 L 356 390 Z" fill="#B8860B" />
+  </g>
+  <g id="polygon_69">
+    <path d="M 566 370 L 574 370 L 574 378 L 566 378 Z" fill="#B8860B" stroke="#B8860B" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_70">
+    <path d="M 578 370 L 586 370 L 586 378 L 578 378 Z" fill="#B8860B" stroke="#B8860B" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_71">
+    <path d="M 590 370 L 598 370 L 598 378 L 590 378 Z" fill="#FFFFFF" stroke="#B8860B" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_78">
+    <path d="M 660 106 L 666 106 L 666 168 L 660 168 Z" fill="#4F81BD" />
+  </g>
+  <g id="polygon_81">
+    <path d="M 870 148 L 878 148 L 878 156 L 870 156 Z" fill="#4F81BD" stroke="#4F81BD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_82">
+    <path d="M 882 148 L 890 148 L 890 156 L 882 156 Z" fill="#FFFFFF" stroke="#4F81BD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_83">
+    <path d="M 894 148 L 902 148 L 902 156 L 894 156 Z" fill="#FFFFFF" stroke="#4F81BD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_86">
+    <path d="M 660 180 L 666 180 L 666 242 L 660 242 Z" fill="#8E44AD" />
+  </g>
+  <g id="polygon_89">
+    <path d="M 870 222 L 878 222 L 878 230 L 870 230 Z" fill="#8E44AD" stroke="#8E44AD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_90">
+    <path d="M 882 222 L 890 222 L 890 230 L 882 230 Z" fill="#FFFFFF" stroke="#8E44AD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_91">
+    <path d="M 894 222 L 902 222 L 902 230 L 894 230 Z" fill="#FFFFFF" stroke="#8E44AD" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_94">
+    <path d="M 660 254 L 666 254 L 666 316 L 660 316 Z" fill="#B8860B" />
+  </g>
+  <g id="polygon_97">
+    <path d="M 870 296 L 878 296 L 878 304 L 870 304 Z" fill="#B8860B" stroke="#B8860B" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_98">
+    <path d="M 882 296 L 890 296 L 890 304 L 882 304 Z" fill="#FFFFFF" stroke="#B8860B" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_99">
+    <path d="M 894 296 L 902 296 L 902 304 L 894 304 Z" fill="#FFFFFF" stroke="#B8860B" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_101">
+    <path d="M 40 418 L 56 418 L 56 430 L 40 430 Z" fill="#DCE8F5" stroke="#4F81BD" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_103">
+    <path d="M 192.7 418 L 208.7 418 L 208.7 430 L 192.7 430 Z" fill="#DDF0E4" stroke="#2E8B57" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_105">
+    <path d="M 357.39 418 L 373.39 418 L 373.39 430 L 357.39 430 Z" fill="#F7EBCB" stroke="#B8860B" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_107">
+    <path d="M 514.79 418 L 530.79 418 L 530.79 430 L 514.79 430 Z" fill="#EBDDF3" stroke="#8E44AD" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+</svg>

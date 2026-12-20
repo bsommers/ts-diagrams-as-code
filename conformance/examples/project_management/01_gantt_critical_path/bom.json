@@ -1,0 +1,294 @@
+{
+ "title": "Launch plan Gantt chart",
+ "total_components": 0,
+ "total_connections": 15,
+ "items": [],
+ "connections": [
+  {
+   "source": "research-finish",
+   "source_label": "research-finish",
+   "target": "arch-start",
+   "target_label": "arch-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": false
+   }
+  },
+  {
+   "source": "arch-finish",
+   "source_label": "arch-finish",
+   "target": "signoff-start",
+   "target_label": "signoff-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": false
+   }
+  },
+  {
+   "source": "signoff-finish",
+   "source_label": "signoff-finish",
+   "target": "ui-start",
+   "target_label": "ui-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": false
+   }
+  },
+  {
+   "source": "signoff-finish",
+   "source_label": "signoff-finish",
+   "target": "data-start",
+   "target_label": "data-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": false
+   }
+  },
+  {
+   "source": "ui-finish",
+   "source_label": "ui-finish",
+   "target": "integ-start",
+   "target_label": "integ-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": false
+   }
+  },
+  {
+   "source": "ui-finish",
+   "source_label": "ui-finish",
+   "target": "docs-start",
+   "target_label": "docs-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": false
+   }
+  },
+  {
+   "source": "data-finish",
+   "source_label": "data-finish",
+   "target": "beta-start",
+   "target_label": "beta-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": false
+   }
+  },
+  {
+   "source": "docs-finish",
+   "source_label": "docs-finish",
+   "target": "ga-start",
+   "target_label": "ga-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": false
+   }
+  },
+  {
+   "source": "research-finish",
+   "source_label": "research-finish",
+   "target": "spec-start",
+   "target_label": "spec-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": true
+   }
+  },
+  {
+   "source": "spec-finish",
+   "source_label": "spec-finish",
+   "target": "signoff-start-2",
+   "target_label": "signoff-start-2",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": true
+   }
+  },
+  {
+   "source": "signoff-finish",
+   "source_label": "signoff-finish",
+   "target": "api-start",
+   "target_label": "api-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": true
+   }
+  },
+  {
+   "source": "api-finish",
+   "source_label": "api-finish",
+   "target": "integ-start",
+   "target_label": "integ-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": true
+   }
+  },
+  {
+   "source": "integ-finish",
+   "source_label": "integ-finish",
+   "target": "beta-start",
+   "target_label": "beta-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": true
+   }
+  },
+  {
+   "source": "beta-finish",
+   "source_label": "beta-finish",
+   "target": "fix-start",
+   "target_label": "fix-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": true
+   }
+  },
+  {
+   "source": "fix-finish",
+   "source_label": "fix-finish",
+   "target": "ga-start",
+   "target_label": "ga-start",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {
+    "dependency": "finish-to-start",
+    "critical": true
+   }
+  }
+ ],
+ "groups": []
+}

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1428 420" width="2142" height="630">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF79C6"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#FF79C6"/>
+    </marker>
+    <marker id="arrow-BD93F9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BD93F9"/>
+    </marker>
+    <marker id="arrow-BD93F9-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#BD93F9"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#282A36"/>
+  <path d="M 190 210 L 295.59 210" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 425.59 210 L 478.38 210 L 478.38 310 L 531.17 310" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 425.59 210 L 478.38 210 L 478.38 110 L 531.17 110" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 425.59 210 L 531.17 210" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 661.17 310 L 766.76 310" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 661.17 110 L 766.76 110" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 661.17 110 L 713.96 110 L 713.96 210 L 766.76 210" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 661.17 210 L 766.76 210" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 896.76 310 L 949.55 310 L 949.55 210 L 1002.34 210" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 896.76 110 L 949.55 110 L 949.55 210 L 1002.34 210" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 896.76 210 L 1002.34 210" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <path d="M 1132.34 210 L 1237.93 210" fill="none" stroke="#BD93F9" stroke-width="2" marker-end="url(#arrow-BD93F9)" />
+  <g class="badge">
+  <rect x="229.79" y="201" width="26" height="18" rx="9" fill="#383A59" />
+  <text x="242.79" y="213.44" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">IR</text>
+</g>
+  <g class="badge">
+  <rect x="1144.34" y="201" width="81.59" height="18" rx="9" fill="#383A59" />
+  <text x="1185.14" y="213.44" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">optimised SSA</text>
+</g>
+  <g id="shape_1">
+    <rect x="60" y="180" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(113.6, 189.8) scale(0.95)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#FF79C6" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="125" y="226.87" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">IR Generator</text>
+  </g>
+  <g id="shape_2">
+    <rect x="295.59" y="180" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <text x="360.59" y="206.67" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="360.59" dy="0">SSA Construction</tspan> <tspan x="360.59" dy="15.6">(mem2reg)</tspan></text>
+  </g>
+  <g id="shape_3">
+    <rect x="531.17" y="80" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <g class="icon icon-analytics" transform="translate(584.77, 89.8) scale(0.95)">
+  <line x1="4" y1="20" x2="20" y2="20" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="4" y1="4" x2="4" y2="20" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <rect x="7" y="12" width="3" height="8" rx="0.5" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <rect x="12" y="8" width="3" height="12" rx="0.5" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <rect x="17" y="4" width="3" height="16" rx="0.5" fill="none" stroke="#FF79C6" stroke-width="2"/>
+</g>
+    <text x="596.17" y="126.87" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Dominator Tree</text>
+  </g>
+  <g id="shape_4">
+    <rect x="531.17" y="180" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <g class="icon icon-analytics" transform="translate(584.77, 189.8) scale(0.95)">
+  <line x1="4" y1="20" x2="20" y2="20" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="4" y1="4" x2="4" y2="20" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <rect x="7" y="12" width="3" height="8" rx="0.5" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <rect x="12" y="8" width="3" height="12" rx="0.5" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <rect x="17" y="4" width="3" height="16" rx="0.5" fill="none" stroke="#FF79C6" stroke-width="2"/>
+</g>
+    <text x="596.17" y="226.87" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Alias Analysis</text>
+  </g>
+  <g id="shape_5">
+    <rect x="531.17" y="280" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <text x="596.17" y="314.47" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Inliner</text>
+  </g>
+  <g id="shape_6">
+    <rect x="766.76" y="280" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <text x="831.76" y="306.67" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="831.76" dy="0">Sparse Cond.</tspan> <tspan x="831.76" dy="15.6">Constant Prop.</tspan></text>
+  </g>
+  <g id="shape_7">
+    <rect x="766.76" y="80" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <text x="831.76" y="106.67" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="831.76" dy="0">Global Value</tspan> <tspan x="831.76" dy="15.6">Numbering</tspan></text>
+  </g>
+  <g id="shape_8">
+    <rect x="766.76" y="180" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <text x="831.76" y="206.67" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="831.76" dy="0">Loop-Invariant</tspan> <tspan x="831.76" dy="15.6">Code Motion</tspan></text>
+  </g>
+  <g id="shape_9">
+    <rect x="1002.34" y="180" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <text x="1067.34" y="206.67" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="1067.34" dy="0">Dead Code</tspan> <tspan x="1067.34" dy="15.6">Elimination</tspan></text>
+  </g>
+  <g id="shape_10">
+    <rect x="1237.93" y="180" width="130" height="60" rx="6" fill="#383A59" stroke="#BD93F9" stroke-width="2" />
+    <g class="icon icon-chip" transform="translate(1291.53, 183.2) scale(0.95)">
+  <rect x="5" y="5" width="14" height="14" rx="2" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <rect x="9" y="9" width="6" height="6" rx="1" fill="none" stroke="#FF79C6" stroke-width="2"/>
+  <line x1="9" y1="2" x2="9" y2="5" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="15" y1="2" x2="15" y2="5" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="9" y1="19" x2="9" y2="22" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="15" y1="19" x2="15" y2="22" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="9" x2="5" y2="9" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="15" x2="5" y2="15" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="19" y1="9" x2="22" y2="9" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="19" y1="15" x2="22" y2="15" stroke="#FF79C6" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="1302.93" y="219.33" text-anchor="middle" fill="#F8F8F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1302.93" dy="0">Instruction</tspan> <tspan x="1302.93" dy="14.4">Selection</tspan></text>
+  </g>
+</svg>

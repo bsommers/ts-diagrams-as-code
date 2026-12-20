@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 827 450" width="1240.5" height="675">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#000000"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g id="path_1">
+    <path d="M 100 340 L 100 60 M 190 340 L 190 60 M 280 340 L 280 60 M 370 340 L 370 60 M 460 340 L 460 60 M 550 340 L 550 60 M 640 340 L 640 60 M 100 340 L 640 340 M 100 277.78 L 640 277.78 M 100 215.56 L 640 215.56 M 100 153.33 L 640 153.33 M 100 91.11 L 640 91.11" fill="none" stroke="#D9DDE6" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <path d="M 100 340 L 647.05 340" fill="none" stroke="#000000" stroke-width="1.2" />
+  <path d="M 652 340 L 643 343.6 L 646.15 340 L 643 336.4 Z" fill="#000000" />
+  <path d="M 100 340 L 100 52.95" fill="none" stroke="#000000" stroke-width="1.2" />
+  <path d="M 100 48 L 103.6 57 L 100 53.85 L 96.4 57 Z" fill="#000000" />
+  <g id="text_6">
+    <text x="96.94" y="356.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">0</text>
+  </g>
+  <g id="text_7">
+    <text x="186.94" y="356.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">5</text>
+  </g>
+  <g id="text_8">
+    <text x="273.88" y="356.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">10</text>
+  </g>
+  <g id="text_9">
+    <text x="363.88" y="356.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">15</text>
+  </g>
+  <g id="text_10">
+    <text x="453.88" y="356.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">20</text>
+  </g>
+  <g id="text_11">
+    <text x="543.88" y="356.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">25</text>
+  </g>
+  <g id="text_12">
+    <text x="633.88" y="356.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">30</text>
+  </g>
+  <g id="text_13">
+    <text x="86.88" y="343.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">2</text>
+  </g>
+  <g id="text_14">
+    <text x="86.88" y="281.56" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">3</text>
+  </g>
+  <g id="text_15">
+    <text x="86.88" y="219.34" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">4</text>
+  </g>
+  <g id="text_16">
+    <text x="86.88" y="157.12" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">5</text>
+  </g>
+  <g id="text_17">
+    <text x="86.88" y="94.9" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">6</text>
+  </g>
+  <g id="path_18">
+    <path d="M 100 337 L 100 343 M 190 337 L 190 343 M 280 337 L 280 343 M 370 337 L 370 343 M 460 337 L 460 343 M 550 337 L 550 343 M 640 337 L 640 343 M 97 340 L 103 340 M 97 277.78 L 103 277.78 M 97 215.56 L 103 215.56 M 97 153.33 L 103 153.33 M 97 91.11 L 103 91.11" fill="none" stroke="#1F2F57" stroke-width="0.9" stroke-linejoin="round" />
+  </g>
+  <g id="text_19">
+    <text x="658" y="344.82" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start">Maturity (years)</text>
+  </g>
+  <g id="text_20">
+    <text x="71.6" y="38.07" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start">Yield (%)</text>
+  </g>
+  <g id="point_22">
+    <path d="M 107.1 303.36 C 107.1 304.8 105.94 305.96 104.5 305.96 C 103.06 305.96 101.9 304.8 101.9 303.36 C 101.9 301.93 103.06 300.76 104.5 300.76 C 105.94 300.76 107.1 301.93 107.1 303.36 Z" fill="#000000" />
+  </g>
+  <g id="point_23">
+    <path d="M 120.6 272.83 C 120.6 274.27 119.44 275.43 118 275.43 C 116.56 275.43 115.4 274.27 115.4 272.83 C 115.4 271.39 116.56 270.23 118 270.23 C 119.44 270.23 120.6 271.39 120.6 272.83 Z" fill="#000000" />
+  </g>
+  <g id="point_24">
+    <path d="M 138.6 241.12 C 138.6 242.56 137.44 243.72 136 243.72 C 134.56 243.72 133.4 242.56 133.4 241.12 C 133.4 239.69 134.56 238.52 136 238.52 C 137.44 238.52 138.6 239.69 138.6 241.12 Z" fill="#000000" />
+  </g>
+  <g id="point_25">
+    <path d="M 156.6 217.2 C 156.6 218.64 155.44 219.8 154 219.8 C 152.56 219.8 151.4 218.64 151.4 217.2 C 151.4 215.76 152.56 214.6 154 214.6 C 155.44 214.6 156.6 215.76 156.6 217.2 Z" fill="#000000" />
+  </g>
+  <g id="point_26">
+    <path d="M 192.6 185.11 C 192.6 186.54 191.44 187.71 190 187.71 C 188.56 187.71 187.4 186.54 187.4 185.11 C 187.4 183.67 188.56 182.51 190 182.51 C 191.44 182.51 192.6 183.67 192.6 185.11 Z" fill="#000000" />
+  </g>
+  <g id="point_27">
+    <path d="M 228.6 165.99 C 228.6 167.42 227.44 168.59 226 168.59 C 224.56 168.59 223.4 167.42 223.4 165.99 C 223.4 164.55 224.56 163.39 226 163.39 C 227.44 163.39 228.6 164.55 228.6 165.99 Z" fill="#000000" />
+  </g>
+  <g id="point_28">
+    <path d="M 282.6 149.93 C 282.6 151.37 281.44 152.53 280 152.53 C 278.56 152.53 277.4 151.37 277.4 149.93 C 277.4 148.49 278.56 147.33 280 147.33 C 281.44 147.33 282.6 148.49 282.6 149.93 Z" fill="#000000" />
+  </g>
+  <g id="point_29">
+    <path d="M 462.6 131.97 C 462.6 133.4 461.44 134.57 460 134.57 C 458.56 134.57 457.4 133.4 457.4 131.97 C 457.4 130.53 458.56 129.37 460 129.37 C 461.44 129.37 462.6 130.53 462.6 131.97 Z" fill="#000000" />
+  </g>
+  <g id="point_30">
+    <path d="M 642.6 126.58 C 642.6 128.02 641.44 129.18 640 129.18 C 638.56 129.18 637.4 128.02 637.4 126.58 C 637.4 125.15 638.56 123.98 640 123.98 C 641.44 123.98 642.6 125.15 642.6 126.58 Z" fill="#000000" />
+  </g>
+  <g id="text_31">
+    <text x="648" y="131.05" fill="#2E8B57" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">Normal</text>
+  </g>
+  <g id="point_33">
+    <path d="M 107.1 209.33 C 107.1 210.77 105.94 211.93 104.5 211.93 C 103.06 211.93 101.9 210.77 101.9 209.33 C 101.9 207.9 103.06 206.73 104.5 206.73 C 105.94 206.73 107.1 207.9 107.1 209.33 Z" fill="#000000" />
+  </g>
+  <g id="point_34">
+    <path d="M 120.6 209.33 C 120.6 210.77 119.44 211.93 118 211.93 C 116.56 211.93 115.4 210.77 115.4 209.33 C 115.4 207.9 116.56 206.73 118 206.73 C 119.44 206.73 120.6 207.9 120.6 209.33 Z" fill="#000000" />
+  </g>
+  <g id="point_35">
+    <path d="M 138.6 209.33 C 138.6 210.77 137.44 211.93 136 211.93 C 134.56 211.93 133.4 210.77 133.4 209.33 C 133.4 207.9 134.56 206.73 136 206.73 C 137.44 206.73 138.6 207.9 138.6 209.33 Z" fill="#000000" />
+  </g>
+  <g id="point_36">
+    <path d="M 156.6 209.33 C 156.6 210.77 155.44 211.93 154 211.93 C 152.56 211.93 151.4 210.77 151.4 209.33 C 151.4 207.9 152.56 206.73 154 206.73 C 155.44 206.73 156.6 207.9 156.6 209.33 Z" fill="#000000" />
+  </g>
+  <g id="point_37">
+    <path d="M 192.6 209.33 C 192.6 210.77 191.44 211.93 190 211.93 C 188.56 211.93 187.4 210.77 187.4 209.33 C 187.4 207.9 188.56 206.73 190 206.73 C 191.44 206.73 192.6 207.9 192.6 209.33 Z" fill="#000000" />
+  </g>
+  <g id="point_38">
+    <path d="M 228.6 209.33 C 228.6 210.77 227.44 211.93 226 211.93 C 224.56 211.93 223.4 210.77 223.4 209.33 C 223.4 207.9 224.56 206.73 226 206.73 C 227.44 206.73 228.6 207.9 228.6 209.33 Z" fill="#000000" />
+  </g>
+  <g id="point_39">
+    <path d="M 282.6 209.33 C 282.6 210.77 281.44 211.93 280 211.93 C 278.56 211.93 277.4 210.77 277.4 209.33 C 277.4 207.9 278.56 206.73 280 206.73 C 281.44 206.73 282.6 207.9 282.6 209.33 Z" fill="#000000" />
+  </g>
+  <g id="point_40">
+    <path d="M 462.6 209.33 C 462.6 210.77 461.44 211.93 460 211.93 C 458.56 211.93 457.4 210.77 457.4 209.33 C 457.4 207.9 458.56 206.73 460 206.73 C 461.44 206.73 462.6 207.9 462.6 209.33 Z" fill="#000000" />
+  </g>
+  <g id="point_41">
+    <path d="M 642.6 209.33 C 642.6 210.77 641.44 211.93 640 211.93 C 638.56 211.93 637.4 210.77 637.4 209.33 C 637.4 207.9 638.56 206.73 640 206.73 C 641.44 206.73 642.6 207.9 642.6 209.33 Z" fill="#000000" />
+  </g>
+  <g id="text_42">
+    <text x="648" y="213.81" fill="#4F6D9A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">Flat</text>
+  </g>
+  <g id="point_44">
+    <path d="M 107.1 125.01 C 107.1 126.45 105.94 127.61 104.5 127.61 C 103.06 127.61 101.9 126.45 101.9 125.01 C 101.9 123.57 103.06 122.41 104.5 122.41 C 105.94 122.41 107.1 123.57 107.1 125.01 Z" fill="#000000" />
+  </g>
+  <g id="point_45">
+    <path d="M 120.6 148.53 C 120.6 149.97 119.44 151.13 118 151.13 C 116.56 151.13 115.4 149.97 115.4 148.53 C 115.4 147.1 116.56 145.93 118 145.93 C 119.44 145.93 120.6 147.1 120.6 148.53 Z" fill="#000000" />
+  </g>
+  <g id="point_46">
+    <path d="M 138.6 173.17 C 138.6 174.6 137.44 175.77 136 175.77 C 134.56 175.77 133.4 174.6 133.4 173.17 C 133.4 171.73 134.56 170.57 136 170.57 C 137.44 170.57 138.6 171.73 138.6 173.17 Z" fill="#000000" />
+  </g>
+  <g id="point_47">
+    <path d="M 156.6 191.96 C 156.6 193.39 155.44 194.56 154 194.56 C 152.56 194.56 151.4 193.39 151.4 191.96 C 151.4 190.52 152.56 189.36 154 189.36 C 155.44 189.36 156.6 190.52 156.6 191.96 Z" fill="#000000" />
+  </g>
+  <g id="point_48">
+    <path d="M 192.6 217.57 C 192.6 219.01 191.44 220.17 190 220.17 C 188.56 220.17 187.4 219.01 187.4 217.57 C 187.4 216.14 188.56 214.97 190 214.97 C 191.44 214.97 192.6 216.14 192.6 217.57 Z" fill="#000000" />
+  </g>
+  <g id="point_49">
+    <path d="M 228.6 233.21 C 228.6 234.65 227.44 235.81 226 235.81 C 224.56 235.81 223.4 234.65 223.4 233.21 C 223.4 231.78 224.56 230.61 226 230.61 C 227.44 230.61 228.6 231.78 228.6 233.21 Z" fill="#000000" />
+  </g>
+  <g id="point_50">
+    <path d="M 282.6 246.76 C 282.6 248.19 281.44 249.36 280 249.36 C 278.56 249.36 277.4 248.19 277.4 246.76 C 277.4 245.32 278.56 244.16 280 244.16 C 281.44 244.16 282.6 245.32 282.6 246.76 Z" fill="#000000" />
+  </g>
+  <g id="point_51">
+    <path d="M 462.6 262.78 C 462.6 264.22 461.44 265.38 460 265.38 C 458.56 265.38 457.4 264.22 457.4 262.78 C 457.4 261.35 458.56 260.18 460 260.18 C 461.44 260.18 462.6 261.35 462.6 262.78 Z" fill="#000000" />
+  </g>
+  <g id="point_52">
+    <path d="M 642.6 267.82 C 642.6 269.26 641.44 270.42 640 270.42 C 638.56 270.42 637.4 269.26 637.4 267.82 C 637.4 266.38 638.56 265.22 640 265.22 C 641.44 265.22 642.6 266.38 642.6 267.82 Z" fill="#000000" />
+  </g>
+  <g id="text_53">
+    <text x="648" y="272.29" fill="#C0392B" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">Inverted</text>
+  </g>
+  <g id="caption_54">
+    <text x="71.03" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="9.16" lengthAdjust="spacingAndGlyphs">F</text>
+    <text x="80.19" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" font-weight="700" textLength="38" lengthAdjust="spacingAndGlyphs">IGURE</text>
+    <text x="118.2" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="17.5" lengthAdjust="spacingAndGlyphs"> 4:</text>
+    <text x="135.7" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="13.33" lengthAdjust="spacingAndGlyphs"> T</text>
+    <text x="149.03" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="33.34" lengthAdjust="spacingAndGlyphs">HREE</text>
+    <text x="182.37" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="186.54" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="48.69" lengthAdjust="spacingAndGlyphs">SHAPES</text>
+    <text x="235.22" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="239.39" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="16.66" lengthAdjust="spacingAndGlyphs">OF</text>
+    <text x="256.05" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="260.22" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="284.22" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="288.39" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="34.68" lengthAdjust="spacingAndGlyphs">YIELD</text>
+    <text x="323.07" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="327.24" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="42.01" lengthAdjust="spacingAndGlyphs">CURVE</text>
+    <text x="369.24" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="9.16" lengthAdjust="spacingAndGlyphs"> (</text>
+    <text x="378.41" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="84.02" lengthAdjust="spacingAndGlyphs">ILLUSTRATIVE</text>
+    <text x="462.43" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="15" lengthAdjust="spacingAndGlyphs"> N</text>
+    <text x="477.43" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="40.68" lengthAdjust="spacingAndGlyphs">ELSON</text>
+    <text x="518.11" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="15" lengthAdjust="spacingAndGlyphs">-S</text>
+    <text x="533.11" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="35.35" lengthAdjust="spacingAndGlyphs">IEGEL</text>
+    <text x="568.46" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="572.63" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="50.01" lengthAdjust="spacingAndGlyphs">CURVES</text>
+    <text x="622.64" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">, </text>
+    <text x="630.97" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.33" lengthAdjust="spacingAndGlyphs">NOT</text>
+    <text x="656.3" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="660.47" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="50" lengthAdjust="spacingAndGlyphs">MARKET</text>
+    <text x="710.48" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="714.64" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="32" lengthAdjust="spacingAndGlyphs">DATA</text>
+    <text x="746.65" y="402.28" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="9.16" lengthAdjust="spacingAndGlyphs">).</text>
+    <text x="44.86" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="10.83" lengthAdjust="spacingAndGlyphs">N</text>
+    <text x="55.7" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="42.67" lengthAdjust="spacingAndGlyphs">ORMAL</text>
+    <text x="98.37" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">: </text>
+    <text x="106.71" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="34.01" lengthAdjust="spacingAndGlyphs">LONG</text>
+    <text x="140.71" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="144.88" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="40.01" lengthAdjust="spacingAndGlyphs">RATES</text>
+    <text x="184.89" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="189.06" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="41.35" lengthAdjust="spacingAndGlyphs">ABOVE</text>
+    <text x="230.41" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="234.57" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="42" lengthAdjust="spacingAndGlyphs">SHORT</text>
+    <text x="276.57" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="280.74" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="40.01" lengthAdjust="spacingAndGlyphs">RATES</text>
+    <text x="320.75" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="17.5" lengthAdjust="spacingAndGlyphs">. F</text>
+    <text x="338.25" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="22.01" lengthAdjust="spacingAndGlyphs">LAT</text>
+    <text x="360.25" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">: </text>
+    <text x="368.59" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="18" lengthAdjust="spacingAndGlyphs">NO</text>
+    <text x="386.59" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="390.76" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="34" lengthAdjust="spacingAndGlyphs">TERM</text>
+    <text x="424.75" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="428.92" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="56.67" lengthAdjust="spacingAndGlyphs">PREMIUM</text>
+    <text x="485.59" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="12.5" lengthAdjust="spacingAndGlyphs">. I</text>
+    <text x="498.09" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="57.34" lengthAdjust="spacingAndGlyphs">NVERTED</text>
+    <text x="555.43" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">: </text>
+    <text x="563.76" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="42" lengthAdjust="spacingAndGlyphs">SHORT</text>
+    <text x="605.76" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="609.93" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="40.01" lengthAdjust="spacingAndGlyphs">RATES</text>
+    <text x="649.94" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="654.11" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="41.35" lengthAdjust="spacingAndGlyphs">ABOVE</text>
+    <text x="695.46" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="699.62" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="34.01" lengthAdjust="spacingAndGlyphs">LONG</text>
+    <text x="733.63" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="737.8" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="40.01" lengthAdjust="spacingAndGlyphs">RATES</text>
+    <text x="777.81" y="421.03" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs">.</text>
+  </g>
+  <g id="path_21">
+    <path d="M 100.9 312.69 L 102.25 309.13 L 103.6 305.65 L 104.94 302.25 L 106.29 298.92 L 107.64 295.66 L 108.99 292.47 L 110.33 289.35 L 111.68 286.3 L 113.03 283.31 L 114.38 280.38 L 115.73 277.52 L 117.07 274.72 L 118.42 271.98 L 119.77 269.3 L 121.12 266.67 L 122.46 264.1 L 123.81 261.59 L 125.16 259.13 L 126.51 256.72 L 127.86 254.36 L 129.2 252.05 L 130.55 249.79 L 131.9 247.58 L 133.25 245.41 L 134.59 243.29 L 135.94 241.21 L 137.29 239.18 L 138.64 237.19 L 139.98 235.24 L 141.33 233.33 L 142.68 231.46 L 144.03 229.63 L 145.38 227.83 L 146.72 226.08 L 148.07 224.36 L 149.42 222.67 L 150.77 221.02 L 152.11 219.41 L 153.46 217.82 L 154.81 216.27 L 156.16 214.75 L 157.51 213.26 L 158.85 211.8 L 160.2 210.37 L 161.55 208.97 L 162.9 207.6 L 164.24 206.26 L 165.59 204.94 L 166.94 203.65 L 168.29 202.38 L 169.64 201.14 L 170.98 199.93 L 172.33 198.73 L 173.68 197.57 L 175.03 196.42 L 176.37 195.3 L 177.72 194.2 L 179.07 193.12 L 180.42 192.06 L 181.76 191.02 L 183.11 190.01 L 184.46 189.01 L 185.81 188.03 L 187.16 187.07 L 188.5 186.13 L 189.85 185.21 L 191.2 184.3 L 192.55 183.42 L 193.89 182.55 L 195.24 181.69 L 196.59 180.85 L 197.94 180.03 L 199.29 179.22 L 200.63 178.43 L 201.98 177.66 L 203.33 176.9 L 204.68 176.15 L 206.02 175.41 L 207.37 174.69 L 208.72 173.99 L 210.07 173.29 L 211.42 172.61 L 212.76 171.94 L 214.11 171.29 L 215.46 170.64 L 216.81 170.01 L 218.15 169.39 L 219.5 168.78 L 220.85 168.18 L 222.2 167.59 L 223.55 167.01 L 224.89 166.45 L 226.24 165.89 L 227.59 165.34 L 228.94 164.8 L 230.28 164.28 L 231.63 163.76 L 232.98 163.25 L 234.33 162.75 L 235.67 162.25 L 237.02 161.77 L 238.37 161.29 L 239.72 160.83 L 241.07 160.37 L 242.41 159.92 L 243.76 159.47 L 245.11 159.04 L 246.46 158.61 L 247.8 158.19 L 249.15 157.77 L 250.5 157.37 L 251.85 156.96 L 253.2 156.57 L 254.54 156.18 L 255.89 155.8 L 257.24 155.43 L 258.59 155.06 L 259.93 154.7 L 261.28 154.34 L 262.63 153.99 L 263.98 153.64 L 265.33 153.3 L 266.67 152.97 L 268.02 152.64 L 269.37 152.31 L 270.72 152 L 272.06 151.68 L 273.41 151.37 L 274.76 151.07 L 276.11 150.77 L 277.46 150.47 L 278.8 150.18 L 280.15 149.9 L 281.5 149.62 L 282.85 149.34 L 284.19 149.07 L 285.54 148.8 L 286.89 148.53 L 288.24 148.27 L 289.59 148.02 L 290.93 147.76 L 292.28 147.51 L 293.63 147.27 L 294.98 147.03 L 296.32 146.79 L 297.67 146.55 L 299.02 146.32 L 300.37 146.09 L 301.71 145.87 L 303.06 145.65 L 304.41 145.43 L 305.76 145.21 L 307.11 145 L 308.45 144.79 L 309.8 144.58 L 311.15 144.38 L 312.5 144.18 L 313.84 143.98 L 315.19 143.79 L 316.54 143.59 L 317.89 143.4 L 319.24 143.21 L 320.58 143.03 L 321.93 142.85 L 323.28 142.67 L 324.63 142.49 L 325.97 142.31 L 327.32 142.14 L 328.67 141.97 L 330.02 141.8 L 331.37 141.63 L 332.71 141.47 L 334.06 141.31 L 335.41 141.15 L 336.76 140.99 L 338.1 140.83 L 339.45 140.68 L 340.8 140.53 L 342.15 140.38 L 343.5 140.23 L 344.84 140.08 L 346.19 139.94 L 347.54 139.79 L 348.89 139.65 L 350.23 139.51 L 351.58 139.37 L 352.93 139.24 L 354.28 139.1 L 355.62 138.97 L 356.97 138.84 L 358.32 138.71 L 359.67 138.58 L 361.02 138.45 L 362.36 138.33 L 363.71 138.2 L 365.06 138.08 L 366.41 137.96 L 367.75 137.84 L 369.1 137.72 L 370.45 137.6 L 371.8 137.49 L 373.15 137.37 L 374.49 137.26 L 375.84 137.15 L 377.19 137.04 L 378.54 136.93 L 379.88 136.82 L 381.23 136.71 L 382.58 136.6 L 383.93 136.5 L 385.28 136.4 L 386.62 136.29 L 387.97 136.19 L 389.32 136.09 L 390.67 135.99 L 392.01 135.89 L 393.36 135.79 L 394.71 135.7 L 396.06 135.6 L 397.41 135.51 L 398.75 135.41 L 400.1 135.32 L 401.45 135.23 L 402.8 135.14 L 404.14 135.05 L 405.49 134.96 L 406.84 134.87 L 408.19 134.78 L 409.53 134.7 L 410.88 134.61 L 412.23 134.53 L 413.58 134.44 L 414.93 134.36 L 416.27 134.28 L 417.62 134.19 L 418.97 134.11 L 420.32 134.03 L 421.66 133.95 L 423.01 133.87 L 424.36 133.8 L 425.71 133.72 L 427.06 133.64 L 428.4 133.57 L 429.75 133.49 L 431.1 133.42 L 432.45 133.34 L 433.79 133.27 L 435.14 133.2 L 436.49 133.13 L 437.84 133.05 L 439.19 132.98 L 440.53 132.91 L 441.88 132.84 L 443.23 132.78 L 444.58 132.71 L 445.92 132.64 L 447.27 132.57 L 448.62 132.51 L 449.97 132.44 L 451.32 132.37 L 452.66 132.31 L 454.01 132.24 L 455.36 132.18 L 456.71 132.12 L 458.05 132.06 L 459.4 131.99 L 460.75 131.93 L 462.1 131.87 L 463.44 131.81 L 464.79 131.75 L 466.14 131.69 L 467.49 131.63 L 468.84 131.57 L 470.18 131.51 L 471.53 131.45 L 472.88 131.4 L 474.23 131.34 L 475.57 131.28 L 476.92 131.23 L 478.27 131.17 L 479.62 131.12 L 480.97 131.06 L 482.31 131.01 L 483.66 130.95 L 485.01 130.9 L 486.36 130.85 L 487.7 130.79 L 489.05 130.74 L 490.4 130.69 L 491.75 130.64 L 493.1 130.59 L 494.44 130.53 L 495.79 130.48 L 497.14 130.43 L 498.49 130.38 L 499.83 130.33 L 501.18 130.28 L 502.53 130.24 L 503.88 130.19 L 505.22 130.14 L 506.57 130.09 L 507.92 130.04 L 509.27 130 L 510.62 129.95 L 511.96 129.9 L 513.31 129.86 L 514.66 129.81 L 516.01 129.77 L 517.35 129.72 L 518.7 129.68 L 520.05 129.63 L 521.4 129.59 L 522.75 129.54 L 524.09 129.5 L 525.44 129.46 L 526.79 129.41 L 528.14 129.37 L 529.48 129.33 L 530.83 129.29 L 532.18 129.24 L 533.53 129.2 L 534.88 129.16 L 536.22 129.12 L 537.57 129.08 L 538.92 129.04 L 540.27 129 L 541.61 128.96 L 542.96 128.92 L 544.31 128.88 L 545.66 128.84 L 547.01 128.8 L 548.35 128.76 L 549.7 128.72 L 551.05 128.68 L 552.4 128.64 L 553.74 128.61 L 555.09 128.57 L 556.44 128.53 L 557.79 128.49 L 559.13 128.46 L 560.48 128.42 L 561.83 128.38 L 563.18 128.35 L 564.53 128.31 L 565.87 128.28 L 567.22 128.24 L 568.57 128.2 L 569.92 128.17 L 571.26 128.13 L 572.61 128.1 L 573.96 128.06 L 575.31 128.03 L 576.66 128 L 578 127.96 L 579.35 127.93 L 580.7 127.89 L 582.05 127.86 L 583.39 127.83 L 584.74 127.79 L 586.09 127.76 L 587.44 127.73 L 588.79 127.7 L 590.13 127.66 L 591.48 127.63 L 592.83 127.6 L 594.18 127.57 L 595.52 127.54 L 596.87 127.5 L 598.22 127.47 L 599.57 127.44 L 600.92 127.41 L 602.26 127.38 L 603.61 127.35 L 604.96 127.32 L 606.31 127.29 L 607.65 127.26 L 609 127.23 L 610.35 127.2 L 611.7 127.17 L 613.04 127.14 L 614.39 127.11 L 615.74 127.08 L 617.09 127.05 L 618.44 127.02 L 619.78 126.99 L 621.13 126.97 L 622.48 126.94 L 623.83 126.91 L 625.17 126.88 L 626.52 126.85 L 627.87 126.83 L 629.22 126.8 L 630.57 126.77 L 631.91 126.74 L 633.26 126.72 L 634.61 126.69 L 635.96 126.66 L 637.3 126.63 L 638.65 126.61 L 640 126.58" fill="none" stroke="#2E8B57" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <g id="path_32">
+    <path d="M 100.9 209.33 L 102.25 209.33 L 103.6 209.33 L 104.94 209.33 L 106.29 209.33 L 107.64 209.33 L 108.99 209.33 L 110.33 209.33 L 111.68 209.33 L 113.03 209.33 L 114.38 209.33 L 115.73 209.33 L 117.07 209.33 L 118.42 209.33 L 119.77 209.33 L 121.12 209.33 L 122.46 209.33 L 123.81 209.33 L 125.16 209.33 L 126.51 209.33 L 127.86 209.33 L 129.2 209.33 L 130.55 209.33 L 131.9 209.33 L 133.25 209.33 L 134.59 209.33 L 135.94 209.33 L 137.29 209.33 L 138.64 209.33 L 139.98 209.33 L 141.33 209.33 L 142.68 209.33 L 144.03 209.33 L 145.38 209.33 L 146.72 209.33 L 148.07 209.33 L 149.42 209.33 L 150.77 209.33 L 152.11 209.33 L 153.46 209.33 L 154.81 209.33 L 156.16 209.33 L 157.51 209.33 L 158.85 209.33 L 160.2 209.33 L 161.55 209.33 L 162.9 209.33 L 164.24 209.33 L 165.59 209.33 L 166.94 209.33 L 168.29 209.33 L 169.64 209.33 L 170.98 209.33 L 172.33 209.33 L 173.68 209.33 L 175.03 209.33 L 176.37 209.33 L 177.72 209.33 L 179.07 209.33 L 180.42 209.33 L 181.76 209.33 L 183.11 209.33 L 184.46 209.33 L 185.81 209.33 L 187.16 209.33 L 188.5 209.33 L 189.85 209.33 L 191.2 209.33 L 192.55 209.33 L 193.89 209.33 L 195.24 209.33 L 196.59 209.33 L 197.94 209.33 L 199.29 209.33 L 200.63 209.33 L 201.98 209.33 L 203.33 209.33 L 204.68 209.33 L 206.02 209.33 L 207.37 209.33 L 208.72 209.33 L 210.07 209.33 L 211.42 209.33 L 212.76 209.33 L 214.11 209.33 L 215.46 209.33 L 216.81 209.33 L 218.15 209.33 L 219.5 209.33 L 220.85 209.33 L 222.2 209.33 L 223.55 209.33 L 224.89 209.33 L 226.24 209.33 L 227.59 209.33 L 228.94 209.33 L 230.28 209.33 L 231.63 209.33 L 232.98 209.33 L 234.33 209.33 L 235.67 209.33 L 237.02 209.33 L 238.37 209.33 L 239.72 209.33 L 241.07 209.33 L 242.41 209.33 L 243.76 209.33 L 245.11 209.33 L 246.46 209.33 L 247.8 209.33 L 249.15 209.33 L 250.5 209.33 L 251.85 209.33 L 253.2 209.33 L 254.54 209.33 L 255.89 209.33 L 257.24 209.33 L 258.59 209.33 L 259.93 209.33 L 261.28 209.33 L 262.63 209.33 L 263.98 209.33 L 265.33 209.33 L 266.67 209.33 L 268.02 209.33 L 269.37 209.33 L 270.72 209.33 L 272.06 209.33 L 273.41 209.33 L 274.76 209.33 L 276.11 209.33 L 277.46 209.33 L 278.8 209.33 L 280.15 209.33 L 281.5 209.33 L 282.85 209.33 L 284.19 209.33 L 285.54 209.33 L 286.89 209.33 L 288.24 209.33 L 289.59 209.33 L 290.93 209.33 L 292.28 209.33 L 293.63 209.33 L 294.98 209.33 L 296.32 209.33 L 297.67 209.33 L 299.02 209.33 L 300.37 209.33 L 301.71 209.33 L 303.06 209.33 L 304.41 209.33 L 305.76 209.33 L 307.11 209.33 L 308.45 209.33 L 309.8 209.33 L 311.15 209.33 L 312.5 209.33 L 313.84 209.33 L 315.19 209.33 L 316.54 209.33 L 317.89 209.33 L 319.24 209.33 L 320.58 209.33 L 321.93 209.33 L 323.28 209.33 L 324.63 209.33 L 325.97 209.33 L 327.32 209.33 L 328.67 209.33 L 330.02 209.33 L 331.37 209.33 L 332.71 209.33 L 334.06 209.33 L 335.41 209.33 L 336.76 209.33 L 338.1 209.33 L 339.45 209.33 L 340.8 209.33 L 342.15 209.33 L 343.5 209.33 L 344.84 209.33 L 346.19 209.33 L 347.54 209.33 L 348.89 209.33 L 350.23 209.33 L 351.58 209.33 L 352.93 209.33 L 354.28 209.33 L 355.62 209.33 L 356.97 209.33 L 358.32 209.33 L 359.67 209.33 L 361.02 209.33 L 362.36 209.33 L 363.71 209.33 L 365.06 209.33 L 366.41 209.33 L 367.75 209.33 L 369.1 209.33 L 370.45 209.33 L 371.8 209.33 L 373.15 209.33 L 374.49 209.33 L 375.84 209.33 L 377.19 209.33 L 378.54 209.33 L 379.88 209.33 L 381.23 209.33 L 382.58 209.33 L 383.93 209.33 L 385.28 209.33 L 386.62 209.33 L 387.97 209.33 L 389.32 209.33 L 390.67 209.33 L 392.01 209.33 L 393.36 209.33 L 394.71 209.33 L 396.06 209.33 L 397.41 209.33 L 398.75 209.33 L 400.1 209.33 L 401.45 209.33 L 402.8 209.33 L 404.14 209.33 L 405.49 209.33 L 406.84 209.33 L 408.19 209.33 L 409.53 209.33 L 410.88 209.33 L 412.23 209.33 L 413.58 209.33 L 414.93 209.33 L 416.27 209.33 L 417.62 209.33 L 418.97 209.33 L 420.32 209.33 L 421.66 209.33 L 423.01 209.33 L 424.36 209.33 L 425.71 209.33 L 427.06 209.33 L 428.4 209.33 L 429.75 209.33 L 431.1 209.33 L 432.45 209.33 L 433.79 209.33 L 435.14 209.33 L 436.49 209.33 L 437.84 209.33 L 439.19 209.33 L 440.53 209.33 L 441.88 209.33 L 443.23 209.33 L 444.58 209.33 L 445.92 209.33 L 447.27 209.33 L 448.62 209.33 L 449.97 209.33 L 451.32 209.33 L 452.66 209.33 L 454.01 209.33 L 455.36 209.33 L 456.71 209.33 L 458.05 209.33 L 459.4 209.33 L 460.75 209.33 L 462.1 209.33 L 463.44 209.33 L 464.79 209.33 L 466.14 209.33 L 467.49 209.33 L 468.84 209.33 L 470.18 209.33 L 471.53 209.33 L 472.88 209.33 L 474.23 209.33 L 475.57 209.33 L 476.92 209.33 L 478.27 209.33 L 479.62 209.33 L 480.97 209.33 L 482.31 209.33 L 483.66 209.33 L 485.01 209.33 L 486.36 209.33 L 487.7 209.33 L 489.05 209.33 L 490.4 209.33 L 491.75 209.33 L 493.1 209.33 L 494.44 209.33 L 495.79 209.33 L 497.14 209.33 L 498.49 209.33 L 499.83 209.33 L 501.18 209.33 L 502.53 209.33 L 503.88 209.33 L 505.22 209.33 L 506.57 209.33 L 507.92 209.33 L 509.27 209.33 L 510.62 209.33 L 511.96 209.33 L 513.31 209.33 L 514.66 209.33 L 516.01 209.33 L 517.35 209.33 L 518.7 209.33 L 520.05 209.33 L 521.4 209.33 L 522.75 209.33 L 524.09 209.33 L 525.44 209.33 L 526.79 209.33 L 528.14 209.33 L 529.48 209.33 L 530.83 209.33 L 532.18 209.33 L 533.53 209.33 L 534.88 209.33 L 536.22 209.33 L 537.57 209.33 L 538.92 209.33 L 540.27 209.33 L 541.61 209.33 L 542.96 209.33 L 544.31 209.33 L 545.66 209.33 L 547.01 209.33 L 548.35 209.33 L 549.7 209.33 L 551.05 209.33 L 552.4 209.33 L 553.74 209.33 L 555.09 209.33 L 556.44 209.33 L 557.79 209.33 L 559.13 209.33 L 560.48 209.33 L 561.83 209.33 L 563.18 209.33 L 564.53 209.33 L 565.87 209.33 L 567.22 209.33 L 568.57 209.33 L 569.92 209.33 L 571.26 209.33 L 572.61 209.33 L 573.96 209.33 L 575.31 209.33 L 576.66 209.33 L 578 209.33 L 579.35 209.33 L 580.7 209.33 L 582.05 209.33 L 583.39 209.33 L 584.74 209.33 L 586.09 209.33 L 587.44 209.33 L 588.79 209.33 L 590.13 209.33 L 591.48 209.33 L 592.83 209.33 L 594.18 209.33 L 595.52 209.33 L 596.87 209.33 L 598.22 209.33 L 599.57 209.33 L 600.92 209.33 L 602.26 209.33 L 603.61 209.33 L 604.96 209.33 L 606.31 209.33 L 607.65 209.33 L 609 209.33 L 610.35 209.33 L 611.7 209.33 L 613.04 209.33 L 614.39 209.33 L 615.74 209.33 L 617.09 209.33 L 618.44 209.33 L 619.78 209.33 L 621.13 209.33 L 622.48 209.33 L 623.83 209.33 L 625.17 209.33 L 626.52 209.33 L 627.87 209.33 L 629.22 209.33 L 630.57 209.33 L 631.91 209.33 L 633.26 209.33 L 634.61 209.33 L 635.96 209.33 L 637.3 209.33 L 638.65 209.33 L 640 209.33" fill="none" stroke="#4F6D9A" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <g id="path_43">
+    <path d="M 100.9 117.85 L 102.25 120.58 L 103.6 123.25 L 104.94 125.86 L 106.29 128.42 L 107.64 130.93 L 108.99 133.38 L 110.33 135.78 L 111.68 138.14 L 113.03 140.44 L 114.38 142.7 L 115.73 144.91 L 117.07 147.07 L 118.42 149.19 L 119.77 151.26 L 121.12 153.3 L 122.46 155.29 L 123.81 157.24 L 125.16 159.15 L 126.51 161.02 L 127.86 162.85 L 129.2 164.65 L 130.55 166.41 L 131.9 168.13 L 133.25 169.82 L 134.59 171.48 L 135.94 173.1 L 137.29 174.69 L 138.64 176.25 L 139.98 177.77 L 141.33 179.27 L 142.68 180.73 L 144.03 182.17 L 145.38 183.58 L 146.72 184.96 L 148.07 186.31 L 149.42 187.64 L 150.77 188.94 L 152.11 190.21 L 153.46 191.46 L 154.81 192.69 L 156.16 193.89 L 157.51 195.07 L 158.85 196.22 L 160.2 197.36 L 161.55 198.47 L 162.9 199.56 L 164.24 200.63 L 165.59 201.68 L 166.94 202.7 L 168.29 203.71 L 169.64 204.7 L 170.98 205.67 L 172.33 206.62 L 173.68 207.56 L 175.03 208.47 L 176.37 209.37 L 177.72 210.26 L 179.07 211.12 L 180.42 211.97 L 181.76 212.8 L 183.11 213.62 L 184.46 214.43 L 185.81 215.21 L 187.16 215.99 L 188.5 216.75 L 189.85 217.49 L 191.2 218.23 L 192.55 218.94 L 193.89 219.65 L 195.24 220.34 L 196.59 221.02 L 197.94 221.69 L 199.29 222.35 L 200.63 222.99 L 201.98 223.62 L 203.33 224.25 L 204.68 224.86 L 206.02 225.46 L 207.37 226.04 L 208.72 226.62 L 210.07 227.19 L 211.42 227.75 L 212.76 228.3 L 214.11 228.84 L 215.46 229.37 L 216.81 229.89 L 218.15 230.4 L 219.5 230.91 L 220.85 231.4 L 222.2 231.89 L 223.55 232.36 L 224.89 232.83 L 226.24 233.3 L 227.59 233.75 L 228.94 234.2 L 230.28 234.64 L 231.63 235.07 L 232.98 235.49 L 234.33 235.91 L 235.67 236.32 L 237.02 236.73 L 238.37 237.12 L 239.72 237.51 L 241.07 237.9 L 242.41 238.28 L 243.76 238.65 L 245.11 239.02 L 246.46 239.38 L 247.8 239.73 L 249.15 240.08 L 250.5 240.42 L 251.85 240.76 L 253.2 241.1 L 254.54 241.42 L 255.89 241.75 L 257.24 242.06 L 258.59 242.38 L 259.93 242.68 L 261.28 242.99 L 262.63 243.29 L 263.98 243.58 L 265.33 243.87 L 266.67 244.15 L 268.02 244.44 L 269.37 244.71 L 270.72 244.99 L 272.06 245.25 L 273.41 245.52 L 274.76 245.78 L 276.11 246.04 L 277.46 246.29 L 278.8 246.54 L 280.15 246.78 L 281.5 247.03 L 282.85 247.27 L 284.19 247.5 L 285.54 247.73 L 286.89 247.96 L 288.24 248.19 L 289.59 248.41 L 290.93 248.63 L 292.28 248.84 L 293.63 249.06 L 294.98 249.27 L 296.32 249.48 L 297.67 249.68 L 299.02 249.88 L 300.37 250.08 L 301.71 250.28 L 303.06 250.47 L 304.41 250.66 L 305.76 250.85 L 307.11 251.04 L 308.45 251.22 L 309.8 251.4 L 311.15 251.58 L 312.5 251.76 L 313.84 251.93 L 315.19 252.1 L 316.54 252.27 L 317.89 252.44 L 319.24 252.61 L 320.58 252.77 L 321.93 252.93 L 323.28 253.09 L 324.63 253.25 L 325.97 253.4 L 327.32 253.56 L 328.67 253.71 L 330.02 253.86 L 331.37 254 L 332.71 254.15 L 334.06 254.29 L 335.41 254.44 L 336.76 254.58 L 338.1 254.72 L 339.45 254.85 L 340.8 254.99 L 342.15 255.12 L 343.5 255.26 L 344.84 255.39 L 346.19 255.52 L 347.54 255.65 L 348.89 255.77 L 350.23 255.9 L 351.58 256.02 L 352.93 256.14 L 354.28 256.27 L 355.62 256.38 L 356.97 256.5 L 358.32 256.62 L 359.67 256.74 L 361.02 256.85 L 362.36 256.96 L 363.71 257.08 L 365.06 257.19 L 366.41 257.3 L 367.75 257.4 L 369.1 257.51 L 370.45 257.62 L 371.8 257.72 L 373.15 257.83 L 374.49 257.93 L 375.84 258.03 L 377.19 258.13 L 378.54 258.23 L 379.88 258.33 L 381.23 258.43 L 382.58 258.52 L 383.93 258.62 L 385.28 258.71 L 386.62 258.81 L 387.97 258.9 L 389.32 258.99 L 390.67 259.08 L 392.01 259.17 L 393.36 259.26 L 394.71 259.35 L 396.06 259.44 L 397.41 259.52 L 398.75 259.61 L 400.1 259.69 L 401.45 259.78 L 402.8 259.86 L 404.14 259.94 L 405.49 260.02 L 406.84 260.1 L 408.19 260.19 L 409.53 260.26 L 410.88 260.34 L 412.23 260.42 L 413.58 260.5 L 414.93 260.57 L 416.27 260.65 L 417.62 260.73 L 418.97 260.8 L 420.32 260.87 L 421.66 260.95 L 423.01 261.02 L 424.36 261.09 L 425.71 261.16 L 427.06 261.23 L 428.4 261.3 L 429.75 261.37 L 431.1 261.44 L 432.45 261.51 L 433.79 261.58 L 435.14 261.64 L 436.49 261.71 L 437.84 261.78 L 439.19 261.84 L 440.53 261.91 L 441.88 261.97 L 443.23 262.03 L 444.58 262.1 L 445.92 262.16 L 447.27 262.22 L 448.62 262.28 L 449.97 262.34 L 451.32 262.41 L 452.66 262.47 L 454.01 262.52 L 455.36 262.58 L 456.71 262.64 L 458.05 262.7 L 459.4 262.76 L 460.75 262.82 L 462.1 262.87 L 463.44 262.93 L 464.79 262.99 L 466.14 263.04 L 467.49 263.1 L 468.84 263.15 L 470.18 263.2 L 471.53 263.26 L 472.88 263.31 L 474.23 263.37 L 475.57 263.42 L 476.92 263.47 L 478.27 263.52 L 479.62 263.57 L 480.97 263.62 L 482.31 263.68 L 483.66 263.73 L 485.01 263.78 L 486.36 263.83 L 487.7 263.87 L 489.05 263.92 L 490.4 263.97 L 491.75 264.02 L 493.1 264.07 L 494.44 264.12 L 495.79 264.16 L 497.14 264.21 L 498.49 264.26 L 499.83 264.3 L 501.18 264.35 L 502.53 264.39 L 503.88 264.44 L 505.22 264.48 L 506.57 264.53 L 507.92 264.57 L 509.27 264.62 L 510.62 264.66 L 511.96 264.7 L 513.31 264.75 L 514.66 264.79 L 516.01 264.83 L 517.35 264.87 L 518.7 264.92 L 520.05 264.96 L 521.4 265 L 522.75 265.04 L 524.09 265.08 L 525.44 265.12 L 526.79 265.16 L 528.14 265.2 L 529.48 265.24 L 530.83 265.28 L 532.18 265.32 L 533.53 265.36 L 534.88 265.4 L 536.22 265.44 L 537.57 265.48 L 538.92 265.51 L 540.27 265.55 L 541.61 265.59 L 542.96 265.63 L 544.31 265.66 L 545.66 265.7 L 547.01 265.74 L 548.35 265.77 L 549.7 265.81 L 551.05 265.85 L 552.4 265.88 L 553.74 265.92 L 555.09 265.95 L 556.44 265.99 L 557.79 266.02 L 559.13 266.06 L 560.48 266.09 L 561.83 266.13 L 563.18 266.16 L 564.53 266.2 L 565.87 266.23 L 567.22 266.26 L 568.57 266.3 L 569.92 266.33 L 571.26 266.36 L 572.61 266.39 L 573.96 266.43 L 575.31 266.46 L 576.66 266.49 L 578 266.52 L 579.35 266.56 L 580.7 266.59 L 582.05 266.62 L 583.39 266.65 L 584.74 266.68 L 586.09 266.71 L 587.44 266.74 L 588.79 266.77 L 590.13 266.8 L 591.48 266.83 L 592.83 266.86 L 594.18 266.89 L 595.52 266.92 L 596.87 266.95 L 598.22 266.98 L 599.57 267.01 L 600.92 267.04 L 602.26 267.07 L 603.61 267.1 L 604.96 267.13 L 606.31 267.16 L 607.65 267.18 L 609 267.21 L 610.35 267.24 L 611.7 267.27 L 613.04 267.3 L 614.39 267.32 L 615.74 267.35 L 617.09 267.38 L 618.44 267.4 L 619.78 267.43 L 621.13 267.46 L 622.48 267.49 L 623.83 267.51 L 625.17 267.54 L 626.52 267.56 L 627.87 267.59 L 629.22 267.62 L 630.57 267.64 L 631.91 267.67 L 633.26 267.69 L 634.61 267.72 L 635.96 267.74 L 637.3 267.77 L 638.65 267.79 L 640 267.82" fill="none" stroke="#C0392B" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+</svg>

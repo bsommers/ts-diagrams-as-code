@@ -1,0 +1,56 @@
+{
+ "title": "Irregular polyhedra",
+ "theme": "paper",
+ "canvas": {
+  "width": 994.0,
+  "height": 305.0
+ },
+ "elements": [
+  {
+   "id": "solid_1",
+   "type": "SolidShape",
+   "x": 60.0,
+   "y": 60.0,
+   "width": 168.87495373796554,
+   "height": 152.5,
+   "parent": null
+  },
+  {
+   "id": "solid_2",
+   "type": "SolidShape",
+   "x": 288.87495373796554,
+   "y": 104.10796640062321,
+   "width": 160.5480261923051,
+   "height": 108.39203359937679,
+   "parent": null
+  },
+  {
+   "id": "solid_3",
+   "type": "SolidShape",
+   "x": 509.4229799302706,
+   "y": 22.5,
+   "width": 173.20508075688775,
+   "height": 190.0,
+   "parent": null
+  },
+  {
+   "id": "solid_4",
+   "type": "SolidShape",
+   "x": 742.6280606871584,
+   "y": 32.5,
+   "width": 190.52558883257652,
+   "height": 180.0,
+   "parent": null
+  },
+  {
+   "id": "caption_5",
+   "type": "Caption",
+   "x": 159.93888530674246,
+   "y": 261.5,
+   "width": 673.27587890625,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

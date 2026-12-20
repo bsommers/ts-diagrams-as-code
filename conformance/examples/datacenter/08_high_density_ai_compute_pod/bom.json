@@ -1,0 +1,195 @@
+{
+ "title": "High-Density AI Supercomputing Pod",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "dgx_rack1",
+   "label": "DGX H100 Rack 01",
+   "kind": "box",
+   "group": "SuperPOD Racks",
+   "metadata": {
+    "compute": "8x H100 SXM5 640GB"
+   }
+  },
+  {
+   "id": "dgx_rack2",
+   "label": "DGX H100 Rack 02",
+   "kind": "box",
+   "group": "SuperPOD Racks",
+   "metadata": {
+    "compute": "8x H100 SXM5 640GB"
+   }
+  },
+  {
+   "id": "ib_spine",
+   "label": "Quantum-2 InfiniBand Switch",
+   "kind": "box",
+   "group": "Fabric Network",
+   "metadata": {
+    "speed": "NDR 400 Gbps"
+   }
+  },
+  {
+   "id": "nvlink_switch",
+   "label": "NVLink Network Switch Tray",
+   "kind": "box",
+   "group": "Fabric Network",
+   "metadata": {
+    "bandwidth": "7.2 TB/s Bisection"
+   }
+  },
+  {
+   "id": "storage_appliance",
+   "label": "AI Lustre Parallel File Appliance",
+   "kind": "box",
+   "group": "Storage Cluster",
+   "metadata": {
+    "iops": "10 Million IOPS"
+   }
+  },
+  {
+   "id": "telemetry_node",
+   "label": "Cluster Health & Thermal Monitor",
+   "kind": "box",
+   "group": "Management",
+   "metadata": {
+    "sensors": "Cooling / Leak Detect"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "dgx_rack1",
+   "source_label": "DGX H100 Rack 01",
+   "target": "nvlink_switch",
+   "target_label": "NVLink Network Switch Tray",
+   "protocol": "NVLink 4.0",
+   "label": "NVLink 4.0",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dgx_rack2",
+   "source_label": "DGX H100 Rack 02",
+   "target": "nvlink_switch",
+   "target_label": "NVLink Network Switch Tray",
+   "protocol": "NVLink 4.0",
+   "label": "NVLink 4.0",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dgx_rack1",
+   "source_label": "DGX H100 Rack 01",
+   "target": "ib_spine",
+   "target_label": "Quantum-2 InfiniBand Switch",
+   "protocol": "8x 400G InfiniBand",
+   "label": "8x 400G InfiniBand",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dgx_rack2",
+   "source_label": "DGX H100 Rack 02",
+   "target": "ib_spine",
+   "target_label": "Quantum-2 InfiniBand Switch",
+   "protocol": "8x 400G InfiniBand",
+   "label": "8x 400G InfiniBand",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ib_spine",
+   "source_label": "Quantum-2 InfiniBand Switch",
+   "target": "storage_appliance",
+   "target_label": "AI Lustre Parallel File Appliance",
+   "protocol": "RDMA Storage Mount",
+   "label": "RDMA Storage Mount",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dgx_rack1",
+   "source_label": "DGX H100 Rack 01",
+   "target": "telemetry_node",
+   "target_label": "Cluster Health & Thermal Monitor",
+   "protocol": "IPMI / BMC Telemetry",
+   "label": "IPMI / BMC Telemetry",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "SuperPOD Racks",
+   "children": [
+    "dgx_rack1",
+    "dgx_rack2"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Fabric Network",
+   "children": [
+    "ib_spine",
+    "nvlink_switch"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Storage Cluster",
+   "children": [
+    "storage_appliance"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Management",
+   "children": [
+    "telemetry_node"
+   ],
+   "metadata": {}
+  }
+ ]
+}

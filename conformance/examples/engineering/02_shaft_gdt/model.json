@@ -1,0 +1,470 @@
+{
+ "title": "Stepped shaft with GD&T",
+ "theme": "paper",
+ "canvas": {
+  "width": 780.0,
+  "height": 675.0
+ },
+ "elements": [
+  {
+   "id": "path_1",
+   "type": "Path",
+   "x": 90.0,
+   "y": 252.0,
+   "width": 600.0,
+   "height": 96.0,
+   "parent": null
+  },
+  {
+   "id": "path_2",
+   "type": "Path",
+   "x": 70.0,
+   "y": 300.0,
+   "width": 640.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_3",
+   "type": "Path",
+   "x": 52.0,
+   "y": 252.0,
+   "width": 35.0,
+   "height": 96.0,
+   "parent": null
+  },
+  {
+   "id": "path_4",
+   "type": "Path",
+   "x": 56.0,
+   "y": 252.0,
+   "width": 0.0,
+   "height": 96.0,
+   "parent": null
+  },
+  {
+   "id": "path_5",
+   "type": "Path",
+   "x": 54.04,
+   "y": 252.0,
+   "width": 3.9200000000000017,
+   "height": 96.0,
+   "parent": null
+  },
+  {
+   "id": "text_6",
+   "type": "Text",
+   "x": 48.0,
+   "y": 291.875,
+   "width": 0.0,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_7",
+   "type": "Text",
+   "x": 24.990000000000002,
+   "y": 291.875,
+   "width": 23.009999999999998,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_8",
+   "type": "Path",
+   "x": 693.0,
+   "y": 276.0,
+   "width": 35.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "path_9",
+   "type": "Path",
+   "x": 724.0,
+   "y": 276.0,
+   "width": 0.0,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "path_10",
+   "type": "Path",
+   "x": 722.04,
+   "y": 276.0,
+   "width": 3.9200000000000728,
+   "height": 48.0,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 732.0,
+   "y": 291.875,
+   "width": 0.0,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_12",
+   "type": "Text",
+   "x": 732.0,
+   "y": 291.875,
+   "width": 23.009999999999998,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_13",
+   "type": "Path",
+   "x": 90.0,
+   "y": 351.0,
+   "width": 180.0,
+   "height": 77.0,
+   "parent": null
+  },
+  {
+   "id": "path_14",
+   "type": "Path",
+   "x": 90.0,
+   "y": 424.0,
+   "width": 180.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_15",
+   "type": "Path",
+   "x": 90.0,
+   "y": 422.04,
+   "width": 180.0,
+   "height": 3.919999999999959,
+   "parent": null
+  },
+  {
+   "id": "text_16",
+   "type": "Text",
+   "x": 173.565,
+   "y": 424.375,
+   "width": 12.87,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_17",
+   "type": "Path",
+   "x": 270.0,
+   "y": 351.0,
+   "width": 270.0,
+   "height": 99.0,
+   "parent": null
+  },
+  {
+   "id": "path_18",
+   "type": "Path",
+   "x": 270.0,
+   "y": 446.0,
+   "width": 270.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_19",
+   "type": "Path",
+   "x": 270.0,
+   "y": 444.04,
+   "width": 270.0,
+   "height": 3.919999999999959,
+   "parent": null
+  },
+  {
+   "id": "text_20",
+   "type": "Text",
+   "x": 398.565,
+   "y": 446.375,
+   "width": 12.87,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_21",
+   "type": "Path",
+   "x": 540.0,
+   "y": 351.0,
+   "width": 150.0,
+   "height": 77.0,
+   "parent": null
+  },
+  {
+   "id": "path_22",
+   "type": "Path",
+   "x": 540.0,
+   "y": 424.0,
+   "width": 150.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_23",
+   "type": "Path",
+   "x": 540.0,
+   "y": 422.04,
+   "width": 150.0,
+   "height": 3.919999999999959,
+   "parent": null
+  },
+  {
+   "id": "text_24",
+   "type": "Text",
+   "x": 608.565,
+   "y": 424.375,
+   "width": 12.87,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_25",
+   "type": "Path",
+   "x": 90.0,
+   "y": 351.0,
+   "width": 600.0,
+   "height": 151.0,
+   "parent": null
+  },
+  {
+   "id": "path_26",
+   "type": "Path",
+   "x": 90.0,
+   "y": 498.0,
+   "width": 600.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_27",
+   "type": "Path",
+   "x": 90.0,
+   "y": 496.04,
+   "width": 600.0,
+   "height": 3.919999999999959,
+   "parent": null
+  },
+  {
+   "id": "text_28",
+   "type": "Text",
+   "x": 380.3475,
+   "y": 498.375,
+   "width": 19.305,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "polygon_29",
+   "type": "Polygon",
+   "x": 607.0,
+   "y": 324.0,
+   "width": 16.0,
+   "height": 14.0,
+   "parent": null
+  },
+  {
+   "id": "path_30",
+   "type": "Path",
+   "x": 615.0,
+   "y": 338.0,
+   "width": 0.0,
+   "height": 14.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_31",
+   "type": "Polygon",
+   "x": 603.0,
+   "y": 352.0,
+   "width": 24.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_32",
+   "type": "Text",
+   "x": 610.66455078125,
+   "y": 355.875,
+   "width": 8.6708984375,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_33",
+   "type": "Path",
+   "x": 415.0,
+   "y": 136.0,
+   "width": 30.0,
+   "height": 128.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_34",
+   "type": "Polygon",
+   "x": 385.0,
+   "y": 112.0,
+   "width": 30.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "path_35",
+   "type": "Path",
+   "x": 393.28,
+   "y": 117.28,
+   "width": 13.440000000000055,
+   "height": 13.439999999999998,
+   "parent": null
+  },
+  {
+   "id": "path_36",
+   "type": "Path",
+   "x": 400.38,
+   "y": 117.28,
+   "width": 6.340000000000032,
+   "height": 6.340000000000003,
+   "parent": null
+  },
+  {
+   "id": "polygon_37",
+   "type": "Polygon",
+   "x": 415.0,
+   "y": 112.0,
+   "width": 52.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_38",
+   "type": "Text",
+   "x": 428.34912109375,
+   "y": 115.875,
+   "width": 25.3017578125,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "polygon_39",
+   "type": "Polygon",
+   "x": 467.0,
+   "y": 112.0,
+   "width": 30.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_40",
+   "type": "Text",
+   "x": 477.66455078125,
+   "y": 115.875,
+   "width": 8.6708984375,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_41",
+   "type": "Text",
+   "x": 402.984375,
+   "y": 89.0,
+   "width": 76.03125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "path_42",
+   "type": "Path",
+   "x": 140.0,
+   "y": 136.0,
+   "width": 130.0,
+   "height": 122.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_43",
+   "type": "Polygon",
+   "x": 80.0,
+   "y": 112.0,
+   "width": 30.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_44",
+   "type": "Text",
+   "x": 91.386,
+   "y": 115.875,
+   "width": 7.228000000000001,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "polygon_45",
+   "type": "Polygon",
+   "x": 110.0,
+   "y": 112.0,
+   "width": 52.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_46",
+   "type": "Text",
+   "x": 123.34912109375,
+   "y": 115.875,
+   "width": 25.3017578125,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "polygon_47",
+   "type": "Polygon",
+   "x": 162.0,
+   "y": 112.0,
+   "width": 30.0,
+   "height": 24.0,
+   "parent": null
+  },
+  {
+   "id": "text_48",
+   "type": "Text",
+   "x": 172.66455078125,
+   "y": 115.875,
+   "width": 8.6708984375,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_49",
+   "type": "Text",
+   "x": 93.642578125,
+   "y": 89.0,
+   "width": 84.71484375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "text_50",
+   "type": "Text",
+   "x": 90.0,
+   "y": 532.5,
+   "width": 346.798828125,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "caption_51",
+   "type": "Caption",
+   "x": 97.988525390625,
+   "y": 575.5,
+   "width": 584.02294921875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

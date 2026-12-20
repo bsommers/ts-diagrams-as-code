@@ -1,0 +1,177 @@
+{
+ "title": "Dual-Homed eBGP Enterprise WAN Peering",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 778.0,
+  "height": 395.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 37.18994140625,
+   "y": 80.0,
+   "width": 215.6201171875,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "isp1",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "isp2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 292.23828125,
+   "y": 80.0,
+   "width": 205.5234375,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "edge1",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "edge2",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 549.25537109375,
+   "y": 80.0,
+   "width": 191.4892578125,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "core_fabric",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "isp1",
+   "target": "edge1",
+   "label": "eBGP Peering",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "isp2",
+   "target": "edge2",
+   "label": "eBGP Peering",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     335.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "edge1",
+   "target": "edge2",
+   "label": "iBGP Full Mesh",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "edge1",
+   "target": "core_fabric",
+   "label": "OSPF Internal",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "edge2",
+   "target": "core_fabric",
+   "label": "OSPF Internal",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     260.0
+    ],
+    [
+     520.0,
+     260.0
+    ],
+    [
+     520.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

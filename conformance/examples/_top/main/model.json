@@ -1,0 +1,160 @@
+{
+ "title": "IIoT Reference Architecture",
+ "theme": "iiot_dark_gold",
+ "canvas": {
+  "width": 870.0,
+  "height": 381.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 30.0,
+   "y": 30.0,
+   "width": 210.0,
+   "height": 310.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 100.0,
+   "width": 150.0,
+   "height": 65.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 245.0,
+   "width": 150.0,
+   "height": 65.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 320.0,
+   "y": 30.0,
+   "width": 220.0,
+   "height": 320.42857142857144,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 350.0,
+   "y": 100.0,
+   "width": 160.0,
+   "height": 65.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 350.0,
+   "y": 245.0,
+   "width": 160.0,
+   "height": 75.42857142857144,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 620.0,
+   "y": 30.0,
+   "width": 220.0,
+   "height": 165.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 650.0,
+   "y": 100.0,
+   "width": 160.0,
+   "height": 65.0,
+   "parent": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "OPC UA / Modbus",
+   "kind": "polyline",
+   "points": [
+    [
+     135.0,
+     165.0
+    ],
+    [
+     135.0,
+     245.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "Historian Ingest",
+   "kind": "polyline",
+   "points": [
+    [
+     430.0,
+     165.0
+    ],
+    [
+     430.0,
+     245.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "Secure TLS Bridge",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     277.5
+    ],
+    [
+     280.0,
+     277.5
+    ],
+    [
+     280.0,
+     132.5
+    ],
+    [
+     350.0,
+     132.5
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_8",
+   "label": "Analytics Stream",
+   "kind": "polyline",
+   "points": [
+    [
+     510.0,
+     132.5
+    ],
+    [
+     650.0,
+     132.5
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

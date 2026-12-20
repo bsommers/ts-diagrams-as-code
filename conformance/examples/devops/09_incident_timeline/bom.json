@@ -1,0 +1,436 @@
+{
+ "title": "Incident timeline: checkout 5xx after a bad deploy",
+ "total_components": 38,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Healthy\n14:00-14:07",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Silent",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Triage and diagnose\n14:12-14:31",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Mitigate\n14:31-14:46",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Watch window\n14:46-15:10",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Follow-up\n15:10-15:30",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "**14:02** Deploy v2.31 reaches 100%",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "**14:12** Burn-rate alert pages on-call",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_19",
+   "label": "**14:20** SEV2 declared, comms lead joins",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_23",
+   "label": "**14:38** Rollback to v2.30 started",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_24",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_27",
+   "label": "**15:10** Incident resolved after watch window",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_28",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_31",
+   "label": "**14:07** 5xx rate passes 5%: customer impact begins",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_32",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_35",
+   "label": "**14:15** On-call acknowledges",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_36",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_39",
+   "label": "**14:31** Cause found: bad config in v2.31",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_40",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_43",
+   "label": "**14:46** Error rate back under 0.1%",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_44",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_47",
+   "label": "**15:25** Blameless review scheduled",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_48",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_50",
+   "label": "Time to detect",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_51",
+   "label": "**5 min**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_52",
+   "label": "impact to alert",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_53",
+   "label": "Time to acknowledge",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_54",
+   "label": "**3 min**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_55",
+   "label": "alert to on-call",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_56",
+   "label": "Time to mitigate",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_57",
+   "label": "**39 min**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_58",
+   "label": "impact to rollback done",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_59",
+   "label": "Time to resolve",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_60",
+   "label": "**63 min**",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_61",
+   "label": "impact to closed",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "point_9",
+   "source_label": "point_9",
+   "target": "point_10",
+   "target_label": "point_10",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_13",
+   "source_label": "point_13",
+   "target": "point_14",
+   "target_label": "point_14",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_17",
+   "source_label": "point_17",
+   "target": "point_18",
+   "target_label": "point_18",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_21",
+   "source_label": "point_21",
+   "target": "point_22",
+   "target_label": "point_22",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_25",
+   "source_label": "point_25",
+   "target": "point_26",
+   "target_label": "point_26",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_29",
+   "source_label": "point_29",
+   "target": "point_30",
+   "target_label": "point_30",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_33",
+   "source_label": "point_33",
+   "target": "point_34",
+   "target_label": "point_34",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_37",
+   "source_label": "point_37",
+   "target": "point_38",
+   "target_label": "point_38",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_41",
+   "source_label": "point_41",
+   "target": "point_42",
+   "target_label": "point_42",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_45",
+   "source_label": "point_45",
+   "target": "point_46",
+   "target_label": "point_46",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#5A6478",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

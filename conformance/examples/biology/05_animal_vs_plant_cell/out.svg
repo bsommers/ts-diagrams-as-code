@@ -1,0 +1,477 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1408 764" width="2112" height="1146">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#000000"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g id="path_62">
+    <path d="M 876.8 177.2 L 1183.2 177.2 C 1200.53 177.2 1209.2 185.87 1209.2 203.2 L 1209.2 456.8 C 1209.2 474.13 1200.53 482.8 1183.2 482.8 L 876.8 482.8 C 859.47 482.8 850.8 474.13 850.8 456.8 L 850.8 203.2 C 850.8 185.87 859.47 177.2 876.8 177.2 Z" fill="#CFC08A" stroke="#6B5A1E" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <g id="path_1">
+    <path d="M 516.43 330 C 517.96 348 508.25 369.24 497.52 385.51 C 486.8 401.79 468.94 415.58 452.06 427.65 C 435.18 439.72 416.58 451.49 396.24 457.92 C 375.89 464.36 352.19 466.06 330 466.27 C 307.81 466.49 285.19 464.24 263.11 459.2 C 241.02 454.15 214.17 448.31 197.51 436 C 180.84 423.68 168.65 402.96 163.14 385.29 C 157.62 367.63 162.9 347.92 164.43 330 C 165.96 312.08 165.86 294.66 172.32 277.75 C 178.77 260.84 188.29 241.86 203.16 228.53 C 218.03 215.2 240.39 205.07 261.53 197.76 C 282.67 190.45 307.29 184.46 330 184.67 C 352.71 184.89 378.41 190.33 397.81 199.03 C 417.21 207.73 431.32 223.79 446.41 236.87 C 461.5 249.96 476.67 262.01 488.34 277.53 C 500.01 293.05 514.9 312 516.43 330 Z" fill="#F8F3E3" stroke="#1F2F57" stroke-width="2.4" stroke-linejoin="round" />
+  </g>
+  <g id="path_63">
+    <path d="M 882.8 189.2 L 1177.2 189.2 C 1190.53 189.2 1197.2 195.87 1197.2 209.2 L 1197.2 450.8 C 1197.2 464.13 1190.53 470.8 1177.2 470.8 L 882.8 470.8 C 869.47 470.8 862.8 464.13 862.8 450.8 L 862.8 209.2 C 862.8 195.87 869.47 189.2 882.8 189.2 Z" fill="#F8F3E3" stroke="#1F2F57" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_34">
+    <text x="285.12" y="114.42" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">Animal cell</text>
+  </g>
+  <g id="path_35">
+    <path d="M 303.6 270.16 L 303.6 163.2" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_37">
+    <text x="254.22" y="160.11" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Nucleus + nucleolus</text>
+  </g>
+  <g id="path_38">
+    <path d="M 204.16 265.76 L 114 246.4" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_40">
+    <text x="54.59" y="250.18" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="start">Lysosome</text>
+  </g>
+  <g id="path_41">
+    <path d="M 198 337.04 L 114 340.56" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_43">
+    <text x="55.21" y="344.34" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="start">Centrioles</text>
+  </g>
+  <g id="path_44">
+    <path d="M 198 418 L 114 418" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_46">
+    <text x="39.91" y="421.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Mitochondrion</text>
+  </g>
+  <g id="path_47">
+    <path d="M 426.8 242 L 546 242" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_49">
+    <text x="551" y="245.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Golgi apparatus</text>
+  </g>
+  <g id="path_50">
+    <path d="M 386.32 321.2 L 546 303.6" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_52">
+    <text x="551" y="307.38" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Rough ER (ribosomes)</text>
+  </g>
+  <g id="path_53">
+    <path d="M 469.04 343.2 L 546 347.6" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_55">
+    <text x="551" y="351.38" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Lysosome</text>
+  </g>
+  <g id="path_56">
+    <path d="M 440 423.28 L 546 400.4" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_58">
+    <text x="551" y="404.18" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Mitochondrion</text>
+  </g>
+  <g id="path_59">
+    <path d="M 452.06 427.65 L 546 444.4" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_61">
+    <text x="551" y="448.18" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Plasma membrane</text>
+  </g>
+  <g id="text_65">
+    <text x="1048.92" y="344.23" text-anchor="start" fill="#2F5FA8" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12"><tspan x="1048.92" dy="0">central</tspan> <tspan x="1048.92" dy="15">vacuole</tspan></text>
+  </g>
+  <g id="text_104">
+    <text x="992.68" y="114.42" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">Plant cell</text>
+  </g>
+  <g id="path_105">
+    <path d="M 962.99 212.77 L 962.99 163.2" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_107">
+    <text x="937.61" y="160.11" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Rough ER</text>
+  </g>
+  <g id="path_108">
+    <path d="M 886.56 257.84 L 810.8 246.4" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_110">
+    <text x="707.05" y="250.18" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Nucleus + nucleolus</text>
+  </g>
+  <g id="path_111">
+    <path d="M 862.8 303.6 L 810.8 290.4" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_113">
+    <text x="713.49" y="294.18" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Plasma membrane</text>
+  </g>
+  <g id="path_114">
+    <path d="M 856.8 337.04 L 810.8 330" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_116">
+    <text x="761.78" y="333.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="start">Cell wall</text>
+  </g>
+  <g id="path_117">
+    <path d="M 898 384.56 L 810.8 384.56" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_119">
+    <text x="736.71" y="388.34" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Mitochondrion</text>
+  </g>
+  <g id="path_120">
+    <path d="M 1113.6 226.16 L 1249.2 233.2" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_122">
+    <text x="1254.2" y="236.98" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">Golgi apparatus</text>
+  </g>
+  <g id="path_123">
+    <path d="M 1160.24 286 L 1249.2 290.4" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_125">
+    <text x="1254.2" y="294.18" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" textLength="61.11" lengthAdjust="spacingAndGlyphs">Chloroplast</text>
+    <text x="1315.31" y="294.18" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" textLength="38.52" lengthAdjust="spacingAndGlyphs"> (grana)</text>
+  </g>
+  <g id="path_126">
+    <path d="M 1130.32 347.6 L 1249.2 347.6" fill="none" stroke="#1F2F57" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="text_128">
+    <text x="1254.2" y="351.38" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="start">Large central vacuole</text>
+  </g>
+  <g id="text_129">
+    <text x="80" y="562.6" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" textLength="33.93" lengthAdjust="spacingAndGlyphs">Both:</text>
+    <text x="113.93" y="562.6" xml:space="preserve" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="411.85" lengthAdjust="spacingAndGlyphs"> nucleus, mitochondria, rough ER, Golgi, ribosomes, plasma membrane</text>
+  </g>
+  <g id="text_130">
+    <text x="80" y="588.6" xml:space="preserve" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" textLength="78.01" lengthAdjust="spacingAndGlyphs">Animal only:</text>
+    <text x="158.01" y="588.6" xml:space="preserve" fill="#B03A3A" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="354.77" lengthAdjust="spacingAndGlyphs"> centrioles, prominent lysosomes, no cell wall, no chloroplasts</text>
+  </g>
+  <g id="text_131">
+    <text x="80" y="614.6" xml:space="preserve" fill="#2E6B3F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" textLength="66.45" lengthAdjust="spacingAndGlyphs">Plant only:</text>
+    <text x="146.45" y="614.6" xml:space="preserve" fill="#2E6B3F" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" textLength="406.08" lengthAdjust="spacingAndGlyphs"> cellulose cell wall, chloroplasts (photosynthesis), large central vacuole</text>
+  </g>
+  <g id="caption_132">
+    <text x="283.37" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="9.16" lengthAdjust="spacingAndGlyphs">F</text>
+    <text x="292.54" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" font-weight="700" textLength="38" lengthAdjust="spacingAndGlyphs">IGURE</text>
+    <text x="330.54" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="17.5" lengthAdjust="spacingAndGlyphs"> 5:</text>
+    <text x="348.05" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="14.17" lengthAdjust="spacingAndGlyphs"> A</text>
+    <text x="362.22" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="36.67" lengthAdjust="spacingAndGlyphs">NIMAL</text>
+    <text x="398.89" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="403.06" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.34" lengthAdjust="spacingAndGlyphs">AND</text>
+    <text x="428.4" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="432.56" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="38.68" lengthAdjust="spacingAndGlyphs">PLANT</text>
+    <text x="471.24" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="475.41" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="38.02" lengthAdjust="spacingAndGlyphs">CELLS</text>
+    <text x="513.43" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="18.34" lengthAdjust="spacingAndGlyphs">. B</text>
+    <text x="531.77" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.33" lengthAdjust="spacingAndGlyphs">OTH</text>
+    <text x="557.1" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="561.27" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24.67" lengthAdjust="spacingAndGlyphs">ARE</text>
+    <text x="585.94" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="590.11" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="78.01" lengthAdjust="spacingAndGlyphs">EUKARYOTIC</text>
+    <text x="668.12" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="672.29" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.34" lengthAdjust="spacingAndGlyphs">AND</text>
+    <text x="697.62" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="701.79" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="41.34" lengthAdjust="spacingAndGlyphs">SHARE</text>
+    <text x="743.13" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="747.3" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="771.3" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="775.47" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="57.35" lengthAdjust="spacingAndGlyphs">NUCLEUS</text>
+    <text x="832.82" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">, </text>
+    <text x="841.15" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="94" lengthAdjust="spacingAndGlyphs">MITOCHONDRIA</text>
+    <text x="935.15" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="939.31" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.34" lengthAdjust="spacingAndGlyphs">AND</text>
+    <text x="964.65" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="968.82" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="74.68" lengthAdjust="spacingAndGlyphs">SECRETORY</text>
+    <text x="1043.5" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="1047.66" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="72.01" lengthAdjust="spacingAndGlyphs">MACHINERY</text>
+    <text x="1119.67" y="660.78" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs">;</text>
+    <text x="357.61" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="381.61" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="385.77" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="38.68" lengthAdjust="spacingAndGlyphs">PLANT</text>
+    <text x="424.45" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="428.62" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="30.02" lengthAdjust="spacingAndGlyphs">CELL</text>
+    <text x="458.64" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="462.8" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="33.34" lengthAdjust="spacingAndGlyphs">ADDS</text>
+    <text x="496.14" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="500.31" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="8" lengthAdjust="spacingAndGlyphs">A</text>
+    <text x="508.31" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="512.48" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="33.33" lengthAdjust="spacingAndGlyphs">RIGID</text>
+    <text x="545.82" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="549.98" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="30.02" lengthAdjust="spacingAndGlyphs">CELL</text>
+    <text x="580" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="584.17" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="32.68" lengthAdjust="spacingAndGlyphs">WALL</text>
+    <text x="616.85" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">, </text>
+    <text x="625.18" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="97.36" lengthAdjust="spacingAndGlyphs">CHLOROPLASTS</text>
+    <text x="722.54" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="726.71" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.34" lengthAdjust="spacingAndGlyphs">AND</text>
+    <text x="752.04" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="756.21" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="8" lengthAdjust="spacingAndGlyphs">A</text>
+    <text x="764.22" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="768.38" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="40.68" lengthAdjust="spacingAndGlyphs">LARGE</text>
+    <text x="809.06" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="813.23" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="57.35" lengthAdjust="spacingAndGlyphs">VACUOLE</text>
+    <text x="870.58" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="18.34" lengthAdjust="spacingAndGlyphs">. S</text>
+    <text x="888.92" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="62.67" lengthAdjust="spacingAndGlyphs">CHEMATIC</text>
+    <text x="951.59" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">, </text>
+    <text x="959.92" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.33" lengthAdjust="spacingAndGlyphs">NOT</text>
+    <text x="985.25" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="989.42" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="16.66" lengthAdjust="spacingAndGlyphs">TO</text>
+    <text x="1006.09" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="1010.25" y="679.53" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="39.35" lengthAdjust="spacingAndGlyphs">SCALE</text>
+  </g>
+  <g id="path_2">
+    <path d="M 354.64 321.2 C 355.02 329.2 353.25 338.96 348.95 345.81 C 344.65 352.67 336.41 358.49 328.85 362.32 C 321.3 366.15 312.02 368.79 303.6 368.79 C 295.18 368.79 285.9 366.15 278.35 362.32 C 270.79 358.49 262.55 352.67 258.25 345.81 C 253.95 338.96 252.18 329.2 252.56 321.2 C 252.94 313.2 256.34 304.83 260.55 297.83 C 264.76 290.84 270.64 283.38 277.81 279.22 C 284.99 275.05 295 272.84 303.6 272.84 C 312.2 272.84 322.21 275.05 329.39 279.22 C 336.56 283.38 342.44 290.84 346.65 297.83 C 350.86 304.83 354.26 313.2 354.64 321.2 Z" fill="#D9D2EA" stroke="#1F2F57" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_16">
+    <path d="M 252.64 426.79 C 251.54 429.51 248.64 431.92 244.97 433.18 C 241.3 434.44 235.87 434.87 230.61 434.33 C 225.35 433.78 218.85 432.12 213.41 429.92 C 207.97 427.72 202.13 424.4 197.97 421.14 C 193.81 417.88 190.21 413.79 188.44 410.34 C 186.67 406.89 186.26 403.13 187.36 400.41 C 188.46 397.69 191.36 395.28 195.03 394.02 C 198.7 392.76 204.13 392.33 209.39 392.87 C 214.65 393.42 221.15 395.08 226.59 397.28 C 232.03 399.48 237.87 402.8 242.03 406.06 C 246.19 409.32 249.79 413.41 251.56 416.86 C 253.33 420.31 253.74 424.07 252.64 426.79 Z" fill="#F4C9A8" stroke="#9C4A12" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_18">
+    <path d="M 447.6 407.13 C 448.36 409.96 447.5 413.64 445.32 416.85 C 443.15 420.06 439.07 423.68 434.55 426.41 C 430.02 429.14 423.82 431.72 418.16 433.24 C 412.49 434.76 405.83 435.62 400.54 435.52 C 395.26 435.42 389.92 434.32 386.43 432.63 C 382.94 430.94 380.36 428.18 379.6 425.35 C 378.84 422.52 379.7 418.84 381.88 415.63 C 384.05 412.42 388.13 408.8 392.65 406.07 C 397.18 403.34 403.38 400.76 409.04 399.24 C 414.71 397.72 421.37 396.86 426.66 396.96 C 431.94 397.06 437.28 398.16 440.77 399.85 C 444.26 401.54 446.84 404.3 447.6 407.13 Z" fill="#F4C9A8" stroke="#9C4A12" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_20">
+    <path d="M 220.88 268.4 C 220.88 270.3 220.15 272.56 219.03 274.09 C 217.92 275.62 216 277.02 214.19 277.61 C 212.39 278.19 210.01 278.19 208.21 277.61 C 206.4 277.02 204.48 275.62 203.37 274.09 C 202.25 272.56 201.52 270.3 201.52 268.4 C 201.52 266.5 202.25 264.24 203.37 262.71 C 204.48 261.18 206.4 259.78 208.21 259.19 C 210.01 258.61 212.39 258.61 214.19 259.19 C 216 259.78 217.92 261.18 219.03 262.71 C 220.15 264.24 220.88 266.5 220.88 268.4 Z" fill="#E3B6B6" stroke="#B03A3A" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="path_21">
+    <path d="M 256.96 222.64 C 256.96 224.19 256.36 226.04 255.45 227.3 C 254.54 228.55 252.96 229.69 251.49 230.17 C 250.01 230.65 248.07 230.65 246.59 230.17 C 245.12 229.69 243.54 228.55 242.63 227.3 C 241.72 226.04 241.12 224.19 241.12 222.64 C 241.12 221.09 241.72 219.24 242.63 217.98 C 243.54 216.73 245.12 215.59 246.59 215.11 C 248.07 214.63 250.01 214.63 251.49 215.11 C 252.96 215.59 254.54 216.73 255.45 217.98 C 256.36 219.24 256.96 221.09 256.96 222.64 Z" fill="#E3B6B6" stroke="#B03A3A" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="path_22">
+    <path d="M 470.8 343.2 C 470.8 344.92 470.13 346.98 469.12 348.37 C 468.11 349.77 466.36 351.04 464.72 351.57 C 463.08 352.1 460.92 352.1 459.28 351.57 C 457.64 351.04 455.89 349.77 454.88 348.37 C 453.87 346.98 453.2 344.92 453.2 343.2 C 453.2 341.48 453.87 339.42 454.88 338.03 C 455.89 336.63 457.64 335.36 459.28 334.83 C 460.92 334.3 463.08 334.3 464.72 334.83 C 466.36 335.36 468.11 336.63 469.12 338.03 C 470.13 339.42 470.8 341.48 470.8 343.2 Z" fill="#E3B6B6" stroke="#B03A3A" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="path_64">
+    <path d="M 1134.53 347.6 C 1134.17 359.41 1128.99 371.94 1124.47 382.33 C 1119.95 392.72 1114.37 403.12 1107.42 409.92 C 1100.46 416.72 1091.33 420.22 1082.72 423.14 C 1074.11 426.06 1064.81 428.68 1055.73 427.45 C 1046.66 426.21 1034.94 423.35 1028.26 415.73 C 1021.58 408.11 1018.49 393.09 1015.67 381.74 C 1012.85 370.38 1011.7 359.21 1011.33 347.6 C 1010.97 335.99 1010.26 322.79 1013.47 312.08 C 1016.68 301.36 1023.63 291.13 1030.6 283.33 C 1037.57 275.53 1046.55 267.57 1055.3 265.28 C 1064.06 262.99 1074.85 265.61 1083.15 269.59 C 1091.44 273.56 1097.82 282.15 1105.07 289.14 C 1112.33 296.12 1121.76 301.74 1126.67 311.48 C 1131.58 321.22 1134.9 335.79 1134.53 347.6 Z" fill="#DCEBFA" stroke="#2F5FA8" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="path_66">
+    <path d="M 955.2 264 C 955.46 269.51 954.24 276.25 951.28 280.97 C 948.31 285.7 942.63 289.72 937.42 292.36 C 932.2 295 925.81 296.82 920 296.82 C 914.19 296.82 907.8 295 902.58 292.36 C 897.37 289.72 891.69 285.7 888.72 280.97 C 885.76 276.25 884.54 269.51 884.8 264 C 885.06 258.49 887.41 252.71 890.31 247.89 C 893.21 243.06 897.27 237.92 902.22 235.05 C 907.17 232.17 914.07 230.65 920 230.65 C 925.93 230.65 932.83 232.17 937.78 235.05 C 942.73 237.92 946.79 243.06 949.69 247.89 C 952.59 252.71 954.94 258.49 955.2 264 Z" fill="#D9D2EA" stroke="#1F2F57" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_80">
+    <path d="M 938.32 370.16 C 939.37 372.41 939.19 375.62 937.84 378.63 C 936.5 381.64 933.62 385.26 930.23 388.22 C 926.85 391.17 922.04 394.25 917.52 396.36 C 913 398.47 907.56 400.17 903.12 400.86 C 898.68 401.56 894.05 401.43 890.88 400.53 C 887.71 399.63 885.14 397.7 884.08 395.44 C 883.03 393.19 883.21 389.98 884.56 386.97 C 885.9 383.96 888.78 380.34 892.17 377.38 C 895.55 374.43 900.36 371.35 904.88 369.24 C 909.4 367.13 914.84 365.43 919.28 364.74 C 923.72 364.04 928.35 364.17 931.52 365.07 C 934.69 365.97 937.26 367.9 938.32 370.16 Z" fill="#F4C9A8" stroke="#9C4A12" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_82">
+    <path d="M 1072.83 226.8 C 1072.48 229.27 1070.59 231.86 1067.82 233.65 C 1065.05 235.44 1060.66 236.92 1056.21 237.55 C 1051.76 238.19 1046.06 238.15 1041.12 237.45 C 1036.18 236.76 1030.69 235.22 1026.58 233.39 C 1022.48 231.55 1018.67 228.93 1016.5 226.44 C 1014.33 223.96 1013.22 220.95 1013.57 218.48 C 1013.92 216.01 1015.81 213.42 1018.58 211.63 C 1021.35 209.84 1025.74 208.36 1030.19 207.73 C 1034.64 207.09 1040.34 207.13 1045.28 207.83 C 1050.22 208.52 1055.71 210.06 1059.82 211.89 C 1063.92 213.73 1067.73 216.35 1069.9 218.84 C 1072.07 221.32 1073.18 224.33 1072.83 226.8 Z" fill="#F4C9A8" stroke="#9C4A12" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_84">
+    <path d="M 1171.08 265.03 C 1173.69 265.98 1176.11 268.57 1177.48 271.88 C 1178.84 275.18 1179.52 280.09 1179.26 284.87 C 1179.01 289.64 1177.76 295.56 1175.95 300.52 C 1174.15 305.48 1171.3 310.82 1168.43 314.64 C 1165.56 318.46 1161.88 321.79 1158.71 323.44 C 1155.54 325.1 1152.02 325.52 1149.4 324.57 C 1146.79 323.62 1144.37 321.03 1143 317.72 C 1141.64 314.42 1140.96 309.51 1141.22 304.73 C 1141.47 299.96 1142.72 294.04 1144.53 289.08 C 1146.33 284.12 1149.18 278.78 1152.05 274.96 C 1154.92 271.14 1158.6 267.81 1161.77 266.16 C 1164.94 264.5 1168.46 264.08 1171.08 265.03 Z" fill="#BFE0B5" stroke="#2E6B3F" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="path_88">
+    <path d="M 1171.08 414.33 C 1168.46 415.28 1164.94 414.86 1161.77 413.2 C 1158.6 411.55 1154.92 408.22 1152.05 404.4 C 1149.18 400.58 1146.33 395.24 1144.53 390.28 C 1142.72 385.32 1141.47 379.4 1141.22 374.63 C 1140.96 369.85 1141.64 364.94 1143 361.64 C 1144.37 358.33 1146.79 355.74 1149.4 354.79 C 1152.02 353.84 1155.54 354.26 1158.71 355.92 C 1161.88 357.57 1165.56 360.9 1168.43 364.72 C 1171.3 368.54 1174.15 373.88 1175.95 378.84 C 1177.76 383.8 1179.01 389.72 1179.26 394.49 C 1179.52 399.27 1178.84 404.18 1177.48 407.48 C 1176.11 410.79 1173.69 413.38 1171.08 414.33 Z" fill="#BFE0B5" stroke="#2E6B3F" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="path_92">
+    <path d="M 1013.16 441.88 C 1012.92 444.66 1011.04 447.67 1008.2 449.84 C 1005.36 452.01 1000.79 453.94 996.12 454.93 C 991.44 455.91 985.4 456.24 980.14 455.78 C 974.88 455.32 968.99 453.95 964.56 452.16 C 960.12 450.38 955.96 447.69 953.54 445.06 C 951.12 442.42 949.8 439.13 950.04 436.36 C 950.28 433.58 952.16 430.57 955 428.4 C 957.84 426.23 962.41 424.3 967.08 423.31 C 971.76 422.33 977.8 422 983.06 422.46 C 988.32 422.92 994.21 424.29 998.64 426.08 C 1003.08 427.86 1007.24 430.55 1009.66 433.18 C 1012.08 435.82 1013.4 439.11 1013.16 441.88 Z" fill="#BFE0B5" stroke="#2E6B3F" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_3">
+    <path d="M 300.52 313.54 L 299.56 317.74 L 296.88 321.11 L 292.99 322.98 L 288.69 322.98 L 284.8 321.11 L 282.12 317.74 L 281.16 313.54 L 282.12 309.34 L 284.8 305.98 L 288.69 304.11 L 292.99 304.11 L 296.88 305.98 L 299.56 309.34 Z" fill="#8E80B8" stroke="#1F2F57" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="path_4">
+    <path d="M 329.63 265.37 C 331.87 266.26 339.63 267.68 343.06 270.69 C 346.49 273.7 347.78 279.43 350.22 283.45 C 352.65 287.47 355.01 290.95 357.66 294.83 C 360.31 298.72 364.89 302.37 366.11 306.77 C 367.33 311.16 365.81 316.58 365 321.2 C 364.19 325.82 362 329.88 361.26 334.51 C 360.52 339.14 362.02 344.6 360.55 348.98 C 359.09 353.36 355.91 357.65 352.47 360.77 C 349.03 363.89 343.7 364.93 339.93 367.69 C 336.15 370.46 331.49 375.77 329.8 377.39" fill="none" stroke="#2F5FA8" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <g id="path_5">
+    <path d="M 335.03 253.79 C 337.26 255.46 344.65 259.9 348.41 263.84 C 352.18 267.78 354.13 273.23 357.64 277.44 C 361.14 281.65 366.39 284.58 369.42 289.1 C 372.45 293.61 375.13 299.18 375.8 304.53 C 376.47 309.88 373.82 315.73 373.44 321.2 C 373.05 326.67 373.92 331.87 373.48 337.33 C 373.04 342.8 373.26 349.23 370.8 353.97 C 368.34 358.72 362.69 362.05 358.71 365.83 C 354.73 369.61 350.85 372.82 346.92 376.65 C 342.99 380.47 337.08 386.76 335.11 388.78" fill="none" stroke="#2F5FA8" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <g id="path_6">
+    <path d="M 339.57 244.05 C 341.88 246.29 348.85 253.14 353.41 257.45 C 357.97 261.76 362.45 265.52 366.93 269.91 C 371.41 274.31 377.49 278.33 380.29 283.79 C 383.1 289.26 383.13 296.46 383.75 302.7 C 384.37 308.93 383.62 314.94 384.01 321.2 C 384.4 327.46 386.96 334.13 386.1 340.25 C 385.25 346.37 382.27 352.7 378.89 357.92 C 375.51 363.15 369.83 366.77 365.84 371.6 C 361.85 376.43 359.32 382.47 354.93 386.9 C 350.54 391.33 342.07 396.29 339.49 398.17" fill="none" stroke="#2F5FA8" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <g id="path_12">
+    <path d="M 398.64 240.24 C 403.33 239.36 417.41 234.96 426.8 234.96 C 436.19 234.96 450.27 239.36 454.96 240.24" fill="none" stroke="#8A5A00" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <g id="path_13">
+    <path d="M 401.28 248.16 C 405.53 247.28 418.29 242.88 426.8 242.88 C 435.31 242.88 448.07 247.28 452.32 248.16" fill="none" stroke="#8A5A00" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <g id="path_14">
+    <path d="M 403.92 256.08 C 407.73 255.2 419.17 250.8 426.8 250.8 C 434.43 250.8 445.87 255.2 449.68 256.08" fill="none" stroke="#8A5A00" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <g id="path_15">
+    <path d="M 406.56 264 C 409.93 263.12 420.05 258.72 426.8 258.72 C 433.55 258.72 443.67 263.12 447.04 264" fill="none" stroke="#8A5A00" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <g id="path_17">
+    <path d="M 195.82 412.37 C 197.12 411.19 207.41 399.97 208.83 400.54 C 210.24 401.11 208.55 417.52 209.96 418.09 C 211.38 418.66 221.56 405.69 222.97 406.26 C 224.38 406.83 222.69 423.23 224.11 423.8 C 225.52 424.37 235.7 411.4 237.11 411.97 C 238.53 412.54 238.14 427.76 238.25 429.52" fill="none" stroke="#9C4A12" stroke-width="1.1" stroke-linejoin="round" />
+  </g>
+  <g id="path_19">
+    <path d="M 393.55 429.81 C 393.88 428.08 395.34 412.93 396.82 412.54 C 398.29 412.14 406.81 426.26 408.29 425.86 C 409.76 425.47 410.08 408.98 411.55 408.59 C 413.03 408.19 421.55 422.31 423.02 421.91 C 424.49 421.52 424.82 405.04 426.29 404.64 C 427.76 404.25 436.61 416.63 437.76 417.97" fill="none" stroke="#9C4A12" stroke-width="1.1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_23">
+    <path d="M 194.48 329.12 L 201.52 329.12 L 201.52 352 L 194.48 352 Z" fill="#F2D77A" stroke="#8A5A00" stroke-width="1.3" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_24">
+    <path d="M 198.88 356.4 L 221.76 356.4 L 221.76 363.44 L 198.88 363.44 Z" fill="#F2D77A" stroke="#8A5A00" stroke-width="1.3" stroke-linejoin="round" />
+  </g>
+  <g id="path_36">
+    <path d="M 301.4 270.16 C 301.4 270.95 301.82 271.67 302.5 272.07 C 303.18 272.46 304.02 272.46 304.7 272.07 C 305.38 271.67 305.8 270.95 305.8 270.16 C 305.8 269.37 305.38 268.65 304.7 268.25 C 304.02 267.86 303.18 267.86 302.5 268.25 C 301.82 268.65 301.4 269.37 301.4 270.16" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_39">
+    <path d="M 201.96 265.76 C 201.96 266.98 202.94 267.96 204.16 267.96 C 205.38 267.96 206.36 266.98 206.36 265.76 C 206.36 264.54 205.38 263.56 204.16 263.56 C 202.94 263.56 201.96 264.54 201.96 265.76" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_42">
+    <path d="M 195.8 337.04 C 195.8 338.26 196.78 339.24 198 339.24 C 199.22 339.24 200.2 338.26 200.2 337.04 C 200.2 335.82 199.22 334.84 198 334.84 C 196.78 334.84 195.8 335.82 195.8 337.04" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_45">
+    <path d="M 195.8 418 C 195.8 419.22 196.78 420.2 198 420.2 C 199.22 420.2 200.2 419.22 200.2 418 C 200.2 416.78 199.22 415.8 198 415.8 C 196.78 415.8 195.8 416.78 195.8 418" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_48">
+    <path d="M 424.6 242 C 424.6 242.79 425.02 243.51 425.7 243.91 C 426.38 244.3 427.22 244.3 427.9 243.91 C 428.58 243.51 429 242.79 429 242 C 429 241.21 428.58 240.49 427.9 240.09 C 427.22 239.7 426.38 239.7 425.7 240.09 C 425.02 240.49 424.6 241.21 424.6 242" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_51">
+    <path d="M 384.12 321.2 C 384.12 321.99 384.54 322.71 385.22 323.11 C 385.9 323.5 386.74 323.5 387.42 323.11 C 388.1 322.71 388.52 321.99 388.52 321.2 C 388.52 320.41 388.1 319.69 387.42 319.29 C 386.74 318.9 385.9 318.9 385.22 319.29 C 384.54 319.69 384.12 320.41 384.12 321.2" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_54">
+    <path d="M 466.84 343.2 C 466.84 343.99 467.26 344.71 467.94 345.11 C 468.62 345.5 469.46 345.5 470.14 345.11 C 470.82 344.71 471.24 343.99 471.24 343.2 C 471.24 342.41 470.82 341.69 470.14 341.29 C 469.46 340.9 468.62 340.9 467.94 341.29 C 467.26 341.69 466.84 342.41 466.84 343.2" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_57">
+    <path d="M 437.8 423.28 C 437.8 424.07 438.22 424.79 438.9 425.19 C 439.58 425.58 440.42 425.58 441.1 425.19 C 441.78 424.79 442.2 424.07 442.2 423.28 C 442.2 422.49 441.78 421.77 441.1 421.37 C 440.42 420.98 439.58 420.98 438.9 421.37 C 438.22 421.77 437.8 422.49 437.8 423.28" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_60">
+    <path d="M 449.86 427.65 C 449.86 428.44 450.28 429.16 450.96 429.56 C 451.64 429.95 452.48 429.95 453.16 429.56 C 453.84 429.16 454.26 428.44 454.26 427.65 C 454.26 426.86 453.84 426.14 453.16 425.74 C 452.48 425.35 451.64 425.35 450.96 425.74 C 450.28 426.14 449.86 426.86 449.86 427.65" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_67">
+    <path d="M 920.88 258.72 L 919.92 262.92 L 917.24 266.29 L 913.35 268.16 L 909.05 268.16 L 905.16 266.29 L 902.48 262.92 L 901.52 258.72 L 902.48 254.52 L 905.16 251.15 L 909.05 249.28 L 913.35 249.28 L 917.24 251.15 L 919.92 254.52 Z" fill="#8E80B8" stroke="#1F2F57" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="path_68">
+    <path d="M 946.25 226.52 C 947.66 227.18 952.92 228.24 954.71 230.48 C 956.51 232.72 955.96 237.14 957.02 239.96 C 958.08 242.78 959.35 244.93 961.08 247.4 C 962.81 249.87 966.68 252.01 967.43 254.78 C 968.17 257.55 966.38 261.09 965.56 264 C 964.75 266.91 962.79 269.3 962.54 272.27 C 962.29 275.24 964.58 278.91 964.07 281.8 C 963.55 284.7 961.62 287.59 959.45 289.62 C 957.28 291.65 953.21 291.95 951.05 293.98 C 948.88 296.01 947.24 300.5 946.47 301.81" fill="none" stroke="#2F5FA8" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <g id="path_69">
+    <path d="M 953.58 216.05 C 954.81 217.44 959.06 221.32 960.97 224.44 C 962.88 227.56 962.99 231.75 965.03 234.76 C 967.07 237.77 971.18 239.48 973.21 242.5 C 975.24 245.52 977.06 249.3 977.19 252.88 C 977.32 256.47 974.39 260.37 974 264 C 973.61 267.63 974.75 270.98 974.86 274.66 C 974.96 278.34 976.08 282.85 974.63 286.07 C 973.19 289.3 968.76 291.36 966.19 293.99 C 963.62 296.63 961.3 298.85 959.22 301.87 C 957.14 304.89 954.61 310.4 953.69 312.11" fill="none" stroke="#2F5FA8" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <g id="path_70">
+    <path d="M 959.74 207.25 C 960.92 209.17 964.25 215.3 966.8 218.8 C 969.36 222.3 972.12 225.05 975.06 228.24 C 978 231.44 982.74 234.12 984.43 237.97 C 986.12 241.82 985.18 246.99 985.2 251.33 C 985.22 255.67 984.17 259.7 984.57 264 C 984.96 268.3 987.83 272.89 987.57 277.13 C 987.31 281.38 985.26 285.8 982.98 289.45 C 980.7 293.09 976.28 295.41 973.88 298.99 C 971.48 302.57 970.96 307.31 968.58 310.91 C 966.2 314.51 961.12 318.98 959.63 320.59" fill="none" stroke="#2F5FA8" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <g id="path_76">
+    <path d="M 1088.96 228.8 C 1093.07 227.92 1105.39 223.52 1113.6 223.52 C 1121.81 223.52 1134.13 227.92 1138.24 228.8" fill="none" stroke="#8A5A00" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <g id="path_77">
+    <path d="M 1091.6 236.72 C 1095.27 235.84 1106.27 231.44 1113.6 231.44 C 1120.93 231.44 1131.93 235.84 1135.6 236.72" fill="none" stroke="#8A5A00" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <g id="path_78">
+    <path d="M 1094.24 244.64 C 1097.47 243.76 1107.15 239.36 1113.6 239.36 C 1120.05 239.36 1129.73 243.76 1132.96 244.64" fill="none" stroke="#8A5A00" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <g id="path_79">
+    <path d="M 1096.88 252.56 C 1099.67 251.68 1108.03 247.28 1113.6 247.28 C 1119.17 247.28 1127.53 251.68 1130.32 252.56" fill="none" stroke="#8A5A00" stroke-width="3" stroke-linejoin="round" />
+  </g>
+  <g id="path_81">
+    <path d="M 896.42 397.12 C 896.44 395.63 895.43 382.73 896.61 382.18 C 897.78 381.63 907 392.19 908.17 391.64 C 909.35 391.09 907.18 377.25 908.36 376.7 C 909.53 376.15 918.75 386.71 919.92 386.16 C 921.1 385.61 918.93 371.77 920.11 371.22 C 921.29 370.67 930.52 379.73 931.68 380.68" fill="none" stroke="#9C4A12" stroke-width="1.1" stroke-linejoin="round" />
+  </g>
+  <g id="path_83">
+    <path d="M 1023 226.6 C 1023.83 225.36 1030.01 213.99 1031.3 214.17 C 1032.58 214.35 1034.56 228.22 1035.85 228.4 C 1037.13 228.59 1042.86 215.79 1044.14 215.97 C 1045.42 216.15 1047.4 230.03 1048.69 230.21 C 1049.97 230.39 1055.7 217.6 1056.98 217.78 C 1058.27 217.96 1061.07 230.59 1061.53 232.01" fill="none" stroke="#9C4A12" stroke-width="1.1" stroke-linejoin="round" />
+  </g>
+  <g id="path_85">
+    <path d="M 1160.16 307.88 C 1159.59 309.44 1158.34 311.27 1157.25 312.12 C 1156.16 312.97 1154.59 313.35 1153.62 312.99 C 1152.64 312.64 1151.69 311.34 1151.4 309.99 C 1151.11 308.64 1151.32 306.43 1151.89 304.87 C 1152.46 303.31 1153.71 301.49 1154.81 300.64 C 1155.9 299.78 1157.46 299.41 1158.43 299.76 C 1159.41 300.12 1160.36 301.41 1160.65 302.76 C 1160.94 304.12 1160.73 306.32 1160.16 307.88 Z" fill="#4E8F3C" stroke="#2E6B3F" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_86">
+    <path d="M 1164.37 296.3 C 1163.81 297.86 1162.55 299.69 1161.46 300.54 C 1160.37 301.39 1158.81 301.77 1157.83 301.42 C 1156.86 301.06 1155.9 299.77 1155.61 298.41 C 1155.33 297.06 1155.54 294.85 1156.11 293.3 C 1156.67 291.74 1157.93 289.91 1159.02 289.06 C 1160.11 288.21 1161.67 287.83 1162.65 288.18 C 1163.62 288.54 1164.58 289.83 1164.87 291.19 C 1165.15 292.54 1164.94 294.75 1164.37 296.3 Z" fill="#4E8F3C" stroke="#2E6B3F" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_87">
+    <path d="M 1168.59 284.73 C 1168.02 286.29 1166.77 288.11 1165.67 288.96 C 1164.58 289.82 1163.02 290.19 1162.05 289.84 C 1161.07 289.48 1160.12 288.19 1159.83 286.84 C 1159.54 285.48 1159.75 283.28 1160.32 281.72 C 1160.89 280.16 1162.14 278.33 1163.23 277.48 C 1164.32 276.63 1165.89 276.25 1166.86 276.61 C 1167.84 276.96 1168.79 278.26 1169.08 279.61 C 1169.37 280.96 1169.16 283.17 1168.59 284.73 Z" fill="#4E8F3C" stroke="#2E6B3F" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_89">
+    <path d="M 1151.89 374.49 C 1151.32 372.93 1151.11 370.72 1151.4 369.37 C 1151.69 368.02 1152.64 366.72 1153.62 366.37 C 1154.59 366.01 1156.16 366.39 1157.25 367.24 C 1158.34 368.09 1159.59 369.92 1160.16 371.48 C 1160.73 373.04 1160.94 375.24 1160.65 376.6 C 1160.36 377.95 1159.41 379.24 1158.43 379.6 C 1157.46 379.95 1155.9 379.58 1154.81 378.72 C 1153.71 377.87 1152.46 376.05 1151.89 374.49 Z" fill="#4E8F3C" stroke="#2E6B3F" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_90">
+    <path d="M 1156.11 386.06 C 1155.54 384.51 1155.33 382.3 1155.61 380.95 C 1155.9 379.59 1156.86 378.3 1157.83 377.94 C 1158.81 377.59 1160.37 377.97 1161.46 378.82 C 1162.55 379.67 1163.81 381.5 1164.37 383.06 C 1164.94 384.61 1165.15 386.82 1164.87 388.17 C 1164.58 389.53 1163.62 390.82 1162.65 391.18 C 1161.67 391.53 1160.11 391.15 1159.02 390.3 C 1157.93 389.45 1156.67 387.62 1156.11 386.06 Z" fill="#4E8F3C" stroke="#2E6B3F" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_91">
+    <path d="M 1160.32 397.64 C 1159.75 396.08 1159.54 393.88 1159.83 392.52 C 1160.12 391.17 1161.07 389.88 1162.05 389.52 C 1163.02 389.17 1164.58 389.54 1165.67 390.4 C 1166.77 391.25 1168.02 393.07 1168.59 394.63 C 1169.16 396.19 1169.37 398.4 1169.08 399.75 C 1168.79 401.1 1167.84 402.4 1166.86 402.75 C 1165.89 403.11 1164.32 402.73 1163.23 401.88 C 1162.14 401.03 1160.89 399.2 1160.32 397.64 Z" fill="#4E8F3C" stroke="#2E6B3F" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_93">
+    <path d="M 968.94 442.43 C 967.29 442.28 965.2 441.54 964.1 440.71 C 962.99 439.88 962.22 438.47 962.31 437.43 C 962.4 436.4 963.41 435.14 964.64 434.51 C 965.87 433.88 968.06 433.52 969.71 433.66 C 971.36 433.81 973.45 434.55 974.56 435.38 C 975.66 436.21 976.43 437.63 976.34 438.66 C 976.25 439.69 975.25 440.95 974.01 441.58 C 972.78 442.21 970.6 442.57 968.94 442.43 Z" fill="#4E8F3C" stroke="#2E6B3F" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_94">
+    <path d="M 981.22 443.5 C 979.56 443.36 977.47 442.62 976.37 441.79 C 975.26 440.95 974.5 439.54 974.59 438.51 C 974.68 437.47 975.68 436.21 976.91 435.59 C 978.14 434.96 980.33 434.59 981.98 434.74 C 983.64 434.88 985.73 435.62 986.83 436.45 C 987.94 437.29 988.7 438.7 988.61 439.73 C 988.52 440.77 987.52 442.03 986.29 442.65 C 985.06 443.28 982.87 443.65 981.22 443.5 Z" fill="#4E8F3C" stroke="#2E6B3F" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_95">
+    <path d="M 993.49 444.58 C 991.84 444.43 989.75 443.69 988.64 442.86 C 987.54 442.03 986.77 440.61 986.86 439.58 C 986.95 438.55 987.95 437.29 989.19 436.66 C 990.42 436.03 992.6 435.67 994.26 435.81 C 995.91 435.96 998 436.7 999.1 437.53 C 1000.21 438.36 1000.98 439.77 1000.89 440.81 C 1000.8 441.84 999.79 443.1 998.56 443.73 C 997.33 444.36 995.14 444.72 993.49 444.58 Z" fill="#4E8F3C" stroke="#2E6B3F" stroke-width="0.8" stroke-linejoin="round" />
+  </g>
+  <g id="path_106">
+    <path d="M 960.79 212.77 C 960.79 213.56 961.21 214.28 961.89 214.68 C 962.57 215.07 963.41 215.07 964.09 214.68 C 964.77 214.28 965.19 213.56 965.19 212.77 C 965.19 211.98 964.77 211.26 964.09 210.86 C 963.41 210.47 962.57 210.47 961.89 210.86 C 961.21 211.26 960.79 211.98 960.79 212.77" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_109">
+    <path d="M 884.36 257.84 C 884.36 258.63 884.78 259.35 885.46 259.75 C 886.14 260.14 886.98 260.14 887.66 259.75 C 888.34 259.35 888.76 258.63 888.76 257.84 C 888.76 257.05 888.34 256.33 887.66 255.93 C 886.98 255.54 886.14 255.54 885.46 255.93 C 884.78 256.33 884.36 257.05 884.36 257.84" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_112">
+    <path d="M 860.6 303.6 C 860.6 304.39 861.02 305.11 861.7 305.51 C 862.38 305.9 863.22 305.9 863.9 305.51 C 864.58 305.11 865 304.39 865 303.6 C 865 302.81 864.58 302.09 863.9 301.69 C 863.22 301.3 862.38 301.3 861.7 301.69 C 861.02 302.09 860.6 302.81 860.6 303.6" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_115">
+    <path d="M 854.6 337.04 C 854.6 337.83 855.02 338.55 855.7 338.95 C 856.38 339.34 857.22 339.34 857.9 338.95 C 858.58 338.55 859 337.83 859 337.04 C 859 336.25 858.58 335.53 857.9 335.13 C 857.22 334.74 856.38 334.74 855.7 335.13 C 855.02 335.53 854.6 336.25 854.6 337.04" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_118">
+    <path d="M 895.8 384.56 C 895.8 385.35 896.22 386.07 896.9 386.47 C 897.58 386.86 898.42 386.86 899.1 386.47 C 899.78 386.07 900.2 385.35 900.2 384.56 C 900.2 383.77 899.78 383.05 899.1 382.65 C 898.42 382.26 897.58 382.26 896.9 382.65 C 896.22 383.05 895.8 383.77 895.8 384.56" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_121">
+    <path d="M 1111.4 226.16 C 1111.4 227.38 1112.38 228.36 1113.6 228.36 C 1114.82 228.36 1115.8 227.38 1115.8 226.16 C 1115.8 224.94 1114.82 223.96 1113.6 223.96 C 1112.38 223.96 1111.4 224.94 1111.4 226.16" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_124">
+    <path d="M 1158.04 286 C 1158.04 287.22 1159.02 288.2 1160.24 288.2 C 1161.46 288.2 1162.44 287.22 1162.44 286 C 1162.44 284.78 1161.46 283.8 1160.24 283.8 C 1159.02 283.8 1158.04 284.78 1158.04 286" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="path_127">
+    <path d="M 1128.12 347.6 C 1128.12 348.82 1129.1 349.8 1130.32 349.8 C 1131.54 349.8 1132.52 348.82 1132.52 347.6 C 1132.52 346.38 1131.54 345.4 1130.32 345.4 C 1129.1 345.4 1128.12 346.38 1128.12 347.6" fill="#1F2F57" stroke="#1F2F57" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_7">
+    <path d="M 359.58 251.86 L 359.05 253.13 L 357.78 253.66 L 356.51 253.13 L 355.98 251.86 L 356.51 250.58 L 357.78 250.06 L 359.05 250.58 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_8">
+    <path d="M 384.49 282.62 L 383.97 283.9 L 382.69 284.42 L 381.42 283.9 L 380.89 282.62 L 381.42 281.35 L 382.69 280.82 L 383.97 281.35 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_9">
+    <path d="M 393.4 321.2 L 392.87 322.47 L 391.6 323 L 390.33 322.47 L 389.8 321.2 L 390.33 319.93 L 391.6 319.4 L 392.87 319.93 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_10">
+    <path d="M 384.49 359.78 L 383.97 361.05 L 382.69 361.58 L 381.42 361.05 L 380.89 359.78 L 381.42 358.5 L 382.69 357.98 L 383.97 358.5 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_11">
+    <path d="M 359.58 390.54 L 359.05 391.82 L 357.78 392.34 L 356.51 391.82 L 355.98 390.54 L 356.51 389.27 L 357.78 388.74 L 359.05 389.27 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_25">
+    <path d="M 261.5 426.8 L 260.94 428.14 L 259.6 428.7 L 258.26 428.14 L 257.7 426.8 L 258.26 425.46 L 259.6 424.9 L 260.94 425.46 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_26">
+    <path d="M 305.5 435.6 L 304.94 436.94 L 303.6 437.5 L 302.26 436.94 L 301.7 435.6 L 302.26 434.26 L 303.6 433.7 L 304.94 434.26 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_27">
+    <path d="M 349.5 422.4 L 348.94 423.74 L 347.6 424.3 L 346.26 423.74 L 345.7 422.4 L 346.26 421.06 L 347.6 420.5 L 348.94 421.06 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_28">
+    <path d="M 384.7 382.8 L 384.14 384.14 L 382.8 384.7 L 381.46 384.14 L 380.9 382.8 L 381.46 381.46 L 382.8 380.9 L 384.14 381.46 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_29">
+    <path d="M 446.3 294.8 L 445.74 296.14 L 444.4 296.7 L 443.06 296.14 L 442.5 294.8 L 443.06 293.46 L 444.4 292.9 L 445.74 293.46 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_30">
+    <path d="M 327.5 226.16 L 326.94 227.5 L 325.6 228.06 L 324.26 227.5 L 323.7 226.16 L 324.26 224.82 L 325.6 224.26 L 326.94 224.82 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_31">
+    <path d="M 182.3 312.4 L 181.74 313.74 L 180.4 314.3 L 179.06 313.74 L 178.5 312.4 L 179.06 311.06 L 180.4 310.5 L 181.74 311.06 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_32">
+    <path d="M 367.1 440 L 366.54 441.34 L 365.2 441.9 L 363.86 441.34 L 363.3 440 L 363.86 438.66 L 365.2 438.1 L 366.54 438.66 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_33">
+    <path d="M 248.3 374 L 247.74 375.34 L 246.4 375.9 L 245.06 375.34 L 244.5 374 L 245.06 372.66 L 246.4 372.1 L 247.74 372.66 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_71">
+    <path d="M 973.71 213.87 L 973.18 215.15 L 971.91 215.67 L 970.63 215.15 L 970.11 213.87 L 970.63 212.6 L 971.91 212.07 L 973.18 212.6 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_72">
+    <path d="M 988.71 236.97 L 988.18 238.24 L 986.91 238.77 L 985.63 238.24 L 985.11 236.97 L 985.63 235.7 L 986.91 235.17 L 988.18 235.7 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_73">
+    <path d="M 993.96 264 L 993.43 265.27 L 992.16 265.8 L 990.89 265.27 L 990.36 264 L 990.89 262.73 L 992.16 262.2 L 993.43 262.73 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_74">
+    <path d="M 988.71 291.03 L 988.18 292.3 L 986.91 292.83 L 985.63 292.3 L 985.11 291.03 L 985.63 289.76 L 986.91 289.23 L 988.18 289.76 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_75">
+    <path d="M 973.71 314.13 L 973.18 315.4 L 971.91 315.93 L 970.63 315.4 L 970.11 314.13 L 970.63 312.85 L 971.91 312.33 L 973.18 312.85 Z" fill="#2F5FA8" stroke="#2F5FA8" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_96">
+    <path d="M 882.3 347.6 L 881.74 348.94 L 880.4 349.5 L 879.06 348.94 L 878.5 347.6 L 879.06 346.26 L 880.4 345.7 L 881.74 346.26 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_97">
+    <path d="M 952.7 426.8 L 952.14 428.14 L 950.8 428.7 L 949.46 428.14 L 948.9 426.8 L 949.46 425.46 L 950.8 424.9 L 952.14 425.46 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_98">
+    <path d="M 939.5 330 L 938.94 331.34 L 937.6 331.9 L 936.26 331.34 L 935.7 330 L 936.26 328.66 L 937.6 328.1 L 938.94 328.66 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_99">
+    <path d="M 1084.7 444.4 L 1084.14 445.74 L 1082.8 446.3 L 1081.46 445.74 L 1080.9 444.4 L 1081.46 443.06 L 1082.8 442.5 L 1084.14 443.06 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_100">
+    <path d="M 1181.5 334.4 L 1180.94 335.74 L 1179.6 336.3 L 1178.26 335.74 L 1177.7 334.4 L 1178.26 333.06 L 1179.6 332.5 L 1180.94 333.06 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_101">
+    <path d="M 882.3 215.6 L 881.74 216.94 L 880.4 217.5 L 879.06 216.94 L 878.5 215.6 L 879.06 214.26 L 880.4 213.7 L 881.74 214.26 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_102">
+    <path d="M 1181.5 220 L 1180.94 221.34 L 1179.6 221.9 L 1178.26 221.34 L 1177.7 220 L 1178.26 218.66 L 1179.6 218.1 L 1180.94 218.66 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_103">
+    <path d="M 1014.3 391.6 L 1013.74 392.94 L 1012.4 393.5 L 1011.06 392.94 L 1010.5 391.6 L 1011.06 390.26 L 1012.4 389.7 L 1013.74 390.26 Z" fill="#444444" stroke="#444444" stroke-width="0.5" stroke-linejoin="round" />
+  </g>
+</svg>

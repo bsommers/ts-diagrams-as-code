@@ -1,0 +1,110 @@
+{
+ "title": "Text, caption and brackets",
+ "theme": "paper",
+ "canvas": {
+  "width": 549.0,
+  "height": 460.0
+ },
+ "elements": [
+  {
+   "id": "text_1",
+   "type": "Text",
+   "x": 60.0,
+   "y": 40.0,
+   "width": 129.20654296875,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 110.0,
+   "height": 44.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 140.0,
+   "width": 110.0,
+   "height": 44.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 200.0,
+   "width": 110.0,
+   "height": 44.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 284.0,
+   "width": 110.0,
+   "height": 44.0,
+   "parent": null
+  },
+  {
+   "id": "bracket_6",
+   "type": "Bracket",
+   "x": 178.0,
+   "y": 80.0,
+   "width": 89.37109375,
+   "height": 164.0,
+   "parent": null
+  },
+  {
+   "id": "bracket_7",
+   "type": "Bracket",
+   "x": 60.0,
+   "y": 342.0,
+   "width": 110.0,
+   "height": 31.0,
+   "parent": null
+  },
+  {
+   "id": "bracket_8",
+   "type": "Bracket",
+   "x": 42.0,
+   "y": 80.0,
+   "width": 10.0,
+   "height": 164.0,
+   "parent": null
+  },
+  {
+   "id": "text_9",
+   "type": "Text",
+   "x": 320.0,
+   "y": 134.5242,
+   "width": 186.76389791666668,
+   "height": 54.9516,
+   "parent": null
+  },
+  {
+   "id": "text_10",
+   "type": "Text",
+   "x": 320.0,
+   "y": 297.875,
+   "width": 127.130859375,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "caption_11",
+   "type": "Caption",
+   "x": 134.36266184895834,
+   "y": 401.0,
+   "width": 280.03857421875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

@@ -1,0 +1,194 @@
+{
+ "title": "Auto-Laid-Out SOC Detection Pipeline",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 1244.0,
+  "height": 405.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 180.0,
+   "height": 245.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 240.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 320.0,
+   "y": 130.0,
+   "width": 393.349609375,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 345.0,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 558.349609375,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 793.349609375,
+   "y": 130.0,
+   "width": 390.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 818.349609375,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 1028.349609375,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_5",
+   "label": "EDR",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     170.0
+    ],
+    [
+     280.0,
+     170.0
+    ],
+    [
+     280.0,
+     220.0
+    ],
+    [
+     345.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "syslog",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     270.0
+    ],
+    [
+     280.0,
+     270.0
+    ],
+    [
+     280.0,
+     220.0
+    ],
+    [
+     345.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "normalize",
+   "kind": "polyline",
+   "points": [
+    [
+     475.0,
+     220.0
+    ],
+    [
+     558.349609375,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_8",
+   "label": "alert",
+   "kind": "polyline",
+   "points": [
+    [
+     688.349609375,
+     220.0
+    ],
+    [
+     818.349609375,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_9",
+   "label": "case",
+   "kind": "polyline",
+   "points": [
+    [
+     948.349609375,
+     220.0
+    ],
+    [
+     1028.349609375,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

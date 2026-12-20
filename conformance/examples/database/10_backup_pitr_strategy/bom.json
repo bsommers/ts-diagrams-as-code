@@ -1,0 +1,377 @@
+{
+ "title": "Backup and Point-in-Time Recovery Strategy",
+ "total_components": 17,
+ "total_connections": 11,
+ "items": [
+  {
+   "id": "primary",
+   "label": "Primary Database",
+   "kind": "box",
+   "group": "Production  us-east-1",
+   "metadata": {
+    "size": "2.4 TB"
+   }
+  },
+  {
+   "id": "agent",
+   "label": "Backup Agent",
+   "kind": "box",
+   "group": "Production  us-east-1",
+   "metadata": {
+    "tool": "pgBackRest"
+   }
+  },
+  {
+   "id": "wal",
+   "label": "WAL Archive",
+   "kind": "box",
+   "group": "Backup Repository  (object storage)",
+   "metadata": {
+    "segment": "16 MB"
+   }
+  },
+  {
+   "id": "base",
+   "label": "Base Backups",
+   "kind": "box",
+   "group": "Backup Repository  (object storage)",
+   "metadata": {
+    "schedule": "full Sun, diff daily"
+   }
+  },
+  {
+   "id": "copy",
+   "label": "Replicated Repository",
+   "kind": "box",
+   "group": "DR Region  us-west-2",
+   "metadata": {
+    "lag": "< 15 min"
+   }
+  },
+  {
+   "id": "kms",
+   "label": "KMS Key",
+   "kind": "box",
+   "group": "Protection",
+   "metadata": {
+    "rotation": "yearly"
+   }
+  },
+  {
+   "id": "lock",
+   "label": "Object Lock",
+   "kind": "box",
+   "group": "Protection",
+   "metadata": {
+    "retention": "35 days"
+   }
+  },
+  {
+   "id": "restore",
+   "label": "Restore Host",
+   "kind": "box",
+   "group": "Recovery",
+   "metadata": {
+    "target": "recovery_target_time"
+   }
+  },
+  {
+   "id": "recovered",
+   "label": "Recovered Database",
+   "kind": "box",
+   "group": "Recovery",
+   "metadata": {}
+  },
+  {
+   "id": "verify",
+   "label": "Weekly Restore Test",
+   "kind": "box",
+   "group": "Recovery",
+   "metadata": {}
+  },
+  {
+   "id": "monitor",
+   "label": "Archive Lag Alerts",
+   "kind": "box",
+   "group": "Observability",
+   "metadata": {
+    "alert": "WAL lag > 5 min"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "primary",
+   "source_label": "Primary Database",
+   "target": "wal",
+   "target_label": "WAL Archive",
+   "protocol": "archive_command",
+   "label": "archive_command",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "primary",
+   "source_label": "Primary Database",
+   "target": "agent",
+   "target_label": "Backup Agent",
+   "protocol": "backup stream",
+   "label": "backup stream",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "agent",
+   "source_label": "Backup Agent",
+   "target": "base",
+   "target_label": "Base Backups",
+   "protocol": "zstd + AES-256",
+   "label": "zstd + AES-256",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "wal",
+   "source_label": "WAL Archive",
+   "target": "copy",
+   "target_label": "Replicated Repository",
+   "protocol": "replicate",
+   "label": "replicate",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "base",
+   "source_label": "Base Backups",
+   "target": "copy",
+   "target_label": "Replicated Repository",
+   "protocol": "replicate",
+   "label": "replicate",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "kms",
+   "source_label": "KMS Key",
+   "target": "base",
+   "target_label": "Base Backups",
+   "protocol": "data keys",
+   "label": "data keys",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "lock",
+   "source_label": "Object Lock",
+   "target": "base",
+   "target_label": "Base Backups",
+   "protocol": "WORM",
+   "label": "WORM",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "base",
+   "source_label": "Base Backups",
+   "target": "restore",
+   "target_label": "Restore Host",
+   "protocol": "base + WAL",
+   "label": "base + WAL",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "restore",
+   "source_label": "Restore Host",
+   "target": "recovered",
+   "target_label": "Recovered Database",
+   "protocol": "promote",
+   "label": "promote",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "verify",
+   "source_label": "Weekly Restore Test",
+   "target": "restore",
+   "target_label": "Restore Host",
+   "protocol": "restore + checksums",
+   "label": "restore + checksums",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "agent",
+   "source_label": "Backup Agent",
+   "target": "monitor",
+   "target_label": "Archive Lag Alerts",
+   "protocol": "backup + WAL lag",
+   "label": "backup + WAL lag",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Production  us-east-1",
+   "children": [
+    "primary",
+    "agent"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Backup Repository  (object storage)",
+   "children": [
+    "wal",
+    "base"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "DR Region  us-west-2",
+   "children": [
+    "copy"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Protection",
+   "children": [
+    "kms",
+    "lock"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Recovery",
+   "children": [
+    "restore",
+    "recovered",
+    "verify"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Observability",
+   "children": [
+    "monitor"
+   ],
+   "metadata": {}
+  }
+ ]
+}

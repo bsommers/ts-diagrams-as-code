@@ -1,0 +1,120 @@
+{
+ "version": 1,
+ "title": "Parallelization: Sectioning and Voting",
+ "theme": "nord",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Sectioning: independent subtasks"
+  },
+  {
+   "id": "group_6",
+   "label": "Voting: same task, N runs"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "shape_2",
+   "label": "Request",
+   "icon": "user",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "label": "LLM A\nguardrail screen",
+   "icon": "shield_check",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "label": "LLM B\nanswer the query",
+   "icon": "model",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "label": "Aggregate\nblock or release",
+   "icon": "workflow",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_7",
+   "label": "Code to review",
+   "icon": "document",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_8",
+   "label": "Run 1\nprompt variant A",
+   "icon": "model",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_9",
+   "label": "Run 2\nprompt variant B",
+   "icon": "model",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_10",
+   "label": "Run 3\nprompt variant C",
+   "icon": "model",
+   "group": "group_6"
+  },
+  {
+   "id": "shape_11",
+   "label": "Aggregate\nmajority / threshold",
+   "icon": "decision",
+   "group": "group_6"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_2",
+   "to": "shape_3",
+   "label": "task"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_4",
+   "label": "task"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_5",
+   "label": "safe?"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_5",
+   "label": "draft"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_8"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_9"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_10"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_11",
+   "label": "verdict"
+  },
+  {
+   "from": "shape_9",
+   "to": "shape_11",
+   "label": "verdict"
+  },
+  {
+   "from": "shape_10",
+   "to": "shape_11",
+   "label": "verdict"
+  }
+ ]
+}

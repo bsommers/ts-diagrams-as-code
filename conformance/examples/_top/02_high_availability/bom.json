@@ -1,0 +1,202 @@
+{
+ "title": "IIoT High Availability UNS",
+ "total_components": 6,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Plant Assets",
+   "kind": "box",
+   "group": "Production Site (Baltimore)",
+   "metadata": {
+    "type": "Sensors & Actuators",
+    "protocol": "Modbus/TCP"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "IIoT Edge",
+   "kind": "box",
+   "group": "Production Site (Baltimore)",
+   "metadata": {
+    "role": "Edge Gateway",
+    "tier": "Production Tier 1"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "Load Balancer",
+   "kind": "diamond",
+   "group": null,
+   "metadata": {
+    "type": "HAProxy / AWS NLB",
+    "layer": "Transport"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "Node 1",
+   "kind": "server_rack",
+   "group": "IIoT HA Cluster (Control Plane)",
+   "metadata": {
+    "role": "UNS Primary Leader",
+    "cluster_id": "ha-cluster-01"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "Node 2",
+   "kind": "server_rack",
+   "group": "IIoT HA Cluster (Control Plane)",
+   "metadata": {
+    "role": "UNS Replica Follower",
+    "cluster_id": "ha-cluster-01"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "Node 3",
+   "kind": "server_rack",
+   "group": "IIoT HA Cluster (Control Plane)",
+   "metadata": {
+    "role": "UNS Replica Follower",
+    "cluster_id": "ha-cluster-01"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Plant Assets",
+   "target": "shape_3",
+   "target_label": "IIoT Edge",
+   "protocol": "Raw Data",
+   "label": "Raw Data",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "IIoT Edge",
+   "target": "shape_4",
+   "target_label": "Load Balancer",
+   "protocol": "MQTT / TLS",
+   "label": "MQTT / TLS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Load Balancer",
+   "target": "shape_6",
+   "target_label": "Node 1",
+   "protocol": "Round-Robin",
+   "label": "Round-Robin",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Load Balancer",
+   "target": "shape_7",
+   "target_label": "Node 2",
+   "protocol": "Round-Robin",
+   "label": "Round-Robin",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Load Balancer",
+   "target": "shape_8",
+   "target_label": "Node 3",
+   "protocol": "Round-Robin",
+   "label": "Round-Robin",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Node 1",
+   "target": "shape_7",
+   "target_label": "Node 2",
+   "protocol": "Cluster Discovery",
+   "label": "Cluster Discovery",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Node 2",
+   "target": "shape_8",
+   "target_label": "Node 3",
+   "protocol": "",
+   "label": "",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Production Site (Baltimore)",
+   "children": [
+    "shape_2",
+    "shape_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "IIoT HA Cluster (Control Plane)",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "title": "Orchestrator-Workers",
+ "total_components": 7,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "Task\n\"rename API across repo\"",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "Orchestrator LLM\ndecides subtasks at run time",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Worker 1\nedit file A",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Worker 2\nedit file B",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Worker N\nedit file ...",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Synthesizer\nmerge results",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Combined Result",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "Task\n\"rename API across repo\"",
+   "target": "shape_2",
+   "target_label": "Orchestrator LLM\ndecides subtasks at run time",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Orchestrator LLM\ndecides subtasks at run time",
+   "target": "shape_3",
+   "target_label": "Worker 1\nedit file A",
+   "protocol": "subtask",
+   "label": "subtask",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Orchestrator LLM\ndecides subtasks at run time",
+   "target": "shape_4",
+   "target_label": "Worker 2\nedit file B",
+   "protocol": "subtask",
+   "label": "subtask",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Orchestrator LLM\ndecides subtasks at run time",
+   "target": "shape_5",
+   "target_label": "Worker N\nedit file ...",
+   "protocol": "subtask",
+   "label": "subtask",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Worker 1\nedit file A",
+   "target": "shape_6",
+   "target_label": "Synthesizer\nmerge results",
+   "protocol": "result",
+   "label": "result",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Worker 2\nedit file B",
+   "target": "shape_6",
+   "target_label": "Synthesizer\nmerge results",
+   "protocol": "result",
+   "label": "result",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Worker N\nedit file ...",
+   "target": "shape_6",
+   "target_label": "Synthesizer\nmerge results",
+   "protocol": "result",
+   "label": "result",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Synthesizer\nmerge results",
+   "target": "shape_7",
+   "target_label": "Combined Result",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

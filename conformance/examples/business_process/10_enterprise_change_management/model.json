@@ -1,0 +1,237 @@
+{
+ "title": "ITSM Enterprise Change Advisory Board (CAB)",
+ "theme": "emerald",
+ "canvas": {
+  "width": 1040.0,
+  "height": 403.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "engineer",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "rfc_doc",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "risk_calc",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "cab_board",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "maint_window",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 810.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 243.0,
+   "parent": null
+  },
+  {
+   "id": "health_verify",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 68.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "rollback",
+   "type": "Shape",
+   "x": 835.0,
+   "y": 238.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  }
+ ],
+ "edges": [
+  {
+   "source": "engineer",
+   "target": "rfc_doc",
+   "label": "Draft RFC Proposal",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     200.0
+    ],
+    [
+     145.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "rfc_doc",
+   "target": "risk_calc",
+   "label": "Calculate Impact Score",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     260.0
+    ],
+    [
+     270.0,
+     260.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "risk_calc",
+   "target": "cab_board",
+   "label": "Present to CAB Review",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cab_board",
+   "target": "maint_window",
+   "label": "Approve Execution Window",
+   "kind": "polyline",
+   "points": [
+    [
+     455.0,
+     260.0
+    ],
+    [
+     520.0,
+     260.0
+    ],
+    [
+     520.0,
+     170.0
+    ],
+    [
+     585.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "maint_window",
+   "target": "health_verify",
+   "label": "Run Post-Change Verification",
+   "kind": "polyline",
+   "points": [
+    [
+     705.0,
+     170.0
+    ],
+    [
+     770.0,
+     170.0
+    ],
+    [
+     770.0,
+     174.0
+    ],
+    [
+     835.0,
+     174.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "health_verify",
+   "target": "rollback",
+   "label": "Abnormal Signals Detected",
+   "kind": "polyline",
+   "points": [
+    [
+     895.0,
+     208.0
+    ],
+    [
+     895.0,
+     238.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "title": "Fibre Channel Storage Area Network (SAN)",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "host_app",
+   "label": "Enterprise Application Host",
+   "kind": "box",
+   "group": "Compute Hosts",
+   "metadata": {
+    "hba": "Dual 32G FC HBAs"
+   }
+  },
+  {
+   "id": "fc_switch_a",
+   "label": "Brocade 32G FC Switch A",
+   "kind": "box",
+   "group": "Fabric A",
+   "metadata": {
+    "zone": "Storage Zone A"
+   }
+  },
+  {
+   "id": "fc_switch_b",
+   "label": "Brocade 32G FC Switch B",
+   "kind": "box",
+   "group": "Fabric B",
+   "metadata": {
+    "zone": "Storage Zone B"
+   }
+  },
+  {
+   "id": "ctrl_a",
+   "label": "Storage Controller A",
+   "kind": "box",
+   "group": "Storage Array",
+   "metadata": {
+    "cache": "128GB Mirrored"
+   }
+  },
+  {
+   "id": "ctrl_b",
+   "label": "Storage Controller B",
+   "kind": "box",
+   "group": "Storage Array",
+   "metadata": {
+    "cache": "128GB Mirrored"
+   }
+  },
+  {
+   "id": "disk_shelf",
+   "label": "24x NVMe SSD Drive Shelf",
+   "kind": "box",
+   "group": "Storage Array",
+   "metadata": {
+    "capacity": "153 TB Raw"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "host_app",
+   "source_label": "Enterprise Application Host",
+   "target": "fc_switch_a",
+   "target_label": "Brocade 32G FC Switch A",
+   "protocol": "32G FC Link",
+   "label": "32G FC Link",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "host_app",
+   "source_label": "Enterprise Application Host",
+   "target": "fc_switch_b",
+   "target_label": "Brocade 32G FC Switch B",
+   "protocol": "32G FC Link",
+   "label": "32G FC Link",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fc_switch_a",
+   "source_label": "Brocade 32G FC Switch A",
+   "target": "ctrl_a",
+   "target_label": "Storage Controller A",
+   "protocol": "Target Port A1",
+   "label": "Target Port A1",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "fc_switch_b",
+   "source_label": "Brocade 32G FC Switch B",
+   "target": "ctrl_b",
+   "target_label": "Storage Controller B",
+   "protocol": "Target Port B1",
+   "label": "Target Port B1",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ctrl_a",
+   "source_label": "Storage Controller A",
+   "target": "disk_shelf",
+   "target_label": "24x NVMe SSD Drive Shelf",
+   "protocol": "SAS-4 24G Loop",
+   "label": "SAS-4 24G Loop",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ctrl_b",
+   "source_label": "Storage Controller B",
+   "target": "disk_shelf",
+   "target_label": "24x NVMe SSD Drive Shelf",
+   "protocol": "SAS-4 24G Loop",
+   "label": "SAS-4 24G Loop",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Compute Hosts",
+   "children": [
+    "host_app"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Fabric A",
+   "children": [
+    "fc_switch_a"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Fabric B",
+   "children": [
+    "fc_switch_b"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Storage Array",
+   "children": [
+    "ctrl_a",
+    "ctrl_b",
+    "disk_shelf"
+   ],
+   "metadata": {}
+  }
+ ]
+}

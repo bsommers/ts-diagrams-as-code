@@ -1,0 +1,187 @@
+{
+ "title": "Exactly-Once Semantics with Transactions and Offsets",
+ "total_components": 7,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Input topic**\norders, P0\noffsets 100 to 109",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "**Stream task**\ntransactional.id = app-1\nproducer epoch 7",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Output topic**\nenriched-orders, P0\nrecords + commit marker",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**Transaction coordinator**\nbroker",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**__transaction_state**\nPREPARE_COMMIT, COMPLETE",
+   "kind": "cylinder",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**__consumer_offsets**\ngroup g: input P0 = 110",
+   "kind": "cylinder",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "**Downstream consumer**\nisolation.level = read_committed",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**Input topic**\norders, P0\noffsets 100 to 109",
+   "target": "shape_2",
+   "target_label": "**Stream task**\ntransactional.id = app-1\nproducer epoch 7",
+   "protocol": "1  poll",
+   "label": "1  poll",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Stream task**\ntransactional.id = app-1\nproducer epoch 7",
+   "target": "shape_3",
+   "target_label": "**Output topic**\nenriched-orders, P0\nrecords + commit marker",
+   "protocol": "2  produce (in txn)",
+   "label": "2  produce (in txn)",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Stream task**\ntransactional.id = app-1\nproducer epoch 7",
+   "target": "shape_6",
+   "target_label": "**__consumer_offsets**\ngroup g: input P0 = 110",
+   "protocol": "3  sendOffsetsToTransaction",
+   "label": "3  sendOffsetsToTransaction",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Stream task**\ntransactional.id = app-1\nproducer epoch 7",
+   "target": "shape_4",
+   "target_label": "**Transaction coordinator**\nbroker",
+   "protocol": "4  commitTransaction",
+   "label": "4  commitTransaction",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Transaction coordinator**\nbroker",
+   "target": "shape_5",
+   "target_label": "**__transaction_state**\nPREPARE_COMMIT, COMPLETE",
+   "protocol": "5  log decision",
+   "label": "5  log decision",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Transaction coordinator**\nbroker",
+   "target": "shape_3",
+   "target_label": "**Output topic**\nenriched-orders, P0\nrecords + commit marker",
+   "protocol": "6  commit marker",
+   "label": "6  commit marker",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Transaction coordinator**\nbroker",
+   "target": "shape_6",
+   "target_label": "**__consumer_offsets**\ngroup g: input P0 = 110",
+   "protocol": "6  commit marker",
+   "label": "6  commit marker",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Output topic**\nenriched-orders, P0\nrecords + commit marker",
+   "target": "shape_7",
+   "target_label": "**Downstream consumer**\nisolation.level = read_committed",
+   "protocol": "7  only committed records",
+   "label": "7  only committed records",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

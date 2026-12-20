@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 485" width="1185" height="727.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#88C0D0"/>
+    </marker>
+    <marker id="arrow-81A1C1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#81A1C1"/>
+    </marker>
+    <marker id="arrow-81A1C1-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#81A1C1"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#2E3440"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="76" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Customer Site Alpha</text>
+  </g>
+  <g id="group_2">
+    <rect x="284.46" y="80" width="221.08" height="325" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="300.46" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Service Provider MPLS Core</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="145" rx="8" fill="#3B4252" stroke="#4C566A" stroke-width="1.5" />
+    <text x="576" y="104" fill="#88C0D0" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Customer Site Beta</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 395 200 L 395 230" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 395 290 L 395 320" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <path d="M 455 350 L 520 350 L 520 170 L 585 170" fill="none" stroke="#81A1C1" stroke-width="2" marker-end="url(#arrow-81A1C1)" />
+  <g class="badge">
+  <rect x="232.82" y="161" width="74.36" height="18" rx="9" fill="#434C5E" />
+  <text x="270" y="173.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">BGP Peering</text>
+</g>
+  <g class="badge">
+  <rect x="346.98" y="206" width="96.05" height="18" rx="9" fill="#434C5E" />
+  <text x="395" y="218.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">MPLS Label Push</text>
+</g>
+  <g class="badge">
+  <rect x="345.86" y="296" width="98.27" height="18" rx="9" fill="#434C5E" />
+  <text x="395" y="308.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">MPLS Label Swap</text>
+</g>
+  <g class="badge">
+  <rect x="474.48" y="251" width="91.05" height="18" rx="9" fill="#434C5E" />
+  <text x="520" y="263.44" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">MPLS Label Pop</text>
+</g>
+  <g id="ce1">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#88C0D0"/>
+  <circle cx="17" cy="4" r="1.2" fill="#88C0D0"/>
+  <circle cx="8" cy="16" r="1.2" fill="#88C0D0"/>
+  <circle cx="12" cy="16" r="1.2" fill="#88C0D0"/>
+  <circle cx="16" cy="16" r="1.2" fill="#88C0D0"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Customer</tspan> <tspan x="145" dy="14.4">Router Alpha</tspan></text>
+  </g>
+  <g id="pe1">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-mpls" transform="translate(383.6, 149.8) scale(0.95)">
+  <rect x="3" y="5" width="8" height="6" rx="1.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="13" y="5" width="8" height="6" rx="1.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="8" y="14" width="8" height="6" rx="1.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 7 11 V 13 H 10 V 14" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 17 11 V 13 H 14 V 14" fill="none" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="395" y="186.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Provider Edge 1</text>
+  </g>
+  <g id="p_core">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-core_router" transform="translate(383.6, 239.8) scale(0.95)">
+  <circle cx="12" cy="12" r="9.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="12" y1="4.5" x2="12" y2="19.5" stroke="#88C0D0" stroke-width="2"/>
+  <polyline points="9.5,7 12,4.5 14.5,7" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.5,17 12,19.5 14.5,17" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="4.5" y1="12" x2="19.5" y2="12" stroke="#88C0D0" stroke-width="2"/>
+  <polyline points="7,9.5 4.5,12 7,14.5" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17,9.5 19.5,12 17,14.5" fill="none" stroke="#88C0D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="276.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Core Transit LSR</text>
+  </g>
+  <g id="pe2">
+    <rect x="335" y="320" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-mpls" transform="translate(383.6, 329.8) scale(0.95)">
+  <rect x="3" y="5" width="8" height="6" rx="1.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="13" y="5" width="8" height="6" rx="1.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <rect x="8" y="14" width="8" height="6" rx="1.5" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 7 11 V 13 H 10 V 14" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <path d="M 17 11 V 13 H 14 V 14" fill="none" stroke="#88C0D0" stroke-width="2"/>
+</g>
+    <text x="395" y="366.87" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Provider Edge 2</text>
+  </g>
+  <g id="ce2">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#434C5E" stroke="#88C0D0" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#88C0D0" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#88C0D0" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#88C0D0"/>
+  <circle cx="17" cy="4" r="1.2" fill="#88C0D0"/>
+  <circle cx="8" cy="16" r="1.2" fill="#88C0D0"/>
+  <circle cx="12" cy="16" r="1.2" fill="#88C0D0"/>
+  <circle cx="16" cy="16" r="1.2" fill="#88C0D0"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#ECEFF4" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Customer</tspan> <tspan x="645" dy="14.4">Router Beta</tspan></text>
+  </g>
+</svg>

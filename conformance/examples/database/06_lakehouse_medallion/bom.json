@@ -1,0 +1,516 @@
+{
+ "title": "Lakehouse Medallion Architecture, Bronze to Gold",
+ "total_components": 20,
+ "total_connections": 16,
+ "items": [
+  {
+   "id": "iot",
+   "label": "Device Events",
+   "kind": "box",
+   "group": "Sources",
+   "metadata": {
+    "rate": "40k msg/s"
+   }
+  },
+  {
+   "id": "oltp",
+   "label": "OLTP CDC Feed",
+   "kind": "box",
+   "group": "Sources",
+   "metadata": {
+    "via": "Debezium"
+   }
+  },
+  {
+   "id": "saas",
+   "label": "CRM SaaS API",
+   "kind": "box",
+   "group": "Sources",
+   "metadata": {
+    "cadence": "hourly"
+   }
+  },
+  {
+   "id": "stream",
+   "label": "Streaming Ingest",
+   "kind": "box",
+   "group": "Ingestion",
+   "metadata": {
+    "trigger": "continuous"
+   }
+  },
+  {
+   "id": "cdc",
+   "label": "CDC Ingest",
+   "kind": "box",
+   "group": "Ingestion",
+   "metadata": {
+    "trigger": "continuous"
+   }
+  },
+  {
+   "id": "batch",
+   "label": "Batch Loader",
+   "kind": "box",
+   "group": "Ingestion",
+   "metadata": {
+    "trigger": "hourly"
+   }
+  },
+  {
+   "id": "b_events",
+   "label": "bronze.events_raw",
+   "kind": "cylinder",
+   "group": "Bronze  (raw, append-only)",
+   "metadata": {
+    "format": "Delta"
+   }
+  },
+  {
+   "id": "b_orders",
+   "label": "bronze.orders_cdc",
+   "kind": "cylinder",
+   "group": "Bronze  (raw, append-only)",
+   "metadata": {
+    "format": "Delta"
+   }
+  },
+  {
+   "id": "b_crm",
+   "label": "bronze.crm_accounts",
+   "kind": "cylinder",
+   "group": "Bronze  (raw, append-only)",
+   "metadata": {
+    "format": "JSON in Delta"
+   }
+  },
+  {
+   "id": "s_events",
+   "label": "silver.sessions",
+   "kind": "cylinder",
+   "group": "Silver  (cleaned, conformed)",
+   "metadata": {
+    "dedup": "event_id"
+   }
+  },
+  {
+   "id": "s_orders",
+   "label": "silver.orders",
+   "kind": "cylinder",
+   "group": "Silver  (cleaned, conformed)",
+   "metadata": {
+    "merge": "MERGE on order_id"
+   }
+  },
+  {
+   "id": "s_customers",
+   "label": "silver.customers",
+   "kind": "cylinder",
+   "group": "Silver  (cleaned, conformed)",
+   "metadata": {
+    "scd": "type 2"
+   }
+  },
+  {
+   "id": "g_funnel",
+   "label": "gold.conversion_daily",
+   "kind": "cylinder",
+   "group": "Gold  (business aggregates)",
+   "metadata": {
+    "grain": "day x channel"
+   }
+  },
+  {
+   "id": "g_revenue",
+   "label": "gold.revenue_mart",
+   "kind": "cylinder",
+   "group": "Gold  (business aggregates)",
+   "metadata": {
+    "grain": "order line"
+   }
+  },
+  {
+   "id": "bi",
+   "label": "BI Dashboards",
+   "kind": "box",
+   "group": "Consumers",
+   "metadata": {
+    "tool": "SQL warehouse"
+   }
+  },
+  {
+   "id": "ml",
+   "label": "ML Feature Store",
+   "kind": "box",
+   "group": "Consumers",
+   "metadata": {
+    "refresh": "daily"
+   }
+  },
+  {
+   "id": "retl",
+   "label": "Reverse ETL to CRM",
+   "kind": "box",
+   "group": "Consumers",
+   "metadata": {
+    "sync": "15 min"
+   }
+  },
+  {
+   "id": "catalog",
+   "label": "Unified Catalog + Lineage",
+   "kind": "box",
+   "group": "Governance and Operations",
+   "metadata": {
+    "scope": "all layers"
+   }
+  },
+  {
+   "id": "quality",
+   "label": "Data Quality Expectations",
+   "kind": "box",
+   "group": "Governance and Operations",
+   "metadata": {
+    "on_fail": "quarantine row"
+   }
+  },
+  {
+   "id": "orch",
+   "label": "Job Orchestrator",
+   "kind": "box",
+   "group": "Governance and Operations",
+   "metadata": {
+    "sla": "gold by 06:00"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "iot",
+   "source_label": "Device Events",
+   "target": "stream",
+   "target_label": "Streaming Ingest",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "oltp",
+   "source_label": "OLTP CDC Feed",
+   "target": "cdc",
+   "target_label": "CDC Ingest",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "saas",
+   "source_label": "CRM SaaS API",
+   "target": "batch",
+   "target_label": "Batch Loader",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "stream",
+   "source_label": "Streaming Ingest",
+   "target": "b_events",
+   "target_label": "bronze.events_raw",
+   "protocol": "append",
+   "label": "append",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "cdc",
+   "source_label": "CDC Ingest",
+   "target": "b_orders",
+   "target_label": "bronze.orders_cdc",
+   "protocol": "append",
+   "label": "append",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "batch",
+   "source_label": "Batch Loader",
+   "target": "b_crm",
+   "target_label": "bronze.crm_accounts",
+   "protocol": "COPY INTO",
+   "label": "COPY INTO",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "b_events",
+   "source_label": "bronze.events_raw",
+   "target": "s_events",
+   "target_label": "silver.sessions",
+   "protocol": "dedup",
+   "label": "dedup",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "b_orders",
+   "source_label": "bronze.orders_cdc",
+   "target": "s_orders",
+   "target_label": "silver.orders",
+   "protocol": "MERGE",
+   "label": "MERGE",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "b_crm",
+   "source_label": "bronze.crm_accounts",
+   "target": "s_customers",
+   "target_label": "silver.customers",
+   "protocol": "SCD2",
+   "label": "SCD2",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s_events",
+   "source_label": "silver.sessions",
+   "target": "g_funnel",
+   "target_label": "gold.conversion_daily",
+   "protocol": "aggregate",
+   "label": "aggregate",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s_orders",
+   "source_label": "silver.orders",
+   "target": "g_revenue",
+   "target_label": "gold.revenue_mart",
+   "protocol": "aggregate",
+   "label": "aggregate",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "s_customers",
+   "source_label": "silver.customers",
+   "target": "g_revenue",
+   "target_label": "gold.revenue_mart",
+   "protocol": "join",
+   "label": "join",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "g_funnel",
+   "source_label": "gold.conversion_daily",
+   "target": "bi",
+   "target_label": "BI Dashboards",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "g_revenue",
+   "source_label": "gold.revenue_mart",
+   "target": "ml",
+   "target_label": "ML Feature Store",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "g_revenue",
+   "source_label": "gold.revenue_mart",
+   "target": "retl",
+   "target_label": "Reverse ETL to CRM",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "quality",
+   "source_label": "Data Quality Expectations",
+   "target": "s_customers",
+   "target_label": "silver.customers",
+   "protocol": "expectations",
+   "label": "expectations",
+   "style": "dotted",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Sources",
+   "children": [
+    "iot",
+    "oltp",
+    "saas"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Ingestion",
+   "children": [
+    "stream",
+    "cdc",
+    "batch"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Bronze  (raw, append-only)",
+   "children": [
+    "b_events",
+    "b_orders",
+    "b_crm"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Silver  (cleaned, conformed)",
+   "children": [
+    "s_events",
+    "s_orders",
+    "s_customers"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Gold  (business aggregates)",
+   "children": [
+    "g_funnel",
+    "g_revenue"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Consumers",
+   "children": [
+    "bi",
+    "ml",
+    "retl"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Governance and Operations",
+   "children": [
+    "catalog",
+    "quality",
+    "orch"
+   ],
+   "metadata": {}
+  }
+ ]
+}

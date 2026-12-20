@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 485" width="1560" height="727.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00E5A3"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00E5A3"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#181B20"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="76" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Attacker Vector</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="325" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="326" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Decoy VLAN Subnet</text>
+  </g>
+  <g id="group_3">
+    <rect x="559.77" y="80" width="170.46" height="145" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="575.77" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Deception Controller</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="145" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="826" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Automated Defense</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 170 L 270 170 L 270 260 L 335 260" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 205 170 L 270 170 L 270 350 L 335 350" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 260 L 520 260 L 520 170 L 585 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 350 L 520 350 L 520 170 L 585 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 705 170 L 835 170" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="218.26" y="148" width="105.48" height="18" rx="9" fill="#2B313B" />
+  <text x="271" y="160.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Brute Force Attempt</text>
+</g>
+  <g class="badge">
+  <rect x="274" y="204" width="112.14" height="18" rx="9" fill="#2B313B" />
+  <text x="330.07" y="216.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">HTTP Exploit Attempt</text>
+</g>
+  <g class="badge">
+  <rect x="231.98" y="264" width="76.03" height="18" rx="9" fill="#2B313B" />
+  <text x="270" y="276.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">SQL Injection</text>
+</g>
+  <g class="badge">
+  <rect x="480.21" y="148" width="81.59" height="18" rx="9" fill="#2B313B" />
+  <text x="521" y="160.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Session PCAP</text>
+</g>
+  <g class="badge">
+  <rect x="434.41" y="208" width="81.59" height="18" rx="9" fill="#2B313B" />
+  <text x="475.2" y="220.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Payload Dump</text>
+</g>
+  <g class="badge">
+  <rect x="466.15" y="268" width="107.7" height="18" rx="9" fill="#2B313B" />
+  <text x="520" y="280.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Honeytoken Tripwire</text>
+</g>
+  <g class="badge">
+  <rect x="732.55" y="161" width="74.91" height="18" rx="9" fill="#2B313B" />
+  <text x="770" y="173.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Trigger Block</text>
+</g>
+  <g id="adversary">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-terminal" transform="translate(133.6, 150.4) scale(0.95)">
+  <rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <polyline points="7,9 10,12 7,15" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="12" y1="15" x2="17" y2="15" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="145" y="186.53" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Adversary Terminal</text>
+  </g>
+  <g id="decoy_ssh">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-honeypot" transform="translate(383.6, 150.4) scale(0.95)">
+  <ellipse cx="12" cy="5" rx="6" ry="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <path d="M 6 5 C 4 10 4 17 7 20 C 9 22 15 22 17 20 C 20 17 20 10 18 5" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <path d="M 9 10 C 11 12 13 12 15 10" fill="none" stroke="#00E5A3" stroke-width="2"/>
+</g>
+    <text x="395" y="186.53" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Decoy SSH Bastion</text>
+  </g>
+  <g id="decoy_web">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-honeypot" transform="translate(383.6, 240.4) scale(0.95)">
+  <ellipse cx="12" cy="5" rx="6" ry="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <path d="M 6 5 C 4 10 4 17 7 20 C 9 22 15 22 17 20 C 20 17 20 10 18 5" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <path d="M 9 10 C 11 12 13 12 15 10" fill="none" stroke="#00E5A3" stroke-width="2"/>
+</g>
+    <text x="395" y="276.53" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Decoy Admin Portal</text>
+  </g>
+  <g id="decoy_db">
+    <rect x="335" y="320" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-honeypot" transform="translate(383.6, 323.2) scale(0.95)">
+  <ellipse cx="12" cy="5" rx="6" ry="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <path d="M 6 5 C 4 10 4 17 7 20 C 9 22 15 22 17 20 C 20 17 20 10 18 5" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <path d="M 9 10 C 11 12 13 12 15 10" fill="none" stroke="#00E5A3" stroke-width="2"/>
+</g>
+    <text x="395" y="359.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Honeytoken</tspan> <tspan x="395" dy="14.4">SQL DB</tspan></text>
+  </g>
+  <g id="honey_siem">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-siem" transform="translate(633.6, 143.2) scale(0.95)">
+  <circle cx="12" cy="12" r="9" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <circle cx="12" cy="12" r="5" fill="none" stroke="#00E5A3" stroke-width="2" stroke-dasharray="2 2"/>
+  <line x1="12" y1="12" x2="18" y2="8" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="12" cy="12" r="2" fill="#00E5A3"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Deception</tspan> <tspan x="645" dy="14.4">Telemetry</tspan></text>
+  </g>
+  <g id="blackhole">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-lock" transform="translate(883.6, 143.2) scale(0.95)">
+  <rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <path d="M 8 11 V 7 A 4 4 0 0 1 16 7 V 11" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <circle cx="12" cy="16" r="1.5" fill="#00E5A3"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">BGP Flowspec</tspan> <tspan x="895" dy="14.4">Sinkhole</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,179 @@
+{
+ "title": "Global Supply Chain RFQ & Sourcing",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "demand_plan",
+   "label": "Material Demand Forecast",
+   "kind": "box",
+   "group": "Supply Planning",
+   "metadata": {
+    "horizon": "Quarterly Plan"
+   }
+  },
+  {
+   "id": "rfq_portal",
+   "label": "Global Supplier RFQ Portal",
+   "kind": "box",
+   "group": "Procurement",
+   "metadata": {
+    "suppliers": "Global Tier 1 Vendors"
+   }
+  },
+  {
+   "id": "bid_eval",
+   "label": "Multi-Criteria Bid Scoring",
+   "kind": "box",
+   "group": "Procurement",
+   "metadata": {
+    "criteria": "Price, Quality, Lead Time"
+   }
+  },
+  {
+   "id": "freight",
+   "label": "Ocean & Air Freight Booking",
+   "kind": "box",
+   "group": "Logistics Operations",
+   "metadata": {
+    "incoterms": "FOB Port of Origin"
+   }
+  },
+  {
+   "id": "customs",
+   "label": "Customs Broker Clearance",
+   "kind": "box",
+   "group": "Logistics Operations",
+   "metadata": {
+    "tariff": "Harmonized Code Verified"
+   }
+  },
+  {
+   "id": "dc_intake",
+   "label": "Central Distribution Center",
+   "kind": "box",
+   "group": "Warehouse Fulfillment",
+   "metadata": {
+    "pallet": "Automated AS/RS Intake"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "demand_plan",
+   "source_label": "Material Demand Forecast",
+   "target": "rfq_portal",
+   "target_label": "Global Supplier RFQ Portal",
+   "protocol": "Trigger Requisition",
+   "label": "Trigger Requisition",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rfq_portal",
+   "source_label": "Global Supplier RFQ Portal",
+   "target": "bid_eval",
+   "target_label": "Multi-Criteria Bid Scoring",
+   "protocol": "Compile Bids",
+   "label": "Compile Bids",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "bid_eval",
+   "source_label": "Multi-Criteria Bid Scoring",
+   "target": "freight",
+   "target_label": "Ocean & Air Freight Booking",
+   "protocol": "Award Contract & Ship",
+   "label": "Award Contract & Ship",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "freight",
+   "source_label": "Ocean & Air Freight Booking",
+   "target": "customs",
+   "target_label": "Customs Broker Clearance",
+   "protocol": "Present Bill of Lading",
+   "label": "Present Bill of Lading",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "customs",
+   "source_label": "Customs Broker Clearance",
+   "target": "dc_intake",
+   "target_label": "Central Distribution Center",
+   "protocol": "Release Cargo to Racks",
+   "label": "Release Cargo to Racks",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Supply Planning",
+   "children": [
+    "demand_plan"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Procurement",
+   "children": [
+    "rfq_portal",
+    "bid_eval"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Logistics Operations",
+   "children": [
+    "freight",
+    "customs"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Warehouse Fulfillment",
+   "children": [
+    "dc_intake"
+   ],
+   "metadata": {}
+  }
+ ]
+}

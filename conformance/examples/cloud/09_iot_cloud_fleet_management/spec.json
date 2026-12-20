@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "title": "Cloud IoT Fleet Telemetry & Management",
+ "layout": "manual",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Edge Devices"
+  },
+  {
+   "id": "group_2",
+   "label": "IoT Ingest Tier"
+  },
+  {
+   "id": "group_3",
+   "label": "Processing Tier"
+  },
+  {
+   "id": "group_4",
+   "label": "Device State Tier"
+  },
+  {
+   "id": "group_5",
+   "label": "Streaming Tier"
+  },
+  {
+   "id": "group_6",
+   "label": "Telemetry Storage"
+  },
+  {
+   "id": "group_7",
+   "label": "Visualization"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "fleet",
+   "label": "Connected Vehicle Fleet",
+   "width": 120.0,
+   "icon": "sensor",
+   "group": "group_1",
+   "metadata": {
+    "units": "100k Vehicles"
+   }
+  },
+  {
+   "id": "iot_core",
+   "label": "AWS IoT Core Broker",
+   "width": 120.0,
+   "icon": "broker",
+   "group": "group_2",
+   "metadata": {
+    "protocol": "MQTT v5"
+   }
+  },
+  {
+   "id": "rules",
+   "label": "IoT Rules Engine",
+   "width": 120.0,
+   "icon": "workflow",
+   "group": "group_3",
+   "metadata": {
+    "filter": "SQL Evaluation"
+   }
+  },
+  {
+   "id": "shadow",
+   "label": "Device Shadow Store",
+   "width": 120.0,
+   "icon": "database",
+   "group": "group_4",
+   "metadata": {
+    "format": "JSON Delta"
+   }
+  },
+  {
+   "id": "kinesis",
+   "label": "Kinesis Analytics",
+   "width": 120.0,
+   "icon": "queue",
+   "group": "group_5",
+   "metadata": {
+    "window": "10s Tumbling"
+   }
+  },
+  {
+   "id": "timescale",
+   "label": "TimescaleDB Cluster",
+   "width": 120.0,
+   "icon": "database",
+   "group": "group_6",
+   "metadata": {
+    "hypertables": "Compressed"
+   }
+  },
+  {
+   "id": "dash",
+   "label": "Grafana Live Telemetry",
+   "width": 120.0,
+   "icon": "dashboard",
+   "group": "group_7",
+   "metadata": {
+    "refresh": "1s Stream"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "fleet",
+   "to": "iot_core",
+   "label": "MQTT :8883"
+  },
+  {
+   "from": "iot_core",
+   "to": "rules",
+   "label": "Filter Topic"
+  },
+  {
+   "from": "rules",
+   "to": "shadow",
+   "label": "Sync State"
+  },
+  {
+   "from": "rules",
+   "to": "kinesis",
+   "label": "High Frequency Stream"
+  },
+  {
+   "from": "kinesis",
+   "to": "timescale",
+   "label": "Batch Insert"
+  },
+  {
+   "from": "timescale",
+   "to": "dash",
+   "label": "SQL Query"
+  }
+ ]
+}

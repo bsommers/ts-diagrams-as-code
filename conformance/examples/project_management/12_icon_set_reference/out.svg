@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1148 601" width="1722" height="901.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7287FD"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#7287FD"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#EFF1F5"/>
+  <g id="polygon_1">
+    <path d="M 40 40 L 244 40 L 244 190 L 40 190 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_3">
+    <path d="M 256 40 L 460 40 L 460 190 L 256 190 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_5">
+    <path d="M 472 40 L 676 40 L 676 190 L 472 190 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_7">
+    <path d="M 688 40 L 892 40 L 892 190 L 688 190 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_9">
+    <path d="M 904 40 L 1108 40 L 1108 190 L 904 190 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_11">
+    <path d="M 40 202 L 244 202 L 244 352 L 40 352 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_13">
+    <path d="M 256 202 L 460 202 L 460 352 L 256 352 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_15">
+    <path d="M 472 202 L 676 202 L 676 352 L 472 352 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_17">
+    <path d="M 688 202 L 892 202 L 892 352 L 688 352 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_19">
+    <path d="M 904 202 L 1108 202 L 1108 352 L 904 352 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_21">
+    <path d="M 40 364 L 244 364 L 244 514 L 40 514 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_23">
+    <path d="M 256 364 L 460 364 L 460 514 L 256 514 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="polygon_25">
+    <path d="M 472 364 L 676 364 L 676 514 L 472 514 Z" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-linejoin="round" />
+  </g>
+  <g id="big_backlog">
+    <g class="icon icon-backlog" transform="translate(114, 66) scale(2.333333)">
+  <line x1="3" y1="5" x2="21" y2="5" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <line x1="6" y1="10" x2="18" y2="10" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <line x1="9" y1="15" x2="15" y2="15" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="18" x2="12" y2="21" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="142" y="147.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">backlog</text>
+  </g>
+  <g id="small_backlog">
+    <g class="icon icon-backlog" transform="translate(210, 52) scale(1)">
+  <line x1="3" y1="5" x2="21" y2="5" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="6" y1="10" x2="18" y2="10" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="9" y1="15" x2="15" y2="15" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="18" x2="12" y2="21" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+</g>
+  </g>
+  <g id="text_2">
+    <text x="51.17" y="175.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Prioritised backlog / queue of pending work</text>
+  </g>
+  <g id="big_baseline">
+    <g class="icon icon-baseline" transform="translate(330, 66) scale(2.333333)">
+  <path d="M 8 3 H 16 V 13 L 12 10 L 8 13 Z" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="2" y1="18" x2="22" y2="18" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="21" x2="6" y2="21" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <line x1="10" y1="21" x2="14" y2="21" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <line x1="18" y1="21" x2="22" y2="21" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="358" y="147.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">baseline</text>
+  </g>
+  <g id="small_baseline">
+    <g class="icon icon-baseline" transform="translate(426, 52) scale(1)">
+  <path d="M 8 3 H 16 V 13 L 12 10 L 8 13 Z" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="2" y1="18" x2="22" y2="18" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="2" y1="21" x2="6" y2="21" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="10" y1="21" x2="14" y2="21" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="18" y1="21" x2="22" y2="21" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+</g>
+  </g>
+  <g id="text_4">
+    <text x="268.23" y="175.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Approved plan baseline / reference marker</text>
+  </g>
+  <g id="big_deliverable">
+    <g class="icon icon-deliverable" transform="translate(546, 66) scale(2.333333)">
+  <path d="M 3 8 L 5 3 H 19 L 21 8" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="3" y="8" width="18" height="13" rx="1" fill="none" stroke="#2F3B52" stroke-width="2"/>
+  <path d="M 8.5 14.5 L 11 17 L 15.5 12" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="574" y="147.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">deliverable</text>
+  </g>
+  <g id="small_deliverable">
+    <g class="icon icon-deliverable" transform="translate(642, 52) scale(1)">
+  <path d="M 3 8 L 5 3 H 19 L 21 8" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="3" y="8" width="18" height="13" rx="1" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <path d="M 8.5 14.5 L 11 17 L 15.5 12" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  </g>
+  <g id="text_6">
+    <text x="486.61" y="175.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Delivered work product / accepted artifact</text>
+  </g>
+  <g id="big_dependency">
+    <g class="icon icon-dependency" transform="translate(762, 66) scale(2.333333)">
+  <rect x="2" y="3" width="9" height="6" rx="1.5" fill="none" stroke="#2F3B52" stroke-width="2"/>
+  <rect x="13" y="15" width="9" height="6" rx="1.5" fill="none" stroke="#2F3B52" stroke-width="2"/>
+  <path d="M 6.5 9 V 18 H 13" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 10.5 15.5 L 13 18 L 10.5 20.5" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="790" y="147.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">dependency</text>
+  </g>
+  <g id="small_dependency">
+    <g class="icon icon-dependency" transform="translate(858, 52) scale(1)">
+  <rect x="2" y="3" width="9" height="6" rx="1.5" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <rect x="13" y="15" width="9" height="6" rx="1.5" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <path d="M 6.5 9 V 18 H 13" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 10.5 15.5 L 13 18 L 10.5 20.5" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  </g>
+  <g id="text_8">
+    <text x="712.65" y="175.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Task dependency / finish-to-start link</text>
+  </g>
+  <g id="big_epic">
+    <g class="icon icon-epic" transform="translate(978, 66) scale(2.333333)">
+  <rect x="3" y="9" width="14" height="12" rx="2" fill="none" stroke="#2F3B52" stroke-width="2"/>
+  <path d="M 6.5 5.5 H 19 A 2 2 0 0 1 21 7.5 V 17" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 10 2 H 19" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="7" y1="15" x2="13" y2="15" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="1006" y="147.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">epic</text>
+  </g>
+  <g id="small_epic">
+    <g class="icon icon-epic" transform="translate(1074, 52) scale(1)">
+  <rect x="3" y="9" width="14" height="12" rx="2" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <path d="M 6.5 5.5 H 19 A 2 2 0 0 1 21 7.5 V 17" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 10 2 H 19" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="7" y1="15" x2="13" y2="15" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+</g>
+  </g>
+  <g id="text_10">
+    <text x="937.09" y="175.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Epic / large layered body of work</text>
+  </g>
+  <g id="big_gate">
+    <g class="icon icon-gate" transform="translate(114, 228) scale(2.333333)">
+  <path d="M 4 21 V 4 H 20 V 21" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="9.3" y1="4" x2="9.3" y2="19" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <line x1="14.7" y1="4" x2="14.7" y2="19" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <line x1="4" y1="11" x2="20" y2="11" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="142" y="309.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">gate</text>
+  </g>
+  <g id="small_gate">
+    <g class="icon icon-gate" transform="translate(210, 214) scale(1)">
+  <path d="M 4 21 V 4 H 20 V 21" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="9.3" y1="4" x2="9.3" y2="19" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="14.7" y1="4" x2="14.7" y2="19" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="4" y1="11" x2="20" y2="11" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+</g>
+  </g>
+  <g id="text_12">
+    <text x="65.96" y="337.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Stage gate / go-no-go review barrier</text>
+  </g>
+  <g id="big_kanban_card">
+    <g class="icon icon-kanban_card" transform="translate(330, 228) scale(2.333333)">
+  <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#2F3B52" stroke-width="2"/>
+  <line x1="8" y1="8" x2="16" y2="8" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="12" x2="13" y2="12" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="9" cy="17" r="1.6" fill="#2F3B52"/>
+  <line x1="13" y1="17" x2="16" y2="17" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="358" y="309.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">kanban_card</text>
+  </g>
+  <g id="small_kanban_card">
+    <g class="icon icon-kanban_card" transform="translate(426, 214) scale(1)">
+  <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <line x1="8" y1="8" x2="16" y2="8" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="12" x2="13" y2="12" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="9" cy="17" r="1.6" fill="#6B7280"/>
+  <line x1="13" y1="17" x2="16" y2="17" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+</g>
+  </g>
+  <g id="text_14">
+    <text x="283.01" y="337.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Kanban card with title and assignee</text>
+  </g>
+  <g id="big_milestone">
+    <g class="icon icon-milestone" transform="translate(546, 228) scale(2.333333)">
+  <line x1="5" y1="3" x2="5" y2="21" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 5 9 H 7.5 M 13 3.5 L 18.5 9 L 13 14.5 L 7.5 9 Z" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="574" y="309.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">milestone</text>
+  </g>
+  <g id="small_milestone">
+    <g class="icon icon-milestone" transform="translate(642, 214) scale(1)">
+  <line x1="5" y1="3" x2="5" y2="21" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 5 9 H 7.5 M 13 3.5 L 18.5 9 L 13 14.5 L 7.5 9 Z" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  </g>
+  <g id="text_16">
+    <text x="499.55" y="337.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Project milestone / key date marker</text>
+  </g>
+  <g id="big_resource">
+    <g class="icon icon-resource" transform="translate(762, 228) scale(2.333333)">
+  <circle cx="8.5" cy="7.5" r="3.2" fill="none" stroke="#2F3B52" stroke-width="2"/>
+  <path d="M 2.5 20 C 2.5 15.5 5 13 8.5 13 C 12 13 14.5 15.5 14.5 20" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="17.5" y="8" width="4.5" height="12" rx="1" fill="none" stroke="#2F3B52" stroke-width="2"/>
+  <rect x="19" y="15" width="1.5" height="3" fill="#2F3B52"/>
+</g>
+    <text x="790" y="309.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">resource</text>
+  </g>
+  <g id="small_resource">
+    <g class="icon icon-resource" transform="translate(858, 214) scale(1)">
+  <circle cx="8.5" cy="7.5" r="3.2" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <path d="M 2.5 20 C 2.5 15.5 5 13 8.5 13 C 12 13 14.5 15.5 14.5 20" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="17.5" y="8" width="4.5" height="12" rx="1" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <rect x="19" y="15" width="1.5" height="3" fill="#6B7280"/>
+</g>
+  </g>
+  <g id="text_18">
+    <text x="712.11" y="337.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Staff or capacity resource / allocation</text>
+  </g>
+  <g id="big_risk">
+    <g class="icon icon-risk" transform="translate(978, 228) scale(2.333333)">
+  <path d="M 12 3 L 22 20 H 2 Z" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="12" y1="9.5" x2="12" y2="13.5" stroke="#2F3B52" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="12" cy="16.8" r="1.1" fill="#2F3B52"/>
+</g>
+    <text x="1006" y="309.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">risk</text>
+  </g>
+  <g id="small_risk">
+    <g class="icon icon-risk" transform="translate(1074, 214) scale(1)">
+  <path d="M 12 3 L 22 20 H 2 Z" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="12" y1="9.5" x2="12" y2="13.5" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="12" cy="16.8" r="1.1" fill="#6B7280"/>
+</g>
+  </g>
+  <g id="text_20">
+    <text x="946.07" y="337.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Project risk / hazard warning</text>
+  </g>
+  <g id="big_sprint">
+    <g class="icon icon-sprint" transform="translate(114, 390) scale(2.333333)">
+  <path d="M 12 4 A 8 8 0 1 1 4 12" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1 13.5 L 4 10.5 L 7 13.5" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 10 9 L 14 12 L 10 15" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="142" y="471.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">sprint</text>
+  </g>
+  <g id="small_sprint">
+    <g class="icon icon-sprint" transform="translate(210, 376) scale(1)">
+  <path d="M 12 4 A 8 8 0 1 1 4 12" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1 13.5 L 4 10.5 L 7 13.5" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 10 9 L 14 12 L 10 15" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  </g>
+  <g id="text_22">
+    <text x="70.99" y="499.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Time-boxed iteration / sprint cycle</text>
+  </g>
+  <g id="big_task">
+    <g class="icon icon-task" transform="translate(330, 390) scale(2.333333)">
+  <rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="#2F3B52" stroke-width="2"/>
+  <path d="M 8 12 L 11 15 L 16 9" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="358" y="471.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">task</text>
+  </g>
+  <g id="small_task">
+    <g class="icon icon-task" transform="translate(426, 376) scale(1)">
+  <rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <path d="M 8 12 L 11 15 L 16 9" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  </g>
+  <g id="text_24">
+    <text x="304.42" y="499.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Work item / checklist task</text>
+  </g>
+  <g id="big_timebox">
+    <g class="icon icon-timebox" transform="translate(546, 390) scale(2.333333)">
+  <path d="M 4.5 4 H 2.5 V 20 H 4.5" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 19.5 4 H 21.5 V 20 H 19.5" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="12" r="5.5" fill="none" stroke="#2F3B52" stroke-width="2"/>
+  <path d="M 12 9 V 12 L 14.5 13.5" fill="none" stroke="#2F3B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="574" y="471.33" fill="#4C4F69" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">timebox</text>
+  </g>
+  <g id="small_timebox">
+    <g class="icon icon-timebox" transform="translate(642, 376) scale(1)">
+  <path d="M 4.5 4 H 2.5 V 20 H 4.5" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 19.5 4 H 21.5 V 20 H 19.5" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="12" r="5.5" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <path d="M 12 9 V 12 L 14.5 13.5" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  </g>
+  <g id="text_26">
+    <text x="510.11" y="499.27" fill="#6B7280" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" text-anchor="start">Fixed time allocation / timebox</text>
+  </g>
+  <g id="caption_27">
+    <text x="130.65" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="9.16" lengthAdjust="spacingAndGlyphs">F</text>
+    <text x="139.82" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" font-weight="700" textLength="38" lengthAdjust="spacingAndGlyphs">IGURE</text>
+    <text x="177.82" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="25.85" lengthAdjust="spacingAndGlyphs"> 12:</text>
+    <text x="203.67" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="207.83" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="231.83" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="25.02" lengthAdjust="spacingAndGlyphs"> 13 </text>
+    <text x="256.85" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="38" lengthAdjust="spacingAndGlyphs">ICONS</text>
+    <text x="294.86" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="299.02" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="16.66" lengthAdjust="spacingAndGlyphs">OF</text>
+    <text x="315.69" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="319.86" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="24" lengthAdjust="spacingAndGlyphs">THE</text>
+    <text x="343.86" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="348.02" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="56" lengthAdjust="spacingAndGlyphs">PROJECT</text>
+    <text x="404.03" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.34" lengthAdjust="spacingAndGlyphs">_</text>
+    <text x="412.37" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="86" lengthAdjust="spacingAndGlyphs">MANAGEMENT</text>
+    <text x="498.37" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="502.54" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="48" lengthAdjust="spacingAndGlyphs">DOMAIN</text>
+    <text x="550.54" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="25.02" lengthAdjust="spacingAndGlyphs">, 24</text>
+    <text x="575.56" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="8" lengthAdjust="spacingAndGlyphs">X</text>
+    <text x="583.56" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="20.85" lengthAdjust="spacingAndGlyphs">24 </text>
+    <text x="604.42" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="30" lengthAdjust="spacingAndGlyphs">GRID</text>
+    <text x="634.42" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="20.84" lengthAdjust="spacingAndGlyphs">, 2 </text>
+    <text x="655.26" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="16.01" lengthAdjust="spacingAndGlyphs">PX</text>
+    <text x="671.27" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="675.44" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="49.34" lengthAdjust="spacingAndGlyphs">STROKE</text>
+    <text x="724.78" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="8.33" lengthAdjust="spacingAndGlyphs">, </text>
+    <text x="733.11" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="46" lengthAdjust="spacingAndGlyphs">SHOWN</text>
+    <text x="779.11" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="783.28" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="15.33" lengthAdjust="spacingAndGlyphs">AT</text>
+    <text x="798.61" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="25.02" lengthAdjust="spacingAndGlyphs"> 56 </text>
+    <text x="823.63" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="16.01" lengthAdjust="spacingAndGlyphs">PX</text>
+    <text x="839.64" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="843.81" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="25.34" lengthAdjust="spacingAndGlyphs">AND</text>
+    <text x="869.14" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="873.31" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="15.33" lengthAdjust="spacingAndGlyphs">AT</text>
+    <text x="888.64" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="892.81" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="36" lengthAdjust="spacingAndGlyphs">THEIR</text>
+    <text x="928.81" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="4.17" lengthAdjust="spacingAndGlyphs"> </text>
+    <text x="932.98" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="43.34" lengthAdjust="spacingAndGlyphs">NATIVE</text>
+    <text x="976.32" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="25.02" lengthAdjust="spacingAndGlyphs"> 24 </text>
+    <text x="1001.34" y="556.53" xml:space="preserve" fill="#4C4F69" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="12" textLength="16.01" lengthAdjust="spacingAndGlyphs">PX</text>
+  </g>
+</svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 395" width="1560" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arrow-27272A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#27272A"/>
+    </marker>
+    <marker id="arrow-27272A-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#27272A"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FAFAFA"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="76" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Customer Realm</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="326" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Sales Processing</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="235" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="576" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Finance &amp; Risk</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="235" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="826" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Fulfillment</text>
+  </g>
+  <path d="M 205 160 L 270 160 L 270 170 L 335 170" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 705 170 L 835 170" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 895 200 L 895 230" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 835 260 L 705 260" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 585 260 L 220 260 L 220 180 L 205 180" fill="none" stroke="#27272A" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-27272A)" />
+  <g class="badge">
+  <rect x="209.76" y="156" width="120.49" height="18" rx="9" fill="#FFFFFF" />
+  <text x="270" y="168.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Submit Purchase Order</text>
+</g>
+  <g class="badge">
+  <rect x="478.65" y="161" width="82.7" height="18" rx="9" fill="#FFFFFF" />
+  <text x="520" y="173.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Credit Request</text>
+</g>
+  <g class="badge">
+  <rect x="729.49" y="161" width="81.03" height="18" rx="9" fill="#FFFFFF" />
+  <text x="770" y="173.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Release Order</text>
+</g>
+  <g class="badge">
+  <rect x="852.54" y="206" width="84.92" height="18" rx="9" fill="#FFFFFF" />
+  <text x="895" y="218.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Dispatch Cargo</text>
+</g>
+  <g class="badge">
+  <rect x="725.04" y="251" width="89.92" height="18" rx="9" fill="#FFFFFF" />
+  <text x="770" y="263.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Proof of Delivery</text>
+</g>
+  <g class="badge">
+  <rect x="183.09" y="211" width="73.82" height="18" rx="9" fill="#FFFFFF" />
+  <text x="220" y="223.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Send Invoice</text>
+</g>
+  <g id="customer">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(133.6, 143.2) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#18181B" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Purchasing</tspan> <tspan x="145" dy="14.4">Customer</tspan></text>
+  </g>
+  <g id="order_entry">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(383.6, 143.2) scale(0.95)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#18181B" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#18181B" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Order Intake</tspan> <tspan x="395" dy="14.4">&amp; Validation</tspan></text>
+  </g>
+  <g id="credit_check">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-decision" transform="translate(633.6, 143.2) scale(0.95)">
+  <path d="M 12 2 L 21 12 L 12 22 L 3 12 Z" fill="none" stroke="#18181B" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="12" y1="8" x2="12" y2="13" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="12" cy="16" r="1" fill="#18181B"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Credit Limit</tspan> <tspan x="645" dy="14.4">Approval</tspan></text>
+  </g>
+  <g id="invoice">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(633.6, 233.2) scale(0.95)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#18181B" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#18181B" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="645" y="269.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">ERP Accounts</tspan> <tspan x="645" dy="14.4">Receivable</tspan></text>
+  </g>
+  <g id="warehouse">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-workflow" transform="translate(883.6, 143.2) scale(0.95)">
+  <rect x="3" y="3" width="6" height="6" rx="1" fill="none" stroke="#18181B" stroke-width="2"/>
+  <rect x="15" y="3" width="6" height="6" rx="1" fill="none" stroke="#18181B" stroke-width="2"/>
+  <rect x="9" y="15" width="6" height="6" rx="1" fill="none" stroke="#18181B" stroke-width="2"/>
+  <path d="M 6 9 V 12 H 12 V 15 M 18 9 V 12 H 12" fill="none" stroke="#18181B" stroke-width="2"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Warehouse</tspan> <tspan x="895" dy="14.4">Pick &amp; Pack</tspan></text>
+  </g>
+  <g id="shipping">
+    <rect x="835" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(883.6, 233.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#18181B" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#18181B"/>
+  <circle cx="17" cy="4" r="1.2" fill="#18181B"/>
+  <circle cx="8" cy="16" r="1.2" fill="#18181B"/>
+  <circle cx="12" cy="16" r="1.2" fill="#18181B"/>
+  <circle cx="16" cy="16" r="1.2" fill="#18181B"/>
+</g>
+    <text x="895" y="269.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Freight</tspan> <tspan x="895" dy="14.4">Logistics Carrier</tspan></text>
+  </g>
+</svg>

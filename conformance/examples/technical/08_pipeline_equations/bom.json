@@ -1,0 +1,139 @@
+{
+ "title": "Training pipeline",
+ "total_components": 5,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "**Sample batch**\n$(x_i, y_i) \\sim D$",
+   "kind": "box",
+   "group": "Training iteration $t$",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Forward pass**\n$p_i = f_\\theta(x_i)$",
+   "kind": "box",
+   "group": "Training iteration $t$",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**Loss**\n$L = \\sum_i (y_i - p_i)^2$",
+   "kind": "box",
+   "group": "Training iteration $t$",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**Backward pass**\n$g = \\nabla_\\theta L$",
+   "kind": "box",
+   "group": "Training iteration $t$",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**Optimizer step**\n$\\theta \\leftarrow \\theta - \\eta\\,g$",
+   "kind": "box",
+   "group": "Training iteration $t$",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "**Sample batch**\n$(x_i, y_i) \\sim D$",
+   "target": "shape_3",
+   "target_label": "**Forward pass**\n$p_i = f_\\theta(x_i)$",
+   "protocol": "$x_i$",
+   "label": "$x_i$",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Forward pass**\n$p_i = f_\\theta(x_i)$",
+   "target": "shape_4",
+   "target_label": "**Loss**\n$L = \\sum_i (y_i - p_i)^2$",
+   "protocol": "$p_i$",
+   "label": "$p_i$",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "**Loss**\n$L = \\sum_i (y_i - p_i)^2$",
+   "target": "shape_5",
+   "target_label": "**Backward pass**\n$g = \\nabla_\\theta L$",
+   "protocol": "$L$",
+   "label": "$L$",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**Backward pass**\n$g = \\nabla_\\theta L$",
+   "target": "shape_6",
+   "target_label": "**Optimizer step**\n$\\theta \\leftarrow \\theta - \\eta\\,g$",
+   "protocol": "$g$",
+   "label": "$g$",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "**Optimizer step**\n$\\theta \\leftarrow \\theta - \\eta\\,g$",
+   "target": "shape_2",
+   "target_label": "**Sample batch**\n$(x_i, y_i) \\sim D$",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_1",
+   "label": "Training iteration $t$",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4",
+    "shape_5",
+    "shape_6",
+    "text_7"
+   ],
+   "metadata": {}
+  }
+ ]
+}

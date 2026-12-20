@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 371" width="1935" height="556.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arrow-27272A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#27272A"/>
+    </marker>
+    <marker id="arrow-27272A-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#27272A"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FAFAFA"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="76" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Talent Acquisition</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="326" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Human Resources</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="235" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="576" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">IT Operations</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="145" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="826" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Physical Security</text>
+  </g>
+  <g id="group_5">
+    <rect x="1060" y="80" width="170" height="145" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="1076" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Finance &amp; Payroll</text>
+  </g>
+  <path d="M 205 160 L 270 160 L 270 170 L 335 170" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 455 170 L 520 170 L 520 160 L 585 160" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 455 170 L 520 170 L 520 260 L 585 260" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 455 170 L 545 170 L 545 65 L 820 65 L 820 170 L 835 170" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 455 170 L 545 170 L 545 65 L 1070 65 L 1070 170 L 1085 170" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 585 180 L 495 180 L 495 240 L 220 240 L 220 180 L 205 180" fill="none" stroke="#27272A" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-27272A)" />
+  <g class="badge">
+  <rect x="219.75" y="156" width="100.49" height="18" rx="9" fill="#FFFFFF" />
+  <text x="270" y="168.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Signed Offer Letter</text>
+</g>
+  <g class="badge">
+  <rect x="477.1" y="124.5" width="63.81" height="41.5" rx="9" fill="#FFFFFF" />
+  <text x="509" y="136.19" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600"><tspan x="509" dy="0">Trigger</tspan> <tspan x="509" dy="12.5">Equipment</tspan> <tspan x="509" dy="12.5">Dispatch</tspan></text>
+</g>
+  <g class="badge">
+  <rect x="463.08" y="246" width="113.83" height="18" rx="9" fill="#FFFFFF" />
+  <text x="520" y="258.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Create Cloud Account</text>
+</g>
+  <g class="badge">
+  <rect x="768.37" y="72" width="103.26" height="18" rx="9" fill="#FFFFFF" />
+  <text x="820" y="84.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Issue Security Card</text>
+</g>
+  <g class="badge">
+  <rect x="879.76" y="56" width="80.48" height="18" rx="9" fill="#FFFFFF" />
+  <text x="920" y="68.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Enroll Benefits</text>
+</g>
+  <g class="badge">
+  <rect x="306.16" y="231" width="102.69" height="18" rx="9" fill="#FFFFFF" />
+  <text x="357.5" y="243.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Deliver Workstation</text>
+</g>
+  <g id="candidate">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-user" transform="translate(133.6, 150.4) scale(0.95)">
+  <circle cx="12" cy="7" r="4" fill="none" stroke="#18181B" stroke-width="2"/>
+  <path d="M 5 21 C 5 16.5 8 14 12 14 C 16 14 19 16.5 19 21" fill="none" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="145" y="186.53" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">New Hire Employee</text>
+  </g>
+  <g id="hr_intake">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(383.6, 143.2) scale(0.95)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#18181B" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#18181B" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">HR Workday</tspan> <tspan x="395" dy="14.4">System</tspan></text>
+  </g>
+  <g id="it_provision">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-laptop" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="4" y="5" width="16" height="11" rx="1" fill="none" stroke="#18181B" stroke-width="2"/>
+  <path d="M 2 19 H 22 L 20 16 H 4 Z" fill="none" stroke="#18181B" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">IT Asset</tspan> <tspan x="645" dy="14.4">Provisioning</tspan></text>
+  </g>
+  <g id="iam_setup">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-shield" transform="translate(633.6, 233.2) scale(0.95)">
+  <path d="M 12 2 L 20 6 V 12 C 20 17 12 22 12 22 C 12 22 4 17 4 12 V 6 Z" fill="none" stroke="#18181B" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="9,12 11,14 15,10" fill="none" stroke="#18181B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="645" y="269.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Okta Identity</tspan> <tspan x="645" dy="14.4">&amp; Groups</tspan></text>
+  </g>
+  <g id="badge_access">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-sensor" transform="translate(883.6, 143.2) scale(0.95)">
+  <path d="M 4 4 A 11 11 0 0 1 20 4" fill="none" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 7 7 A 7 7 0 0 1 17 7" fill="none" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+  <rect x="10" y="10" width="4" height="11" rx="2" fill="none" stroke="#18181B" stroke-width="2"/>
+  <line x1="8" y1="17" x2="16" y2="17" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Facilities</tspan> <tspan x="895" dy="14.4">Physical Badge</tspan></text>
+  </g>
+  <g id="payroll">
+    <rect x="1085" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-storage" transform="translate(1133.6, 143.2) scale(0.95)">
+  <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#18181B" stroke-width="2"/>
+  <path d="M 4 6 V 18 C 4 20 20 20 20 18 V 6" fill="none" stroke="#18181B" stroke-width="2"/>
+  <path d="M 4 12 C 4 14 20 14 20 12" fill="none" stroke="#18181B" stroke-width="2"/>
+</g>
+    <text x="1145" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1145" dy="0">ADP Payroll</tspan> <tspan x="1145" dy="14.4">Enrolment</tspan></text>
+  </g>
+</svg>

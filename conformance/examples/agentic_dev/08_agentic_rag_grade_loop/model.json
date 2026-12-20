@@ -1,0 +1,227 @@
+{
+ "title": "Agentic RAG: Rewrite and Grade Loop",
+ "theme": "dracula",
+ "canvas": {
+  "width": 1215.0,
+  "height": 396.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 55.0,
+   "y": 100.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 255.0,
+   "y": 70.0,
+   "width": 210.0,
+   "height": 120.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 535.0,
+   "y": 100.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 735.0,
+   "y": 70.0,
+   "width": 210.0,
+   "height": 120.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 100.0,
+   "width": 160.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 1000.0,
+   "y": 290.0,
+   "width": 160.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 655.0,
+   "y": 290.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     130.0
+    ],
+    [
+     255.0,
+     130.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "needs facts",
+   "kind": "polyline",
+   "points": [
+    [
+     465.0,
+     130.0
+    ],
+    [
+     535.0,
+     130.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "top-k passages",
+   "kind": "polyline",
+   "points": [
+    [
+     665.0,
+     130.0
+    ],
+    [
+     735.0,
+     130.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "relevant",
+   "kind": "polyline",
+   "points": [
+    [
+     945.0,
+     130.0
+    ],
+    [
+     1000.0,
+     130.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_7",
+   "label": "not relevant",
+   "kind": "polyline",
+   "points": [
+    [
+     840.0,
+     190.0
+    ],
+    [
+     840.0,
+     320.0
+    ],
+    [
+     785.0,
+     320.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_3",
+   "label": "new query",
+   "kind": "polyline",
+   "points": [
+    [
+     655.0,
+     320.0
+    ],
+    [
+     600.0,
+     320.0
+    ],
+    [
+     600.0,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_5",
+   "label": "no retrieval",
+   "kind": "polyline",
+   "points": [
+    [
+     360.0,
+     70.0
+    ],
+    [
+     360.0,
+     55.0
+    ],
+    [
+     1080.0,
+     55.0
+    ],
+    [
+     1080.0,
+     100.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     1080.0,
+     160.0
+    ],
+    [
+     1080.0,
+     290.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

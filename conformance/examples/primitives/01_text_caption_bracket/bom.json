@@ -1,0 +1,37 @@
+{
+ "title": "Text, caption and brackets",
+ "total_components": 4,
+ "total_connections": 0,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Ready",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Waiting",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "Blocked",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Done",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [],
+ "groups": []
+}

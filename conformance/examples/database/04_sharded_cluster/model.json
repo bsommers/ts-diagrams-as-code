@@ -1,0 +1,556 @@
+{
+ "title": "Range-Sharded Document Database Cluster",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 1310.0,
+  "height": 711.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 120.0,
+   "width": 200.0,
+   "height": 265.0,
+   "parent": null
+  },
+  {
+   "id": "web",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 180.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "batch",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 300.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 330.0,
+   "y": 120.0,
+   "width": 190.0,
+   "height": 265.0,
+   "parent": null
+  },
+  {
+   "id": "mongos_a",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 180.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "mongos_b",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 300.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 330.0,
+   "y": 470.0,
+   "width": 380.0,
+   "height": 149.0,
+   "parent": null
+  },
+  {
+   "id": "cfg1",
+   "type": "Shape",
+   "x": 355.0,
+   "y": 530.0,
+   "width": 90.0,
+   "height": 64.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "cfg2",
+   "type": "Shape",
+   "x": 475.0,
+   "y": 530.0,
+   "width": 90.0,
+   "height": 64.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "cfg3",
+   "type": "Shape",
+   "x": 595.0,
+   "y": 530.0,
+   "width": 90.0,
+   "height": 64.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 720.0,
+   "y": 60.0,
+   "width": 530.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "s1p",
+   "type": "Shape",
+   "x": 745.0,
+   "y": 120.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "s1s1",
+   "type": "Shape",
+   "x": 925.0,
+   "y": 120.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "s1s2",
+   "type": "Shape",
+   "x": 1105.0,
+   "y": 120.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 720.0,
+   "y": 235.0,
+   "width": 530.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "s2p",
+   "type": "Shape",
+   "x": 745.0,
+   "y": 295.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "s2s1",
+   "type": "Shape",
+   "x": 925.0,
+   "y": 295.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "s2s2",
+   "type": "Shape",
+   "x": 1105.0,
+   "y": 295.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 720.0,
+   "y": 410.0,
+   "width": 530.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "s3p",
+   "type": "Shape",
+   "x": 745.0,
+   "y": 470.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "s3s1",
+   "type": "Shape",
+   "x": 925.0,
+   "y": 470.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "s3s2",
+   "type": "Shape",
+   "x": 1105.0,
+   "y": 470.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "point_7",
+   "type": "Junction",
+   "x": 610.0,
+   "y": 335.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 720.0,
+   "y": 600.0,
+   "width": 272.80078125,
+   "height": 50.39999999999999,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "web",
+   "target": "mongos_a",
+   "label": "queries",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     210.0
+    ],
+    [
+     355.0,
+     210.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "batch",
+   "target": "mongos_b",
+   "label": "queries",
+   "kind": "polyline",
+   "points": [
+    [
+     235.0,
+     330.0
+    ],
+    [
+     355.0,
+     330.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "mongos_a",
+   "target": "point_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     495.0,
+     210.0
+    ],
+    [
+     552.5,
+     210.0
+    ],
+    [
+     552.5,
+     335.0
+    ],
+    [
+     610.0,
+     335.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "mongos_b",
+   "target": "point_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     495.0,
+     330.0
+    ],
+    [
+     552.5,
+     330.0
+    ],
+    [
+     552.5,
+     335.0
+    ],
+    [
+     610.0,
+     335.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "point_7",
+   "target": "s1p",
+   "label": "targeted",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     335.0
+    ],
+    [
+     677.5,
+     335.0
+    ],
+    [
+     677.5,
+     150.0
+    ],
+    [
+     745.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "s1p",
+   "target": "s1s1",
+   "label": "oplog",
+   "kind": "polyline",
+   "points": [
+    [
+     865.0,
+     150.0
+    ],
+    [
+     925.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "s1s1",
+   "target": "s1s2",
+   "label": "oplog",
+   "kind": "polyline",
+   "points": [
+    [
+     1045.0,
+     150.0
+    ],
+    [
+     1105.0,
+     150.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "point_7",
+   "target": "s2p",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     335.0
+    ],
+    [
+     677.5,
+     335.0
+    ],
+    [
+     677.5,
+     325.0
+    ],
+    [
+     745.0,
+     325.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "s2p",
+   "target": "s2s1",
+   "label": "oplog",
+   "kind": "polyline",
+   "points": [
+    [
+     865.0,
+     325.0
+    ],
+    [
+     925.0,
+     325.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "s2s1",
+   "target": "s2s2",
+   "label": "oplog",
+   "kind": "polyline",
+   "points": [
+    [
+     1045.0,
+     325.0
+    ],
+    [
+     1105.0,
+     325.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "point_7",
+   "target": "s3p",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     335.0
+    ],
+    [
+     705.0,
+     335.0
+    ],
+    [
+     705.0,
+     455.0
+    ],
+    [
+     730.0,
+     455.0
+    ],
+    [
+     730.0,
+     500.0
+    ],
+    [
+     745.0,
+     500.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "s3p",
+   "target": "s3s1",
+   "label": "oplog",
+   "kind": "polyline",
+   "points": [
+    [
+     865.0,
+     500.0
+    ],
+    [
+     925.0,
+     500.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "s3s1",
+   "target": "s3s2",
+   "label": "oplog",
+   "kind": "polyline",
+   "points": [
+    [
+     1045.0,
+     500.0
+    ],
+    [
+     1105.0,
+     500.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "mongos_b",
+   "target": "cfg3",
+   "label": "chunk map",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     360.0
+    ],
+    [
+     425.0,
+     445.0
+    ],
+    [
+     640.0,
+     445.0
+    ],
+    [
+     640.0,
+     530.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cfg1",
+   "target": "cfg2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     445.0,
+     562.0
+    ],
+    [
+     475.0,
+     562.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "cfg2",
+   "target": "cfg3",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     565.0,
+     562.0
+    ],
+    [
+     595.0,
+     562.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

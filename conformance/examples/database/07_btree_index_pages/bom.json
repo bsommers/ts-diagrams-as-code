@@ -1,0 +1,412 @@
+{
+ "title": "B+-Tree Index Page Structure",
+ "total_components": 30,
+ "total_connections": 12,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "30",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "60",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "5",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "12",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "21",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "30",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "41",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "52",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "60",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "74",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "88",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_40",
+   "label": "",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_41",
+   "label": "pd_lsn",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_42",
+   "label": "pd_lower",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_43",
+   "label": "pd_upper",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_44",
+   "label": "pd_special",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_45",
+   "label": "flags",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_46",
+   "label": "lp1",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_47",
+   "label": "lp2",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_48",
+   "label": "lp3",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_50",
+   "label": "(52, TID)",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_51",
+   "label": "(41, TID)",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_52",
+   "label": "(30, TID)",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  },
+  {
+   "id": "shape_53",
+   "label": "special: btpo_prev | btpo_next | level 0",
+   "kind": "box",
+   "group": "",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "point_19",
+   "source_label": "point_19",
+   "target": "point_20",
+   "target_label": "point_20",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_22",
+   "source_label": "point_22",
+   "target": "point_23",
+   "target_label": "point_23",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_25",
+   "source_label": "point_25",
+   "target": "point_26",
+   "target_label": "point_26",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_28",
+   "source_label": "point_28",
+   "target": "point_29",
+   "target_label": "point_29",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_31",
+   "source_label": "point_31",
+   "target": "point_32",
+   "target_label": "point_32",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_46",
+   "source_label": "lp1",
+   "target": "shape_52",
+   "target_label": "(30, TID)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_47",
+   "source_label": "lp2",
+   "target": "shape_51",
+   "target_label": "(41, TID)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_48",
+   "source_label": "lp3",
+   "target": "shape_50",
+   "target_label": "(52, TID)",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_54",
+   "source_label": "point_54",
+   "target": "point_55",
+   "target_label": "point_55",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_56",
+   "source_label": "point_56",
+   "target": "point_57",
+   "target_label": "point_57",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_58",
+   "source_label": "point_58",
+   "target": "point_59",
+   "target_label": "point_59",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_60",
+   "source_label": "point_60",
+   "target": "point_61",
+   "target_label": "point_61",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": false,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

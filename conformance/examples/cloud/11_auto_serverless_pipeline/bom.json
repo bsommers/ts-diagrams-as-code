@@ -1,0 +1,176 @@
+{
+ "title": "Auto-Laid-Out Serverless Pipeline",
+ "total_components": 6,
+ "total_connections": 6,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Client",
+   "kind": "box",
+   "group": "Ingress",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "API Gateway",
+   "kind": "box",
+   "group": "Ingress",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Order Function",
+   "kind": "box",
+   "group": "Compute",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Billing Function",
+   "kind": "box",
+   "group": "Compute",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Event Queue",
+   "kind": "box",
+   "group": "Data",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Orders DB",
+   "kind": "box",
+   "group": "Data",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "Client",
+   "target": "shape_3",
+   "target_label": "API Gateway",
+   "protocol": "HTTPS",
+   "label": "HTTPS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "API Gateway",
+   "target": "shape_5",
+   "target_label": "Order Function",
+   "protocol": "invoke",
+   "label": "invoke",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "API Gateway",
+   "target": "shape_6",
+   "target_label": "Billing Function",
+   "protocol": "invoke",
+   "label": "invoke",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Order Function",
+   "target": "shape_8",
+   "target_label": "Event Queue",
+   "protocol": "publish",
+   "label": "publish",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Billing Function",
+   "target": "shape_9",
+   "target_label": "Orders DB",
+   "protocol": "write",
+   "label": "write",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Event Queue",
+   "target": "shape_6",
+   "target_label": "Billing Function",
+   "protocol": "consume",
+   "label": "consume",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Ingress",
+   "children": [
+    "shape_2",
+    "shape_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Compute",
+   "children": [
+    "shape_5",
+    "shape_6"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Data",
+   "children": [
+    "shape_8",
+    "shape_9"
+   ],
+   "metadata": {}
+  }
+ ]
+}

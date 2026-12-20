@@ -1,0 +1,146 @@
+{
+ "title": "OPC UA TSN Edge Aggregator",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "plc_cell1",
+   "label": "Assembly Cell PLC",
+   "kind": "box",
+   "group": "Cell Devices",
+   "metadata": {
+    "vendor": "Siemens"
+   }
+  },
+  {
+   "id": "plc_cell2",
+   "label": "Packaging Cell PLC",
+   "kind": "box",
+   "group": "Cell Devices",
+   "metadata": {
+    "vendor": "Rockwell"
+   }
+  },
+  {
+   "id": "robot_cell",
+   "label": "Welding Robot Controller",
+   "kind": "box",
+   "group": "Cell Devices",
+   "metadata": {
+    "protocol": "Profinet"
+   }
+  },
+  {
+   "id": "agg_gw",
+   "label": "OPC UA Edge Aggregator",
+   "kind": "box",
+   "group": "Aggregation Layer",
+   "metadata": {
+    "model": "Unified Node-RED"
+   }
+  },
+  {
+   "id": "mes",
+   "label": "Manufacturing Exec System",
+   "kind": "box",
+   "group": "MES & UNS",
+   "metadata": {
+    "tier": "ISA-95 Level 3"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "plc_cell1",
+   "source_label": "Assembly Cell PLC",
+   "target": "agg_gw",
+   "target_label": "OPC UA Edge Aggregator",
+   "protocol": "OPC UA Client",
+   "label": "OPC UA Client",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "plc_cell2",
+   "source_label": "Packaging Cell PLC",
+   "target": "agg_gw",
+   "target_label": "OPC UA Edge Aggregator",
+   "protocol": "EtherNet/IP",
+   "label": "EtherNet/IP",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "robot_cell",
+   "source_label": "Welding Robot Controller",
+   "target": "agg_gw",
+   "target_label": "OPC UA Edge Aggregator",
+   "protocol": "Profinet IO",
+   "label": "Profinet IO",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "agg_gw",
+   "source_label": "OPC UA Edge Aggregator",
+   "target": "mes",
+   "target_label": "Manufacturing Exec System",
+   "protocol": "MQTT Sparkplug",
+   "label": "MQTT Sparkplug",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Cell Devices",
+   "children": [
+    "plc_cell1",
+    "plc_cell2",
+    "robot_cell"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Aggregation Layer",
+   "children": [
+    "agg_gw"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "MES & UNS",
+   "children": [
+    "mes"
+   ],
+   "metadata": {}
+  }
+ ]
+}

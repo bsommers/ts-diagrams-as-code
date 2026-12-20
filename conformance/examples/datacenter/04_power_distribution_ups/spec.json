@@ -1,0 +1,146 @@
+{
+ "version": 1,
+ "title": "Datacenter Power Distribution & 2N UPS",
+ "theme": "cyber_slate",
+ "layout": "manual",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Utility Ingress"
+  },
+  {
+   "id": "group_2",
+   "label": "Backup Power"
+  },
+  {
+   "id": "group_3",
+   "label": "UPS Train A"
+  },
+  {
+   "id": "group_4",
+   "label": "UPS Train B"
+  },
+  {
+   "id": "group_5",
+   "label": "Distribution A"
+  },
+  {
+   "id": "group_6",
+   "label": "Distribution B"
+  },
+  {
+   "id": "group_7",
+   "label": "Server Floor"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "utility",
+   "label": "Utility Grid Feeder (13.8kV)",
+   "width": 120.0,
+   "icon": "ups",
+   "group": "group_1",
+   "metadata": {
+    "capacity": "2.5 MVA"
+   }
+  },
+  {
+   "id": "gen_ats",
+   "label": "Diesel Generator + ATS",
+   "width": 120.0,
+   "icon": "ups",
+   "group": "group_2",
+   "metadata": {
+    "rating": "2000 kW Standby"
+   }
+  },
+  {
+   "id": "ups_a",
+   "label": "Static Online UPS System A",
+   "width": 120.0,
+   "icon": "ups",
+   "group": "group_3",
+   "metadata": {
+    "runtime": "15 min Lithium-Ion"
+   }
+  },
+  {
+   "id": "ups_b",
+   "label": "Static Online UPS System B",
+   "width": 120.0,
+   "icon": "ups",
+   "group": "group_4",
+   "metadata": {
+    "runtime": "15 min Lithium-Ion"
+   }
+  },
+  {
+   "id": "pdu_a",
+   "label": "Floor PDU A (480V to 208V)",
+   "width": 120.0,
+   "icon": "ups",
+   "group": "group_5",
+   "metadata": {
+    "breakers": "42 Circuits"
+   }
+  },
+  {
+   "id": "pdu_b",
+   "label": "Floor PDU B (480V to 208V)",
+   "width": 120.0,
+   "icon": "ups",
+   "group": "group_6",
+   "metadata": {
+    "breakers": "42 Circuits"
+   }
+  },
+  {
+   "id": "rack_feed",
+   "label": "Dual-Corded Server Racks",
+   "width": 120.0,
+   "icon": "server_rack",
+   "group": "group_7",
+   "metadata": {
+    "power": "2x 30A 208V Feeds"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "utility",
+   "to": "gen_ats",
+   "label": "Normal Power Feed"
+  },
+  {
+   "from": "gen_ats",
+   "to": "ups_a",
+   "label": "Conditioned Power"
+  },
+  {
+   "from": "gen_ats",
+   "to": "ups_b",
+   "label": "Conditioned Power"
+  },
+  {
+   "from": "ups_a",
+   "to": "pdu_a",
+   "label": "Isolated Feed A"
+  },
+  {
+   "from": "ups_b",
+   "to": "pdu_b",
+   "label": "Isolated Feed B"
+  },
+  {
+   "from": "pdu_a",
+   "to": "rack_feed",
+   "label": "PDU Whip A"
+  },
+  {
+   "from": "pdu_b",
+   "to": "rack_feed",
+   "label": "PDU Whip B",
+   "style": "dashed"
+  }
+ ]
+}

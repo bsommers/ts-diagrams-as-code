@@ -1,0 +1,147 @@
+{
+ "title": "Predictive Maintenance Vibration Analysis",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "sensor_x",
+   "label": "3-Axis Accelerometer",
+   "kind": "box",
+   "group": "Rotary Equipment",
+   "metadata": {
+    "sampling": "10kHz",
+    "axis": "X/Y/Z"
+   }
+  },
+  {
+   "id": "temp_sensor",
+   "label": "Bearing Thermocouple",
+   "kind": "box",
+   "group": "Rotary Equipment",
+   "metadata": {
+    "range": "-40..150C"
+   }
+  },
+  {
+   "id": "edge_dsp",
+   "label": "DSP Anomaly Detector",
+   "kind": "box",
+   "group": "Edge Analytics",
+   "metadata": {
+    "algorithm": "FFT Peak Detection"
+   }
+  },
+  {
+   "id": "historian",
+   "label": "Plant Historian",
+   "kind": "box",
+   "group": "Edge Analytics",
+   "metadata": {
+    "retention": "90 Days"
+   }
+  },
+  {
+   "id": "cloud_ml",
+   "label": "Predictive ML Model",
+   "kind": "box",
+   "group": "Cloud ML Platform",
+   "metadata": {
+    "rul": "Remaining Useful Life"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "sensor_x",
+   "source_label": "3-Axis Accelerometer",
+   "target": "edge_dsp",
+   "target_label": "DSP Anomaly Detector",
+   "protocol": "Analog 4-20mA",
+   "label": "Analog 4-20mA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "temp_sensor",
+   "source_label": "Bearing Thermocouple",
+   "target": "edge_dsp",
+   "target_label": "DSP Anomaly Detector",
+   "protocol": "Modbus RS-485",
+   "label": "Modbus RS-485",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "edge_dsp",
+   "source_label": "DSP Anomaly Detector",
+   "target": "historian",
+   "target_label": "Plant Historian",
+   "protocol": "OPC UA Stream",
+   "label": "OPC UA Stream",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "edge_dsp",
+   "source_label": "DSP Anomaly Detector",
+   "target": "cloud_ml",
+   "target_label": "Predictive ML Model",
+   "protocol": "MQTT TLS",
+   "label": "MQTT TLS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Rotary Equipment",
+   "children": [
+    "sensor_x",
+    "temp_sensor"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Edge Analytics",
+   "children": [
+    "edge_dsp",
+    "historian"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Cloud ML Platform",
+   "children": [
+    "cloud_ml"
+   ],
+   "metadata": {}
+  }
+ ]
+}

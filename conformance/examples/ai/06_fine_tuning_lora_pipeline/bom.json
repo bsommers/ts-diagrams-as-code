@@ -1,0 +1,179 @@
+{
+ "title": "Foundation Model LoRA Fine-Tuning Pipeline",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "base_model",
+   "label": "Base Llama-3 70B Weights",
+   "kind": "box",
+   "group": "Input Artifacts",
+   "metadata": {
+    "precision": "FP16 Baseline"
+   }
+  },
+  {
+   "id": "dataset",
+   "label": "Curated Instruction Corpus",
+   "kind": "box",
+   "group": "Input Artifacts",
+   "metadata": {
+    "samples": "50,000 Verified Q&A"
+   }
+  },
+  {
+   "id": "lora_trainer",
+   "label": "LoRA PEFT Trainer",
+   "kind": "box",
+   "group": "Training Compute",
+   "metadata": {
+    "rank": "r=64, alpha=128"
+   }
+  },
+  {
+   "id": "adapter",
+   "label": "LoRA Adapter Checkpoint",
+   "kind": "box",
+   "group": "Trained Artifacts",
+   "metadata": {
+    "size": "320MB SafeTensors"
+   }
+  },
+  {
+   "id": "quantizer",
+   "label": "AWQ / GGUF Quantizer",
+   "kind": "box",
+   "group": "Packaging Tier",
+   "metadata": {
+    "target": "4-bit AWQ / Q4_K_M"
+   }
+  },
+  {
+   "id": "registry",
+   "label": "Hugging Face Model Registry",
+   "kind": "box",
+   "group": "Packaging Tier",
+   "metadata": {
+    "status": "Production Release"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "base_model",
+   "source_label": "Base Llama-3 70B Weights",
+   "target": "lora_trainer",
+   "target_label": "LoRA PEFT Trainer",
+   "protocol": "Load Frozen Weights",
+   "label": "Load Frozen Weights",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dataset",
+   "source_label": "Curated Instruction Corpus",
+   "target": "lora_trainer",
+   "target_label": "LoRA PEFT Trainer",
+   "protocol": "Instruction Tuning Batch",
+   "label": "Instruction Tuning Batch",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "lora_trainer",
+   "source_label": "LoRA PEFT Trainer",
+   "target": "adapter",
+   "target_label": "LoRA Adapter Checkpoint",
+   "protocol": "Export Delta Weights",
+   "label": "Export Delta Weights",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "adapter",
+   "source_label": "LoRA Adapter Checkpoint",
+   "target": "quantizer",
+   "target_label": "AWQ / GGUF Quantizer",
+   "protocol": "Fuse & Quantize",
+   "label": "Fuse & Quantize",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "quantizer",
+   "source_label": "AWQ / GGUF Quantizer",
+   "target": "registry",
+   "target_label": "Hugging Face Model Registry",
+   "protocol": "Register Model Package",
+   "label": "Register Model Package",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Input Artifacts",
+   "children": [
+    "base_model",
+    "dataset"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Training Compute",
+   "children": [
+    "lora_trainer"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Trained Artifacts",
+   "children": [
+    "adapter"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Packaging Tier",
+   "children": [
+    "quantizer",
+    "registry"
+   ],
+   "metadata": {}
+  }
+ ]
+}

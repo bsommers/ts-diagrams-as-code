@@ -1,0 +1,219 @@
+{
+ "title": "Planner-Executor with Re-planning",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 1200.0,
+  "height": 600.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 55.0,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 295.0,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 535.0,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 775.0,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 1015.0,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 745.0,
+   "y": 240.0,
+   "width": 190.0,
+   "height": 120.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 775.0,
+   "y": 460.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     110.0
+    ],
+    [
+     295.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "emit",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     110.0
+    ],
+    [
+     535.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "next step",
+   "kind": "polyline",
+   "points": [
+    [
+     665.0,
+     110.0
+    ],
+    [
+     775.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "call",
+   "kind": "polyline",
+   "points": [
+    [
+     905.0,
+     110.0
+    ],
+    [
+     1015.0,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "observation",
+   "kind": "polyline",
+   "points": [
+    [
+     1080.0,
+     140.0
+    ],
+    [
+     1080.0,
+     300.0
+    ],
+    [
+     935.0,
+     300.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_4",
+   "label": "more steps",
+   "kind": "polyline",
+   "points": [
+    [
+     840.0,
+     240.0
+    ],
+    [
+     840.0,
+     140.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_2",
+   "label": "replan with observations",
+   "kind": "polyline",
+   "points": [
+    [
+     745.0,
+     300.0
+    ],
+    [
+     360.0,
+     300.0
+    ],
+    [
+     360.0,
+     140.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_7",
+   "label": "all steps done",
+   "kind": "polyline",
+   "points": [
+    [
+     840.0,
+     360.0
+    ],
+    [
+     840.0,
+     460.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

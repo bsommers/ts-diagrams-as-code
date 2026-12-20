@@ -1,0 +1,73 @@
+{
+ "title": "Truss, method of joints",
+ "total_components": 0,
+ "total_connections": 4,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_29",
+   "source_label": "point_29",
+   "target": "point_30",
+   "target_label": "point_30",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#9C2F2F",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_32",
+   "source_label": "point_32",
+   "target": "point_33",
+   "target_label": "point_33",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#9C2F2F",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_35",
+   "source_label": "point_35",
+   "target": "point_36",
+   "target_label": "point_36",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#2E6B3F",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_38",
+   "source_label": "point_38",
+   "target": "point_39",
+   "target_label": "point_39",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#2E6B3F",
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

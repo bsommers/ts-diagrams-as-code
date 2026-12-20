@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1029 395" width="1543.5" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F43F5E"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#F43F5E"/>
+    </marker>
+    <marker id="arrow-FB7185" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arrow-FB7185-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#FB7185"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#1A0F14"/>
+  <g id="group_1">
+    <rect x="48.47" y="80" width="193.06" height="235" rx="8" fill="#26171E" stroke="#3F2432" stroke-width="1.5" />
+    <text x="64.47" y="104" fill="#F43F5E" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">East Datacenter (Active)</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#26171E" stroke="#3F2432" stroke-width="1.5" />
+    <text x="326" y="104" fill="#F43F5E" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Inter-DC Transport</text>
+  </g>
+  <g id="group_3">
+    <rect x="539.93" y="80" width="210.14" height="235" rx="8" fill="#26171E" stroke="#3F2432" stroke-width="1.5" />
+    <text x="555.93" y="104" fill="#F43F5E" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">West Datacenter (Standby)</text>
+  </g>
+  <g id="group_4">
+    <rect x="810" y="80" width="170" height="145" rx="8" fill="#26171E" stroke="#3F2432" stroke-width="1.5" />
+    <text x="826" y="104" fill="#F43F5E" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">DR Automation</text>
+  </g>
+  <path d="M 145 200 L 145 230" fill="none" stroke="#FB7185" stroke-width="2" marker-end="url(#arrow-FB7185)" />
+  <path d="M 205 260 L 270 260 L 270 170 L 335 170" fill="none" stroke="#FB7185" stroke-width="2" marker-end="url(#arrow-FB7185)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#FB7185" stroke-width="2" marker-end="url(#arrow-FB7185)" />
+  <path d="M 835 170 L 770 170 L 770 260 L 705 260" fill="none" stroke="#FB7185" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-FB7185)" />
+  <path d="M 835 170 L 705 170" fill="none" stroke="#FB7185" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-FB7185)" />
+  <g class="badge">
+  <rect x="93.92" y="206" width="102.15" height="18" rx="9" fill="#331E29" />
+  <text x="145" y="218.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">SAN Fiber Channel</text>
+</g>
+  <g class="badge">
+  <rect x="206.69" y="206" width="126.62" height="18" rx="9" fill="#331E29" />
+  <text x="270" y="218.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Synchronous Replication</text>
+</g>
+  <g class="badge">
+  <rect x="468.1" y="161" width="103.8" height="18" rx="9" fill="#331E29" />
+  <text x="520" y="173.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">DWDM Wavelength</text>
+</g>
+  <g class="badge">
+  <rect x="714.2" y="206" width="111.61" height="18" rx="9" fill="#331E29" />
+  <text x="770" y="218.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Automated Power On</text>
+</g>
+  <g class="badge">
+  <rect x="728.21" y="148" width="81.58" height="18" rx="9" fill="#331E29" />
+  <text x="769" y="160.44" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Promote LUNs</text>
+</g>
+  <g id="dc_east_compute">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-cluster" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="3" y="13" width="7" height="7" rx="1" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <rect x="14" y="13" width="7" height="7" rx="1" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <rect x="8.5" y="3" width="7" height="7" rx="1" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="12" y1="10" x2="6.5" y2="13" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="12" y1="10" x2="17.5" y2="13" stroke="#F43F5E" stroke-width="2"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Primary DC</tspan> <tspan x="145" dy="14.4">Compute Farm</tspan></text>
+  </g>
+  <g id="dc_east_san">
+    <rect x="85" y="230" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-storage_array" transform="translate(133.6, 233.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="3" y1="9" x2="21" y2="9" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="3" y1="15" x2="21" y2="15" stroke="#F43F5E" stroke-width="2"/>
+  <circle cx="6" cy="6" r="1.2" fill="#F43F5E"/>
+  <circle cx="6" cy="12" r="1.2" fill="#F43F5E"/>
+  <circle cx="6" cy="18" r="1.2" fill="#F43F5E"/>
+  <line x1="10" y1="6" x2="18" y2="6" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="10" y1="12" x2="18" y2="12" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="10" y1="18" x2="18" y2="18" stroke="#F43F5E" stroke-width="2"/>
+</g>
+    <text x="145" y="269.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Primary</tspan> <tspan x="145" dy="14.4">All-Flash Array</tspan></text>
+  </g>
+  <g id="dwdm">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-router" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="3" y="12" width="18" height="8" rx="2" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="7" y1="12" x2="7" y2="5" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="12" x2="17" y2="5" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="7" cy="4" r="1.2" fill="#F43F5E"/>
+  <circle cx="17" cy="4" r="1.2" fill="#F43F5E"/>
+  <circle cx="8" cy="16" r="1.2" fill="#F43F5E"/>
+  <circle cx="12" cy="16" r="1.2" fill="#F43F5E"/>
+  <circle cx="16" cy="16" r="1.2" fill="#F43F5E"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Dark Fiber DWDM</tspan> <tspan x="395" dy="14.4">Metro Link</tspan></text>
+  </g>
+  <g id="dc_west_san">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-storage_array" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="3" y1="9" x2="21" y2="9" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="3" y1="15" x2="21" y2="15" stroke="#F43F5E" stroke-width="2"/>
+  <circle cx="6" cy="6" r="1.2" fill="#F43F5E"/>
+  <circle cx="6" cy="12" r="1.2" fill="#F43F5E"/>
+  <circle cx="6" cy="18" r="1.2" fill="#F43F5E"/>
+  <line x1="10" y1="6" x2="18" y2="6" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="10" y1="12" x2="18" y2="12" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="10" y1="18" x2="18" y2="18" stroke="#F43F5E" stroke-width="2"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Standby</tspan> <tspan x="645" dy="14.4">Array Replica</tspan></text>
+  </g>
+  <g id="dc_west_compute">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-cluster" transform="translate(633.6, 233.2) scale(0.95)">
+  <rect x="3" y="13" width="7" height="7" rx="1" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <rect x="14" y="13" width="7" height="7" rx="1" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <rect x="8.5" y="3" width="7" height="7" rx="1" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="12" y1="10" x2="6.5" y2="13" stroke="#F43F5E" stroke-width="2"/>
+  <line x1="12" y1="10" x2="17.5" y2="13" stroke="#F43F5E" stroke-width="2"/>
+</g>
+    <text x="645" y="269.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">Standby Recovery</tspan> <tspan x="645" dy="14.4">Compute</tspan></text>
+  </g>
+  <g id="dr_orchestrator">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#331E29" stroke="#F43F5E" stroke-width="2" />
+    <g class="icon icon-workflow" transform="translate(883.6, 143.2) scale(0.95)">
+  <rect x="3" y="3" width="6" height="6" rx="1" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <rect x="15" y="3" width="6" height="6" rx="1" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <rect x="9" y="15" width="6" height="6" rx="1" fill="none" stroke="#F43F5E" stroke-width="2"/>
+  <path d="M 6 9 V 12 H 12 V 15 M 18 9 V 12 H 12" fill="none" stroke="#F43F5E" stroke-width="2"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#FFF1F2" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Disaster Recovery</tspan> <tspan x="895" dy="14.4">Orchestrator</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "name": "ts-diagrams-as-code",
+  "version": "0.0.1",
+  "description": "TypeScript port of diagrams-as-code: declarative vector diagrams with Manhattan and Bezier routing, zero runtime dependencies",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "diagrams-as-code-ts": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "docs/OFL-STIX.txt"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "conformance": "vitest run tests/conformance",
+    "corpus": "bash tools/export_corpus.sh",
+    "verify": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

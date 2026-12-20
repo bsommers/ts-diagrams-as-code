@@ -1,0 +1,359 @@
+{
+ "title": "Observability Stack: Metrics, Logs and Traces via the OpenTelemetry Collector",
+ "total_components": 12,
+ "total_connections": 13,
+ "items": [
+  {
+   "id": "app",
+   "label": "Services with OTel SDK",
+   "kind": "box",
+   "group": "Telemetry sources",
+   "metadata": {
+    "signals": "traces, metrics, logs"
+   }
+  },
+  {
+   "id": "infra",
+   "label": "Nodes and Kubelet",
+   "kind": "box",
+   "group": "Telemetry sources",
+   "metadata": {
+    "signals": "host and pod metrics"
+   }
+  },
+  {
+   "id": "files",
+   "label": "Container Log Files",
+   "kind": "box",
+   "group": "Telemetry sources",
+   "metadata": {
+    "signals": "stdout / stderr"
+   }
+  },
+  {
+   "id": "rcv",
+   "label": "Receivers\nOTLP, prometheus, filelog",
+   "kind": "box",
+   "group": "OpenTelemetry Collector (agent + gateway)",
+   "metadata": {}
+  },
+  {
+   "id": "proc",
+   "label": "Processors\nmemory_limiter, k8sattributes,\nresource, batch",
+   "kind": "box",
+   "group": "OpenTelemetry Collector (agent + gateway)",
+   "metadata": {}
+  },
+  {
+   "id": "exp",
+   "label": "Exporters\nOTLP, remote_write, loki",
+   "kind": "box",
+   "group": "OpenTelemetry Collector (agent + gateway)",
+   "metadata": {}
+  },
+  {
+   "id": "logs",
+   "label": "Loki",
+   "kind": "box",
+   "group": "Storage backends",
+   "metadata": {
+    "signal": "logs"
+   }
+  },
+  {
+   "id": "traces",
+   "label": "Tempo",
+   "kind": "box",
+   "group": "Storage backends",
+   "metadata": {
+    "signal": "traces"
+   }
+  },
+  {
+   "id": "metrics",
+   "label": "Prometheus / Mimir",
+   "kind": "box",
+   "group": "Storage backends",
+   "metadata": {
+    "signal": "metrics"
+   }
+  },
+  {
+   "id": "grafana",
+   "label": "Grafana",
+   "kind": "box",
+   "group": "Visualise",
+   "metadata": {
+    "role": "dashboards, explore, trace-to-logs"
+   }
+  },
+  {
+   "id": "alert",
+   "label": "Alertmanager",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "routes": "group, silence, route"
+   }
+  },
+  {
+   "id": "pager",
+   "label": "On-call Pager",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "duty": "primary / secondary"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "app",
+   "source_label": "Services with OTel SDK",
+   "target": "rcv",
+   "target_label": "Receivers\nOTLP, prometheus, filelog",
+   "protocol": "OTLP",
+   "label": "OTLP",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "infra",
+   "source_label": "Nodes and Kubelet",
+   "target": "rcv",
+   "target_label": "Receivers\nOTLP, prometheus, filelog",
+   "protocol": "scrape",
+   "label": "scrape",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "files",
+   "source_label": "Container Log Files",
+   "target": "rcv",
+   "target_label": "Receivers\nOTLP, prometheus, filelog",
+   "protocol": "tail",
+   "label": "tail",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "rcv",
+   "source_label": "Receivers\nOTLP, prometheus, filelog",
+   "target": "proc",
+   "target_label": "Processors\nmemory_limiter, k8sattributes,\nresource, batch",
+   "protocol": "pipeline",
+   "label": "pipeline",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "proc",
+   "source_label": "Processors\nmemory_limiter, k8sattributes,\nresource, batch",
+   "target": "exp",
+   "target_label": "Exporters\nOTLP, remote_write, loki",
+   "protocol": "batched",
+   "label": "batched",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "exp",
+   "source_label": "Exporters\nOTLP, remote_write, loki",
+   "target": "logs",
+   "target_label": "Loki",
+   "protocol": "push",
+   "label": "push",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "exp",
+   "source_label": "Exporters\nOTLP, remote_write, loki",
+   "target": "traces",
+   "target_label": "Tempo",
+   "protocol": "OTLP",
+   "label": "OTLP",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "exp",
+   "source_label": "Exporters\nOTLP, remote_write, loki",
+   "target": "metrics",
+   "target_label": "Prometheus / Mimir",
+   "protocol": "remote write",
+   "label": "remote write",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "logs",
+   "source_label": "Loki",
+   "target": "grafana",
+   "target_label": "Grafana",
+   "protocol": "LogQL",
+   "label": "LogQL",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "traces",
+   "source_label": "Tempo",
+   "target": "grafana",
+   "target_label": "Grafana",
+   "protocol": "TraceQL",
+   "label": "TraceQL",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "metrics",
+   "source_label": "Prometheus / Mimir",
+   "target": "grafana",
+   "target_label": "Grafana",
+   "protocol": "PromQL",
+   "label": "PromQL",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "metrics",
+   "source_label": "Prometheus / Mimir",
+   "target": "alert",
+   "target_label": "Alertmanager",
+   "protocol": "alert rules fire",
+   "label": "alert rules fire",
+   "style": "dashed",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "alert",
+   "source_label": "Alertmanager",
+   "target": "pager",
+   "target_label": "On-call Pager",
+   "protocol": "page",
+   "label": "page",
+   "style": "dashed",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Telemetry sources",
+   "children": [
+    "app",
+    "infra",
+    "files"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "OpenTelemetry Collector (agent + gateway)",
+   "children": [
+    "rcv",
+    "proc",
+    "exp"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "Storage backends",
+   "children": [
+    "logs",
+    "traces",
+    "metrics"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Visualise",
+   "children": [
+    "grafana"
+   ],
+   "metadata": {}
+  }
+ ]
+}

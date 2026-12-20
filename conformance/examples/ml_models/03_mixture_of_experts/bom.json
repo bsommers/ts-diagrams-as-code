@@ -1,0 +1,217 @@
+{
+ "title": "Mixture-of-experts layer",
+ "total_components": 9,
+ "total_connections": 9,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Tokens** $x$\n$(T, d_{model})$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "**Router**\n$z = x W_r$\n$(T, N)$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "**Top-$k$ + softmax**\n$g = \\mathrm{softmax}(\\mathrm{top}_k(z))$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**Expert** $E_{1}$\nFFN, idle\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "**Expert** $E_{2}$\nFFN\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "**Expert** $E_{3}$\nFFN, idle\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "**Expert** $E_{4}$\nFFN\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "$\\Sigma$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "**Output** $y$\n$(T, d_{model})$",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**Tokens** $x$\n$(T, d_{model})$",
+   "target": "shape_2",
+   "target_label": "**Router**\n$z = x W_r$\n$(T, N)$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "**Router**\n$z = x W_r$\n$(T, N)$",
+   "target": "shape_3",
+   "target_label": "**Top-$k$ + softmax**\n$g = \\mathrm{softmax}(\\mathrm{top}_k(z))$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Top-$k$ + softmax**\n$g = \\mathrm{softmax}(\\mathrm{top}_k(z))$",
+   "target": "shape_4",
+   "target_label": "**Expert** $E_{1}$\nFFN, idle\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#999999",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Top-$k$ + softmax**\n$g = \\mathrm{softmax}(\\mathrm{top}_k(z))$",
+   "target": "shape_5",
+   "target_label": "**Expert** $E_{2}$\nFFN\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "protocol": "$g_2 = 0.62$",
+   "label": "$g_2 = 0.62$",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "**Expert** $E_{2}$\nFFN\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "target": "shape_10",
+   "target_label": "$\\Sigma$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Top-$k$ + softmax**\n$g = \\mathrm{softmax}(\\mathrm{top}_k(z))$",
+   "target": "shape_6",
+   "target_label": "**Expert** $E_{3}$\nFFN, idle\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": "#999999",
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "**Top-$k$ + softmax**\n$g = \\mathrm{softmax}(\\mathrm{top}_k(z))$",
+   "target": "shape_7",
+   "target_label": "**Expert** $E_{4}$\nFFN\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "protocol": "$g_4 = 0.38$",
+   "label": "$g_4 = 0.38$",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "**Expert** $E_{4}$\nFFN\n$d_{model} \\to d_{ff} \\to d_{model}$",
+   "target": "shape_10",
+   "target_label": "$\\Sigma$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "$\\Sigma$",
+   "target": "shape_11",
+   "target_label": "**Output** $y$\n$(T, d_{model})$",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

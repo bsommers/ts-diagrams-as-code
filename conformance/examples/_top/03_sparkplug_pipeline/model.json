@@ -1,0 +1,210 @@
+{
+ "title": "IIoT Unified Namespace (UNS) with Sparkplug B",
+ "theme": "iiot_dark_gold",
+ "canvas": {
+  "width": 820.0,
+  "height": 480.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 30.0,
+   "y": 30.0,
+   "width": 200.0,
+   "height": 280.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 100.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 220.0,
+   "width": 140.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 310.0,
+   "y": 30.0,
+   "width": 480.0,
+   "height": 419.98,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 340.0,
+   "y": 227.49,
+   "width": 150.0,
+   "height": 65.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 570.0,
+   "y": 100.0,
+   "width": 190.0,
+   "height": 319.98,
+   "parent": "group_4"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 590.0,
+   "y": 150.0,
+   "width": 150.0,
+   "height": 55.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 590.0,
+   "y": 230.0,
+   "width": 150.0,
+   "height": 89.98,
+   "parent": "group_6"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 590.0,
+   "y": 344.98,
+   "width": 150.0,
+   "height": 55.0,
+   "parent": "group_6"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "Modbus/OPC UA",
+   "kind": "polyline",
+   "points": [
+    [
+     130.0,
+     160.0
+    ],
+    [
+     130.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "spBv1.0 Payload",
+   "kind": "polyline",
+   "points": [
+    [
+     200.0,
+     250.0
+    ],
+    [
+     270.0,
+     250.0
+    ],
+    [
+     270.0,
+     259.99
+    ],
+    [
+     340.0,
+     259.99
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_7",
+   "label": "Extension",
+   "kind": "polyline",
+   "points": [
+    [
+     490.0,
+     259.99
+    ],
+    [
+     540.0,
+     259.99
+    ],
+    [
+     540.0,
+     177.5
+    ],
+    [
+     590.0,
+     177.5
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_8",
+   "label": "Extension",
+   "kind": "polyline",
+   "points": [
+    [
+     490.0,
+     259.99
+    ],
+    [
+     540.0,
+     259.99
+    ],
+    [
+     540.0,
+     274.99
+    ],
+    [
+     590.0,
+     274.99
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_9",
+   "label": "MQTT Subscription",
+   "kind": "polyline",
+   "points": [
+    [
+     490.0,
+     259.99
+    ],
+    [
+     540.0,
+     259.99
+    ],
+    [
+     540.0,
+     372.48
+    ],
+    [
+     590.0,
+     372.48
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

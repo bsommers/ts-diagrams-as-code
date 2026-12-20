@@ -1,0 +1,360 @@
+{
+ "title": "Enterprise Integration Architecture: API, Event and ESB Patterns",
+ "theme": "blueprint",
+ "canvas": {
+  "width": 1310.0,
+  "height": 757.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 35.0,
+   "y": 170.0,
+   "width": 250.0,
+   "height": 547.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 230.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 360.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 620.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 365.0,
+   "y": 40.0,
+   "width": 250.0,
+   "height": 677.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 390.0,
+   "y": 100.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 390.0,
+   "y": 230.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 390.0,
+   "y": 620.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "group_9",
+   "type": "Group",
+   "x": 695.0,
+   "y": 170.0,
+   "width": 250.0,
+   "height": 547.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 230.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 360.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 620.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_9"
+  },
+  {
+   "id": "group_13",
+   "type": "Group",
+   "x": 1025.0,
+   "y": 170.0,
+   "width": 250.0,
+   "height": 547.0,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 1050.0,
+   "y": 230.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_13"
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 1050.0,
+   "y": 360.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_13"
+  },
+  {
+   "id": "shape_16",
+   "type": "Shape",
+   "x": 1050.0,
+   "y": 490.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_13"
+  },
+  {
+   "id": "shape_17",
+   "type": "Shape",
+   "x": 1050.0,
+   "y": 620.0,
+   "width": 200.0,
+   "height": 72.0,
+   "parent": "group_13"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_7",
+   "label": "REST / HTTPS",
+   "kind": "polyline",
+   "points": [
+    [
+     260.0,
+     266.0
+    ],
+    [
+     390.0,
+     266.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_7",
+   "label": "REST + mTLS",
+   "kind": "polyline",
+   "points": [
+    [
+     260.0,
+     396.0
+    ],
+    [
+     450.0,
+     396.0
+    ],
+    [
+     450.0,
+     302.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_6",
+   "label": "token check",
+   "kind": "polyline",
+   "points": [
+    [
+     490.0,
+     230.0
+    ],
+    [
+     490.0,
+     172.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_10",
+   "label": "routes",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     266.0
+    ],
+    [
+     720.0,
+     266.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_14",
+   "label": "Bulk API",
+   "kind": "polyline",
+   "points": [
+    [
+     920.0,
+     266.0
+    ],
+    [
+     1050.0,
+     266.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_11",
+   "label": "publish",
+   "kind": "polyline",
+   "points": [
+    [
+     820.0,
+     302.0
+    ],
+    [
+     820.0,
+     360.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_15",
+   "target": "shape_11",
+   "label": "CDC events",
+   "kind": "polyline",
+   "points": [
+    [
+     1050.0,
+     396.0
+    ],
+    [
+     920.0,
+     396.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_11",
+   "target": "shape_16",
+   "label": "sink connector",
+   "kind": "polyline",
+   "points": [
+    [
+     860.0,
+     432.0
+    ],
+    [
+     860.0,
+     526.0
+    ],
+    [
+     1050.0,
+     526.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_8",
+   "label": "AS2 / SFTP",
+   "kind": "polyline",
+   "points": [
+    [
+     260.0,
+     656.0
+    ],
+    [
+     390.0,
+     656.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_12",
+   "label": "file events",
+   "kind": "polyline",
+   "points": [
+    [
+     590.0,
+     656.0
+    ],
+    [
+     720.0,
+     656.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_12",
+   "target": "shape_17",
+   "label": "IBM MQ",
+   "kind": "polyline",
+   "points": [
+    [
+     920.0,
+     656.0
+    ],
+    [
+     1050.0,
+     656.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

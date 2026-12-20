@@ -1,0 +1,345 @@
+{
+ "title": "Parallelization: Sectioning and Voting",
+ "theme": "nord",
+ "canvas": {
+  "width": 720.0,
+  "height": 790.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 600.0,
+   "height": 245.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 295.0,
+   "y": 140.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 295.0,
+   "y": 240.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 505.0,
+   "y": 190.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_6",
+   "type": "Group",
+   "x": 60.0,
+   "y": 365.0,
+   "width": 600.0,
+   "height": 345.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 525.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 295.0,
+   "y": 425.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 295.0,
+   "y": 525.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 295.0,
+   "y": 625.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_6"
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 505.0,
+   "y": 525.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": "group_6"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "task",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     220.0
+    ],
+    [
+     255.0,
+     220.0
+    ],
+    [
+     255.0,
+     170.0
+    ],
+    [
+     295.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_4",
+   "label": "task",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     220.0
+    ],
+    [
+     255.0,
+     220.0
+    ],
+    [
+     255.0,
+     270.0
+    ],
+    [
+     295.0,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_5",
+   "label": "safe?",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     170.0
+    ],
+    [
+     465.0,
+     170.0
+    ],
+    [
+     465.0,
+     220.0
+    ],
+    [
+     505.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "draft",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     270.0
+    ],
+    [
+     465.0,
+     270.0
+    ],
+    [
+     465.0,
+     220.0
+    ],
+    [
+     505.0,
+     220.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_8",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     555.0
+    ],
+    [
+     255.0,
+     555.0
+    ],
+    [
+     255.0,
+     455.0
+    ],
+    [
+     295.0,
+     455.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_9",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     555.0
+    ],
+    [
+     295.0,
+     555.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_10",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     215.0,
+     555.0
+    ],
+    [
+     255.0,
+     555.0
+    ],
+    [
+     255.0,
+     655.0
+    ],
+    [
+     295.0,
+     655.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_11",
+   "label": "verdict",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     455.0
+    ],
+    [
+     465.0,
+     455.0
+    ],
+    [
+     465.0,
+     555.0
+    ],
+    [
+     505.0,
+     555.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_11",
+   "label": "verdict",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     555.0
+    ],
+    [
+     505.0,
+     555.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_11",
+   "label": "verdict",
+   "kind": "polyline",
+   "points": [
+    [
+     425.0,
+     655.0
+    ],
+    [
+     465.0,
+     655.0
+    ],
+    [
+     465.0,
+     555.0
+    ],
+    [
+     505.0,
+     555.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

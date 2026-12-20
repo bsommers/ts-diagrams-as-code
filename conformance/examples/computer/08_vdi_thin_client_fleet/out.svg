@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 395" width="1188" height="592.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arrow-27272A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#27272A"/>
+    </marker>
+    <marker id="arrow-27272A-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#27272A"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FAFAFA"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="235" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="76" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Office Floor</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="235" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="326" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Control Plane</text>
+  </g>
+  <g id="group_3">
+    <rect x="558.59" y="80" width="172.81" height="235" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5" />
+    <text x="574.59" y="104" fill="#18181B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Virtual Desktop Farm</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 205 260 L 270 260 L 270 170 L 335 170" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 395 200 L 395 230" fill="none" stroke="#27272A" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-27272A)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <path d="M 645 200 L 645 230" fill="none" stroke="#27272A" stroke-width="2" marker-end="url(#arrow-27272A)" />
+  <g class="badge">
+  <rect x="219.76" y="161" width="100.48" height="18" rx="9" fill="#FFFFFF" />
+  <text x="270" y="173.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Blast Extreme :443</text>
+</g>
+  <g class="badge">
+  <rect x="351.99" y="206" width="86.02" height="18" rx="9" fill="#FFFFFF" />
+  <text x="395" y="218.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Kerberos Ticket</text>
+</g>
+  <g class="badge">
+  <rect x="466.15" y="161" width="107.71" height="18" rx="9" fill="#FFFFFF" />
+  <text x="520" y="173.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Allocate VM Session</text>
+</g>
+  <g class="badge">
+  <rect x="603.39" y="206" width="83.23" height="18" rx="9" fill="#FFFFFF" />
+  <text x="645" y="218.44" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">VMDK Disk I/O</text>
+</g>
+  <g id="thin1">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-laptop" transform="translate(133.6, 143.2) scale(0.95)">
+  <rect x="4" y="5" width="16" height="11" rx="1" fill="none" stroke="#18181B" stroke-width="2"/>
+  <path d="M 2 19 H 22 L 20 16 H 4 Z" fill="none" stroke="#18181B" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="145" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Dell Wyse</tspan> <tspan x="145" dy="14.4">Thin Client 01</tspan></text>
+  </g>
+  <g id="thin2">
+    <rect x="85" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-laptop" transform="translate(133.6, 233.2) scale(0.95)">
+  <rect x="4" y="5" width="16" height="11" rx="1" fill="none" stroke="#18181B" stroke-width="2"/>
+  <path d="M 2 19 H 22 L 20 16 H 4 Z" fill="none" stroke="#18181B" stroke-width="2" stroke-linejoin="round"/>
+</g>
+    <text x="145" y="269.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="145" dy="0">Dell Wyse</tspan> <tspan x="145" dy="14.4">Thin Client 02</tspan></text>
+  </g>
+  <g id="broker">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-api_gateway" transform="translate(383.6, 143.2) scale(0.95)">
+  <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="#18181B" stroke-width="2"/>
+  <path d="M 8 12 H 16 M 13 9 L 16 12 L 13 15" fill="none" stroke="#18181B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">VDI Connection</tspan> <tspan x="395" dy="14.4">Broker</tspan></text>
+  </g>
+  <g id="ad_dc">
+    <rect x="335" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-server" transform="translate(383.6, 233.2) scale(0.95)">
+  <rect x="3" y="4" width="18" height="6" rx="2" fill="none" stroke="#18181B" stroke-width="2"/>
+  <rect x="3" y="14" width="18" height="6" rx="2" fill="none" stroke="#18181B" stroke-width="2"/>
+  <circle cx="6" cy="7" r="1" fill="#18181B"/>
+  <circle cx="9" cy="7" r="1" fill="#18181B"/>
+  <circle cx="6" cy="17" r="1" fill="#18181B"/>
+  <circle cx="9" cy="17" r="1" fill="#18181B"/>
+</g>
+    <text x="395" y="269.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Active Directory</tspan> <tspan x="395" dy="14.4">Domain Controller</tspan></text>
+  </g>
+  <g id="esxi_cluster">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-cluster" transform="translate(633.6, 143.2) scale(0.95)">
+  <rect x="3" y="13" width="7" height="7" rx="1" fill="none" stroke="#18181B" stroke-width="2"/>
+  <rect x="14" y="13" width="7" height="7" rx="1" fill="none" stroke="#18181B" stroke-width="2"/>
+  <rect x="8.5" y="3" width="7" height="7" rx="1" fill="none" stroke="#18181B" stroke-width="2"/>
+  <line x1="12" y1="10" x2="6.5" y2="13" stroke="#18181B" stroke-width="2"/>
+  <line x1="12" y1="10" x2="17.5" y2="13" stroke="#18181B" stroke-width="2"/>
+</g>
+    <text x="645" y="179.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">VMware ESXi</tspan> <tspan x="645" dy="14.4">Compute Cluster</tspan></text>
+  </g>
+  <g id="san_storage">
+    <rect x="585" y="230" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+    <g class="icon icon-storage_array" transform="translate(633.6, 233.2) scale(0.95)">
+  <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#18181B" stroke-width="2"/>
+  <line x1="3" y1="9" x2="21" y2="9" stroke="#18181B" stroke-width="2"/>
+  <line x1="3" y1="15" x2="21" y2="15" stroke="#18181B" stroke-width="2"/>
+  <circle cx="6" cy="6" r="1.2" fill="#18181B"/>
+  <circle cx="6" cy="12" r="1.2" fill="#18181B"/>
+  <circle cx="6" cy="18" r="1.2" fill="#18181B"/>
+  <line x1="10" y1="6" x2="18" y2="6" stroke="#18181B" stroke-width="2"/>
+  <line x1="10" y1="12" x2="18" y2="12" stroke="#18181B" stroke-width="2"/>
+  <line x1="10" y1="18" x2="18" y2="18" stroke="#18181B" stroke-width="2"/>
+</g>
+    <text x="645" y="269.33" text-anchor="middle" fill="#09090B" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="645" dy="0">All-Flash</tspan> <tspan x="645" dy="14.4">SAN Storage</tspan></text>
+  </g>
+</svg>

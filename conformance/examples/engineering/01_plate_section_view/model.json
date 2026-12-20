@@ -1,0 +1,380 @@
+{
+ "title": "Plate with bore, section A-A",
+ "theme": "paper",
+ "canvas": {
+  "width": 829.0,
+  "height": 535.0
+ },
+ "elements": [
+  {
+   "id": "path_1",
+   "type": "Path",
+   "x": 120.0,
+   "y": 130.0,
+   "width": 300.0,
+   "height": 200.0,
+   "parent": null
+  },
+  {
+   "id": "path_2",
+   "type": "Path",
+   "x": 232.5,
+   "y": 192.5,
+   "width": 75.0,
+   "height": 75.0,
+   "parent": null
+  },
+  {
+   "id": "path_3",
+   "type": "Path",
+   "x": 270.0,
+   "y": 116.0,
+   "width": 0.0,
+   "height": 227.0,
+   "parent": null
+  },
+  {
+   "id": "path_4",
+   "type": "Path",
+   "x": 106.0,
+   "y": 230.0,
+   "width": 328.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_5",
+   "type": "Path",
+   "x": 320.0,
+   "y": 104.0,
+   "width": 0.0,
+   "height": 252.0,
+   "parent": null
+  },
+  {
+   "id": "path_6",
+   "type": "Path",
+   "x": 294.0,
+   "y": 104.0,
+   "width": 26.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_7",
+   "type": "Path",
+   "x": 294.0,
+   "y": 101.48,
+   "width": 9.0,
+   "height": 5.039999999999992,
+   "parent": null
+  },
+  {
+   "id": "text_8",
+   "type": "Text",
+   "x": 278.99755859375,
+   "y": 94.625,
+   "width": 10.0048828125,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "path_9",
+   "type": "Path",
+   "x": 294.0,
+   "y": 356.0,
+   "width": 26.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_10",
+   "type": "Path",
+   "x": 294.0,
+   "y": 353.48,
+   "width": 9.0,
+   "height": 5.039999999999964,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 278.99755859375,
+   "y": 346.625,
+   "width": 10.0048828125,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "path_12",
+   "type": "Path",
+   "x": 120.0,
+   "y": 333.0,
+   "width": 300.0,
+   "height": 57.0,
+   "parent": null
+  },
+  {
+   "id": "path_13",
+   "type": "Path",
+   "x": 120.0,
+   "y": 386.0,
+   "width": 300.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_14",
+   "type": "Path",
+   "x": 120.0,
+   "y": 384.04,
+   "width": 300.0,
+   "height": 3.919999999999959,
+   "parent": null
+  },
+  {
+   "id": "text_15",
+   "type": "Text",
+   "x": 260.3475,
+   "y": 386.375,
+   "width": 19.305,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_16",
+   "type": "Path",
+   "x": 70.0,
+   "y": 130.0,
+   "width": 47.0,
+   "height": 200.0,
+   "parent": null
+  },
+  {
+   "id": "path_17",
+   "type": "Path",
+   "x": 74.0,
+   "y": 130.0,
+   "width": 0.0,
+   "height": 200.0,
+   "parent": null
+  },
+  {
+   "id": "path_18",
+   "type": "Path",
+   "x": 72.04,
+   "y": 130.0,
+   "width": 3.9199999999999875,
+   "height": 200.0,
+   "parent": null
+  },
+  {
+   "id": "text_19",
+   "type": "Text",
+   "x": 57.415,
+   "y": 221.875,
+   "width": 12.87,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_20",
+   "type": "Path",
+   "x": 216.61,
+   "y": 176.61,
+   "width": 79.90999999999997,
+   "height": 79.90999999999997,
+   "parent": null
+  },
+  {
+   "id": "path_21",
+   "type": "Path",
+   "x": 237.15,
+   "y": 197.15,
+   "width": 6.329999999999984,
+   "height": 6.329999999999984,
+   "parent": null
+  },
+  {
+   "id": "path_22",
+   "type": "Path",
+   "x": 290.18,
+   "y": 250.18,
+   "width": 6.339999999999975,
+   "height": 6.339999999999975,
+   "parent": null
+  },
+  {
+   "id": "text_23",
+   "type": "Text",
+   "x": 190.7750108956695,
+   "y": 165.6600108956695,
+   "width": 23.009999999999998,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_24",
+   "type": "Path",
+   "x": 640.0,
+   "y": 130.0,
+   "width": 50.0,
+   "height": 62.5,
+   "parent": null
+  },
+  {
+   "id": "path_25",
+   "type": "Path",
+   "x": 640.0,
+   "y": 130.0,
+   "width": 50.0,
+   "height": 62.5,
+   "parent": null
+  },
+  {
+   "id": "path_26",
+   "type": "Path",
+   "x": 640.0,
+   "y": 267.5,
+   "width": 50.0,
+   "height": 62.5,
+   "parent": null
+  },
+  {
+   "id": "path_27",
+   "type": "Path",
+   "x": 640.0,
+   "y": 267.5,
+   "width": 50.0,
+   "height": 62.5,
+   "parent": null
+  },
+  {
+   "id": "path_28",
+   "type": "Path",
+   "x": 626.0,
+   "y": 230.0,
+   "width": 78.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_29",
+   "type": "Path",
+   "x": 640.0,
+   "y": 333.0,
+   "width": 50.0,
+   "height": 57.0,
+   "parent": null
+  },
+  {
+   "id": "path_30",
+   "type": "Path",
+   "x": 640.0,
+   "y": 386.0,
+   "width": 50.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "path_31",
+   "type": "Path",
+   "x": 640.0,
+   "y": 384.04,
+   "width": 50.0,
+   "height": 3.919999999999959,
+   "parent": null
+  },
+  {
+   "id": "text_32",
+   "type": "Text",
+   "x": 658.565,
+   "y": 386.375,
+   "width": 12.87,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "path_33",
+   "type": "Path",
+   "x": 693.0,
+   "y": 192.5,
+   "width": 51.0,
+   "height": 75.0,
+   "parent": null
+  },
+  {
+   "id": "path_34",
+   "type": "Path",
+   "x": 740.0,
+   "y": 192.5,
+   "width": 0.0,
+   "height": 75.0,
+   "parent": null
+  },
+  {
+   "id": "path_35",
+   "type": "Path",
+   "x": 738.04,
+   "y": 192.5,
+   "width": 3.9200000000000728,
+   "height": 75.0,
+   "parent": null
+  },
+  {
+   "id": "text_36",
+   "type": "Text",
+   "x": 748.0,
+   "y": 221.875,
+   "width": 0.0,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_37",
+   "type": "Text",
+   "x": 748.0,
+   "y": 221.875,
+   "width": 23.009999999999998,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_38",
+   "type": "Text",
+   "x": 616.25,
+   "y": 54.625,
+   "width": 97.5,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "text_39",
+   "type": "Text",
+   "x": 228.33251953125,
+   "y": 54.625,
+   "width": 83.3349609375,
+   "height": 18.75,
+   "parent": null
+  },
+  {
+   "id": "text_40",
+   "type": "Text",
+   "x": 120.0,
+   "y": 418.5,
+   "width": 309.427734375,
+   "height": 15.0,
+   "parent": null
+  },
+  {
+   "id": "caption_41",
+   "type": "Caption",
+   "x": 133.27158203124998,
+   "y": 461.5,
+   "width": 561.8818359375,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

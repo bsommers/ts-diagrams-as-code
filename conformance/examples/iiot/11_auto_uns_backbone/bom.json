@@ -1,0 +1,160 @@
+{
+ "title": "Auto-Laid-Out UNS Backbone",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "PLC",
+   "kind": "box",
+   "group": "Plant Floor",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Sensor Array",
+   "kind": "box",
+   "group": "Plant Floor",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "Edge Gateway",
+   "kind": "box",
+   "group": "Edge",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "MQTT Broker",
+   "kind": "box",
+   "group": "Enterprise",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "Historian",
+   "kind": "box",
+   "group": "Enterprise",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "Dashboard",
+   "kind": "box",
+   "group": "Enterprise",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_2",
+   "source_label": "PLC",
+   "target": "shape_5",
+   "target_label": "Edge Gateway",
+   "protocol": "OPC UA",
+   "label": "OPC UA",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Sensor Array",
+   "target": "shape_5",
+   "target_label": "Edge Gateway",
+   "protocol": "Modbus",
+   "label": "Modbus",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_5",
+   "source_label": "Edge Gateway",
+   "target": "shape_7",
+   "target_label": "MQTT Broker",
+   "protocol": "Sparkplug B",
+   "label": "Sparkplug B",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "MQTT Broker",
+   "target": "shape_8",
+   "target_label": "Historian",
+   "protocol": "ingest",
+   "label": "ingest",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "MQTT Broker",
+   "target": "shape_9",
+   "target_label": "Dashboard",
+   "protocol": "subscribe",
+   "label": "subscribe",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Plant Floor",
+   "children": [
+    "shape_2",
+    "shape_3"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Edge",
+   "children": [
+    "shape_5"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Enterprise",
+   "children": [
+    "shape_7",
+    "shape_8",
+    "shape_9"
+   ],
+   "metadata": {}
+  }
+ ]
+}

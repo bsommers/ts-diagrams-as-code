@@ -1,0 +1,56 @@
+{
+ "title": "Projected solids",
+ "theme": "paper",
+ "canvas": {
+  "width": 1046.0,
+  "height": 264.0
+ },
+ "elements": [
+  {
+   "id": "solid_1",
+   "type": "SolidShape",
+   "x": 60.0,
+   "y": 60.0,
+   "width": 151.81980515339464,
+   "height": 111.81980515339464,
+   "parent": null
+  },
+  {
+   "id": "solid_2",
+   "type": "SolidShape",
+   "x": 271.81980515339467,
+   "y": 11.81980515339464,
+   "width": 173.20508075688775,
+   "height": 160.0,
+   "parent": null
+  },
+  {
+   "id": "solid_3",
+   "type": "SolidShape",
+   "x": 505.0248859102824,
+   "y": 31.81980515339464,
+   "width": 288.726896031426,
+   "height": 140.0,
+   "parent": null
+  },
+  {
+   "id": "solid_4",
+   "type": "SolidShape",
+   "x": 853.7517819417085,
+   "y": 66.46648662063498,
+   "width": 132.13244437154378,
+   "height": 105.35331853275966,
+   "parent": null
+  },
+  {
+   "id": "caption_5",
+   "type": "Caption",
+   "x": 312.3993885472512,
+   "y": 220.81980515339464,
+   "width": 421.08544921875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": []
+}

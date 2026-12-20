@@ -1,0 +1,435 @@
+{
+ "title": "Kafka Topic, Partitions and Consumer Groups",
+ "total_components": 33,
+ "total_connections": 10,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Producer**\norders-service",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_2",
+   "label": "partitioner\nhash(key) mod 3",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "**P0**",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_5",
+   "label": "0",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "1",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "2",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "3",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_9",
+   "label": "4",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "5",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "6",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "7",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_13",
+   "label": "**P1**",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "0",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "1",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "2",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_17",
+   "label": "3",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "4",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_19",
+   "label": "5",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "6",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_21",
+   "label": "**P2**",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_22",
+   "label": "0",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_23",
+   "label": "1",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_24",
+   "label": "2",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_25",
+   "label": "3",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_26",
+   "label": "4",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_27",
+   "label": "5",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_28",
+   "label": "6",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_29",
+   "label": "7",
+   "kind": "box",
+   "group": "Topic: orders (3 partitions, replication factor 3)",
+   "metadata": {}
+  },
+  {
+   "id": "shape_32",
+   "label": "A1\nowns P0, P1",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_33",
+   "label": "A2\nowns P2",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_34",
+   "label": "B0\nowns P0",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_35",
+   "label": "B1\nowns P1",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  },
+  {
+   "id": "shape_36",
+   "label": "B2\nowns P2",
+   "kind": "box",
+   "group": null,
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**Producer**\norders-service",
+   "target": "shape_2",
+   "target_label": "partitioner\nhash(key) mod 3",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "partitioner\nhash(key) mod 3",
+   "target": "shape_4",
+   "target_label": "**P0**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "partitioner\nhash(key) mod 3",
+   "target": "shape_13",
+   "target_label": "**P1**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "partitioner\nhash(key) mod 3",
+   "target": "shape_21",
+   "target_label": "**P2**",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "7",
+   "target": "shape_34",
+   "target_label": "B0\nowns P0",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1E6FB5",
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_20",
+   "source_label": "6",
+   "target": "shape_35",
+   "target_label": "B1\nowns P1",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1E6FB5",
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_29",
+   "source_label": "7",
+   "target": "shape_36",
+   "target_label": "B2\nowns P2",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#1E6FB5",
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "7",
+   "target": "shape_32",
+   "target_label": "A1\nowns P0, P1",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#2E7D4F",
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_20",
+   "source_label": "6",
+   "target": "shape_32",
+   "target_label": "A1\nowns P0, P1",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#2E7D4F",
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_29",
+   "source_label": "7",
+   "target": "shape_33",
+   "target_label": "A2\nowns P2",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": "#2E7D4F",
+   "routing": "direct",
+   "source_port": "east",
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_3",
+   "label": "Topic: orders (3 partitions, replication factor 3)",
+   "children": [
+    "shape_4",
+    "shape_5",
+    "shape_6",
+    "shape_7",
+    "shape_8",
+    "shape_9",
+    "shape_10",
+    "shape_11",
+    "shape_12",
+    "shape_13",
+    "shape_14",
+    "shape_15",
+    "shape_16",
+    "shape_17",
+    "shape_18",
+    "shape_19",
+    "shape_20",
+    "shape_21",
+    "shape_22",
+    "shape_23",
+    "shape_24",
+    "shape_25",
+    "shape_26",
+    "shape_27",
+    "shape_28",
+    "shape_29"
+   ],
+   "metadata": {}
+  }
+ ]
+}

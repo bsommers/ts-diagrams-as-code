@@ -1,0 +1,432 @@
+{
+ "title": "Multi-Business-Unit Cloud Landing Zone and Operating Model",
+ "theme": "cyber_slate",
+ "canvas": {
+  "width": 1650.0,
+  "height": 805.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 35.0,
+   "y": 60.0,
+   "width": 260.0,
+   "height": 330.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 120.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 295.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 365.0,
+   "y": 60.0,
+   "width": 260.0,
+   "height": 460.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 390.0,
+   "y": 120.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 390.0,
+   "y": 295.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 390.0,
+   "y": 425.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_8",
+   "type": "Group",
+   "x": 695.0,
+   "y": 60.0,
+   "width": 590.0,
+   "height": 155.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 120.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_8"
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 1050.0,
+   "y": 120.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_8"
+  },
+  {
+   "id": "group_11",
+   "type": "Group",
+   "x": 695.0,
+   "y": 235.0,
+   "width": 590.0,
+   "height": 285.0,
+   "parent": null
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 295.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_11"
+  },
+  {
+   "id": "shape_13",
+   "type": "Shape",
+   "x": 1050.0,
+   "y": 295.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_11"
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 425.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_11"
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 1050.0,
+   "y": 425.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_11"
+  },
+  {
+   "id": "group_16",
+   "type": "Group",
+   "x": 695.0,
+   "y": 590.0,
+   "width": 590.0,
+   "height": 155.0,
+   "parent": null
+  },
+  {
+   "id": "shape_17",
+   "type": "Shape",
+   "x": 720.0,
+   "y": 650.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_16"
+  },
+  {
+   "id": "shape_18",
+   "type": "Shape",
+   "x": 1050.0,
+   "y": 650.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_16"
+  },
+  {
+   "id": "group_19",
+   "type": "Group",
+   "x": 1355.0,
+   "y": 60.0,
+   "width": 260.0,
+   "height": 460.0,
+   "parent": null
+  },
+  {
+   "id": "shape_20",
+   "type": "Shape",
+   "x": 1380.0,
+   "y": 120.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_19"
+  },
+  {
+   "id": "shape_21",
+   "type": "Shape",
+   "x": 1380.0,
+   "y": 295.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_19"
+  },
+  {
+   "id": "shape_22",
+   "type": "Shape",
+   "x": 1380.0,
+   "y": 425.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_19"
+  },
+  {
+   "id": "group_23",
+   "type": "Group",
+   "x": 35.0,
+   "y": 590.0,
+   "width": 260.0,
+   "height": 155.0,
+   "parent": null
+  },
+  {
+   "id": "shape_24",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 650.0,
+   "width": 210.0,
+   "height": 70.0,
+   "parent": "group_23"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_2",
+   "target": "shape_5",
+   "label": "guardrails",
+   "kind": "polyline",
+   "points": [
+    [
+     270.0,
+     155.0
+    ],
+    [
+     390.0,
+     155.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "standards",
+   "kind": "polyline",
+   "points": [
+    [
+     165.0,
+     190.0
+    ],
+    [
+     165.0,
+     295.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_6",
+   "label": "Terraform",
+   "kind": "polyline",
+   "points": [
+    [
+     270.0,
+     330.0
+    ],
+    [
+     390.0,
+     330.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_9",
+   "label": "org trail",
+   "kind": "polyline",
+   "points": [
+    [
+     600.0,
+     155.0
+    ],
+    [
+     720.0,
+     155.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_9",
+   "target": "shape_10",
+   "label": "findings",
+   "kind": "polyline",
+   "points": [
+    [
+     930.0,
+     155.0
+    ],
+    [
+     1050.0,
+     155.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_12",
+   "label": "vends accounts",
+   "kind": "polyline",
+   "points": [
+    [
+     600.0,
+     330.0
+    ],
+    [
+     720.0,
+     330.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_14",
+   "target": "shape_7",
+   "label": "cost & usage",
+   "kind": "polyline",
+   "points": [
+    [
+     720.0,
+     460.0
+    ],
+    [
+     600.0,
+     460.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_24",
+   "target": "shape_17",
+   "label": "Direct Connect 10G",
+   "kind": "polyline",
+   "points": [
+    [
+     270.0,
+     685.0
+    ],
+    [
+     720.0,
+     685.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_17",
+   "target": "shape_14",
+   "label": "TGW attachments",
+   "kind": "polyline",
+   "points": [
+    [
+     877.5,
+     650.0
+    ],
+    [
+     877.5,
+     495.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_20",
+   "target": "shape_21",
+   "label": "federation",
+   "kind": "polyline",
+   "points": [
+    [
+     1485.0,
+     190.0
+    ],
+    [
+     1485.0,
+     295.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_21",
+   "target": "shape_22",
+   "label": "SAML + SCIM",
+   "kind": "polyline",
+   "points": [
+    [
+     1485.0,
+     365.0
+    ],
+    [
+     1485.0,
+     425.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_22",
+   "target": "shape_15",
+   "label": "permission sets",
+   "kind": "polyline",
+   "points": [
+    [
+     1380.0,
+     460.0
+    ],
+    [
+     1260.0,
+     460.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

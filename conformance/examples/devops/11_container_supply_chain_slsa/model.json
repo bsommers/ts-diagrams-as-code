@@ -1,0 +1,410 @@
+{
+ "title": "Container image supply chain: source to admission, with SLSA build levels",
+ "theme": "paper",
+ "canvas": {
+  "width": 1371.0,
+  "height": 727.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 40.0,
+   "y": 140.0,
+   "width": 150.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 250.0,
+   "y": 140.0,
+   "width": 150.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 460.0,
+   "y": 140.0,
+   "width": 150.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 670.0,
+   "y": 140.0,
+   "width": 150.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 950.0,
+   "y": 140.0,
+   "width": 150.0,
+   "height": 64.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 460.0,
+   "y": 240.0,
+   "width": 150.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_7",
+   "type": "Shape",
+   "x": 460.0,
+   "y": 330.0,
+   "width": 150.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 460.0,
+   "y": 30.0,
+   "width": 150.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 950.0,
+   "y": 30.0,
+   "width": 150.0,
+   "height": 50.0,
+   "parent": null
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 930.0,
+   "y": 270.0,
+   "width": 190.0,
+   "height": 96.0,
+   "parent": null
+  },
+  {
+   "id": "shape_11",
+   "type": "Shape",
+   "x": 950.0,
+   "y": 430.0,
+   "width": 150.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "shape_12",
+   "type": "Shape",
+   "x": 1190.0,
+   "y": 290.0,
+   "width": 130.0,
+   "height": 56.0,
+   "parent": null
+  },
+  {
+   "id": "text_13",
+   "type": "Text",
+   "x": 40.0,
+   "y": 511.875,
+   "width": 372.18212890625,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "shape_14",
+   "type": "Shape",
+   "x": 40.0,
+   "y": 550.0,
+   "width": 290.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "shape_15",
+   "type": "Shape",
+   "x": 350.0,
+   "y": 550.0,
+   "width": 290.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "shape_16",
+   "type": "Shape",
+   "x": 660.0,
+   "y": 550.0,
+   "width": 290.0,
+   "height": 100.0,
+   "parent": null
+  },
+  {
+   "id": "caption_17",
+   "type": "Caption",
+   "x": 13.802978515625,
+   "y": 678.0,
+   "width": 1332.39404296875,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "commit sha",
+   "kind": "polyline",
+   "points": [
+    [
+     190.0,
+     172.0
+    ],
+    [
+     250.0,
+     172.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "push",
+   "kind": "polyline",
+   "points": [
+    [
+     400.0,
+     172.0
+    ],
+    [
+     460.0,
+     172.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "digest",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     172.0
+    ],
+    [
+     670.0,
+     172.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "signature +\nattestations",
+   "kind": "polyline",
+   "points": [
+    [
+     820.0,
+     172.0
+    ],
+    [
+     950.0,
+     172.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_6",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     295.0,
+     204.0
+    ],
+    [
+     295.0,
+     268.0
+    ],
+    [
+     460.0,
+     268.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_7",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     355.0,
+     204.0
+    ],
+    [
+     355.0,
+     358.0
+    ],
+    [
+     460.0,
+     358.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     268.0
+    ],
+    [
+     715.0,
+     268.0
+    ],
+    [
+     715.0,
+     204.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_7",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     358.0
+    ],
+    [
+     775.0,
+     358.0
+    ],
+    [
+     775.0,
+     204.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_8",
+   "target": "shape_4",
+   "label": "short-lived cert",
+   "kind": "polyline",
+   "points": [
+    [
+     610.0,
+     55.0
+    ],
+    [
+     715.0,
+     55.0
+    ],
+    [
+     715.0,
+     140.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_9",
+   "label": "log entry",
+   "kind": "polyline",
+   "points": [
+    [
+     790.0,
+     140.0
+    ],
+    [
+     790.0,
+     55.0
+    ],
+    [
+     950.0,
+     55.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_10",
+   "label": "pull + verify",
+   "kind": "polyline",
+   "points": [
+    [
+     1025.0,
+     204.0
+    ],
+    [
+     1025.0,
+     270.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_11",
+   "label": "pass",
+   "kind": "polyline",
+   "points": [
+    [
+     1025.0,
+     366.0
+    ],
+    [
+     1025.0,
+     430.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_10",
+   "target": "shape_12",
+   "label": "fail",
+   "kind": "polyline",
+   "points": [
+    [
+     1120.0,
+     318.0
+    ],
+    [
+     1190.0,
+     318.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

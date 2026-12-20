@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Compiler Pass DAG",
+ "theme": "dracula",
+ "nodes": [
+  {
+   "id": "shape_1",
+   "label": "IR Generator",
+   "icon": "document"
+  },
+  {
+   "id": "shape_2",
+   "label": "SSA Construction\n(mem2reg)"
+  },
+  {
+   "id": "shape_3",
+   "label": "Dominator Tree",
+   "icon": "analytics"
+  },
+  {
+   "id": "shape_4",
+   "label": "Alias Analysis",
+   "icon": "analytics"
+  },
+  {
+   "id": "shape_5",
+   "label": "Inliner"
+  },
+  {
+   "id": "shape_6",
+   "label": "Sparse Cond.\nConstant Prop."
+  },
+  {
+   "id": "shape_7",
+   "label": "Global Value\nNumbering"
+  },
+  {
+   "id": "shape_8",
+   "label": "Loop-Invariant\nCode Motion"
+  },
+  {
+   "id": "shape_9",
+   "label": "Dead Code\nElimination"
+  },
+  {
+   "id": "shape_10",
+   "label": "Instruction\nSelection",
+   "icon": "chip"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_1",
+   "to": "shape_2",
+   "label": "IR"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_5"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_3"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_4"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_6"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_7"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_8"
+  },
+  {
+   "from": "shape_4",
+   "to": "shape_8"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_9"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_9"
+  },
+  {
+   "from": "shape_8",
+   "to": "shape_9"
+  },
+  {
+   "from": "shape_9",
+   "to": "shape_10",
+   "label": "optimised SSA"
+  }
+ ]
+}

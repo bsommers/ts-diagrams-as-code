@@ -1,0 +1,304 @@
+{
+ "title": "Terraform Plan and Apply: Desired State, Recorded State, Real Infrastructure",
+ "total_components": 9,
+ "total_connections": 11,
+ "items": [
+  {
+   "id": "config",
+   "label": "Configuration .tf",
+   "kind": "box",
+   "group": "Desired state (version-controlled)",
+   "metadata": {
+    "content": "resources, modules"
+   }
+  },
+  {
+   "id": "tfvars",
+   "label": "Variables and tfvars",
+   "kind": "box",
+   "group": "Desired state (version-controlled)",
+   "metadata": {
+    "content": "per-environment inputs"
+   }
+  },
+  {
+   "id": "init",
+   "label": "terraform init",
+   "kind": "box",
+   "group": "Terraform workflow (CI job or workstation)",
+   "metadata": {
+    "does": "providers, modules, backend"
+   }
+  },
+  {
+   "id": "plan",
+   "label": "terraform plan",
+   "kind": "box",
+   "group": "Terraform workflow (CI job or workstation)",
+   "metadata": {
+    "does": "refresh, diff, plan file"
+   }
+  },
+  {
+   "id": "review",
+   "label": "Plan\nreviewed?",
+   "kind": "diamond",
+   "group": "Terraform workflow (CI job or workstation)",
+   "metadata": {}
+  },
+  {
+   "id": "apply",
+   "label": "terraform apply",
+   "kind": "box",
+   "group": "Terraform workflow (CI job or workstation)",
+   "metadata": {
+    "does": "execute saved plan"
+   }
+  },
+  {
+   "id": "state",
+   "label": "Remote State Backend with state lock (versioned, encrypted)",
+   "kind": "box",
+   "group": "State",
+   "metadata": {
+    "lock": "held during apply"
+   }
+  },
+  {
+   "id": "api",
+   "label": "Cloud Provider API",
+   "kind": "box",
+   "group": "Real world",
+   "metadata": {
+    "auth": "short-lived credentials"
+   }
+  },
+  {
+   "id": "infra",
+   "label": "Real Infrastructure",
+   "kind": "box",
+   "group": "Real world",
+   "metadata": {
+    "drift": "changed outside Terraform"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "config",
+   "source_label": "Configuration .tf",
+   "target": "init",
+   "target_label": "terraform init",
+   "protocol": "read",
+   "label": "read",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "tfvars",
+   "source_label": "Variables and tfvars",
+   "target": "init",
+   "target_label": "terraform init",
+   "protocol": "read",
+   "label": "read",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": "west",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "init",
+   "source_label": "terraform init",
+   "target": "plan",
+   "target_label": "terraform plan",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "plan",
+   "source_label": "terraform plan",
+   "target": "review",
+   "target_label": "Plan\nreviewed?",
+   "protocol": "tfplan",
+   "label": "tfplan",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "review",
+   "source_label": "Plan\nreviewed?",
+   "target": "apply",
+   "target_label": "terraform apply",
+   "protocol": "approved",
+   "label": "approved",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "review",
+   "source_label": "Plan\nreviewed?",
+   "target": "config",
+   "target_label": "Configuration .tf",
+   "protocol": "changes requested",
+   "label": "changes requested",
+   "style": "dashed",
+   "color": "#B03A2E",
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "init",
+   "source_label": "terraform init",
+   "target": "state",
+   "target_label": "Remote State Backend with state lock (versioned, encrypted)",
+   "protocol": "configure backend",
+   "label": "configure backend",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "plan",
+   "source_label": "terraform plan",
+   "target": "state",
+   "target_label": "Remote State Backend with state lock (versioned, encrypted)",
+   "protocol": "read state",
+   "label": "read state",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "apply",
+   "source_label": "terraform apply",
+   "target": "state",
+   "target_label": "Remote State Backend with state lock (versioned, encrypted)",
+   "protocol": "lock, write new state",
+   "label": "lock, write new state",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "apply",
+   "source_label": "terraform apply",
+   "target": "api",
+   "target_label": "Cloud Provider API",
+   "protocol": "create / update / destroy",
+   "label": "create / update / destroy",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "api",
+   "source_label": "Cloud Provider API",
+   "target": "infra",
+   "target_label": "Real Infrastructure",
+   "protocol": "reconcile",
+   "label": "reconcile",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Desired state (version-controlled)",
+   "children": [
+    "config",
+    "tfvars"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Terraform workflow (CI job or workstation)",
+   "children": [
+    "init",
+    "plan",
+    "review",
+    "apply"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "State",
+   "children": [
+    "state"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "Real world",
+   "children": [
+    "api",
+    "infra",
+    "text_5"
+   ],
+   "metadata": {}
+  }
+ ]
+}

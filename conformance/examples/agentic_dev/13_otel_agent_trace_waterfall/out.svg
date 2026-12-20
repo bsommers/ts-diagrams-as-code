@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1092 558" width="1638" height="837">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#000000"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <path d="M 330 58 L 1067.6 58" fill="none" stroke="#000000" stroke-width="1.2" />
+  <g id="text_1">
+    <text x="20" y="50.6" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start">Span</text>
+  </g>
+  <g id="text_2">
+    <text x="20" y="24.66" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">trace_id 4bf92f3577b34da6a3ce929d0e0e4736</text>
+  </g>
+  <g id="polyline_5">
+    <path d="M 330 58 L 330 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_6">
+    <text x="326.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">0</text>
+  </g>
+  <g id="polyline_7">
+    <path d="M 408 58 L 408 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_8">
+    <text x="404.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">1</text>
+  </g>
+  <g id="polyline_9">
+    <path d="M 486 58 L 486 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_10">
+    <text x="482.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">2</text>
+  </g>
+  <g id="polyline_11">
+    <path d="M 564 58 L 564 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_12">
+    <text x="560.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">3</text>
+  </g>
+  <g id="polyline_13">
+    <path d="M 642 58 L 642 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_14">
+    <text x="638.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">4</text>
+  </g>
+  <g id="polyline_15">
+    <path d="M 720 58 L 720 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_16">
+    <text x="716.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">5</text>
+  </g>
+  <g id="polyline_17">
+    <path d="M 798 58 L 798 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_18">
+    <text x="794.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">6</text>
+  </g>
+  <g id="polyline_19">
+    <path d="M 876 58 L 876 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_20">
+    <text x="872.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">7</text>
+  </g>
+  <g id="polyline_21">
+    <path d="M 954 58 L 954 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_22">
+    <text x="950.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">8</text>
+  </g>
+  <g id="polyline_23">
+    <path d="M 1032 58 L 1032 416" fill="none" stroke="#C4C4C4" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+  <g id="text_24">
+    <text x="1028.94" y="50.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">9</text>
+  </g>
+  <g id="text_25">
+    <text x="910.46" y="32.91" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">time since the request began (s)</text>
+  </g>
+  <g id="text_26">
+    <text x="20" y="84.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">invoke_agent support-bot</text>
+  </g>
+  <g id="shape_27">
+    <rect x="330" y="70" width="717.6" height="20" rx="2" fill="#D9DEE8" stroke="#14213D" stroke-width="1.2" />
+  </g>
+  <g id="text_28">
+    <text x="300.15" y="83.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">9.2 s</text>
+  </g>
+  <g id="text_29">
+    <text x="38" y="118.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">chat claude: plan</text>
+  </g>
+  <g id="shape_30">
+    <rect x="333.9" y="104" width="136.5" height="20" rx="2" fill="#C9D3E6" stroke="#1F2F57" stroke-width="1.2" />
+  </g>
+  <g id="text_31">
+    <text x="476.4" y="117.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">1.75 s, 1,204 in / 96 out tokens</text>
+  </g>
+  <g id="text_32">
+    <text x="38" y="152.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">execute_tool search_orders</text>
+  </g>
+  <g id="shape_33">
+    <rect x="474.3" y="138" width="66.3" height="20" rx="2" fill="#DCDCDC" stroke="#444444" stroke-width="1.2" />
+  </g>
+  <g id="text_34">
+    <text x="546.6" y="151.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">0.85 s</text>
+  </g>
+  <g id="text_35">
+    <text x="56" y="186.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">GET orders-api /v1/orders</text>
+  </g>
+  <g id="shape_36">
+    <rect x="478.2" y="172" width="58.5" height="20" rx="2" fill="#EFEFEF" stroke="#666666" stroke-width="1.2" />
+  </g>
+  <g id="text_37">
+    <text x="542.7" y="185.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">0.75 s, 200</text>
+  </g>
+  <g id="text_38">
+    <text x="38" y="220.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">execute_tool refund_api (attempt 1)</text>
+  </g>
+  <g id="shape_39">
+    <rect x="544.5" y="206" width="50.7" height="20" rx="2" fill="#E8C4C4" stroke="#8A2B2B" stroke-width="1.2" />
+  </g>
+  <g id="text_40">
+    <text x="601.2" y="219.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">0.65 s, 503</text>
+  </g>
+  <g id="text_41">
+    <text x="56" y="254.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">POST payments-api /v1/refunds</text>
+  </g>
+  <g id="shape_42">
+    <rect x="548.4" y="240" width="42.9" height="20" rx="2" fill="#E8C4C4" stroke="#8A2B2B" stroke-width="1.2" />
+  </g>
+  <g id="text_43">
+    <text x="597.3" y="253.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">0.55 s, 503</text>
+  </g>
+  <g id="text_44">
+    <text x="38" y="288.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">retry backoff</text>
+  </g>
+  <g id="shape_45">
+    <rect x="595.2" y="274" width="46.8" height="20" rx="2" fill="#FFFFFF" stroke="#888888" stroke-width="1.2" stroke-dasharray="4,3" />
+  </g>
+  <g id="text_46">
+    <text x="648" y="287.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">0.6 s</text>
+  </g>
+  <g id="text_47">
+    <text x="38" y="322.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">execute_tool refund_api (attempt 2)</text>
+  </g>
+  <g id="shape_48">
+    <rect x="642" y="308" width="70.2" height="20" rx="2" fill="#DCDCDC" stroke="#444444" stroke-width="1.2" />
+  </g>
+  <g id="text_49">
+    <text x="718.2" y="321.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">0.9 s</text>
+  </g>
+  <g id="text_50">
+    <text x="56" y="356.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">POST payments-api /v1/refunds</text>
+  </g>
+  <g id="shape_51">
+    <rect x="645.9" y="342" width="62.4" height="20" rx="2" fill="#EFEFEF" stroke="#666666" stroke-width="1.2" />
+  </g>
+  <g id="text_52">
+    <text x="714.3" y="355.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">0.8 s, 201</text>
+  </g>
+  <g id="text_53">
+    <text x="38" y="390.47" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start">chat claude: answer</text>
+  </g>
+  <g id="shape_54">
+    <rect x="716.1" y="376" width="308.1" height="20" rx="2" fill="#C9D3E6" stroke="#1F2F57" stroke-width="1.2" />
+  </g>
+  <g id="text_55">
+    <text x="553.54" y="389.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">3.95 s, 2,310 in / 412 out tokens</text>
+  </g>
+  <g id="shape_56">
+    <rect x="20" y="440" width="26" height="14" rx="2" fill="#D9DEE8" stroke="#14213D" stroke-width="1.2" />
+  </g>
+  <g id="text_57">
+    <text x="54" y="450.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">agent run (root)</text>
+  </g>
+  <g id="shape_58">
+    <rect x="188" y="440" width="26" height="14" rx="2" fill="#C9D3E6" stroke="#1F2F57" stroke-width="1.2" />
+  </g>
+  <g id="text_59">
+    <text x="222" y="450.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">model call</text>
+  </g>
+  <g id="shape_60">
+    <rect x="314" y="440" width="26" height="14" rx="2" fill="#DCDCDC" stroke="#444444" stroke-width="1.2" />
+  </g>
+  <g id="text_61">
+    <text x="348" y="450.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">tool call</text>
+  </g>
+  <g id="shape_62">
+    <rect x="433" y="440" width="26" height="14" rx="2" fill="#EFEFEF" stroke="#666666" stroke-width="1.2" />
+  </g>
+  <g id="text_63">
+    <text x="467" y="450.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">outbound HTTP</text>
+  </g>
+  <g id="shape_64">
+    <rect x="580" y="440" width="26" height="14" rx="2" fill="#FFFFFF" stroke="#888888" stroke-width="1.2" stroke-dasharray="4,3" />
+  </g>
+  <g id="text_65">
+    <text x="614" y="450.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">retry backoff</text>
+  </g>
+  <g id="shape_66">
+    <rect x="727" y="440" width="26" height="14" rx="2" fill="#E8C4C4" stroke="#8A2B2B" stroke-width="1.2" />
+  </g>
+  <g id="text_67">
+    <text x="761" y="450.78" fill="#000000" font-family="Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start">failed span (status ERROR)</text>
+  </g>
+  <g id="caption_68">
+    <text x="113.8" y="529.5" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="16" font-weight="700" textLength="76.46" lengthAdjust="spacingAndGlyphs">Figure 13:</text>
+    <text x="190.26" y="529.5" xml:space="preserve" fill="#000000" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="16" textLength="783.55" lengthAdjust="spacingAndGlyphs"> A span waterfall for one agent request: a model call, a tool call, a failed call that is retried, and the final answer</text>
+  </g>
+</svg>

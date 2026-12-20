@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 305" width="1575" height="457.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00D2FF"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00D2FF"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#0B1E36"/>
+  <g id="group_1">
+    <rect x="60" y="80" width="170" height="145" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="76" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Field Sensors</text>
+  </g>
+  <g id="group_2">
+    <rect x="310" y="80" width="170" height="145" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="326" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Edge Node</text>
+  </g>
+  <g id="group_3">
+    <rect x="560" y="80" width="170" height="145" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="576" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Unified Namespace</text>
+  </g>
+  <g id="group_4">
+    <rect x="800.43" y="80" width="189.13" height="145" rx="8" fill="#0E2A4D" stroke="#1D4573" stroke-width="1.5" />
+    <text x="816.43" y="104" fill="#00D2FF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Consumer Applications</text>
+  </g>
+  <path d="M 205 170 L 335 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 455 170 L 585 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 705 170 L 835 170" fill="none" stroke="#00D2FF" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="232.55" y="161" width="74.91" height="18" rx="9" fill="#133663" />
+  <text x="270" y="173.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Modbus RTU</text>
+</g>
+  <g class="badge">
+  <rect x="472.28" y="161" width="95.45" height="18" rx="9" fill="#133663" />
+  <text x="520" y="173.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">NBIRTH / NDATA</text>
+</g>
+  <g class="badge">
+  <rect x="718.93" y="161" width="102.13" height="18" rx="9" fill="#133663" />
+  <text x="770" y="173.44" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">MQTT Subscription</text>
+</g>
+  <g id="sensors">
+    <rect x="85" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-sensor" transform="translate(133.6, 149.8) scale(0.95)">
+  <path d="M 4 4 A 11 11 0 0 1 20 4" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 7 7 A 7 7 0 0 1 17 7" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="10" y="10" width="4" height="11" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="8" y1="17" x2="16" y2="17" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="145" y="186.87" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Sensors &amp; PLCs</text>
+  </g>
+  <g id="eon">
+    <rect x="335" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-gateway" transform="translate(383.6, 143.2) scale(0.95)">
+  <line x1="6" y1="9" x2="6" y2="3" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="18" y1="9" x2="18" y2="3" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="3" y="9" width="18" height="12" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <circle cx="7" cy="15" r="1.5" fill="#00D2FF"/>
+  <circle cx="12" cy="15" r="1.5" fill="#00D2FF"/>
+  <circle cx="17" cy="15" r="1.5" fill="#00D2FF"/>
+</g>
+    <text x="395" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="395" dy="0">Sparkplug B</tspan> <tspan x="395" dy="14.4">Edge Node</tspan></text>
+  </g>
+  <g id="broker">
+    <rect x="585" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-broker" transform="translate(633.6, 150.4) scale(0.95)">
+  <circle cx="12" cy="12" r="3.5" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <circle cx="12" cy="3.5" r="2" fill="#00D2FF"/>
+  <circle cx="12" cy="20.5" r="2" fill="#00D2FF"/>
+  <circle cx="3.5" cy="12" r="2" fill="#00D2FF"/>
+  <circle cx="20.5" cy="12" r="2" fill="#00D2FF"/>
+  <line x1="12" y1="5.5" x2="12" y2="8.5" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="12" y1="15.5" x2="12" y2="18.5" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="5.5" y1="12" x2="8.5" y2="12" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="15.5" y1="12" x2="18.5" y2="12" stroke="#00D2FF" stroke-width="2"/>
+</g>
+    <text x="645" y="186.53" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">UNS Central Broker</text>
+  </g>
+  <g id="scada">
+    <rect x="835" y="140" width="120" height="60" rx="6" fill="#133663" stroke="#4DA6FF" stroke-width="2" />
+    <g class="icon icon-scada" transform="translate(883.6, 143.2) scale(0.95)">
+  <rect x="2" y="3" width="20" height="14" rx="2" fill="none" stroke="#00D2FF" stroke-width="2"/>
+  <line x1="8" y1="21" x2="16" y2="21" stroke="#00D2FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="12" y1="17" x2="12" y2="21" stroke="#00D2FF" stroke-width="2"/>
+  <polyline points="5 11 8 8 12 12 16 7 19 10" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="895" y="179.33" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="895" dy="0">Host SCADA</tspan> <tspan x="895" dy="14.4">Application</tspan></text>
+  </g>
+</svg>

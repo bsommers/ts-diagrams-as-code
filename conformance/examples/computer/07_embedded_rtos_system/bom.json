@@ -1,0 +1,147 @@
+{
+ "title": "Embedded Real-Time Operating System (RTOS)",
+ "total_components": 5,
+ "total_connections": 4,
+ "items": [
+  {
+   "id": "arm_mcu",
+   "label": "ARM Cortex-M4 Microcontroller",
+   "kind": "box",
+   "group": "Silicon Core",
+   "metadata": {
+    "clock": "168 MHz",
+    "flash": "1MB"
+   }
+  },
+  {
+   "id": "crypto",
+   "label": "Hardware Security Enclave",
+   "kind": "box",
+   "group": "Silicon Core",
+   "metadata": {
+    "features": "Secure Boot / True RNG"
+   }
+  },
+  {
+   "id": "freertos",
+   "label": "FreeRTOS Preemptive Kernel",
+   "kind": "box",
+   "group": "System Software",
+   "metadata": {
+    "tick": "1ms SysTick"
+   }
+  },
+  {
+   "id": "task_sensor",
+   "label": "Sensor Acquisition Task",
+   "kind": "box",
+   "group": "RTOS Tasks",
+   "metadata": {
+    "priority": "High (Level 3)"
+   }
+  },
+  {
+   "id": "task_comms",
+   "label": "CAN Bus Protocol Task",
+   "kind": "box",
+   "group": "RTOS Tasks",
+   "metadata": {
+    "priority": "Medium (Level 2)"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "arm_mcu",
+   "source_label": "ARM Cortex-M4 Microcontroller",
+   "target": "freertos",
+   "target_label": "FreeRTOS Preemptive Kernel",
+   "protocol": "Initialize OS",
+   "label": "Initialize OS",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "freertos",
+   "source_label": "FreeRTOS Preemptive Kernel",
+   "target": "task_sensor",
+   "target_label": "Sensor Acquisition Task",
+   "protocol": "Schedule Task",
+   "label": "Schedule Task",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "freertos",
+   "source_label": "FreeRTOS Preemptive Kernel",
+   "target": "task_comms",
+   "target_label": "CAN Bus Protocol Task",
+   "protocol": "Schedule Task",
+   "label": "Schedule Task",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "task_comms",
+   "source_label": "CAN Bus Protocol Task",
+   "target": "crypto",
+   "target_label": "Hardware Security Enclave",
+   "protocol": "Sign Outgoing Packet",
+   "label": "Sign Outgoing Packet",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Silicon Core",
+   "children": [
+    "arm_mcu",
+    "crypto"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "System Software",
+   "children": [
+    "freertos"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "RTOS Tasks",
+   "children": [
+    "task_sensor",
+    "task_comms"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "title": "Metro Disaster Recovery Datacenter Pair",
+ "total_components": 6,
+ "total_connections": 5,
+ "items": [
+  {
+   "id": "dc_east_compute",
+   "label": "Primary DC Compute Farm",
+   "kind": "box",
+   "group": "East Datacenter (Active)",
+   "metadata": {
+    "vms": "2,500 Production VMs"
+   }
+  },
+  {
+   "id": "dc_east_san",
+   "label": "Primary All-Flash Array",
+   "kind": "box",
+   "group": "East Datacenter (Active)",
+   "metadata": {
+    "rpo": "Zero Data Loss"
+   }
+  },
+  {
+   "id": "dwdm",
+   "label": "Dark Fiber DWDM Metro Link",
+   "kind": "box",
+   "group": "Inter-DC Transport",
+   "metadata": {
+    "latency": "0.8ms Round-Trip"
+   }
+  },
+  {
+   "id": "dc_west_san",
+   "label": "Standby Array Replica",
+   "kind": "box",
+   "group": "West Datacenter (Standby)",
+   "metadata": {
+    "sync": "Synchronous Mirror"
+   }
+  },
+  {
+   "id": "dc_west_compute",
+   "label": "Standby Recovery Compute",
+   "kind": "box",
+   "group": "West Datacenter (Standby)",
+   "metadata": {
+    "hosts": "Cold Standby Farm"
+   }
+  },
+  {
+   "id": "dr_orchestrator",
+   "label": "Disaster Recovery Orchestrator",
+   "kind": "box",
+   "group": "DR Automation",
+   "metadata": {
+    "failover": "1-Click Runbook"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "dc_east_compute",
+   "source_label": "Primary DC Compute Farm",
+   "target": "dc_east_san",
+   "target_label": "Primary All-Flash Array",
+   "protocol": "SAN Fiber Channel",
+   "label": "SAN Fiber Channel",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dc_east_san",
+   "source_label": "Primary All-Flash Array",
+   "target": "dwdm",
+   "target_label": "Dark Fiber DWDM Metro Link",
+   "protocol": "Synchronous Replication",
+   "label": "Synchronous Replication",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dwdm",
+   "source_label": "Dark Fiber DWDM Metro Link",
+   "target": "dc_west_san",
+   "target_label": "Standby Array Replica",
+   "protocol": "DWDM Wavelength",
+   "label": "DWDM Wavelength",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dr_orchestrator",
+   "source_label": "Disaster Recovery Orchestrator",
+   "target": "dc_west_compute",
+   "target_label": "Standby Recovery Compute",
+   "protocol": "Automated Power On",
+   "label": "Automated Power On",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "dr_orchestrator",
+   "source_label": "Disaster Recovery Orchestrator",
+   "target": "dc_west_san",
+   "target_label": "Standby Array Replica",
+   "protocol": "Promote LUNs",
+   "label": "Promote LUNs",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "East Datacenter (Active)",
+   "children": [
+    "dc_east_compute",
+    "dc_east_san"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Inter-DC Transport",
+   "children": [
+    "dwdm"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "West Datacenter (Standby)",
+   "children": [
+    "dc_west_san",
+    "dc_west_compute"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "DR Automation",
+   "children": [
+    "dr_orchestrator"
+   ],
+   "metadata": {}
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "title": "Datacenter Power Distribution & 2N UPS",
+ "total_components": 7,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "utility",
+   "label": "Utility Grid Feeder (13.8kV)",
+   "kind": "box",
+   "group": "Utility Ingress",
+   "metadata": {
+    "capacity": "2.5 MVA"
+   }
+  },
+  {
+   "id": "gen_ats",
+   "label": "Diesel Generator + ATS",
+   "kind": "box",
+   "group": "Backup Power",
+   "metadata": {
+    "rating": "2000 kW Standby"
+   }
+  },
+  {
+   "id": "ups_a",
+   "label": "Static Online UPS System A",
+   "kind": "box",
+   "group": "UPS Train A",
+   "metadata": {
+    "runtime": "15 min Lithium-Ion"
+   }
+  },
+  {
+   "id": "ups_b",
+   "label": "Static Online UPS System B",
+   "kind": "box",
+   "group": "UPS Train B",
+   "metadata": {
+    "runtime": "15 min Lithium-Ion"
+   }
+  },
+  {
+   "id": "pdu_a",
+   "label": "Floor PDU A (480V to 208V)",
+   "kind": "box",
+   "group": "Distribution A",
+   "metadata": {
+    "breakers": "42 Circuits"
+   }
+  },
+  {
+   "id": "pdu_b",
+   "label": "Floor PDU B (480V to 208V)",
+   "kind": "box",
+   "group": "Distribution B",
+   "metadata": {
+    "breakers": "42 Circuits"
+   }
+  },
+  {
+   "id": "rack_feed",
+   "label": "Dual-Corded Server Racks",
+   "kind": "box",
+   "group": "Server Floor",
+   "metadata": {
+    "power": "2x 30A 208V Feeds"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "utility",
+   "source_label": "Utility Grid Feeder (13.8kV)",
+   "target": "gen_ats",
+   "target_label": "Diesel Generator + ATS",
+   "protocol": "Normal Power Feed",
+   "label": "Normal Power Feed",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gen_ats",
+   "source_label": "Diesel Generator + ATS",
+   "target": "ups_a",
+   "target_label": "Static Online UPS System A",
+   "protocol": "Conditioned Power",
+   "label": "Conditioned Power",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "gen_ats",
+   "source_label": "Diesel Generator + ATS",
+   "target": "ups_b",
+   "target_label": "Static Online UPS System B",
+   "protocol": "Conditioned Power",
+   "label": "Conditioned Power",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ups_a",
+   "source_label": "Static Online UPS System A",
+   "target": "pdu_a",
+   "target_label": "Floor PDU A (480V to 208V)",
+   "protocol": "Isolated Feed A",
+   "label": "Isolated Feed A",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "ups_b",
+   "source_label": "Static Online UPS System B",
+   "target": "pdu_b",
+   "target_label": "Floor PDU B (480V to 208V)",
+   "protocol": "Isolated Feed B",
+   "label": "Isolated Feed B",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pdu_a",
+   "source_label": "Floor PDU A (480V to 208V)",
+   "target": "rack_feed",
+   "target_label": "Dual-Corded Server Racks",
+   "protocol": "PDU Whip A",
+   "label": "PDU Whip A",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "pdu_b",
+   "source_label": "Floor PDU B (480V to 208V)",
+   "target": "rack_feed",
+   "target_label": "Dual-Corded Server Racks",
+   "protocol": "PDU Whip B",
+   "label": "PDU Whip B",
+   "style": "dashed",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Utility Ingress",
+   "children": [
+    "utility"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_2",
+   "label": "Backup Power",
+   "children": [
+    "gen_ats"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_3",
+   "label": "UPS Train A",
+   "children": [
+    "ups_a"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_4",
+   "label": "UPS Train B",
+   "children": [
+    "ups_b"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Distribution A",
+   "children": [
+    "pdu_a"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_6",
+   "label": "Distribution B",
+   "children": [
+    "pdu_b"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_7",
+   "label": "Server Floor",
+   "children": [
+    "rack_feed"
+   ],
+   "metadata": {}
+  }
+ ]
+}

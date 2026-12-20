@@ -1,0 +1,202 @@
+{
+ "title": "Microservices Service Mesh Architecture",
+ "theme": "nord",
+ "canvas": {
+  "width": 910.0,
+  "height": 525.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 40.0,
+   "y": 210.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "ingress",
+   "type": "Shape",
+   "x": 65.0,
+   "y": 270.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 360.0,
+   "y": 120.0,
+   "width": 170.0,
+   "height": 325.0,
+   "parent": null
+  },
+  {
+   "id": "auth_svc",
+   "type": "Shape",
+   "x": 385.0,
+   "y": 180.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "catalog_svc",
+   "type": "Shape",
+   "x": 385.0,
+   "y": 270.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "order_svc",
+   "type": "Shape",
+   "x": 385.0,
+   "y": 360.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 680.0,
+   "y": 120.0,
+   "width": 170.0,
+   "height": 235.0,
+   "parent": null
+  },
+  {
+   "id": "redis",
+   "type": "Shape",
+   "x": 705.0,
+   "y": 180.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "db_orders",
+   "type": "Shape",
+   "x": 705.0,
+   "y": 270.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "ingress",
+   "target": "auth_svc",
+   "label": "Validate JWT",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     300.0
+    ],
+    [
+     285.0,
+     300.0
+    ],
+    [
+     285.0,
+     210.0
+    ],
+    [
+     385.0,
+     210.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ingress",
+   "target": "catalog_svc",
+   "label": "mTLS Route",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     300.0
+    ],
+    [
+     385.0,
+     300.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ingress",
+   "target": "order_svc",
+   "label": "mTLS Route",
+   "kind": "polyline",
+   "points": [
+    [
+     185.0,
+     300.0
+    ],
+    [
+     285.0,
+     300.0
+    ],
+    [
+     285.0,
+     390.0
+    ],
+    [
+     385.0,
+     390.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "auth_svc",
+   "target": "redis",
+   "label": "Cache Session",
+   "kind": "polyline",
+   "points": [
+    [
+     505.0,
+     210.0
+    ],
+    [
+     705.0,
+     210.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "order_svc",
+   "target": "db_orders",
+   "label": "Persist Order",
+   "kind": "polyline",
+   "points": [
+    [
+     505.0,
+     390.0
+    ],
+    [
+     605.0,
+     390.0
+    ],
+    [
+     605.0,
+     300.0
+    ],
+    [
+     705.0,
+     300.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

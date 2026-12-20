@@ -1,0 +1,294 @@
+{
+ "title": "ISA-95 Functional Hierarchy, Levels 0 to 4",
+ "total_components": 15,
+ "total_connections": 8,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "PLM",
+   "kind": "box",
+   "group": "Level 4: Business Planning & Logistics",
+   "metadata": {}
+  },
+  {
+   "id": "shape_3",
+   "label": "Supply Chain Planning",
+   "kind": "box",
+   "group": "Level 4: Business Planning & Logistics",
+   "metadata": {}
+  },
+  {
+   "id": "shape_4",
+   "label": "ERP",
+   "kind": "box",
+   "group": "Level 4: Business Planning & Logistics",
+   "metadata": {}
+  },
+  {
+   "id": "shape_6",
+   "label": "Quality / LIMS",
+   "kind": "box",
+   "group": "Level 3: Manufacturing Operations Management",
+   "metadata": {}
+  },
+  {
+   "id": "shape_7",
+   "label": "Plant Historian",
+   "kind": "box",
+   "group": "Level 3: Manufacturing Operations Management",
+   "metadata": {}
+  },
+  {
+   "id": "shape_8",
+   "label": "MES / Dispatch",
+   "kind": "box",
+   "group": "Level 3: Manufacturing Operations Management",
+   "metadata": {}
+  },
+  {
+   "id": "shape_10",
+   "label": "Operator HMI",
+   "kind": "box",
+   "group": "Level 2: Monitoring & Supervisory Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_11",
+   "label": "Batch Sequencer",
+   "kind": "box",
+   "group": "Level 2: Monitoring & Supervisory Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_12",
+   "label": "SCADA",
+   "kind": "box",
+   "group": "Level 2: Monitoring & Supervisory Control",
+   "metadata": {}
+  },
+  {
+   "id": "shape_14",
+   "label": "Safety PLC",
+   "kind": "box",
+   "group": "Level 1: Sensing & Manipulation",
+   "metadata": {}
+  },
+  {
+   "id": "shape_15",
+   "label": "DCS Controller",
+   "kind": "box",
+   "group": "Level 1: Sensing & Manipulation",
+   "metadata": {}
+  },
+  {
+   "id": "shape_16",
+   "label": "PLC",
+   "kind": "box",
+   "group": "Level 1: Sensing & Manipulation",
+   "metadata": {}
+  },
+  {
+   "id": "shape_18",
+   "label": "Robots",
+   "kind": "box",
+   "group": "Level 0: Physical Production Process",
+   "metadata": {}
+  },
+  {
+   "id": "shape_19",
+   "label": "Drives & Valves",
+   "kind": "box",
+   "group": "Level 0: Physical Production Process",
+   "metadata": {}
+  },
+  {
+   "id": "shape_20",
+   "label": "Sensors & Actuators",
+   "kind": "box",
+   "group": "Level 0: Physical Production Process",
+   "metadata": {}
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_4",
+   "source_label": "ERP",
+   "target": "shape_8",
+   "target_label": "MES / Dispatch",
+   "protocol": "production schedule (B2MML)",
+   "label": "production schedule (B2MML)",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "MES / Dispatch",
+   "target": "shape_4",
+   "target_label": "ERP",
+   "protocol": "production performance",
+   "label": "production performance",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "MES / Dispatch",
+   "target": "shape_12",
+   "target_label": "SCADA",
+   "protocol": "work orders, recipes",
+   "label": "work orders, recipes",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "SCADA",
+   "target": "shape_8",
+   "target_label": "MES / Dispatch",
+   "protocol": "actuals, genealogy",
+   "label": "actuals, genealogy",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "SCADA",
+   "target": "shape_16",
+   "target_label": "PLC",
+   "protocol": "setpoints, sequences",
+   "label": "setpoints, sequences",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_16",
+   "source_label": "PLC",
+   "target": "shape_12",
+   "target_label": "SCADA",
+   "protocol": "tags, alarms",
+   "label": "tags, alarms",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_16",
+   "source_label": "PLC",
+   "target": "shape_20",
+   "target_label": "Sensors & Actuators",
+   "protocol": "outputs",
+   "label": "outputs",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_20",
+   "source_label": "Sensors & Actuators",
+   "target": "shape_16",
+   "target_label": "PLC",
+   "protocol": "I/O signals",
+   "label": "I/O signals",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "north",
+   "target_port": "south",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "band_1",
+   "label": "Level 4: Business Planning & Logistics",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_5",
+   "label": "Level 3: Manufacturing Operations Management",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_9",
+   "label": "Level 2: Monitoring & Supervisory Control",
+   "children": [
+    "shape_10",
+    "shape_11",
+    "shape_12"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_13",
+   "label": "Level 1: Sensing & Manipulation",
+   "children": [
+    "shape_14",
+    "shape_15",
+    "shape_16"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "band_17",
+   "label": "Level 0: Physical Production Process",
+   "children": [
+    "shape_18",
+    "shape_19",
+    "shape_20"
+   ],
+   "metadata": {}
+  }
+ ]
+}

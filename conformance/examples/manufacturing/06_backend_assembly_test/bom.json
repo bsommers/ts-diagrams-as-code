@@ -1,0 +1,401 @@
+{
+ "title": "Semiconductor Back-End Assembly & Test Line",
+ "total_components": 14,
+ "total_connections": 14,
+ "items": [
+  {
+   "id": "shape_2",
+   "label": "Backgrind",
+   "kind": "box",
+   "group": "Wafer Preparation",
+   "metadata": {
+    "target": "thin to package height"
+   }
+  },
+  {
+   "id": "shape_3",
+   "label": "Tape Mount",
+   "kind": "box",
+   "group": "Wafer Preparation",
+   "metadata": {
+    "carrier": "film frame"
+   }
+  },
+  {
+   "id": "shape_4",
+   "label": "Dicing",
+   "kind": "box",
+   "group": "Wafer Preparation",
+   "metadata": {
+    "method": "blade, laser or stealth"
+   }
+  },
+  {
+   "id": "shape_6",
+   "label": "Die Attach",
+   "kind": "box",
+   "group": "Assembly",
+   "metadata": {
+    "material": "epoxy or DAF"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "Wire Bond",
+   "kind": "box",
+   "group": "Assembly",
+   "metadata": {
+    "wire": "Au or Cu"
+   }
+  },
+  {
+   "id": "shape_8",
+   "label": "Mold & Cure",
+   "kind": "box",
+   "group": "Assembly",
+   "metadata": {
+    "process": "transfer molding"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "Laser Mark",
+   "kind": "box",
+   "group": "Package Finish",
+   "metadata": {
+    "content": "part, lot, date code"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "Ball Attach\nor Plating",
+   "kind": "box",
+   "group": "Package Finish",
+   "metadata": {
+    "finish": "solder balls or lead plating"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "Singulation",
+   "kind": "box",
+   "group": "Package Finish",
+   "metadata": {
+    "method": "saw or punch"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "Burn-In",
+   "kind": "box",
+   "group": "Test & Pack",
+   "metadata": {
+    "purpose": "screen infant mortality"
+   }
+  },
+  {
+   "id": "shape_15",
+   "label": "Final Test\nATE + Handler",
+   "kind": "box",
+   "group": "Test & Pack",
+   "metadata": {
+    "temps": "hot / cold"
+   }
+  },
+  {
+   "id": "shape_16",
+   "label": "Tape & Reel",
+   "kind": "box",
+   "group": "Test & Pack",
+   "metadata": {
+    "output": "to customer"
+   }
+  },
+  {
+   "id": "shape_17",
+   "label": "Wafer Sort\nBin Map",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "source": "probe"
+   }
+  },
+  {
+   "id": "shape_18",
+   "label": "Failure Analysis",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "tools": "X-ray, decap, SEM"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "point_19",
+   "source_label": "point_19",
+   "target": "shape_2",
+   "target_label": "Backgrind",
+   "protocol": "sorted wafers",
+   "label": "sorted wafers",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_2",
+   "source_label": "Backgrind",
+   "target": "shape_3",
+   "target_label": "Tape Mount",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_3",
+   "source_label": "Tape Mount",
+   "target": "shape_4",
+   "target_label": "Dicing",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_4",
+   "source_label": "Dicing",
+   "target": "shape_6",
+   "target_label": "Die Attach",
+   "protocol": "diced wafer",
+   "label": "diced wafer",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_17",
+   "source_label": "Wafer Sort\nBin Map",
+   "target": "shape_6",
+   "target_label": "Die Attach",
+   "protocol": "good-die map",
+   "label": "good-die map",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": "south",
+   "target_port": "north",
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_6",
+   "source_label": "Die Attach",
+   "target": "shape_7",
+   "target_label": "Wire Bond",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_7",
+   "source_label": "Wire Bond",
+   "target": "shape_8",
+   "target_label": "Mold & Cure",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_8",
+   "source_label": "Mold & Cure",
+   "target": "shape_10",
+   "target_label": "Laser Mark",
+   "protocol": "molded strip",
+   "label": "molded strip",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_10",
+   "source_label": "Laser Mark",
+   "target": "shape_11",
+   "target_label": "Ball Attach\nor Plating",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_11",
+   "source_label": "Ball Attach\nor Plating",
+   "target": "shape_12",
+   "target_label": "Singulation",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_12",
+   "source_label": "Singulation",
+   "target": "shape_14",
+   "target_label": "Burn-In",
+   "protocol": "units",
+   "label": "units",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_14",
+   "source_label": "Burn-In",
+   "target": "shape_15",
+   "target_label": "Final Test\nATE + Handler",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_15",
+   "source_label": "Final Test\nATE + Handler",
+   "target": "shape_16",
+   "target_label": "Tape & Reel",
+   "protocol": "pass",
+   "label": "pass",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "shape_15",
+   "source_label": "Final Test\nATE + Handler",
+   "target": "shape_18",
+   "target_label": "Failure Analysis",
+   "protocol": "fail bins",
+   "label": "fail bins",
+   "style": "solid",
+   "color": null,
+   "routing": "orthogonal",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Wafer Preparation",
+   "children": [
+    "shape_2",
+    "shape_3",
+    "shape_4"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_5",
+   "label": "Assembly",
+   "children": [
+    "shape_6",
+    "shape_7",
+    "shape_8"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_9",
+   "label": "Package Finish",
+   "children": [
+    "shape_10",
+    "shape_11",
+    "shape_12"
+   ],
+   "metadata": {}
+  },
+  {
+   "id": "group_13",
+   "label": "Test & Pack",
+   "children": [
+    "shape_14",
+    "shape_15",
+    "shape_16"
+   ],
+   "metadata": {}
+  }
+ ]
+}

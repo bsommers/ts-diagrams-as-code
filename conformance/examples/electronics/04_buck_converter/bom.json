@@ -1,0 +1,73 @@
+{
+ "title": "Buck converter and its inductor current",
+ "total_components": 0,
+ "total_connections": 4,
+ "items": [],
+ "connections": [
+  {
+   "source": "point_27",
+   "source_label": "point_27",
+   "target": "point_28",
+   "target_label": "point_28",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_29",
+   "source_label": "point_29",
+   "target": "point_30",
+   "target_label": "point_30",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_43",
+   "source_label": "point_43",
+   "target": "point_44",
+   "target_label": "point_44",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_45",
+   "source_label": "point_45",
+   "target": "point_46",
+   "target_label": "point_46",
+   "protocol": "",
+   "label": "",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

@@ -1,0 +1,249 @@
+{
+ "title": "Coding-Agent Harness",
+ "theme": "high_contrast",
+ "canvas": {
+  "width": 1372.0,
+  "height": 609.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 395.0,
+   "y": 60.0,
+   "width": 170.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 25.0,
+   "y": 230.0,
+   "width": 1015.0,
+   "height": 165.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 50.0,
+   "y": 290.0,
+   "width": 160.0,
+   "height": 80.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 310.0,
+   "y": 290.0,
+   "width": 180.0,
+   "height": 80.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 590.0,
+   "y": 290.0,
+   "width": 160.0,
+   "height": 80.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 845.0,
+   "y": 290.0,
+   "width": 170.0,
+   "height": 80.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_7",
+   "type": "Group",
+   "x": 1113.6552734375,
+   "y": 140.0,
+   "width": 232.689453125,
+   "height": 385.0,
+   "parent": null
+  },
+  {
+   "id": "shape_8",
+   "type": "Shape",
+   "x": 1155.0,
+   "y": 200.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "shape_9",
+   "type": "Shape",
+   "x": 1155.0,
+   "y": 320.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_7"
+  },
+  {
+   "id": "shape_10",
+   "type": "Shape",
+   "x": 1155.0,
+   "y": 440.0,
+   "width": 150.0,
+   "height": 60.0,
+   "parent": "group_7"
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_4",
+   "label": "task",
+   "kind": "polyline",
+   "points": [
+    [
+     480.0,
+     120.0
+    ],
+    [
+     480.0,
+     205.0
+    ],
+    [
+     400.0,
+     205.0
+    ],
+    [
+     400.0,
+     290.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "shape_1",
+   "label": "ask",
+   "kind": "polyline",
+   "points": [
+    [
+     930.0,
+     290.0
+    ],
+    [
+     930.0,
+     90.0
+    ],
+    [
+     565.0,
+     90.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "load at start",
+   "kind": "polyline",
+   "points": [
+    [
+     210.0,
+     330.0
+    ],
+    [
+     310.0,
+     330.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "prompt",
+   "kind": "polyline",
+   "points": [
+    [
+     490.0,
+     330.0
+    ],
+    [
+     590.0,
+     330.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_5",
+   "target": "shape_6",
+   "label": "tool call",
+   "kind": "polyline",
+   "points": [
+    [
+     750.0,
+     330.0
+    ],
+    [
+     845.0,
+     330.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_6",
+   "target": "group_7",
+   "label": "approved",
+   "kind": "polyline",
+   "points": [
+    [
+     1015.0,
+     330.0
+    ],
+    [
+     1064.32763671875,
+     330.0
+    ],
+    [
+     1064.32763671875,
+     332.5
+    ],
+    [
+     1113.6552734375,
+     332.5
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "group_7",
+   "target": "shape_4",
+   "label": "tool results",
+   "kind": "polyline",
+   "points": [
+    [
+     1230.0,
+     525.0
+    ],
+    [
+     1230.0,
+     540.0
+    ],
+    [
+     400.0,
+     540.0
+    ],
+    [
+     400.0,
+     370.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

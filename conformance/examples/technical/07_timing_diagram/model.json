@@ -1,0 +1,370 @@
+{
+ "title": "Valid/ready handshake timing",
+ "theme": "paper",
+ "canvas": {
+  "width": 720.0,
+  "height": 475.0
+ },
+ "elements": [
+  {
+   "id": "text_1",
+   "type": "Text",
+   "x": 128.11181640625,
+   "y": 82.875,
+   "width": 15.88818359375,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_2",
+   "type": "Text",
+   "x": 117.263671875,
+   "y": 130.875,
+   "width": 26.736328125,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_3",
+   "type": "Text",
+   "x": 111.48095703125,
+   "y": 178.875,
+   "width": 32.51904296875,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_4",
+   "type": "Text",
+   "x": 69.25299609375,
+   "y": 226.875,
+   "width": 74.74700390625,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_5",
+   "type": "Text",
+   "x": 93.40283203125,
+   "y": 274.875,
+   "width": 50.59716796875,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "polyline_6",
+   "type": "Polyline",
+   "x": 200.0,
+   "y": 68.0,
+   "width": 0.0,
+   "height": 266.0,
+   "parent": null
+  },
+  {
+   "id": "text_7",
+   "type": "Text",
+   "x": 196.941162109375,
+   "y": 50.25,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_8",
+   "type": "Polyline",
+   "x": 280.0,
+   "y": 68.0,
+   "width": 0.0,
+   "height": 266.0,
+   "parent": null
+  },
+  {
+   "id": "text_9",
+   "type": "Text",
+   "x": 276.941162109375,
+   "y": 50.25,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_10",
+   "type": "Polyline",
+   "x": 360.0,
+   "y": 68.0,
+   "width": 0.0,
+   "height": 266.0,
+   "parent": null
+  },
+  {
+   "id": "text_11",
+   "type": "Text",
+   "x": 356.941162109375,
+   "y": 50.25,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_12",
+   "type": "Polyline",
+   "x": 440.0,
+   "y": 68.0,
+   "width": 0.0,
+   "height": 266.0,
+   "parent": null
+  },
+  {
+   "id": "text_13",
+   "type": "Text",
+   "x": 436.941162109375,
+   "y": 50.25,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_14",
+   "type": "Polyline",
+   "x": 520.0,
+   "y": 68.0,
+   "width": 0.0,
+   "height": 266.0,
+   "parent": null
+  },
+  {
+   "id": "text_15",
+   "type": "Text",
+   "x": 516.941162109375,
+   "y": 50.25,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_16",
+   "type": "Polyline",
+   "x": 600.0,
+   "y": 68.0,
+   "width": 0.0,
+   "height": 266.0,
+   "parent": null
+  },
+  {
+   "id": "text_17",
+   "type": "Text",
+   "x": 596.941162109375,
+   "y": 50.25,
+   "width": 6.11767578125,
+   "height": 13.75,
+   "parent": null
+  },
+  {
+   "id": "polyline_18",
+   "type": "Polyline",
+   "x": 160.0,
+   "y": 80.0,
+   "width": 500.0,
+   "height": 22.0,
+   "parent": null
+  },
+  {
+   "id": "polyline_19",
+   "type": "Polyline",
+   "x": 160.0,
+   "y": 128.0,
+   "width": 500.0,
+   "height": 22.0,
+   "parent": null
+  },
+  {
+   "id": "polyline_20",
+   "type": "Polyline",
+   "x": 160.0,
+   "y": 176.0,
+   "width": 500.0,
+   "height": 22.0,
+   "parent": null
+  },
+  {
+   "id": "polyline_21",
+   "type": "Polyline",
+   "x": 160.0,
+   "y": 224.0,
+   "width": 500.0,
+   "height": 22.0,
+   "parent": null
+  },
+  {
+   "id": "polyline_22",
+   "type": "Polyline",
+   "x": 160.0,
+   "y": 283.0,
+   "width": 68.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_23",
+   "type": "Polygon",
+   "x": 228.0,
+   "y": 272.0,
+   "width": 160.0,
+   "height": 22.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_24",
+   "type": "Polygon",
+   "x": 388.0,
+   "y": 272.0,
+   "width": 80.0,
+   "height": 22.0,
+   "parent": null
+  },
+  {
+   "id": "polygon_25",
+   "type": "Polygon",
+   "x": 468.0,
+   "y": 272.0,
+   "width": 80.0,
+   "height": 22.0,
+   "parent": null
+  },
+  {
+   "id": "polyline_26",
+   "type": "Polyline",
+   "x": 548.0,
+   "y": 283.0,
+   "width": 112.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "polyline_27",
+   "type": "Polyline",
+   "x": 388.0,
+   "y": 296.0,
+   "width": 0.0,
+   "height": 26.0,
+   "parent": null
+  },
+  {
+   "id": "polyline_28",
+   "type": "Polyline",
+   "x": 468.0,
+   "y": 296.0,
+   "width": 0.0,
+   "height": 26.0,
+   "parent": null
+  },
+  {
+   "id": "point_29",
+   "type": "Junction",
+   "x": 388.0,
+   "y": 316.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "point_30",
+   "type": "Junction",
+   "x": 440.0,
+   "y": 316.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "point_31",
+   "type": "Junction",
+   "x": 440.0,
+   "y": 316.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "point_32",
+   "type": "Junction",
+   "x": 468.0,
+   "y": 316.0,
+   "width": 0.0,
+   "height": 0.0,
+   "parent": null
+  },
+  {
+   "id": "text_33",
+   "type": "Text",
+   "x": 407.02094999999997,
+   "y": 321.0,
+   "width": 13.958100000000002,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_34",
+   "type": "Text",
+   "x": 474.0,
+   "y": 307.875,
+   "width": 10.4819,
+   "height": 16.25,
+   "parent": null
+  },
+  {
+   "id": "text_35",
+   "type": "Text",
+   "x": 160.0,
+   "y": 348.0,
+   "width": 464.94140625,
+   "height": 30.0,
+   "parent": null
+  },
+  {
+   "id": "caption_36",
+   "type": "Caption",
+   "x": 99.25613671874999,
+   "y": 406.0,
+   "width": 530.74072265625,
+   "height": 18.75,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "point_29",
+   "target": "point_30",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     388.0,
+     316.0
+    ],
+    [
+     440.0,
+     316.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "point_31",
+   "target": "point_32",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     440.0,
+     316.0
+    ],
+    [
+     468.0,
+     316.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "title": "Distributed Multi-GPU Training Cluster",
+ "theme": "dracula",
+ "canvas": {
+  "width": 790.0,
+  "height": 575.0
+ },
+ "elements": [
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 60.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "param_server",
+   "type": "Shape",
+   "x": 85.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 310.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 415.0,
+   "parent": null
+  },
+  {
+   "id": "gpu1",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "gpu2",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 230.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "gpu3",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 320.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "gpu4",
+   "type": "Shape",
+   "x": 335.0,
+   "y": 410.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 560.0,
+   "y": 80.0,
+   "width": 170.0,
+   "height": 145.0,
+   "parent": null
+  },
+  {
+   "id": "lustre",
+   "type": "Shape",
+   "x": 585.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  }
+ ],
+ "edges": [
+  {
+   "source": "param_server",
+   "target": "gpu1",
+   "label": "Broadcast Weights",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     335.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "param_server",
+   "target": "gpu2",
+   "label": "Broadcast Weights",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     270.0,
+     260.0
+    ],
+    [
+     335.0,
+     260.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "param_server",
+   "target": "gpu3",
+   "label": "Broadcast Weights",
+   "kind": "polyline",
+   "points": [
+    [
+     205.0,
+     170.0
+    ],
+    [
+     270.0,
+     170.0
+    ],
+    [
+     270.0,
+     350.0
+    ],
+    [
+     335.0,
+     350.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "param_server",
+   "target": "gpu4",
+   "label": "Broadcast Weights",
+   "kind": "polyline",
+   "points": [
+    [
+     145.0,
+     200.0
+    ],
+    [
+     145.0,
+     395.0
+    ],
+    [
+     395.0,
+     395.0
+    ],
+    [
+     395.0,
+     410.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gpu1",
+   "target": "gpu2",
+   "label": "Ring AllReduce",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     200.0
+    ],
+    [
+     395.0,
+     230.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gpu2",
+   "target": "gpu3",
+   "label": "Ring AllReduce",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     290.0
+    ],
+    [
+     395.0,
+     320.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "gpu3",
+   "target": "gpu4",
+   "label": "Ring AllReduce",
+   "kind": "polyline",
+   "points": [
+    [
+     395.0,
+     380.0
+    ],
+    [
+     395.0,
+     410.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "lustre",
+   "target": "gpu1",
+   "label": "Sharded Batch Feed",
+   "kind": "polyline",
+   "points": [
+    [
+     585.0,
+     170.0
+    ],
+    [
+     455.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

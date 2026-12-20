@@ -1,0 +1,117 @@
+{
+ "version": 1,
+ "title": "Auto-Laid-Out Spine-Leaf Fabric",
+ "theme": "blueprint",
+ "direction": "TB",
+ "groups": [
+  {
+   "id": "group_1",
+   "label": "Spine"
+  },
+  {
+   "id": "group_4",
+   "label": "Leaf"
+  },
+  {
+   "id": "group_8",
+   "label": "Racks"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "shape_2",
+   "label": "Spine 1",
+   "icon": "switch",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_3",
+   "label": "Spine 2",
+   "icon": "switch",
+   "group": "group_1"
+  },
+  {
+   "id": "shape_5",
+   "label": "Leaf 1",
+   "icon": "switch",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_6",
+   "label": "Leaf 2",
+   "icon": "switch",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_7",
+   "label": "Leaf 3",
+   "icon": "switch",
+   "group": "group_4"
+  },
+  {
+   "id": "shape_9",
+   "label": "Rack A",
+   "icon": "server",
+   "group": "group_8"
+  },
+  {
+   "id": "shape_10",
+   "label": "Rack B",
+   "icon": "server",
+   "group": "group_8"
+  },
+  {
+   "id": "shape_11",
+   "label": "Rack C",
+   "icon": "server",
+   "group": "group_8"
+  }
+ ],
+ "edges": [
+  {
+   "from": "shape_2",
+   "to": "shape_5",
+   "label": "40G"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_6",
+   "label": "40G"
+  },
+  {
+   "from": "shape_2",
+   "to": "shape_7",
+   "label": "40G"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_5",
+   "label": "40G"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_6",
+   "label": "40G"
+  },
+  {
+   "from": "shape_3",
+   "to": "shape_7",
+   "label": "40G"
+  },
+  {
+   "from": "shape_5",
+   "to": "shape_9",
+   "label": "10G"
+  },
+  {
+   "from": "shape_6",
+   "to": "shape_10",
+   "label": "10G"
+  },
+  {
+   "from": "shape_7",
+   "to": "shape_11",
+   "label": "10G"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "title": "Value Stream to Capability Cross-Map: Acquire a Home Loan",
+ "total_components": 22,
+ "total_connections": 7,
+ "items": [
+  {
+   "id": "shape_1",
+   "label": "**Home Buyer**\ntriggering stakeholder",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "role": "Triggering stakeholder"
+   }
+  },
+  {
+   "id": "shape_7",
+   "label": "**Home owned**\nvalue proposition",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "role": "Value item"
+   }
+  },
+  {
+   "id": "shape_9",
+   "label": "Product Comparison",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Explore Options",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_10",
+   "label": "Affordability Calculator",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Explore Options",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_11",
+   "label": "Broker Channel Mgmt",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Explore Options",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_12",
+   "label": "Digital Application",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Apply",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_13",
+   "label": "Identity Verification",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Apply",
+    "status": "Gap"
+   }
+  },
+  {
+   "id": "shape_14",
+   "label": "Consent Management",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Apply",
+    "status": "Gap"
+   }
+  },
+  {
+   "id": "shape_15",
+   "label": "Credit Decisioning",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Assess & Approve",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_16",
+   "label": "Property Valuation",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Assess & Approve",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_17",
+   "label": "Exception Underwriting",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Assess & Approve",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_18",
+   "label": "Settlement Booking",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Settle",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_19",
+   "label": "Funds Disbursement",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Settle",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_20",
+   "label": "Title Registration",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Settle",
+    "status": "Gap"
+   }
+  },
+  {
+   "id": "shape_21",
+   "label": "Repayment Collection",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Service Loan",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_22",
+   "label": "Hardship Support",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Service Loan",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_23",
+   "label": "Refinance Retention",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stage": "Service Loan",
+    "status": "Gap"
+   }
+  },
+  {
+   "id": "shape_25",
+   "label": "Customer Information Management",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stages": "1-5",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_26",
+   "label": "Document & Evidence Management",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stages": "2-3",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_27",
+   "label": "Collateral Management",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "stages": "4-5",
+    "status": "In place"
+   }
+  },
+  {
+   "id": "shape_36",
+   "label": "In place",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "legend": "status"
+   }
+  },
+  {
+   "id": "shape_37",
+   "label": "Gap (to build)",
+   "kind": "box",
+   "group": null,
+   "metadata": {
+    "legend": "status"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "source": "shape_1",
+   "source_label": "**Home Buyer**\ntriggering stakeholder",
+   "target": "point_28",
+   "target_label": "point_28",
+   "protocol": "triggers",
+   "label": "triggers",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_29",
+   "source_label": "point_29",
+   "target": "shape_7",
+   "target_label": "**Home owned**\nvalue proposition",
+   "protocol": "delivers",
+   "label": "delivers",
+   "style": "solid",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_30",
+   "source_label": "point_30",
+   "target": "shape_9",
+   "target_label": "Product Comparison",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_31",
+   "source_label": "point_31",
+   "target": "shape_12",
+   "target_label": "Digital Application",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_32",
+   "source_label": "point_32",
+   "target": "shape_15",
+   "target_label": "Credit Decisioning",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_33",
+   "source_label": "point_33",
+   "target": "shape_18",
+   "target_label": "Settlement Booking",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  },
+  {
+   "source": "point_34",
+   "source_label": "point_34",
+   "target": "shape_21",
+   "target_label": "Repayment Collection",
+   "protocol": "",
+   "label": "",
+   "style": "dashed",
+   "color": null,
+   "routing": "direct",
+   "source_port": null,
+   "target_port": null,
+   "arrow_head": true,
+   "arrow_tail": false,
+   "metadata": {}
+  }
+ ],
+ "groups": []
+}

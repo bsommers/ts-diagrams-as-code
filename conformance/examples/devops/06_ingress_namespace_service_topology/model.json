@@ -1,0 +1,381 @@
+{
+ "title": "Kubernetes Ingress, Namespace and Service Topology",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 1605.0,
+  "height": 564.0
+ },
+ "elements": [
+  {
+   "id": "internet",
+   "type": "Shape",
+   "x": 40.0,
+   "y": 170.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "dns",
+   "type": "Shape",
+   "x": 40.0,
+   "y": 60.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "lb",
+   "type": "Shape",
+   "x": 40.0,
+   "y": 280.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "group_1",
+   "type": "Group",
+   "x": 275.0,
+   "y": 20.0,
+   "width": 1290.0,
+   "height": 520.0,
+   "parent": null
+  },
+  {
+   "id": "group_2",
+   "type": "Group",
+   "x": 300.0,
+   "y": 220.0,
+   "width": 230.0,
+   "height": 145.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "ctrl",
+   "type": "Shape",
+   "x": 325.0,
+   "y": 280.0,
+   "width": 180.0,
+   "height": 60.0,
+   "parent": "group_2"
+  },
+  {
+   "id": "group_3",
+   "type": "Group",
+   "x": 640.0,
+   "y": 80.0,
+   "width": 440.0,
+   "height": 285.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "svc_web",
+   "type": "Shape",
+   "x": 665.0,
+   "y": 140.0,
+   "width": 180.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "web",
+   "type": "Shape",
+   "x": 935.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "svc_api",
+   "type": "Shape",
+   "x": 665.0,
+   "y": 280.0,
+   "width": 180.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "api",
+   "type": "Shape",
+   "x": 935.0,
+   "y": 280.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_3"
+  },
+  {
+   "id": "group_4",
+   "type": "Group",
+   "x": 1100.0,
+   "y": 80.0,
+   "width": 440.0,
+   "height": 265.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "svc_pay",
+   "type": "Shape",
+   "x": 1125.0,
+   "y": 140.0,
+   "width": 180.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "pay",
+   "type": "Shape",
+   "x": 1395.0,
+   "y": 140.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "policy",
+   "type": "Shape",
+   "x": 1125.0,
+   "y": 260.0,
+   "width": 180.0,
+   "height": 60.0,
+   "parent": "group_4"
+  },
+  {
+   "id": "group_5",
+   "type": "Group",
+   "x": 1100.0,
+   "y": 370.0,
+   "width": 440.0,
+   "height": 145.0,
+   "parent": "group_1"
+  },
+  {
+   "id": "svc_db",
+   "type": "Shape",
+   "x": 1125.0,
+   "y": 430.0,
+   "width": 180.0,
+   "height": 60.0,
+   "parent": "group_5"
+  },
+  {
+   "id": "db",
+   "type": "Shape",
+   "x": 1395.0,
+   "y": 430.0,
+   "width": 120.0,
+   "height": 60.0,
+   "parent": "group_5"
+  }
+ ],
+ "edges": [
+  {
+   "source": "internet",
+   "target": "dns",
+   "label": "resolve",
+   "kind": "polyline",
+   "points": [
+    [
+     100.0,
+     170.0
+    ],
+    [
+     100.0,
+     120.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "internet",
+   "target": "lb",
+   "label": "HTTPS 443",
+   "kind": "polyline",
+   "points": [
+    [
+     100.0,
+     230.0
+    ],
+    [
+     100.0,
+     280.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "lb",
+   "target": "ctrl",
+   "label": "forward",
+   "kind": "polyline",
+   "points": [
+    [
+     160.0,
+     310.0
+    ],
+    [
+     325.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ctrl",
+   "target": "svc_web",
+   "label": "host shop.example.com, path /",
+   "kind": "polyline",
+   "points": [
+    [
+     505.0,
+     310.0
+    ],
+    [
+     585.0,
+     310.0
+    ],
+    [
+     585.0,
+     170.0
+    ],
+    [
+     665.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "ctrl",
+   "target": "svc_api",
+   "label": "path /api",
+   "kind": "polyline",
+   "points": [
+    [
+     505.0,
+     310.0
+    ],
+    [
+     665.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "svc_web",
+   "target": "web",
+   "label": "selector app=web",
+   "kind": "polyline",
+   "points": [
+    [
+     845.0,
+     170.0
+    ],
+    [
+     935.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "svc_api",
+   "target": "api",
+   "label": "selector app=api",
+   "kind": "polyline",
+   "points": [
+    [
+     845.0,
+     310.0
+    ],
+    [
+     935.0,
+     310.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "api",
+   "target": "svc_pay",
+   "label": "payments.svc.cluster.local",
+   "kind": "polyline",
+   "points": [
+    [
+     1055.0,
+     310.0
+    ],
+    [
+     1090.0,
+     310.0
+    ],
+    [
+     1090.0,
+     170.0
+    ],
+    [
+     1125.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "svc_pay",
+   "target": "pay",
+   "label": "selector app=payments",
+   "kind": "polyline",
+   "points": [
+    [
+     1305.0,
+     170.0
+    ],
+    [
+     1395.0,
+     170.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "api",
+   "target": "svc_db",
+   "label": "db.data.svc.cluster.local",
+   "kind": "polyline",
+   "points": [
+    [
+     995.0,
+     340.0
+    ],
+    [
+     995.0,
+     460.0
+    ],
+    [
+     1125.0,
+     460.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "svc_db",
+   "target": "db",
+   "label": "pod DNS",
+   "kind": "polyline",
+   "points": [
+    [
+     1305.0,
+     460.0
+    ],
+    [
+     1395.0,
+     460.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}

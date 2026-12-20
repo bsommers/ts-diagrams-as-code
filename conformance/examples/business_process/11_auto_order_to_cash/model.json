@@ -1,0 +1,192 @@
+{
+ "title": "Auto-Laid-Out Order to Cash",
+ "theme": "pastel_light",
+ "canvas": {
+  "width": 1097.0,
+  "height": 320.0
+ },
+ "elements": [
+  {
+   "id": "shape_1",
+   "type": "Shape",
+   "x": 60.0,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_2",
+   "type": "Shape",
+   "x": 271.69921875,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_3",
+   "type": "Shape",
+   "x": 483.3984375,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_4",
+   "type": "Shape",
+   "x": 695.09765625,
+   "y": 130.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_5",
+   "type": "Shape",
+   "x": 906.796875,
+   "y": 80.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  },
+  {
+   "id": "shape_6",
+   "type": "Shape",
+   "x": 906.796875,
+   "y": 180.0,
+   "width": 130.0,
+   "height": 60.0,
+   "parent": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "shape_1",
+   "target": "shape_2",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     190.0,
+     160.0
+    ],
+    [
+     271.69921875,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_3",
+   "label": "approved",
+   "kind": "polyline",
+   "points": [
+    [
+     401.69921875,
+     160.0
+    ],
+    [
+     483.3984375,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_2",
+   "target": "shape_6",
+   "label": "rejected",
+   "kind": "polyline",
+   "points": [
+    [
+     401.69921875,
+     160.0
+    ],
+    [
+     468.3984375,
+     160.0
+    ],
+    [
+     468.3984375,
+     210.0
+    ],
+    [
+     906.796875,
+     210.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_3",
+   "target": "shape_4",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     613.3984375,
+     160.0
+    ],
+    [
+     695.09765625,
+     160.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_5",
+   "label": "",
+   "kind": "polyline",
+   "points": [
+    [
+     825.09765625,
+     160.0
+    ],
+    [
+     865.947265625,
+     160.0
+    ],
+    [
+     865.947265625,
+     110.0
+    ],
+    [
+     906.796875,
+     110.0
+    ]
+   ],
+   "corner_radius": 0.0
+  },
+  {
+   "source": "shape_4",
+   "target": "shape_6",
+   "label": "overdue",
+   "kind": "polyline",
+   "points": [
+    [
+     825.09765625,
+     160.0
+    ],
+    [
+     865.947265625,
+     160.0
+    ],
+    [
+     865.947265625,
+     210.0
+    ],
+    [
+     906.796875,
+     210.0
+    ]
+   ],
+   "corner_radius": 0.0
+  }
+ ]
+}
