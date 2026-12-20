@@ -1,0 +1,3366 @@
+{
+ "themes": {
+  "registry": [
+   [
+    "iiot_dark_gold",
+    {
+     "name": "iiot_dark_gold",
+     "background": "#000000",
+     "group_bg": "#1A1A1E",
+     "group_stroke": "#2E2E36",
+     "node_fill": "#24242A",
+     "node_stroke": "#FFC000",
+     "accent": "#FFC000",
+     "text": "#FFFFFF",
+     "subtext": "#A0A0AA",
+     "edge_color": "#FFC000",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#FFC000",
+     "text_color": "#FFFFFF",
+     "subtext_color": "#A0A0AA"
+    }
+   ],
+   [
+    "iiot_light",
+    {
+     "name": "iiot_light",
+     "background": "#FFFFFF",
+     "group_bg": "#F4F4F6",
+     "group_stroke": "#E0E0E6",
+     "node_fill": "#FFFFFF",
+     "node_stroke": "#0066CC",
+     "accent": "#0066CC",
+     "text": "#111111",
+     "subtext": "#666666",
+     "edge_color": "#0066CC",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#0066CC",
+     "text_color": "#111111",
+     "subtext_color": "#666666"
+    }
+   ],
+   [
+    "paper",
+    {
+     "name": "paper",
+     "background": "#FFFFFF",
+     "group_bg": "#FFFFFF",
+     "group_stroke": "#000000",
+     "node_fill": "#FFFFFF",
+     "node_stroke": "#000000",
+     "accent": "#000000",
+     "text": "#000000",
+     "subtext": "#333333",
+     "edge_color": "#000000",
+     "font_family": "Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif",
+     "node_stroke_width": 1.0,
+     "node_radius": 0.0,
+     "group_stroke_width": 1.0,
+     "group_radius": 0.0,
+     "group_dash": "6,4",
+     "edge_width": 1.0,
+     "shadow": false,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#000000",
+     "text_color": "#000000",
+     "subtext_color": "#333333"
+    }
+   ],
+   [
+    "blueprint",
+    {
+     "name": "blueprint",
+     "background": "#0B1E36",
+     "group_bg": "#0E2A4D",
+     "group_stroke": "#1D4573",
+     "node_fill": "#133663",
+     "node_stroke": "#4DA6FF",
+     "accent": "#00D2FF",
+     "text": "#FFFFFF",
+     "subtext": "#8CB9E5",
+     "edge_color": "#00D2FF",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#00D2FF",
+     "text_color": "#FFFFFF",
+     "subtext_color": "#8CB9E5"
+    }
+   ],
+   [
+    "cyber_slate",
+    {
+     "name": "cyber_slate",
+     "background": "#181B20",
+     "group_bg": "#22262E",
+     "group_stroke": "#363C48",
+     "node_fill": "#2B313B",
+     "node_stroke": "#00E5A3",
+     "accent": "#00E5A3",
+     "text": "#F0F3F6",
+     "subtext": "#94A3B8",
+     "edge_color": "#00E5A3",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#00E5A3",
+     "text_color": "#F0F3F6",
+     "subtext_color": "#94A3B8"
+    }
+   ],
+   [
+    "nord",
+    {
+     "name": "nord",
+     "background": "#2E3440",
+     "group_bg": "#3B4252",
+     "group_stroke": "#4C566A",
+     "node_fill": "#434C5E",
+     "node_stroke": "#88C0D0",
+     "accent": "#88C0D0",
+     "text": "#ECEFF4",
+     "subtext": "#D8DEE9",
+     "edge_color": "#81A1C1",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#88C0D0",
+     "text_color": "#ECEFF4",
+     "subtext_color": "#D8DEE9"
+    }
+   ],
+   [
+    "emerald",
+    {
+     "name": "emerald",
+     "background": "#0B1713",
+     "group_bg": "#11241E",
+     "group_stroke": "#1D3D32",
+     "node_fill": "#163028",
+     "node_stroke": "#10B981",
+     "accent": "#10B981",
+     "text": "#ECFDF5",
+     "subtext": "#6EE7B7",
+     "edge_color": "#10B981",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#10B981",
+     "text_color": "#ECFDF5",
+     "subtext_color": "#6EE7B7"
+    }
+   ],
+   [
+    "crimson",
+    {
+     "name": "crimson",
+     "background": "#1A0F14",
+     "group_bg": "#26171E",
+     "group_stroke": "#3F2432",
+     "node_fill": "#331E29",
+     "node_stroke": "#F43F5E",
+     "accent": "#F43F5E",
+     "text": "#FFF1F2",
+     "subtext": "#FDA4AF",
+     "edge_color": "#FB7185",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#F43F5E",
+     "text_color": "#FFF1F2",
+     "subtext_color": "#FDA4AF"
+    }
+   ],
+   [
+    "monochrome",
+    {
+     "name": "monochrome",
+     "background": "#FAFAFA",
+     "group_bg": "#F4F4F5",
+     "group_stroke": "#E4E4E7",
+     "node_fill": "#FFFFFF",
+     "node_stroke": "#18181B",
+     "accent": "#18181B",
+     "text": "#09090B",
+     "subtext": "#71717A",
+     "edge_color": "#27272A",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#18181B",
+     "text_color": "#09090B",
+     "subtext_color": "#71717A"
+    }
+   ],
+   [
+    "solarized_light",
+    {
+     "name": "solarized_light",
+     "background": "#FDF6E3",
+     "group_bg": "#EEE8D5",
+     "group_stroke": "#93A1A1",
+     "node_fill": "#FFFFFF",
+     "node_stroke": "#268BD2",
+     "accent": "#268BD2",
+     "text": "#073642",
+     "subtext": "#586E75",
+     "edge_color": "#268BD2",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#268BD2",
+     "text_color": "#073642",
+     "subtext_color": "#586E75"
+    }
+   ],
+   [
+    "pastel_light",
+    {
+     "name": "pastel_light",
+     "background": "#EFF1F5",
+     "group_bg": "#E6E9EF",
+     "group_stroke": "#CCD0DA",
+     "node_fill": "#FFFFFF",
+     "node_stroke": "#7287FD",
+     "accent": "#7287FD",
+     "text": "#4C4F69",
+     "subtext": "#6C6F85",
+     "edge_color": "#1E66F5",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#7287FD",
+     "text_color": "#4C4F69",
+     "subtext_color": "#6C6F85"
+    }
+   ],
+   [
+    "dracula",
+    {
+     "name": "dracula",
+     "background": "#282A36",
+     "group_bg": "#343746",
+     "group_stroke": "#44475A",
+     "node_fill": "#383A59",
+     "node_stroke": "#BD93F9",
+     "accent": "#FF79C6",
+     "text": "#F8F8F2",
+     "subtext": "#6272A4",
+     "edge_color": "#BD93F9",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#FF79C6",
+     "text_color": "#F8F8F2",
+     "subtext_color": "#6272A4"
+    }
+   ],
+   [
+    "synthwave",
+    {
+     "name": "synthwave",
+     "background": "#1A1B26",
+     "group_bg": "#24283B",
+     "group_stroke": "#414868",
+     "node_fill": "#292E42",
+     "node_stroke": "#BB9AF7",
+     "accent": "#7DCFFF",
+     "text": "#C0CAF5",
+     "subtext": "#7AA2F7",
+     "edge_color": "#F7768E",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#7DCFFF",
+     "text_color": "#C0CAF5",
+     "subtext_color": "#7AA2F7"
+    }
+   ],
+   [
+    "high_contrast",
+    {
+     "name": "high_contrast",
+     "background": "#000000",
+     "group_bg": "#121212",
+     "group_stroke": "#FFFFFF",
+     "node_fill": "#000000",
+     "node_stroke": "#FFFF00",
+     "accent": "#FFFF00",
+     "text": "#FFFFFF",
+     "subtext": "#E0E0E0",
+     "edge_color": "#FFFF00",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#FFFF00",
+     "text_color": "#FFFFFF",
+     "subtext_color": "#E0E0E0"
+    }
+   ],
+   [
+    "dark",
+    {
+     "name": "iiot_dark_gold",
+     "background": "#000000",
+     "group_bg": "#1A1A1E",
+     "group_stroke": "#2E2E36",
+     "node_fill": "#24242A",
+     "node_stroke": "#FFC000",
+     "accent": "#FFC000",
+     "text": "#FFFFFF",
+     "subtext": "#A0A0AA",
+     "edge_color": "#FFC000",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#FFC000",
+     "text_color": "#FFFFFF",
+     "subtext_color": "#A0A0AA"
+    }
+   ],
+   [
+    "light",
+    {
+     "name": "iiot_light",
+     "background": "#FFFFFF",
+     "group_bg": "#F4F4F6",
+     "group_stroke": "#E0E0E6",
+     "node_fill": "#FFFFFF",
+     "node_stroke": "#0066CC",
+     "accent": "#0066CC",
+     "text": "#111111",
+     "subtext": "#666666",
+     "edge_color": "#0066CC",
+     "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+     "node_stroke_width": 2.0,
+     "node_radius": 6.0,
+     "group_stroke_width": 1.5,
+     "group_radius": 8.0,
+     "group_dash": "",
+     "edge_width": 2.0,
+     "shadow": true,
+     "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+     "accent_gold": "#0066CC",
+     "text_color": "#111111",
+     "subtext_color": "#666666"
+    }
+   ]
+  ],
+  "list": [
+   "blueprint",
+   "crimson",
+   "cyber_slate",
+   "dracula",
+   "emerald",
+   "high_contrast",
+   "iiot_dark_gold",
+   "iiot_light",
+   "monochrome",
+   "nord",
+   "paper",
+   "pastel_light",
+   "solarized_light",
+   "synthwave"
+  ],
+  "light": [
+   "iiot_light",
+   "monochrome",
+   "paper",
+   "pastel_light",
+   "solarized_light"
+  ],
+  "dark": [
+   "blueprint",
+   "crimson",
+   "cyber_slate",
+   "dracula",
+   "emerald",
+   "high_contrast",
+   "iiot_dark_gold",
+   "nord",
+   "synthwave"
+  ],
+  "get": {
+   "dark": {
+    "name": "iiot_dark_gold",
+    "background": "#000000",
+    "group_bg": "#1A1A1E",
+    "group_stroke": "#2E2E36",
+    "node_fill": "#24242A",
+    "node_stroke": "#FFC000",
+    "accent": "#FFC000",
+    "text": "#FFFFFF",
+    "subtext": "#A0A0AA",
+    "edge_color": "#FFC000",
+    "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "node_stroke_width": 2.0,
+    "node_radius": 6.0,
+    "group_stroke_width": 1.5,
+    "group_radius": 8.0,
+    "group_dash": "",
+    "edge_width": 2.0,
+    "shadow": true,
+    "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+    "accent_gold": "#FFC000",
+    "text_color": "#FFFFFF",
+    "subtext_color": "#A0A0AA"
+   },
+   "light": {
+    "name": "iiot_light",
+    "background": "#FFFFFF",
+    "group_bg": "#F4F4F6",
+    "group_stroke": "#E0E0E6",
+    "node_fill": "#FFFFFF",
+    "node_stroke": "#0066CC",
+    "accent": "#0066CC",
+    "text": "#111111",
+    "subtext": "#666666",
+    "edge_color": "#0066CC",
+    "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "node_stroke_width": 2.0,
+    "node_radius": 6.0,
+    "group_stroke_width": 1.5,
+    "group_radius": 8.0,
+    "group_dash": "",
+    "edge_width": 2.0,
+    "shadow": true,
+    "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+    "accent_gold": "#0066CC",
+    "text_color": "#111111",
+    "subtext_color": "#666666"
+   },
+   "nord": {
+    "name": "nord",
+    "background": "#2E3440",
+    "group_bg": "#3B4252",
+    "group_stroke": "#4C566A",
+    "node_fill": "#434C5E",
+    "node_stroke": "#88C0D0",
+    "accent": "#88C0D0",
+    "text": "#ECEFF4",
+    "subtext": "#D8DEE9",
+    "edge_color": "#81A1C1",
+    "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "node_stroke_width": 2.0,
+    "node_radius": 6.0,
+    "group_stroke_width": 1.5,
+    "group_radius": 8.0,
+    "group_dash": "",
+    "edge_width": 2.0,
+    "shadow": true,
+    "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+    "accent_gold": "#88C0D0",
+    "text_color": "#ECEFF4",
+    "subtext_color": "#D8DEE9"
+   },
+   " Nord ": {
+    "name": "nord",
+    "background": "#2E3440",
+    "group_bg": "#3B4252",
+    "group_stroke": "#4C566A",
+    "node_fill": "#434C5E",
+    "node_stroke": "#88C0D0",
+    "accent": "#88C0D0",
+    "text": "#ECEFF4",
+    "subtext": "#D8DEE9",
+    "edge_color": "#81A1C1",
+    "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "node_stroke_width": 2.0,
+    "node_radius": 6.0,
+    "group_stroke_width": 1.5,
+    "group_radius": 8.0,
+    "group_dash": "",
+    "edge_width": 2.0,
+    "shadow": true,
+    "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+    "accent_gold": "#88C0D0",
+    "text_color": "#ECEFF4",
+    "subtext_color": "#D8DEE9"
+   },
+   "PAPER": {
+    "name": "paper",
+    "background": "#FFFFFF",
+    "group_bg": "#FFFFFF",
+    "group_stroke": "#000000",
+    "node_fill": "#FFFFFF",
+    "node_stroke": "#000000",
+    "accent": "#000000",
+    "text": "#000000",
+    "subtext": "#333333",
+    "edge_color": "#000000",
+    "font_family": "Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif",
+    "node_stroke_width": 1.0,
+    "node_radius": 0.0,
+    "group_stroke_width": 1.0,
+    "group_radius": 0.0,
+    "group_dash": "6,4",
+    "edge_width": 1.0,
+    "shadow": false,
+    "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+    "accent_gold": "#000000",
+    "text_color": "#000000",
+    "subtext_color": "#333333"
+   },
+   "missing": {
+    "name": "iiot_dark_gold",
+    "background": "#000000",
+    "group_bg": "#1A1A1E",
+    "group_stroke": "#2E2E36",
+    "node_fill": "#24242A",
+    "node_stroke": "#FFC000",
+    "accent": "#FFC000",
+    "text": "#FFFFFF",
+    "subtext": "#A0A0AA",
+    "edge_color": "#FFC000",
+    "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "node_stroke_width": 2.0,
+    "node_radius": 6.0,
+    "group_stroke_width": 1.5,
+    "group_radius": 8.0,
+    "group_dash": "",
+    "edge_width": 2.0,
+    "shadow": true,
+    "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+    "accent_gold": "#FFC000",
+    "text_color": "#FFFFFF",
+    "subtext_color": "#A0A0AA"
+   },
+   "": {
+    "name": "iiot_dark_gold",
+    "background": "#000000",
+    "group_bg": "#1A1A1E",
+    "group_stroke": "#2E2E36",
+    "node_fill": "#24242A",
+    "node_stroke": "#FFC000",
+    "accent": "#FFC000",
+    "text": "#FFFFFF",
+    "subtext": "#A0A0AA",
+    "edge_color": "#FFC000",
+    "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "node_stroke_width": 2.0,
+    "node_radius": 6.0,
+    "group_stroke_width": 1.5,
+    "group_radius": 8.0,
+    "group_dash": "",
+    "edge_width": 2.0,
+    "shadow": true,
+    "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+    "accent_gold": "#FFC000",
+    "text_color": "#FFFFFF",
+    "subtext_color": "#A0A0AA"
+   },
+   "iiot_dark_gold": {
+    "name": "iiot_dark_gold",
+    "background": "#000000",
+    "group_bg": "#1A1A1E",
+    "group_stroke": "#2E2E36",
+    "node_fill": "#24242A",
+    "node_stroke": "#FFC000",
+    "accent": "#FFC000",
+    "text": "#FFFFFF",
+    "subtext": "#A0A0AA",
+    "edge_color": "#FFC000",
+    "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "node_stroke_width": 2.0,
+    "node_radius": 6.0,
+    "group_stroke_width": 1.5,
+    "group_radius": 8.0,
+    "group_dash": "",
+    "edge_width": 2.0,
+    "shadow": true,
+    "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+    "accent_gold": "#FFC000",
+    "text_color": "#FFFFFF",
+    "subtext_color": "#A0A0AA"
+   }
+  },
+  "get_default": {
+   "name": "iiot_dark_gold",
+   "background": "#000000",
+   "group_bg": "#1A1A1E",
+   "group_stroke": "#2E2E36",
+   "node_fill": "#24242A",
+   "node_stroke": "#FFC000",
+   "accent": "#FFC000",
+   "text": "#FFFFFF",
+   "subtext": "#A0A0AA",
+   "edge_color": "#FFC000",
+   "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+   "node_stroke_width": 2.0,
+   "node_radius": 6.0,
+   "group_stroke_width": 1.5,
+   "group_radius": 8.0,
+   "group_dash": "",
+   "edge_width": 2.0,
+   "shadow": true,
+   "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+   "accent_gold": "#FFC000",
+   "text_color": "#FFFFFF",
+   "subtext_color": "#A0A0AA"
+  },
+  "get_errors": [
+   {
+    "error": "TypeError",
+    "message": "Theme name must be a str or Theme instance, got int"
+   },
+   {
+    "error": "TypeError",
+    "message": "Theme name must be a str or Theme instance, got NoneType"
+   }
+  ],
+  "steps": [
+   {
+    "label": "create plain",
+    "result": {
+     "ok": {
+      "name": "Mine",
+      "background": "#000000",
+      "group_bg": "#1A1A1E",
+      "group_stroke": "#2E2E36",
+      "node_fill": "#24242A",
+      "node_stroke": "#FFC000",
+      "accent": "#FFC000",
+      "text": "#FFFFFF",
+      "subtext": "#A0A0AA",
+      "edge_color": "#FFC000",
+      "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "node_stroke_width": 2.0,
+      "node_radius": 6.0,
+      "group_stroke_width": 1.5,
+      "group_radius": 8.0,
+      "group_dash": "",
+      "edge_width": 2.0,
+      "shadow": true,
+      "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+      "accent_gold": "#FFC000",
+      "text_color": "#FFFFFF",
+      "subtext_color": "#A0A0AA"
+     }
+    },
+    "list": [
+     "Mine",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "nord",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "nord",
+     "synthwave"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine"
+    ]
+   },
+   {
+    "label": "create base nord",
+    "result": {
+     "ok": {
+      "name": "n2",
+      "background": "#2E3440",
+      "group_bg": "#3B4252",
+      "group_stroke": "#4C566A",
+      "node_fill": "#434C5E",
+      "node_stroke": "#88C0D0",
+      "accent": "#ff0000",
+      "text": "#ECEFF4",
+      "subtext": "#D8DEE9",
+      "edge_color": "#81A1C1",
+      "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "node_stroke_width": 2.0,
+      "node_radius": 6.0,
+      "group_stroke_width": 1.5,
+      "group_radius": 8.0,
+      "group_dash": "",
+      "edge_width": 2.0,
+      "shadow": true,
+      "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+      "accent_gold": "#ff0000",
+      "text_color": "#ECEFF4",
+      "subtext_color": "#D8DEE9"
+     }
+    },
+    "list": [
+     "Mine",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "synthwave"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2"
+    ]
+   },
+   {
+    "label": "create base theme",
+    "result": {
+     "ok": {
+      "name": "p2",
+      "background": "#FFFFFF",
+      "group_bg": "#FFFFFF",
+      "group_stroke": "#000000",
+      "node_fill": "#FFFFFF",
+      "node_stroke": "#000000",
+      "accent": "#000000",
+      "text": "#111",
+      "subtext": "#333333",
+      "edge_color": "#000000",
+      "font_family": "Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif",
+      "node_stroke_width": 2.0,
+      "node_radius": 6.0,
+      "group_stroke_width": 1.5,
+      "group_radius": 8.0,
+      "group_dash": "",
+      "edge_width": 2.0,
+      "shadow": true,
+      "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+      "accent_gold": "#000000",
+      "text_color": "#111",
+      "subtext_color": "#333333"
+     }
+    },
+    "list": [
+     "Mine",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2"
+    ]
+   },
+   {
+    "label": "create overrides all",
+    "result": {
+     "ok": {
+      "name": "big",
+      "background": "#000000",
+      "group_bg": "#1A1A1E",
+      "group_stroke": "#2E2E36",
+      "node_fill": "#24242A",
+      "node_stroke": "#FFC000",
+      "accent": "#FFC000",
+      "text": "#FFFFFF",
+      "subtext": "#A0A0AA",
+      "edge_color": "#FFC000",
+      "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "node_stroke_width": 3.5,
+      "node_radius": 0.0,
+      "group_stroke_width": 2.0,
+      "group_radius": 1.0,
+      "group_dash": "2,2",
+      "edge_width": 0.5,
+      "shadow": false,
+      "serif_family": "serif",
+      "accent_gold": "#FFC000",
+      "text_color": "#FFFFFF",
+      "subtext_color": "#A0A0AA"
+     }
+    },
+    "list": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big"
+    ]
+   },
+   {
+    "label": "create missing base",
+    "result": {
+     "ok": {
+      "name": "zz",
+      "background": "#000000",
+      "group_bg": "#1A1A1E",
+      "group_stroke": "#2E2E36",
+      "node_fill": "#24242A",
+      "node_stroke": "#FFC000",
+      "accent": "#FFC000",
+      "text": "#FFFFFF",
+      "subtext": "#A0A0AA",
+      "edge_color": "#FFC000",
+      "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "node_stroke_width": 2.0,
+      "node_radius": 6.0,
+      "group_stroke_width": 1.5,
+      "group_radius": 8.0,
+      "group_dash": "",
+      "edge_width": 2.0,
+      "shadow": true,
+      "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+      "accent_gold": "#FFC000",
+      "text_color": "#FFFFFF",
+      "subtext_color": "#A0A0AA"
+     }
+    },
+    "list": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz"
+    ]
+   },
+   {
+    "label": "create bad override",
+    "result": {
+     "error": "TypeError",
+     "message": "Theme.__init__() got an unexpected keyword argument 'bogus'"
+    },
+    "list": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz"
+    ]
+   },
+   {
+    "label": "create empty name",
+    "result": {
+     "error": "ValueError",
+     "message": "Theme name must be a non-empty string"
+    },
+    "list": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz"
+    ]
+   },
+   {
+    "label": "create blank name",
+    "result": {
+     "error": "ValueError",
+     "message": "Theme name must be a non-empty string"
+    },
+    "list": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz"
+    ]
+   },
+   {
+    "label": "create override name",
+    "result": {
+     "error": "TypeError",
+     "message": "create_theme() got multiple values for argument 'name'"
+    },
+    "list": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz"
+    ]
+   },
+   {
+    "label": "register bad type",
+    "result": {
+     "error": "TypeError",
+     "message": "Expected Theme instance, got str"
+    },
+    "list": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz"
+    ]
+   },
+   {
+    "label": "register replace builtin",
+    "result": {
+     "ok": null
+    },
+    "list": [
+     "Mine",
+     "Nord",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "Nord",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz",
+     "Nord"
+    ]
+   },
+   {
+    "label": "get after register",
+    "result": {
+     "ok": {
+      "name": "Nord",
+      "background": "#1",
+      "group_bg": "#2",
+      "group_stroke": "#3",
+      "node_fill": "#4",
+      "node_stroke": "#5",
+      "accent": "#6",
+      "text": "#7",
+      "subtext": "#8",
+      "edge_color": "#9",
+      "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "node_stroke_width": 2.0,
+      "node_radius": 6.0,
+      "group_stroke_width": 1.5,
+      "group_radius": 8.0,
+      "group_dash": "",
+      "edge_width": 2.0,
+      "shadow": true,
+      "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+      "accent_gold": "#6",
+      "text_color": "#7",
+      "subtext_color": "#8"
+     }
+    },
+    "list": [
+     "Mine",
+     "Nord",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "Nord",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz",
+     "Nord"
+    ]
+   },
+   {
+    "label": "get Nord upper",
+    "result": {
+     "ok": {
+      "name": "Nord",
+      "background": "#1",
+      "group_bg": "#2",
+      "group_stroke": "#3",
+      "node_fill": "#4",
+      "node_stroke": "#5",
+      "accent": "#6",
+      "text": "#7",
+      "subtext": "#8",
+      "edge_color": "#9",
+      "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "node_stroke_width": 2.0,
+      "node_radius": 6.0,
+      "group_stroke_width": 1.5,
+      "group_radius": 8.0,
+      "group_dash": "",
+      "edge_width": 2.0,
+      "shadow": true,
+      "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+      "accent_gold": "#6",
+      "text_color": "#7",
+      "subtext_color": "#8"
+     }
+    },
+    "list": [
+     "Mine",
+     "Nord",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "Nord",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz",
+     "Nord"
+    ]
+   },
+   {
+    "label": "get Mine",
+    "result": {
+     "ok": {
+      "name": "Mine",
+      "background": "#000000",
+      "group_bg": "#1A1A1E",
+      "group_stroke": "#2E2E36",
+      "node_fill": "#24242A",
+      "node_stroke": "#FFC000",
+      "accent": "#FFC000",
+      "text": "#FFFFFF",
+      "subtext": "#A0A0AA",
+      "edge_color": "#FFC000",
+      "font_family": "Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "node_stroke_width": 2.0,
+      "node_radius": 6.0,
+      "group_stroke_width": 1.5,
+      "group_radius": 8.0,
+      "group_dash": "",
+      "edge_width": 2.0,
+      "shadow": true,
+      "serif_family": "'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif",
+      "accent_gold": "#FFC000",
+      "text_color": "#FFFFFF",
+      "subtext_color": "#A0A0AA"
+     }
+    },
+    "list": [
+     "Mine",
+     "Nord",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "mine",
+     "monochrome",
+     "n2",
+     "nord",
+     "p2",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave",
+     "zz"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "Mine",
+     "Nord",
+     "big",
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "mine",
+     "n2",
+     "nord",
+     "p2",
+     "synthwave",
+     "zz"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light",
+     "mine",
+     "Mine",
+     "n2",
+     "p2",
+     "big",
+     "zz",
+     "Nord"
+    ]
+   },
+   {
+    "label": "after reset",
+    "result": {
+     "ok": [
+      "blueprint",
+      "crimson",
+      "cyber_slate",
+      "dracula",
+      "emerald",
+      "high_contrast",
+      "iiot_dark_gold",
+      "iiot_light",
+      "monochrome",
+      "nord",
+      "paper",
+      "pastel_light",
+      "solarized_light",
+      "synthwave"
+     ]
+    },
+    "list": [
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "iiot_light",
+     "monochrome",
+     "nord",
+     "paper",
+     "pastel_light",
+     "solarized_light",
+     "synthwave"
+    ],
+    "light": [
+     "iiot_light",
+     "monochrome",
+     "paper",
+     "pastel_light",
+     "solarized_light"
+    ],
+    "dark": [
+     "blueprint",
+     "crimson",
+     "cyber_slate",
+     "dracula",
+     "emerald",
+     "high_contrast",
+     "iiot_dark_gold",
+     "nord",
+     "synthwave"
+    ],
+    "keys": [
+     "iiot_dark_gold",
+     "iiot_light",
+     "paper",
+     "blueprint",
+     "cyber_slate",
+     "nord",
+     "emerald",
+     "crimson",
+     "monochrome",
+     "solarized_light",
+     "pastel_light",
+     "dracula",
+     "synthwave",
+     "high_contrast",
+     "dark",
+     "light"
+    ]
+   }
+  ]
+ },
+ "styles": {
+  "style_default": {
+   "fill": null,
+   "stroke": null,
+   "stroke_width": null,
+   "radius": null,
+   "dash": null,
+   "shadow": null,
+   "text_color": null,
+   "font_size": null,
+   "opacity": null,
+   "fill_opacity": null,
+   "double": null
+  },
+  "style_ctor": [
+   {
+    "in": {},
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": null,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "in": {
+     "fill": "#fff"
+    },
+    "out": {
+     "ok": {
+      "fill": "#fff",
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": null,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "in": {
+     "stroke_width": 0
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": 0,
+      "radius": null,
+      "dash": null,
+      "shadow": null,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "in": {
+     "stroke_width": 1.5,
+     "radius": 0.0,
+     "double": 2.0
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": 1.5,
+      "radius": 0.0,
+      "dash": null,
+      "shadow": null,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": 2.0
+     }
+    }
+   },
+   {
+    "in": {
+     "opacity": 0.5,
+     "fill_opacity": 1.0
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": null,
+      "text_color": null,
+      "font_size": null,
+      "opacity": 0.5,
+      "fill_opacity": 1.0,
+      "double": null
+     }
+    }
+   },
+   {
+    "in": {
+     "opacity": 1.5
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "opacity must be between 0 and 1, got 1.5"
+    }
+   },
+   {
+    "in": {
+     "opacity": -0.1
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "opacity must be between 0 and 1, got -0.1"
+    }
+   },
+   {
+    "in": {
+     "fill_opacity": 2.0
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "fill_opacity must be between 0 and 1, got 2.0"
+    }
+   },
+   {
+    "in": {
+     "stroke_width": -1.0
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "stroke_width must be a finite number >= 0, got -1.0"
+    }
+   },
+   {
+    "in": {
+     "radius": -0.5
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "radius must be a finite number >= 0, got -0.5"
+    }
+   },
+   {
+    "in": {
+     "font_size": "inf"
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "font_size must be a finite number >= 0, got inf"
+    }
+   },
+   {
+    "in": {
+     "double": -3.0
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "double must be a finite number >= 0, got -3.0"
+    }
+   },
+   {
+    "in": {
+     "stroke_width": "nan"
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "stroke_width must be a finite number >= 0, got nan"
+    }
+   },
+   {
+    "in": {
+     "shadow": false,
+     "dash": "",
+     "text_color": "#000"
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": "",
+      "shadow": false,
+      "text_color": "#000",
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   }
+  ],
+  "merged": [
+   {
+    "a": {
+     "fill": "#a",
+     "stroke": "#b",
+     "stroke_width": 2.0,
+     "radius": 3.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    },
+    "b": {
+     "fill": "#c",
+     "stroke": null,
+     "stroke_width": null,
+     "radius": null,
+     "dash": "6,4",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": 0.25,
+     "fill_opacity": null,
+     "double": null
+    },
+    "out": {
+     "fill": "#c",
+     "stroke": "#b",
+     "stroke_width": 2.0,
+     "radius": 3.0,
+     "dash": "6,4",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": 0.25,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "a": {
+     "fill": "#a",
+     "stroke": "#b",
+     "stroke_width": 2.0,
+     "radius": 3.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    },
+    "b": null,
+    "out": {
+     "fill": "#a",
+     "stroke": "#b",
+     "stroke_width": 2.0,
+     "radius": 3.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "a": {
+     "fill": "#a",
+     "stroke": "#b",
+     "stroke_width": 2.0,
+     "radius": 3.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    },
+    "b": {
+     "fill": null,
+     "stroke": null,
+     "stroke_width": null,
+     "radius": null,
+     "dash": null,
+     "shadow": null,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    },
+    "out": {
+     "fill": "#a",
+     "stroke": "#b",
+     "stroke_width": 2.0,
+     "radius": 3.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   }
+  ],
+  "from_metadata": [
+   {
+    "meta": null,
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": null,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "meta": {},
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": null,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "meta": {
+     "fill": "#123",
+     "stroke": 5,
+     "text_color": "red",
+     "dash": "1,2"
+    },
+    "out": {
+     "ok": {
+      "fill": "#123",
+      "stroke": "5",
+      "stroke_width": null,
+      "radius": null,
+      "dash": "1,2",
+      "shadow": null,
+      "text_color": "red",
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "meta": {
+     "stroke_width": 3,
+     "radius": "4.5",
+     "font_size": 12,
+     "opacity": 0.5,
+     "fill_opacity": 0,
+     "double": 1
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": 3.0,
+      "radius": 4.5,
+      "dash": null,
+      "shadow": null,
+      "text_color": null,
+      "font_size": 12.0,
+      "opacity": 0.5,
+      "fill_opacity": 0.0,
+      "double": 1.0
+     }
+    }
+   },
+   {
+    "meta": {
+     "shadow": 0
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": false,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "meta": {
+     "shadow": 1
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": true,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "meta": {
+     "shadow": ""
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": false,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "meta": {
+     "shadow": "no"
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": true,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "meta": {
+     "fill": null,
+     "stroke_width": null
+    },
+    "out": {
+     "ok": {
+      "fill": null,
+      "stroke": null,
+      "stroke_width": null,
+      "radius": null,
+      "dash": null,
+      "shadow": null,
+      "text_color": null,
+      "font_size": null,
+      "opacity": null,
+      "fill_opacity": null,
+      "double": null
+     }
+    }
+   },
+   {
+    "meta": {
+     "stroke_width": -2
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "stroke_width must be a finite number >= 0, got -2.0"
+    }
+   },
+   {
+    "meta": {
+     "opacity": 2
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "opacity must be between 0 and 1, got 2.0"
+    }
+   },
+   {
+    "meta": {
+     "stroke_width": "abc"
+    },
+    "out": {
+     "error": "ValueError",
+     "message": "could not convert string to float: 'abc'"
+    }
+   }
+  ],
+  "theme_node_style": {
+   "iiot_dark_gold": {
+    "fill": "#24242A",
+    "stroke": "#FFC000",
+    "stroke_width": 2.0,
+    "radius": 6.0,
+    "dash": "",
+    "shadow": true,
+    "text_color": null,
+    "font_size": null,
+    "opacity": null,
+    "fill_opacity": null,
+    "double": null
+   },
+   "paper": {
+    "fill": "#FFFFFF",
+    "stroke": "#000000",
+    "stroke_width": 1.0,
+    "radius": 0.0,
+    "dash": "",
+    "shadow": false,
+    "text_color": null,
+    "font_size": null,
+    "opacity": null,
+    "fill_opacity": null,
+    "double": null
+   },
+   "nord": {
+    "fill": "#434C5E",
+    "stroke": "#88C0D0",
+    "stroke_width": 2.0,
+    "radius": 6.0,
+    "dash": "",
+    "shadow": true,
+    "text_color": null,
+    "font_size": null,
+    "opacity": null,
+    "fill_opacity": null,
+    "double": null
+   }
+  },
+  "theme_group_style": {
+   "iiot_dark_gold": {
+    "fill": "#1A1A1E",
+    "stroke": "#2E2E36",
+    "stroke_width": 1.5,
+    "radius": 8.0,
+    "dash": "",
+    "shadow": false,
+    "text_color": null,
+    "font_size": null,
+    "opacity": null,
+    "fill_opacity": null,
+    "double": null
+   },
+   "paper": {
+    "fill": "#FFFFFF",
+    "stroke": "#000000",
+    "stroke_width": 1.0,
+    "radius": 0.0,
+    "dash": "6,4",
+    "shadow": false,
+    "text_color": null,
+    "font_size": null,
+    "opacity": null,
+    "fill_opacity": null,
+    "double": null
+   },
+   "nord": {
+    "fill": "#3B4252",
+    "stroke": "#4C566A",
+    "stroke_width": 1.5,
+    "radius": 8.0,
+    "dash": "",
+    "shadow": false,
+    "text_color": null,
+    "font_size": null,
+    "opacity": null,
+    "fill_opacity": null,
+    "double": null
+   }
+  },
+  "resolve_node": [
+   {
+    "theme": "iiot_dark_gold",
+    "element": "outer",
+    "out": {
+     "fill": "#24242A",
+     "stroke": "#outer",
+     "stroke_width": 2.0,
+     "radius": 6.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "mid",
+    "out": {
+     "fill": "#meta",
+     "stroke": "#FFC000",
+     "stroke_width": 2.0,
+     "radius": 1.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "leaf",
+    "out": {
+     "fill": "#g2",
+     "stroke": "#leaf",
+     "stroke_width": 7.0,
+     "radius": 1.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": 0.5,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "bare",
+    "out": {
+     "fill": "#24242A",
+     "stroke": "#FFC000",
+     "stroke_width": 2.0,
+     "radius": 6.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "lone",
+    "out": {
+     "fill": "#24242A",
+     "stroke": "#FFC000",
+     "stroke_width": 2.0,
+     "radius": 6.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "cyc_leaf",
+    "out": {
+     "fill": "#ca",
+     "stroke": "#FFC000",
+     "stroke_width": 2.0,
+     "radius": 6.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "outer",
+    "out": {
+     "fill": "#FFFFFF",
+     "stroke": "#outer",
+     "stroke_width": 1.0,
+     "radius": 0.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "mid",
+    "out": {
+     "fill": "#meta",
+     "stroke": "#000000",
+     "stroke_width": 1.0,
+     "radius": 1.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "leaf",
+    "out": {
+     "fill": "#g2",
+     "stroke": "#leaf",
+     "stroke_width": 7.0,
+     "radius": 1.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": 0.5,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "bare",
+    "out": {
+     "fill": "#FFFFFF",
+     "stroke": "#000000",
+     "stroke_width": 1.0,
+     "radius": 0.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "lone",
+    "out": {
+     "fill": "#FFFFFF",
+     "stroke": "#000000",
+     "stroke_width": 1.0,
+     "radius": 0.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "cyc_leaf",
+    "out": {
+     "fill": "#ca",
+     "stroke": "#000000",
+     "stroke_width": 1.0,
+     "radius": 0.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "outer",
+    "out": {
+     "fill": "#434C5E",
+     "stroke": "#outer",
+     "stroke_width": 2.0,
+     "radius": 6.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "mid",
+    "out": {
+     "fill": "#meta",
+     "stroke": "#88C0D0",
+     "stroke_width": 2.0,
+     "radius": 1.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "leaf",
+    "out": {
+     "fill": "#g2",
+     "stroke": "#leaf",
+     "stroke_width": 7.0,
+     "radius": 1.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": 0.5,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "bare",
+    "out": {
+     "fill": "#434C5E",
+     "stroke": "#88C0D0",
+     "stroke_width": 2.0,
+     "radius": 6.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "lone",
+    "out": {
+     "fill": "#434C5E",
+     "stroke": "#88C0D0",
+     "stroke_width": 2.0,
+     "radius": 6.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "cyc_leaf",
+    "out": {
+     "fill": "#ca",
+     "stroke": "#88C0D0",
+     "stroke_width": 2.0,
+     "radius": 6.0,
+     "dash": "",
+     "shadow": true,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   }
+  ],
+  "resolve_group": [
+   {
+    "theme": "iiot_dark_gold",
+    "element": "outer",
+    "out": {
+     "fill": "#1A1A1E",
+     "stroke": "#outer",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "mid",
+    "out": {
+     "fill": "#meta",
+     "stroke": "#2E2E36",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "leaf",
+    "out": {
+     "fill": "#1A1A1E",
+     "stroke": "#leaf",
+     "stroke_width": 7.0,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": 0.5,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "bare",
+    "out": {
+     "fill": "#1A1A1E",
+     "stroke": "#2E2E36",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "lone",
+    "out": {
+     "fill": "#1A1A1E",
+     "stroke": "#2E2E36",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "iiot_dark_gold",
+    "element": "cyc_leaf",
+    "out": {
+     "fill": "#1A1A1E",
+     "stroke": "#2E2E36",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "outer",
+    "out": {
+     "fill": "#FFFFFF",
+     "stroke": "#outer",
+     "stroke_width": 1.0,
+     "radius": 0.0,
+     "dash": "6,4",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "mid",
+    "out": {
+     "fill": "#meta",
+     "stroke": "#000000",
+     "stroke_width": 1.0,
+     "radius": 0.0,
+     "dash": "6,4",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "leaf",
+    "out": {
+     "fill": "#FFFFFF",
+     "stroke": "#leaf",
+     "stroke_width": 7.0,
+     "radius": 0.0,
+     "dash": "6,4",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": 0.5,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "bare",
+    "out": {
+     "fill": "#FFFFFF",
+     "stroke": "#000000",
+     "stroke_width": 1.0,
+     "radius": 0.0,
+     "dash": "6,4",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "lone",
+    "out": {
+     "fill": "#FFFFFF",
+     "stroke": "#000000",
+     "stroke_width": 1.0,
+     "radius": 0.0,
+     "dash": "6,4",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "paper",
+    "element": "cyc_leaf",
+    "out": {
+     "fill": "#FFFFFF",
+     "stroke": "#000000",
+     "stroke_width": 1.0,
+     "radius": 0.0,
+     "dash": "6,4",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "outer",
+    "out": {
+     "fill": "#3B4252",
+     "stroke": "#outer",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "mid",
+    "out": {
+     "fill": "#meta",
+     "stroke": "#4C566A",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "leaf",
+    "out": {
+     "fill": "#3B4252",
+     "stroke": "#leaf",
+     "stroke_width": 7.0,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": 0.5,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "bare",
+    "out": {
+     "fill": "#3B4252",
+     "stroke": "#4C566A",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "lone",
+    "out": {
+     "fill": "#3B4252",
+     "stroke": "#4C566A",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   },
+   {
+    "theme": "nord",
+    "element": "cyc_leaf",
+    "out": {
+     "fill": "#3B4252",
+     "stroke": "#4C566A",
+     "stroke_width": 1.5,
+     "radius": 8.0,
+     "dash": "",
+     "shadow": false,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    }
+   }
+  ],
+  "elements": {
+   "outer": {
+    "parent": null,
+    "style": {
+     "fill": null,
+     "stroke": "#outer",
+     "stroke_width": null,
+     "radius": null,
+     "dash": null,
+     "shadow": null,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    },
+    "child_style": {
+     "fill": "#g1",
+     "stroke": null,
+     "stroke_width": null,
+     "radius": 1.0,
+     "dash": null,
+     "shadow": null,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    },
+    "metadata": {}
+   },
+   "mid": {
+    "parent": "outer",
+    "style": null,
+    "child_style": {
+     "fill": "#g2",
+     "stroke": null,
+     "stroke_width": 4.0,
+     "radius": null,
+     "dash": null,
+     "shadow": null,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    },
+    "metadata": {
+     "fill": "#meta"
+    }
+   },
+   "leaf": {
+    "parent": "mid",
+    "style": {
+     "fill": null,
+     "stroke": "#leaf",
+     "stroke_width": null,
+     "radius": null,
+     "dash": null,
+     "shadow": null,
+     "text_color": null,
+     "font_size": null,
+     "opacity": 0.5,
+     "fill_opacity": null,
+     "double": null
+    },
+    "metadata": {
+     "stroke_width": 7,
+     "shadow": 0
+    }
+   },
+   "bare": {},
+   "lone": {
+    "parent": null,
+    "style": null,
+    "metadata": null
+   },
+   "cyc_leaf": {
+    "parent": "cyc_a",
+    "style": null,
+    "metadata": null
+   },
+   "cyc_a": {
+    "parent": "cyc_b",
+    "child_style": {
+     "fill": "#ca",
+     "stroke": null,
+     "stroke_width": null,
+     "radius": null,
+     "dash": null,
+     "shadow": null,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    },
+    "style": null,
+    "metadata": null
+   },
+   "cyc_b": {
+    "parent": "cyc_a",
+    "child_style": {
+     "fill": "#cb",
+     "stroke": null,
+     "stroke_width": null,
+     "radius": null,
+     "dash": null,
+     "shadow": null,
+     "text_color": null,
+     "font_size": null,
+     "opacity": null,
+     "fill_opacity": null,
+     "double": null
+    },
+    "style": null,
+    "metadata": null
+   }
+  }
+ }
+}

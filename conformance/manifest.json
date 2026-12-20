@@ -15,6 +15,57 @@
   },
   "specs": {
    "cases": 3
+  },
+  "data_icons": {},
+  "data_theme": {},
+  "units_theme": {},
+  "data_text": {
+   "unidata_version": "15.1.0",
+   "glyphs": 423
+  },
+  "units_py_math": {
+   "sin": 20000,
+   "cos": 20000,
+   "tan": 20000,
+   "hypot": 22064,
+   "atan2": 22064,
+   "hypot3": 4000,
+   "exp": 20000,
+   "log": 20000,
+   "log10": 20000,
+   "log_base": 19749,
+   "erf": 20000,
+   "pow": 19999
+  },
+  "units_geometry": {
+   "point": 32,
+   "rect": 31,
+   "rect_expand_errors": 7,
+   "rect_touch": 5,
+   "anchor_errors": 2,
+   "unit_basis": 148,
+   "cubic": 38,
+   "quad": 27,
+   "routed_path": 165,
+   "routed_path_eq": 7,
+   "segment_enters": 918,
+   "to_px": 76,
+   "mm_pt": 50
+  },
+  "units_text": {
+   "math": 3258,
+   "layout": 1034,
+   "example_math": 867,
+   "example_marked": 986
+  },
+  "units_spec": {
+   "cases": 1005,
+   "by_group": {
+    "file": 28,
+    "py_tests": 81,
+    "generated": 896
+   },
+   "schema_matches_python_docs": true
   }
  }
 }
