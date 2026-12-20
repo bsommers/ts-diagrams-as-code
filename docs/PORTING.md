@@ -97,3 +97,20 @@ only that module (`--only units_<module>`), and commits the JSON with the port.
   every public function, including edge cases (zero, negative, empty, very large).
 - No `Math.hypot/sin/cos/atan2`, `toFixed` or raw float interpolation in the module.
 - The module's docstrings are carried over as TSDoc.
+
+## Open issues found while porting
+
+- **Int-valued numbers that users pass in.** Python prints `stroke_width=2` as `2`
+  and `2.0` as `2.0`. In TS both are `2`, which the port prints as a float (`2.0`).
+  Example scripts that pass Python ints where they reach output need an explicit
+  marker. Settle this before wave 5 (examples), for example with an `int(2)`
+  wrapper accepted by `Style` and the edge options.
+- **`pyMin`/`pyMax`** (Python `min`/`max`, where the first of equal values wins,
+  so `-0.0` survives) are defined privately in `geometry.ts`, `text/rich.ts` and
+  `text/math.ts`, and exported from `solids_mesh.ts`. Move them into
+  `py/format.ts` once wave 3 is done.
+- **glibc is not always correctly rounded.** `py/math.ts` is; the rare 1-ulp cases
+  are listed in `tests/py/math.test.ts` and can make an SVG number *near*
+  instead of exact.
+- **Python 3.13 "Did you mean" suffixes** on `TypeError` messages are not
+  reproduced; tests strip them.

@@ -1,5 +1,5 @@
 {
- "python": "3.13.18",
+ "python": "3.13.7",
  "diagrams_as_code": "0.24.0",
  "py_commit": "8ee0c6ee2dae600ce569cbbe6386aadc535e2653",
  "modules": {
@@ -66,6 +66,56 @@
     "generated": 896
    },
    "schema_matches_python_docs": true
+  },
+  "units_solids": {
+   "construct": 21,
+   "construct_errors": 26,
+   "ops": 21,
+   "example_cuts": 6,
+   "plane_helpers": 16,
+   "projections": 10,
+   "visibility": 18
+  },
+  "data_shapes": {
+   "icons": 92,
+   "aliases": 82
+  },
+  "units_drawing": {
+   "cases": 735
+  },
+  "units_labels": {
+   "cases": 1453
+  },
+  "units_constraints": {
+   "scenes": 99
+  },
+  "units_shapes": {
+   "cases": 2009
+  },
+  "units_elements": {
+   "construct": 31,
+   "anchors": 170,
+   "side_name": 21,
+   "constraint_objects": 12,
+   "to_constraint": 17,
+   "to_constraint_errors": 3,
+   "constraint_mutation": 10,
+   "constraint_eq": 5,
+   "placement": 86,
+   "inside": 9,
+   "clone": 12,
+   "groups": 13,
+   "group_flow_unknown": 2,
+   "arrange": 31,
+   "snap": 16,
+   "scenes_no_solve": 2
+  },
+  "units_primitives": {
+   "cases": 121
+  },
+  "units_connections": {
+   "edges": 113,
+   "share": 7
   }
  }
 }

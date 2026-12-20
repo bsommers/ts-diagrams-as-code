@@ -1,0 +1,5034 @@
+{
+ "python": "3.13.7",
+ "edges": [
+  {
+   "name": "default",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_0",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "label": "go",
+     "color": "#FF0000",
+     "style": "dashed"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "go",
+    "color": "#FF0000",
+    "style": "dashed",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_1",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": 3
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": "3.0",
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": true,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_2",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": 2.5
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": "2.5",
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": true,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_3",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": "2mm"
+    }
+   },
+   "error": "ValueError",
+   "message": "could not convert string to float: '2mm'"
+  },
+  {
+   "name": "opts_4",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": "3px"
+    }
+   },
+   "error": "ValueError",
+   "message": "could not convert string to float: '3px'"
+  },
+  {
+   "name": "opts_5",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "head": "stealth"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "stealth",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": true,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_6",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "head": "none",
+     "tail": "bar"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "none",
+    "tail": "bar",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": true,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_7",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "head": "open",
+     "arrowTail": true,
+     "tail": "diamond"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "open",
+    "tail": "diamond",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": true,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": true,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_8",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arrowHead": false
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": false,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_9",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "twoWay": true
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": true,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_10",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "twoWay": true,
+     "tail": "circle"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "circle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": true,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": true,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_11",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arrowSize": 1.5
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.5",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": true,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_12",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arrowSize": 1
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_13",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "ellipsis": true
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": true,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": true,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_14",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "z": 1
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "1.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_15",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "z": 2.5
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "2.5",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_16",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "routing": "direct"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "direct",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_17",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "routing": "ORTHOGONAL"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_18",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "routing": "Curve"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "curve",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_19",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "routing": "spline"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "spline",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_20",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "cornerRadius": 8
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": "8.0",
+    "arc_radius": "8.0",
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_21",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "cornerRadius": 4.5
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": "4.5",
+    "arc_radius": "4.5",
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_22",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arcRadius": 6
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": "6.0",
+    "arc_radius": "6.0",
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_23",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "cornerRadius": 3,
+     "arcRadius": 9
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": "3.0",
+    "arc_radius": "3.0",
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_24",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "cornerRadius": 0
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": "0.0",
+    "arc_radius": "0.0",
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_25",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "clearance": 0
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "0.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_26",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "clearance": 30
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "30.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_27",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "clearance": 2.5
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "2.5",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_28",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "trunk": 40
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": "40.0",
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": true
+   }
+  },
+  {
+   "name": "opts_29",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "trunk": -25.5
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": "-25.5",
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": true
+   }
+  },
+  {
+   "name": "opts_30",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "trunk": "1cm"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": "37.79527559055118",
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": true
+   }
+  },
+  {
+   "name": "opts_31",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "trunk": 0
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": "0.0",
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": true
+   }
+  },
+  {
+   "name": "opts_32",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "sourcePort": "north",
+     "targetPort": "SOUTH"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": "north",
+    "target_port": "south",
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_33",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "sourcePort": "east",
+     "targetPort": "west"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": "east",
+    "target_port": "west",
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_34",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "metadata": {
+      "k": 1,
+      "j": "x",
+      "f": 1.5
+     }
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [
+     [
+      "k",
+      1
+     ],
+     [
+      "j",
+      "x"
+     ],
+     [
+      "f",
+      "1.5"
+     ]
+    ],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_35",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "metadata": {}
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_36",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "manualWaypoints": [
+      [
+       100.5,
+       100.25
+      ],
+      [
+       200.5,
+       100.75
+      ]
+     ]
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": [
+     {
+      "Point": [
+       "100.5",
+       "100.25"
+      ]
+     },
+     {
+      "Point": [
+       "200.5",
+       "100.75"
+      ]
+     }
+    ],
+    "waypoints": [
+     {
+      "Point": [
+       "100.5",
+       "100.25"
+      ]
+     },
+     {
+      "Point": [
+       "200.5",
+       "100.75"
+      ]
+     }
+    ],
+    "custom_arrows": false,
+    "fixed_route": true
+   }
+  },
+  {
+   "name": "opts_37",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "manualWaypoints": []
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_38",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "via": [
+      [
+       150,
+       20
+      ],
+      [
+       250,
+       90
+      ]
+     ],
+     "routing": "spline"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": [
+     {
+      "Point": [
+       "150.0",
+       "20.0"
+      ]
+     },
+     {
+      "Point": [
+       "250.0",
+       "90.0"
+      ]
+     }
+    ],
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "spline",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": true
+   }
+  },
+  {
+   "name": "opts_39",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "via": [
+      {
+       "pointobj": [
+        10.5,
+        20.25
+       ]
+      },
+      [
+       "5mm",
+       "1cm"
+      ]
+     ]
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": [
+     {
+      "Point": [
+       "10.5",
+       "20.25"
+      ]
+     },
+     {
+      "Point": [
+       "18.897637795275593",
+       "37.79527559055118"
+      ]
+     }
+    ],
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": true
+   }
+  },
+  {
+   "name": "opts_40",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "via": []
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "opts_41",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "label": "",
+     "color": null,
+     "style": "dotted"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "dotted",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "bad_0",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "head": "fancy"
+    }
+   },
+   "error": "ValueError",
+   "message": "head must be one of ('triangle', 'stealth', 'open', 'diamond', 'circle', 'bar', 'none'), got 'fancy'"
+  },
+  {
+   "name": "bad_1",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "tail": "x"
+    }
+   },
+   "error": "ValueError",
+   "message": "tail must be one of ('triangle', 'stealth', 'open', 'diamond', 'circle', 'bar', 'none'), got 'x'"
+  },
+  {
+   "name": "bad_2",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "head": ""
+    }
+   },
+   "error": "ValueError",
+   "message": "head must be one of ('triangle', 'stealth', 'open', 'diamond', 'circle', 'bar', 'none'), got ''"
+  },
+  {
+   "name": "bad_3",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": 0
+    }
+   },
+   "error": "ValueError",
+   "message": "width must be a positive finite number, got 0"
+  },
+  {
+   "name": "bad_4",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": -1
+    }
+   },
+   "error": "ValueError",
+   "message": "width must be a positive finite number, got -1"
+  },
+  {
+   "name": "bad_5",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": -2.5
+    }
+   },
+   "error": "ValueError",
+   "message": "width must be a positive finite number, got -2.5"
+  },
+  {
+   "name": "bad_6",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": {
+      "f": "nan"
+     }
+    }
+   },
+   "error": "ValueError",
+   "message": "width must be a positive finite number, got nan"
+  },
+  {
+   "name": "bad_7",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": {
+      "f": "inf"
+     }
+    }
+   },
+   "error": "ValueError",
+   "message": "width must be a positive finite number, got inf"
+  },
+  {
+   "name": "bad_8",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": "abc"
+    }
+   },
+   "error": "ValueError",
+   "message": "could not convert string to float: 'abc'"
+  },
+  {
+   "name": "bad_9",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": "nan"
+    }
+   },
+   "error": "ValueError",
+   "message": "width must be a positive finite number, got 'nan'"
+  },
+  {
+   "name": "bad_10",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "width": "0"
+    }
+   },
+   "error": "ValueError",
+   "message": "width must be a positive finite number, got '0'"
+  },
+  {
+   "name": "bad_11",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arrowSize": 0
+    }
+   },
+   "error": "ValueError",
+   "message": "arrow_size must be a positive finite number, got 0"
+  },
+  {
+   "name": "bad_12",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arrowSize": -1
+    }
+   },
+   "error": "ValueError",
+   "message": "arrow_size must be a positive finite number, got -1"
+  },
+  {
+   "name": "bad_13",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arrowSize": {
+      "f": "nan"
+     }
+    }
+   },
+   "error": "ValueError",
+   "message": "arrow_size must be a positive finite number, got nan"
+  },
+  {
+   "name": "bad_14",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arrowSize": {
+      "f": "inf"
+     }
+    }
+   },
+   "error": "ValueError",
+   "message": "arrow_size must be a positive finite number, got inf"
+  },
+  {
+   "name": "bad_15",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arrowSize": -0.5
+    }
+   },
+   "error": "ValueError",
+   "message": "arrow_size must be a positive finite number, got -0.5"
+  },
+  {
+   "name": "bad_16",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "cornerRadius": -1
+    }
+   },
+   "error": "ValueError",
+   "message": "corner_radius must be a non-negative finite float, got -1.0"
+  },
+  {
+   "name": "bad_17",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "cornerRadius": {
+      "f": "nan"
+     }
+    }
+   },
+   "error": "ValueError",
+   "message": "corner_radius must be a non-negative finite float, got nan"
+  },
+  {
+   "name": "bad_18",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "cornerRadius": {
+      "f": "inf"
+     }
+    }
+   },
+   "error": "ValueError",
+   "message": "corner_radius must be a non-negative finite float, got inf"
+  },
+  {
+   "name": "bad_19",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "cornerRadius": "3"
+    }
+   },
+   "error": "ValueError",
+   "message": "corner_radius must be a non-negative finite float, got '3'"
+  },
+  {
+   "name": "bad_20",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "cornerRadius": true
+    }
+   },
+   "error": "ValueError",
+   "message": "corner_radius must be a non-negative finite float, got True"
+  },
+  {
+   "name": "bad_21",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arcRadius": -4
+    }
+   },
+   "error": "ValueError",
+   "message": "corner_radius must be a non-negative finite float, got -4.0"
+  },
+  {
+   "name": "bad_22",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "arcRadius": "x"
+    }
+   },
+   "error": "ValueError",
+   "message": "corner_radius must be a non-negative finite float, got 'x'"
+  },
+  {
+   "name": "bad_23",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "clearance": -1
+    }
+   },
+   "error": "ValueError",
+   "message": "clearance must be a non-negative finite float, got -1.0"
+  },
+  {
+   "name": "bad_24",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "clearance": {
+      "f": "inf"
+     }
+    }
+   },
+   "error": "ValueError",
+   "message": "clearance must be a non-negative finite float, got inf"
+  },
+  {
+   "name": "bad_25",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "clearance": "5"
+    }
+   },
+   "error": "ValueError",
+   "message": "clearance must be a non-negative finite float, got '5'"
+  },
+  {
+   "name": "bad_26",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "clearance": false
+    }
+   },
+   "error": "ValueError",
+   "message": "clearance must be a non-negative finite float, got False"
+  },
+  {
+   "name": "bad_27",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "routing": "zigzag"
+    }
+   },
+   "error": "ValueError",
+   "message": "'zigzag' is not a valid Routing"
+  },
+  {
+   "name": "bad_28",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "routing": 3
+    }
+   },
+   "error": "TypeError",
+   "message": "routing must be Routing or str, got int"
+  },
+  {
+   "name": "bad_29",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "sourcePort": "up"
+    }
+   },
+   "error": "ValueError",
+   "message": "'up' is not a valid Port"
+  },
+  {
+   "name": "bad_30",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "targetPort": "NORTHEAST"
+    }
+   },
+   "error": "ValueError",
+   "message": "'northeast' is not a valid Port"
+  },
+  {
+   "name": "bad_31",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "sourcePort": 7
+    }
+   },
+   "error": "TypeError",
+   "message": "source_port must be Port or str, got int"
+  },
+  {
+   "name": "bad_32",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "via": [
+      "x"
+     ]
+    }
+   },
+   "error": "TypeError",
+   "message": "via must be a sequence of points, got 'x'"
+  },
+  {
+   "name": "bad_33",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "via": [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    }
+   },
+   "error": "TypeError",
+   "message": "via must be a sequence of points, got (1, 2, 3)"
+  },
+  {
+   "name": "bad_34",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "via": [
+      5
+     ]
+    }
+   },
+   "error": "TypeError",
+   "message": "via must be a sequence of points, got 5"
+  },
+  {
+   "name": "bad_35",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "via": [
+      [
+       1
+      ]
+     ]
+    }
+   },
+   "error": "TypeError",
+   "message": "via must be a sequence of points, got (1,)"
+  },
+  {
+   "name": "bad_36",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "colour": "red"
+    }
+   },
+   "error": "TypeError",
+   "message": "Edge.__init__() got an unexpected keyword argument 'colour'. Did you mean 'color'?"
+  },
+  {
+   "name": "bad_37",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "bogus": 1
+    }
+   },
+   "error": "TypeError",
+   "message": "Edge.__init__() got an unexpected keyword argument 'bogus'"
+  },
+  {
+   "name": "bad_38",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "label": "x",
+     "stlye": "dashed"
+    }
+   },
+   "error": "TypeError",
+   "message": "Edge.__init__() got an unexpected keyword argument 'stlye'. Did you mean 'style'?"
+  },
+  {
+   "name": "bad_39",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "trunk": "abc"
+    }
+   },
+   "error": "ValueError",
+   "message": "could not convert string to float: 'abc'"
+  },
+  {
+   "name": "bad_40",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "z": "q"
+    }
+   },
+   "error": "ValueError",
+   "message": "could not convert string to float: 'q'"
+  },
+  {
+   "name": "anchor_right",
+   "spec": {
+    "source": {
+     "anchor": [
+      "a",
+      "right",
+      0.25
+     ]
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": "east",
+    "target_port": null,
+    "source_anchor": "0.25",
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "anchor_left_target",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "anchor": [
+      "b",
+      "left",
+      0.75
+     ]
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": "west",
+    "source_anchor": null,
+    "target_anchor": "0.75",
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "anchor_both",
+   "spec": {
+    "source": {
+     "anchor": [
+      "a",
+      "bottom",
+      1.0
+     ]
+    },
+    "target": {
+     "anchor": [
+      "b",
+      "top",
+      0.0
+     ]
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": "south",
+    "target_port": "north",
+    "source_anchor": "1.0",
+    "target_anchor": "0.0",
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "anchor_overrides_port",
+   "spec": {
+    "source": {
+     "anchor": [
+      "a",
+      "east",
+      0.5
+     ]
+    },
+    "target": {
+     "anchor": [
+      "b",
+      "w",
+      0.5
+     ]
+    },
+    "opts": {
+     "sourcePort": "north",
+     "targetPort": "south"
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": "east",
+    "target_port": "west",
+    "source_anchor": "0.5",
+    "target_anchor": "0.5",
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "anchor_compass",
+   "spec": {
+    "source": {
+     "anchor": [
+      "a",
+      "n",
+      0.1
+     ]
+    },
+    "target": {
+     "anchor": [
+      "c",
+      "s",
+      0.9
+     ]
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "c",
+     "Shape",
+     [
+      "200.0",
+      "200.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": "north",
+    "target_port": "south",
+    "source_anchor": "0.1",
+    "target_anchor": "0.9",
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "point_source",
+   "spec": {
+    "source": {
+     "point": [
+      10,
+      20
+     ]
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "point",
+     "Junction",
+     [
+      "10.0",
+      "20.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "point_target",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "point": [
+      700.5,
+      300
+     ]
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "point",
+     "Junction",
+     [
+      "700.5",
+      "300.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "point_units",
+   "spec": {
+    "source": {
+     "point": [
+      "1cm",
+      "5mm"
+     ]
+    },
+    "target": {
+     "point": [
+      3,
+      "2pt"
+     ]
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "point",
+     "Junction",
+     [
+      "37.79527559055118",
+      "18.897637795275593"
+     ]
+    ],
+    "target": [
+     "point",
+     "Junction",
+     [
+      "3.0",
+      "2.6666666666666665"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "point_obj",
+   "spec": {
+    "source": {
+     "pointobj": [
+      1.5,
+      2.5
+     ]
+    },
+    "target": {
+     "pointobj": [
+      3,
+      4
+     ]
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "point",
+     "Junction",
+     [
+      "1.5",
+      "2.5"
+     ]
+    ],
+    "target": [
+     "point",
+     "Junction",
+     [
+      "3.0",
+      "4.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   }
+  },
+  {
+   "name": "junk_source_0",
+   "spec": {
+    "source": {
+     "raw": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "source must be an Element instance, got str"
+  },
+  {
+   "name": "junk_target_0",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "raw": "a"
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "target must be an Element instance, got str"
+  },
+  {
+   "name": "junk_source_1",
+   "spec": {
+    "source": {
+     "raw": 5
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "source must be an Element instance, got int"
+  },
+  {
+   "name": "junk_target_1",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "raw": 5
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "target must be an Element instance, got int"
+  },
+  {
+   "name": "junk_source_2",
+   "spec": {
+    "source": {
+     "raw": [
+      1,
+      2,
+      3
+     ]
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "source must be an Element instance, got list"
+  },
+  {
+   "name": "junk_target_2",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "raw": [
+      1,
+      2,
+      3
+     ]
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "target must be an Element instance, got list"
+  },
+  {
+   "name": "junk_source_3",
+   "spec": {
+    "source": {
+     "raw": null
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "source must be an Element instance, got NoneType"
+  },
+  {
+   "name": "junk_target_3",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "raw": null
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "target must be an Element instance, got NoneType"
+  },
+  {
+   "name": "junk_source_4",
+   "spec": {
+    "source": {
+     "raw": {
+      "f": "nan"
+     }
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "source must be an Element instance, got float"
+  },
+  {
+   "name": "junk_target_4",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "raw": {
+      "f": "nan"
+     }
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "target must be an Element instance, got float"
+  },
+  {
+   "name": "junk_source_5",
+   "spec": {
+    "source": {
+     "raw": true
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "source must be an Element instance, got bool"
+  },
+  {
+   "name": "junk_target_5",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "raw": true
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "target must be an Element instance, got bool"
+  },
+  {
+   "name": "junk_source_6",
+   "spec": {
+    "source": {
+     "raw": [
+      1,
+      [
+       2
+      ]
+     ]
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "source must be an Element instance, got list"
+  },
+  {
+   "name": "junk_target_6",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "raw": [
+      1,
+      [
+       2
+      ]
+     ]
+    },
+    "opts": {}
+   },
+   "error": "TypeError",
+   "message": "target must be an Element instance, got list"
+  },
+  {
+   "name": "junk_source_7",
+   "spec": {
+    "source": {
+     "raw": [
+      "a",
+      "b"
+     ]
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "ValueError",
+   "message": "could not convert string to float: 'a'"
+  },
+  {
+   "name": "junk_target_7",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "raw": [
+      "a",
+      "b"
+     ]
+    },
+    "opts": {}
+   },
+   "error": "ValueError",
+   "message": "could not convert string to float: 'a'"
+  },
+  {
+   "name": "anchor_bad_fraction",
+   "spec": {
+    "source": {
+     "anchor": [
+      "a",
+      "right",
+      1.5
+     ]
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "ValueError",
+   "message": "anchor fraction must be between 0 and 1, got 1.5"
+  },
+  {
+   "name": "anchor_bad_side",
+   "spec": {
+    "source": {
+     "anchor": [
+      "a",
+      "middle",
+      0.5
+     ]
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "error": "ValueError",
+   "message": "side must be one of left, right, top, bottom, got 'middle'"
+  },
+  {
+   "name": "mutate",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {}
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "orthogonal",
+    "corner_radius": null,
+    "arc_radius": null,
+    "clearance": "15.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": null,
+    "waypoints": null,
+    "custom_arrows": false,
+    "fixed_route": false
+   },
+   "after": [
+    {
+     "step": "routing='direct'",
+     "result": {
+      "out": "direct"
+     }
+    },
+    {
+     "step": "routing='curve'",
+     "result": {
+      "out": "curve"
+     }
+    },
+    {
+     "step": "routing='SPLINE'",
+     "result": {
+      "out": "spline"
+     }
+    },
+    {
+     "step": "routing='bogus'",
+     "result": {
+      "error": "ValueError",
+      "message": "'bogus' is not a valid Routing"
+     }
+    },
+    {
+     "step": "routing=None",
+     "result": {
+      "out": "orthogonal"
+     }
+    },
+    {
+     "step": "routing=4",
+     "result": {
+      "error": "TypeError",
+      "message": "routing must be Routing or str, got int"
+     }
+    },
+    {
+     "step": "style_routing",
+     "result": {
+      "out": "curve"
+     }
+    },
+    {
+     "step": "path_routing",
+     "result": {
+      "out": "curve"
+     }
+    },
+    {
+     "step": "path_corner",
+     "result": {
+      "out": "7.0"
+     }
+    },
+    {
+     "step": "path_waypoints",
+     "result": {
+      "out": [
+       {
+        "Point": [
+         "0.0",
+         "0.0"
+        ]
+       },
+       {
+        "Point": [
+         "1.0",
+         "1.5"
+        ]
+       },
+       {
+        "Point": [
+         "2.0",
+         "2.0"
+        ]
+       },
+       {
+        "Point": [
+         "3.0",
+         "3.0"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "step": "own_corner",
+     "result": {
+      "out": "2.0"
+     }
+    },
+    {
+     "step": "polyline_routing",
+     "result": {
+      "out": "orthogonal"
+     }
+    },
+    {
+     "step": "corner_radius=-3",
+     "result": {
+      "error": "ValueError",
+      "message": "corner_radius must be a non-negative finite float, got -3.0"
+     }
+    },
+    {
+     "step": "corner_radius=4",
+     "result": {
+      "out": "4.0"
+     }
+    },
+    {
+     "step": "corner_radius='x'",
+     "result": {
+      "error": "ValueError",
+      "message": "corner_radius must be a non-negative finite float, got 'x'"
+     }
+    },
+    {
+     "step": "corner_radius=True",
+     "result": {
+      "error": "ValueError",
+      "message": "corner_radius must be a non-negative finite float, got True"
+     }
+    },
+    {
+     "step": "corner_radius={'nan': 1}",
+     "result": {
+      "error": "ValueError",
+      "message": "corner_radius must be a non-negative finite float, got nan"
+     }
+    },
+    {
+     "step": "corner_radius=None",
+     "result": {
+      "out": "0.0"
+     }
+    },
+    {
+     "step": "arc_radius",
+     "result": {
+      "out": [
+       "11.0",
+       "11.0"
+      ]
+     }
+    },
+    {
+     "step": "clearance=-3",
+     "result": {
+      "error": "ValueError",
+      "message": "clearance must be a non-negative finite float, got -3.0"
+     }
+    },
+    {
+     "step": "clearance=4",
+     "result": {
+      "out": "4.0"
+     }
+    },
+    {
+     "step": "clearance='x'",
+     "result": {
+      "error": "ValueError",
+      "message": "clearance must be a non-negative finite float, got 'x'"
+     }
+    },
+    {
+     "step": "clearance=None",
+     "result": {
+      "out": "15.0"
+     }
+    },
+    {
+     "step": "clearance=0",
+     "result": {
+      "out": "0.0"
+     }
+    },
+    {
+     "step": "waypoints",
+     "result": {
+      "out": [
+       [
+        {
+         "Point": [
+          "1.0",
+          "2.0"
+         ]
+        },
+        {
+         "Point": [
+          "3.0",
+          "4.0"
+         ]
+        }
+       ],
+       true
+      ]
+     }
+    },
+    {
+     "step": "clear_waypoints",
+     "result": {
+      "out": null
+     }
+    }
+   ]
+  },
+  {
+   "name": "mutate_with_options",
+   "spec": {
+    "source": {
+     "shape": "a"
+    },
+    "target": {
+     "shape": "b"
+    },
+    "opts": {
+     "routing": "direct",
+     "cornerRadius": 9,
+     "clearance": 12,
+     "manualWaypoints": [
+      [
+       1.5,
+       2.5
+      ]
+     ]
+    }
+   },
+   "state": {
+    "source": [
+     "a",
+     "Shape",
+     [
+      "60.0",
+      "60.0"
+     ]
+    ],
+    "target": [
+     "b",
+     "Shape",
+     [
+      "400.0",
+      "60.0"
+     ]
+    ],
+    "label": "",
+    "color": null,
+    "style": "solid",
+    "source_port": null,
+    "target_port": null,
+    "source_anchor": null,
+    "target_anchor": null,
+    "width": null,
+    "head": "triangle",
+    "tail": "triangle",
+    "arrow_size": "1.0",
+    "via": null,
+    "trunk": null,
+    "ellipsis": false,
+    "z": "0.0",
+    "routing": "direct",
+    "corner_radius": "9.0",
+    "arc_radius": "9.0",
+    "clearance": "12.0",
+    "arrow_head": true,
+    "arrow_tail": false,
+    "metadata": [],
+    "manual_waypoints": [
+     {
+      "Point": [
+       "1.5",
+       "2.5"
+      ]
+     }
+    ],
+    "waypoints": [
+     {
+      "Point": [
+       "1.5",
+       "2.5"
+      ]
+     }
+    ],
+    "custom_arrows": false,
+    "fixed_route": true
+   },
+   "after": [
+    {
+     "step": "routing='direct'",
+     "result": {
+      "out": "direct"
+     }
+    },
+    {
+     "step": "routing='curve'",
+     "result": {
+      "out": "curve"
+     }
+    },
+    {
+     "step": "routing='SPLINE'",
+     "result": {
+      "out": "spline"
+     }
+    },
+    {
+     "step": "routing='bogus'",
+     "result": {
+      "error": "ValueError",
+      "message": "'bogus' is not a valid Routing"
+     }
+    },
+    {
+     "step": "routing=None",
+     "result": {
+      "out": "orthogonal"
+     }
+    },
+    {
+     "step": "routing=4",
+     "result": {
+      "error": "TypeError",
+      "message": "routing must be Routing or str, got int"
+     }
+    },
+    {
+     "step": "style_routing",
+     "result": {
+      "out": "curve"
+     }
+    },
+    {
+     "step": "path_routing",
+     "result": {
+      "out": "curve"
+     }
+    },
+    {
+     "step": "path_corner",
+     "result": {
+      "out": "9.0"
+     }
+    },
+    {
+     "step": "path_waypoints",
+     "result": {
+      "out": [
+       {
+        "Point": [
+         "0.0",
+         "0.0"
+        ]
+       },
+       {
+        "Point": [
+         "1.0",
+         "1.5"
+        ]
+       },
+       {
+        "Point": [
+         "2.0",
+         "2.0"
+        ]
+       },
+       {
+        "Point": [
+         "3.0",
+         "3.0"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "step": "own_corner",
+     "result": {
+      "out": "2.0"
+     }
+    },
+    {
+     "step": "polyline_routing",
+     "result": {
+      "out": "orthogonal"
+     }
+    },
+    {
+     "step": "corner_radius=-3",
+     "result": {
+      "error": "ValueError",
+      "message": "corner_radius must be a non-negative finite float, got -3.0"
+     }
+    },
+    {
+     "step": "corner_radius=4",
+     "result": {
+      "out": "4.0"
+     }
+    },
+    {
+     "step": "corner_radius='x'",
+     "result": {
+      "error": "ValueError",
+      "message": "corner_radius must be a non-negative finite float, got 'x'"
+     }
+    },
+    {
+     "step": "corner_radius=True",
+     "result": {
+      "error": "ValueError",
+      "message": "corner_radius must be a non-negative finite float, got True"
+     }
+    },
+    {
+     "step": "corner_radius={'nan': 1}",
+     "result": {
+      "error": "ValueError",
+      "message": "corner_radius must be a non-negative finite float, got nan"
+     }
+    },
+    {
+     "step": "corner_radius=None",
+     "result": {
+      "out": "0.0"
+     }
+    },
+    {
+     "step": "arc_radius",
+     "result": {
+      "out": [
+       "11.0",
+       "11.0"
+      ]
+     }
+    },
+    {
+     "step": "clearance=-3",
+     "result": {
+      "error": "ValueError",
+      "message": "clearance must be a non-negative finite float, got -3.0"
+     }
+    },
+    {
+     "step": "clearance=4",
+     "result": {
+      "out": "4.0"
+     }
+    },
+    {
+     "step": "clearance='x'",
+     "result": {
+      "error": "ValueError",
+      "message": "clearance must be a non-negative finite float, got 'x'"
+     }
+    },
+    {
+     "step": "clearance=None",
+     "result": {
+      "out": "15.0"
+     }
+    },
+    {
+     "step": "clearance=0",
+     "result": {
+      "out": "0.0"
+     }
+    },
+    {
+     "step": "waypoints",
+     "result": {
+      "out": [
+       [
+        {
+         "Point": [
+          "1.0",
+          "2.0"
+         ]
+        },
+        {
+         "Point": [
+          "3.0",
+          "4.0"
+         ]
+        }
+       ],
+       true
+      ]
+     }
+    },
+    {
+     "step": "clear_waypoints",
+     "result": {
+      "out": null
+     }
+    }
+   ]
+  }
+ ],
+ "enums": {
+  "port": {
+   "NORTH": "north",
+   "SOUTH": "south",
+   "EAST": "east",
+   "WEST": "west"
+  },
+  "routing": {
+   "DIRECT": "direct",
+   "ORTHOGONAL": "orthogonal",
+   "CURVE": "curve",
+   "SPLINE": "spline"
+  },
+  "port_anchor": {
+   "north": "top_center",
+   "south": "bottom_center",
+   "east": "right_center",
+   "west": "left_center"
+  }
+ },
+ "share": [
+  {
+   "edges": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "c"
+    ]
+   ],
+   "result": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     true
+    ],
+    [
+     1,
+     0,
+     true
+    ],
+    [
+     1,
+     1,
+     true
+    ]
+   ]
+  },
+  {
+   "edges": [
+    [
+     "a",
+     "c"
+    ],
+    [
+     "b",
+     "c"
+    ]
+   ],
+   "result": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     true
+    ],
+    [
+     1,
+     0,
+     true
+    ],
+    [
+     1,
+     1,
+     true
+    ]
+   ]
+  },
+  {
+   "edges": [
+    [
+     "a",
+     "c"
+    ],
+    [
+     "b",
+     "d"
+    ]
+   ],
+   "result": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     false
+    ],
+    [
+     1,
+     0,
+     false
+    ],
+    [
+     1,
+     1,
+     true
+    ]
+   ]
+  },
+  {
+   "edges": [
+    [
+     "a",
+     "c"
+    ],
+    [
+     "a",
+     "d"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "b",
+     "d"
+    ]
+   ],
+   "result": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     true
+    ],
+    [
+     0,
+     2,
+     true
+    ],
+    [
+     0,
+     3,
+     true
+    ],
+    [
+     1,
+     0,
+     true
+    ],
+    [
+     1,
+     1,
+     true
+    ],
+    [
+     1,
+     2,
+     true
+    ],
+    [
+     1,
+     3,
+     true
+    ],
+    [
+     2,
+     0,
+     true
+    ],
+    [
+     2,
+     1,
+     true
+    ],
+    [
+     2,
+     2,
+     true
+    ],
+    [
+     2,
+     3,
+     true
+    ],
+    [
+     3,
+     0,
+     true
+    ],
+    [
+     3,
+     1,
+     true
+    ],
+    [
+     3,
+     2,
+     true
+    ],
+    [
+     3,
+     3,
+     true
+    ]
+   ]
+  },
+  {
+   "edges": [
+    [
+     "a",
+     "c"
+    ],
+    [
+     "a",
+     "d"
+    ],
+    [
+     "b",
+     "c"
+    ]
+   ],
+   "result": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     true
+    ],
+    [
+     0,
+     2,
+     true
+    ],
+    [
+     1,
+     0,
+     true
+    ],
+    [
+     1,
+     1,
+     true
+    ],
+    [
+     1,
+     2,
+     false
+    ],
+    [
+     2,
+     0,
+     true
+    ],
+    [
+     2,
+     1,
+     false
+    ],
+    [
+     2,
+     2,
+     true
+    ]
+   ]
+  },
+  {
+   "edges": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "b",
+     "a"
+    ]
+   ],
+   "result": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     false
+    ],
+    [
+     1,
+     0,
+     false
+    ],
+    [
+     1,
+     1,
+     true
+    ]
+   ]
+  },
+  {
+   "edges": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "a",
+     "d"
+    ],
+    [
+     "c",
+     "b"
+    ]
+   ],
+   "result": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     true
+    ],
+    [
+     0,
+     2,
+     true
+    ],
+    [
+     0,
+     3,
+     true
+    ],
+    [
+     1,
+     0,
+     true
+    ],
+    [
+     1,
+     1,
+     true
+    ],
+    [
+     1,
+     2,
+     true
+    ],
+    [
+     1,
+     3,
+     true
+    ],
+    [
+     2,
+     0,
+     true
+    ],
+    [
+     2,
+     1,
+     true
+    ],
+    [
+     2,
+     2,
+     true
+    ],
+    [
+     2,
+     3,
+     true
+    ],
+    [
+     3,
+     0,
+     true
+    ],
+    [
+     3,
+     1,
+     true
+    ],
+    [
+     3,
+     2,
+     true
+    ],
+    [
+     3,
+     3,
+     true
+    ]
+   ]
+  }
+ ]
+}
