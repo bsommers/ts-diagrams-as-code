@@ -1,4 +1,4 @@
-import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
+import { mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -70,5 +70,39 @@ describe("output", () => {
     writeReadme(d, "y.svg", join(dir, "x", "R.md"));
     const spec = loadSpecFile(new URL("../../conformance/specs/01_web_request_path/spec.json", import.meta.url).pathname);
     expect(spec.version).toBe(1);
+  });
+
+  describe("layout file", () => {
+    const build = (layoutFile: string): Diagram =>
+      Diagram.run("T", { layout: "manual", layoutFile }, (d) => {
+        d.shape("A", { id: "a" }).at(0, 0);
+        d.shape("B", { id: "b" }).at(300, 0);
+      });
+    const xy = (d: Diagram, id: string): number[] => {
+      const b = d.shapes.find((s) => s.id === id)!.bounds;
+      return [b.x, b.y];
+    };
+
+    it("layoutEntries reads the file and the pipeline applies it", () => {
+      const f = join(mkdtempSync(join(tmpdir(), "tsdac-")), "t.layout.json");
+      writeFileSync(f, JSON.stringify({ version: 1, positions: { a: { x: 40, y: 50 } } }));
+      const d = build(f);
+      expect([...d.layoutEntries!]).toEqual([["a", [40, 50]]]);
+      expect(xy(d, "a")).toEqual([40, 50]);
+      expect(xy(d, "b")).toEqual([300, 0]);
+    });
+
+    it("a missing file means no overrides; no layoutFile means null entries", () => {
+      const d = build(join(tmpdir(), "tsdac-does-not-exist.layout.json"));
+      expect([...d.layoutEntries!]).toEqual([]);
+      expect(xy(d, "a")).toEqual([0, 0]);
+      expect(new Diagram("T").layoutEntries).toBeNull();
+    });
+
+    it("a bad version throws ValueError naming the file", () => {
+      const f = join(mkdtempSync(join(tmpdir(), "tsdac-")), "bad.layout.json");
+      writeFileSync(f, JSON.stringify({ version: 9, positions: {} }));
+      expect(() => build(f)).toThrow(/unsupported layout file version 9/);
+    });
   });
 });

@@ -17,8 +17,9 @@ Last updated: 2026-12-20
    skipped the `calculateBounds()` that Python's group context manager runs on exit, so a nested
    group was solved with stale 120x60 bounds. Fixed there; `random_013` and `random_039` now pass
    as plain tests (the `it.fails` markers are gone). The real `Diagram` already did this.
-2. Have Diagram provide `layoutEntries` or `readLayoutFile`, so the pipeline loads layout files (see
-   `LayoutDiagram` in src/layout/base.ts; diagram.ts has only `layoutFile`).
+2. DONE: `Diagram.layoutEntries` already existed (wave 3: a getter that reads `layoutFile` through
+   `diagramIO.readText`, installed by output.ts). The checkpoint was stale. Tests added in
+   tests/diagram/api.test.ts: file applied, missing file = no overrides, bad version throws.
 3. Change tools/corpus/examples.py to drop spec.json when Python's own load_diagram of it does not
    reproduce out.svg. That covers 5 cases: cloud/09, datacenter/04, iiot/03 and data_engineering/01, 02.
 4. Housekeeping: move the duplicated pyMin/pyMax into py/format.ts (geometry, text/rich,
