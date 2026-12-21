@@ -11,6 +11,16 @@ Last updated: 2026-12-20
   3,470 tests pass (run locally; the build host was down). Spec conformance over 25 cases: 20 exact
   on every artifact, 0 fail, 5 known (see "Next").
 
+## Wave 4 status (2026-12-20 23:45)
+- DONE and committed (not pushed): sequence, gantt, plot+draft, pdf+rasterize, cli+cli_spec+mcp+mcp_spec+
+  agent_api+sandbox. Build host: typecheck clean, 36 files, 4,515 tests pass, 2 skipped.
+- The first wave 4 run died because tools/corpus/units_gantt.py built minute/hour ticks over 300-year
+  ranges (13 GB). It now skips those scales for ranges over 4 days. conformance/units/gantt.json is 7 MB.
+- gantt is exported from index.ts as the `gantt` namespace (avoids Task/Palette/date collisions).
+  mcp/cli are not in index.ts (they import node:*). `Diagram.connect` takes `manualWaypoints` (ConnectOptions).
+- Sandbox caveat: a worker thread, not a process; a script can `fs.writeSync(1, ...)` to real stdout.
+  Untrusted scripts need a container or separate user (documented in sandbox.ts).
+
 ## Next (start here after /clear)
 1. DONE (uncommitted): the "constraints.ts solver bug" was not in the solver. `ConstraintSolver` and
    `Group` match Python line for line. The test double `FakeDiagram.group` (tests/layout/scene.ts)
@@ -25,8 +35,9 @@ Last updated: 2026-12-20
 4. DONE: `pyMin`/`pyMax` live in py/format.ts (geometry, drawing, router, labels, solids_mesh,
    primitives, solids import them). audit's `EPS` is now `AUDIT_EPS`; solids re-exports mesh's `EPS`.
    index.ts still lists audit exports by name, which keeps its internals out of the public API.
-5. NEXT: Wave 4 (5 Sonnet agents, disjoint files, per docs/PLAN.md): sequence; gantt; plot+draft; pdf+rasterize; cli+cli_spec+mcp+
-   agent_api+sandbox. Then wave 5 (examples: first settle the int marker) and wave 6 (docs/site/pkg).
+5. DONE: Wave 4 (5 Sonnet agents, disjoint files, per docs/PLAN.md): sequence; gantt; plot+draft; pdf+rasterize; cli+cli_spec+mcp+
+   agent_api+sandbox.
+6. NEXT: wave 5 (examples: first settle the int marker) and wave 6 (docs/site/pkg).
 - Tests run on the build host through a helper script kept outside the repo (rsync the tree, then
   ssh and run npx). If the helper is gone, recreate it: rsync with `--exclude node_modules
   --exclude .git`, then `ssh -o BatchMode=yes` (falling back to `-6`), and run in the repo dir.

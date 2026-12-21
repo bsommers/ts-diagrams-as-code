@@ -8,11 +8,22 @@ import { dirname, join } from "node:path";
 import { type Diagram, setDiagramIO } from "./diagram.js";
 import { ValueError } from "./errors.js";
 import { pyStrRepr } from "./geometry.js";
+import "./pdf_zlib.js";
+import { svgToPng } from "./rasterize.js";
 
-// Layout files and font files are read through the core's injectable readers.
+// The core reads layout and font files and writes PDF and PNG files through injectable I/O.
+// Importing this module installs the Node versions (and, through pdf_zlib, node:zlib deflate).
 setDiagramIO({
   readText: (path) => (existsSync(path) ? readFileSync(path, "utf8") : null),
   readBytes: (path) => new Uint8Array(readFileSync(path)),
+  writeBytes: (path, data) => {
+    mkdirSync(dirname(path), { recursive: true });
+    writeFileSync(path, data);
+  },
+  rasterize: (svg, path) => {
+    mkdirSync(dirname(path), { recursive: true });
+    return svgToPng(svg, path);
+  },
 });
 
 /** Every format `renderAll` can write, in the order they are written. */
@@ -42,7 +53,7 @@ export function writeReadme(diag: Diagram, imageFile: string, path = "README.md"
 /**
  * Render `diag` as `<stem>.svg`, `<stem>.png` and a BOM README.
  *
- * Name `"pdf"` in `formats` to write `<stem>.pdf` as well. PNG and PDF are a later wave.
+ * Name `"pdf"` in `formats` to write `<stem>.pdf` as well.
  */
 export function renderAll(
   diag: Diagram,

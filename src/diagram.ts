@@ -43,6 +43,7 @@ import type { Style } from "./style.js";
 import { Theme, getTheme } from "./theme.js";
 import type { ThemeOverrides } from "./theme.js";
 import { BOMGenerator } from "./bom.js";
+import { svgToPdf } from "./pdf.js";
 
 /** Nominal canvas used while laying out an axis that is fitted to content afterwards. */
 export const DEFAULT_WIDTH = 1200.0;
@@ -105,6 +106,11 @@ export interface EdgeBuilderOptions {
   trunk?: number | string | null;
   ellipsis?: boolean;
   z?: number;
+}
+
+/** `Diagram.connect` options: the builder's, plus the `Edge` options Python passes through `**options`. */
+export interface ConnectOptions extends EdgeBuilderOptions {
+  manualWaypoints?: EdgeOptions["manualWaypoints"];
 }
 
 const BUILDER_KEYS = new Set([
@@ -461,17 +467,31 @@ function takeId<T extends object>(options: T): [string | null, Omit<T, "id">] {
 
 /**
  * File access the core cannot do itself (it has no `node:*` imports): `output.ts` installs
- * readers backed by `node:fs` when it is imported. Browsers can install their own.
+ * Node versions when it is imported. Browsers can install their own.
+ * - `readText` returns `null` for a missing file.
+ * - `writeBytes` writes a file, creating parent directories (Python's `mkdir(parents=True)`).
+ * - `rasterize` turns SVG text into PNG bytes, writing them to `path` when one is given.
  */
-export const diagramIO: { readText: ((path: string) => string | null) | null; readBytes: FontLoader | null } = {
+export interface DiagramIO {
+  readText: ((path: string) => string | null) | null;
+  readBytes: FontLoader | null;
+  writeBytes: ((path: string, data: Uint8Array) => void) | null;
+  rasterize: ((svg: string, path: string) => Uint8Array) | null;
+}
+
+export const diagramIO: DiagramIO = {
   readText: null,
   readBytes: null,
+  writeBytes: null,
+  rasterize: null,
 };
 
-/** Install the file readers: `readText` returns `null` for a missing file. */
-export function setDiagramIO(io: { readText?: ((path: string) => string | null) | null; readBytes?: FontLoader | null }): void {
+/** Install file access; fields left out keep their current value. */
+export function setDiagramIO(io: Partial<DiagramIO>): void {
   if (io.readText !== undefined) diagramIO.readText = io.readText;
   if (io.readBytes !== undefined) diagramIO.readBytes = io.readBytes;
+  if (io.writeBytes !== undefined) diagramIO.writeBytes = io.writeBytes;
+  if (io.rasterize !== undefined) diagramIO.rasterize = io.rasterize;
 }
 
 /** Fluent container for directed diagrams. */
@@ -778,7 +798,7 @@ export class Diagram implements LayoutDiagram, RenderDiagram {
    * An end is an element, a point on one (`box.anchor("right", 0.25)`) or a bare
    * `[x, y]`. Further options are those of `Edge`.
    */
-  connect(source: unknown, target: unknown, options: EdgeBuilderOptions = {}): Edge {
+  connect(source: unknown, target: unknown, options: ConnectOptions = {}): Edge {
     const { cornerRadius, arcRadius, ...rest } = options;
     const effectiveR = cornerRadius ?? arcRadius ?? null;
     const e = new Edge(source, target, { ...rest, cornerRadius: effectiveR } as EdgeOptions);
@@ -1002,14 +1022,34 @@ export class Diagram implements LayoutDiagram, RenderDiagram {
     return renderDiagramSvg(this, { env, fontLoader: diagramIO.readBytes });
   }
 
-  /** Render to PNG: a later wave. */
-  renderPng(_path?: string): never {
-    throw new Error("renderPng: not yet ported");
+  /**
+   * Render to a PNG file through the installed rasterizer (`output.ts` installs
+   * `rasterize.svgToPng`: resvg-js, Inkscape or ImageMagick) and return the bytes.
+   */
+  renderPng(path: string): Uint8Array {
+    const svg = this.renderSvg();
+    if (!diagramIO.rasterize) {
+      throw new Error("renderPng: no rasterizer installed; import the package's output module or call setDiagramIO({ rasterize })");
+    }
+    return diagramIO.rasterize(svg, path);
   }
 
-  /** Render to a one-page PDF: a later wave. */
-  renderPdf(_path?: string): never {
-    throw new Error("renderPdf: not yet ported");
+  /**
+   * Render to a one-page vector PDF (0.75 pt per px) and return its bytes; write them
+   * to `path` when one is given. Drawn from the SVG at scale 1 without the interactive overlay.
+   */
+  renderPdf(path: string | null = null): Uint8Array {
+    this.ensureSolved();
+    const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env ?? {};
+    const svg = renderDiagramSvg(this, { scale: 1.0, interactive: false, env, fontLoader: diagramIO.readBytes });
+    const data = svgToPdf(svg, { title: this.title || null });
+    if (path !== null && path !== undefined) {
+      if (!diagramIO.writeBytes) {
+        throw new Error("renderPdf: no file writer installed; import the package's output module or call setDiagramIO({ writeBytes })");
+      }
+      diagramIO.writeBytes(path, data);
+    }
+    return data;
   }
 
   /** Bill of Materials generator for this diagram. */

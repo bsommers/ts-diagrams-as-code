@@ -32,9 +32,11 @@ setSpecHooks({
     try {
       richLayout(text);
     } catch (exc) {
-      if (exc instanceof ValueError || exc instanceof KeyError || exc instanceof RangeError) {
-        return exc instanceof RangeError ? "maximum recursion depth exceeded" : exc.message;
-      }
+      // RangeError is checked first and on its own: ValueError and KeyError are
+      // structurally identical to RangeError, so a combined check can narrow
+      // the remaining branch to `never` (seen once agent_api.ts joined the program).
+      if (exc instanceof RangeError) return "maximum recursion depth exceeded";
+      if (exc instanceof ValueError || exc instanceof KeyError) return (exc as Error).message;
       throw exc;
     }
     return null;

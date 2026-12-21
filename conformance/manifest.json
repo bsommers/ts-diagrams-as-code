@@ -161,6 +161,40 @@
     "examples/datacenter/04_power_distribution_ups",
     "examples/iiot/03_sparkplug_b_pipeline"
    ]
+  },
+  "units_pdf": {
+   "cases": 48,
+   "errors": 20,
+   "gallery": 39
+  },
+  "units_sequence": {
+   "cases": 75,
+   "errors": 16
+  },
+  "units_plot": {
+   "cases": 27
+  },
+  "units_draft": {
+   "cases": 11
+  },
+  "units_gantt": {
+   "to_seconds": 10,
+   "to_seconds_bad": 4,
+   "from_seconds": 7,
+   "date_ticks": 278,
+   "tick_label": 108,
+   "period": 24,
+   "schedule": 58,
+   "pack_levels": 135,
+   "pack_levels_default": 45,
+   "boxes_overlap": 192,
+   "boxes_overlap_default": 64,
+   "palette_for": 16,
+   "luminance": 11,
+   "safe_id": 6,
+   "choose_step": 40,
+   "charts": 74,
+   "timelines": 56
   }
  }
 }

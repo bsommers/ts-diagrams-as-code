@@ -30,3 +30,25 @@ export * from "./renderer_interactive.js";
 export * from "./diagram.js";
 export * from "./bom.js";
 export { auditFindings, auditDiagram, findingsJson, Finding } from "./audit.js";
+export {
+  SequenceDiagram,
+  Frame,
+  Participant,
+  type SequenceLayout,
+  type MessageGeometry,
+  type SequenceOptions,
+  type MessageOptions,
+  type NoteOptions,
+} from "./sequence.js";
+export {
+  svgToPdf,
+  PDFExportError,
+  PX_TO_PT,
+  ELEMENTS as PDF_ELEMENTS,
+  ATTRIBUTES as PDF_ATTRIBUTES,
+  setPdfDeflate,
+  setPdfWarn,
+  type Deflate,
+  type SvgToPdfOptions,
+} from "./pdf.js";
+export * as gantt from "./gantt.js";

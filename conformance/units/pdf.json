@@ -1,0 +1,784 @@
+{
+ "cases": [
+  {
+   "name": "empty",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 23 >>\nstream\n0.75 0 0 -0.75 0 75 cm\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000363 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<BF0C5F6DE36125353BE5429777D956B3> <BF0C5F6DE36125353BE5429777D956B3>] >>\nstartxref\n413\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "rect_fill_stroke",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect x=\"10\" y=\"20\" width=\"30\" height=\"40\" fill=\"#FF0000\" stroke=\"#0000FF\" stroke-width=\"2\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 89 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n1 0 0 rg\n0 0 1 RG\n2 w\n4 M\n10 20 m\n40 20 l\n40 60 l\n10 60 l\nh\nB\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000429 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<AD2902543DF136E5C31E8CD2274325C0> <AD2902543DF136E5C31E8CD2274325C0>] >>\nstartxref\n479\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "fill_and_stroke_only",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"5\" height=\"5\" fill=\"#000000\"/><line x1=\"0\" y1=\"0\" x2=\"9\" y2=\"9\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 99 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\nq\n0 0 0 RG\n1 w\n4 M\n0 0 m\n9 9 l\nS\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000439 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<CA10AE741ABA55DBD621F0E0897D22CD> <CA10AE741ABA55DBD621F0E0897D22CD>] >>\nstartxref\n489\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "no_paint",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"5\" height=\"5\" fill=\"none\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 27 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000367 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<0017D33E906E5D0598A0E166FB5411CA> <0017D33E906E5D0598A0E166FB5411CA>] >>\nstartxref\n417\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "rounded_rect",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect x=\"0\" y=\"0\" width=\"20\" height=\"10\" rx=\"50\" fill=\"#000000\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 181 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\n10 0 m\n10 0 l\n15.5228 0 20 2.2386 20 5 c\n20 5 l\n20 7.7614 15.5228 10 10 10 c\n10 10 l\n4.4772 10 0 7.7614 0 5 c\n0 5 l\n0 2.2386 4.4772 0 10 0 c\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000522 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<703B6B6C5D33F34842F13357E8967F2D> <703B6B6C5D33F34842F13357E8967F2D>] >>\nstartxref\n572\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "rounded_rect_ry",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect x=\"3\" y=\"4\" width=\"20.5\" height=\"10.25\" rx=\"2.5\" ry=\"1\" fill=\"#abc\" stroke=\"navy\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 247 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0.6667 0.7333 0.8 rg\n0 0 0.502 RG\n1 w\n4 M\n5.5 4 m\n21 4 l\n22.3807 4 23.5 4.4477 23.5 5 c\n23.5 13.25 l\n23.5 13.8023 22.3807 14.25 21 14.25 c\n5.5 14.25 l\n4.1193 14.25 3 13.8023 3 13.25 c\n3 5 l\n3 4.4477 4.1193 4 5.5 4 c\nh\nB\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000588 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<FE0C63DAB68202CF0C1A87AB8C4BE097> <FE0C63DAB68202CF0C1A87AB8C4BE097>] >>\nstartxref\n638\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "percent",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"100%\" height=\"100%\" fill=\"#FFFFFF\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 72 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n1 1 1 rg\n0 0 m\n200 0 l\n200 100 l\n0 100 l\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000412 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<F1310A94F6F360F4EDAD37DAC138488D> <F1310A94F6F360F4EDAD37DAC138488D>] >>\nstartxref\n462\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "shapes",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><circle cx=\"50\" cy=\"50\" r=\"10\" fill=\"#000000\"/><ellipse cx=\"50\" cy=\"50\" rx=\"20\" ry=\"5\" fill=\"#000000\"/><polyline points=\"0,0 5,5 10,0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"/><polygon points=\"0,0 5,5 10,0\" fill=\"#000000\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 391 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\n60 50 m\n60 55.5228 55.5228 60 50 60 c\n44.4772 60 40 55.5228 40 50 c\n40 44.4772 44.4772 40 50 40 c\n55.5228 40 60 44.4772 60 50 c\nh\nf\nQ\nq\n0 0 0 rg\n70 50 m\n70 52.7614 61.0457 55 50 55 c\n38.9543 55 30 52.7614 30 50 c\n30 47.2386 38.9543 45 50 45 c\n61.0457 45 70 47.2386 70 50 c\nh\nf\nQ\nq\n0 0 0 RG\n1 w\n4 M\n0 0 m\n5 5 l\n10 0 l\nS\nQ\nq\n0 0 0 rg\n0 0 m\n5 5 l\n10 0 l\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000732 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<4F9DD1265A4900351467A151ED1FC52B> <4F9DD1265A4900351467A151ED1FC52B>] >>\nstartxref\n782\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "path_arc",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><path d=\"M 0 0 h 10 v 10 A 5 5 0 0 1 0 10 z\" fill=\"#000000\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 116 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\n0 0 m\n10 0 l\n10 10 l\n10 12.7614 7.7614 15 5 15 c\n2.2386 15 0 12.7614 0 10 c\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000457 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<1D7835865BECFE02D1602561068F0091> <1D7835865BECFE02D1602561068F0091>] >>\nstartxref\n507\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "dash_cap_join",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><path d=\"M 0 0 L 9 9\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" stroke-dasharray=\"6,4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 72 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 RG\n1 w\n1 J\n1 j\n[6 4] 0 d\n0 0 m\n9 9 l\nS\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000412 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<360ACEDF554354106BBA7AC0FB4A0364> <360ACEDF554354106BBA7AC0FB4A0364>] >>\nstartxref\n462\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "odd_dash",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><path d=\"M 0 0 L 9 9\" fill=\"none\" stroke=\"#000000\" stroke-dasharray=\"3\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 68 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 RG\n1 w\n4 M\n[3 3] 0 d\n0 0 m\n9 9 l\nS\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000408 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<700D2F930DDBA569F7317049A3EB1A6A> <700D2F930DDBA569F7317049A3EB1A6A>] >>\nstartxref\n458\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "fill_opacity",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"5\" height=\"5\" fill=\"#000000\" fill-opacity=\"0.25\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /ExtGState << /G1 << /Type /ExtGState /ca 0.25 /CA 1 >> >> >>\nendobj\n5 0 obj\n<< /Length 71 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n/G1 gs\n0 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000349 00000 n \n0000000470 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<CD85C141529E60D74C7EF19DC55D1FA3> <CD85C141529E60D74C7EF19DC55D1FA3>] >>\nstartxref\n520\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "stroke_opacity",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"5\" height=\"5\" fill=\"#00f\" stroke=\"#f00\" stroke-opacity=\"0.333333\" opacity=\"0.7\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /ExtGState << /G1 << /Type /ExtGState /ca 0.7 /CA 0.2333 >> >> >>\nendobj\n5 0 obj\n<< /Length 88 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n/G1 gs\n0 0 1 rg\n1 0 0 RG\n1 w\n4 M\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nB\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000353 00000 n \n0000000491 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<E94CB42F58A6D8687E747195324F4FC3> <E94CB42F58A6D8687E747195324F4FC3>] >>\nstartxref\n541\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "group_opacity",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><g opacity=\"0.5\"><rect width=\"5\" height=\"5\" fill=\"#000000\"/><rect x=\"2\" width=\"5\" height=\"5\" fill=\"#000000\"/></g></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /XObject /Subtype /Form /BBox [-1000000 -1000000 1000000 1000000] /Group << /S /Transparency /CS /DeviceRGB >> /Resources 5 0 R /Length 82 >>\nstream\nq\n0 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\nq\n0 0 0 rg\n2 0 m\n7 0 l\n7 5 l\n2 5 l\nh\nf\nQ\n\nendstream\nendobj\n5 0 obj\n<< /ExtGState << /G1 << /Type /ExtGState /ca 0.5 /CA 0.5 >> >> /XObject << /X1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 41 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n/G1 gs\n/X1 Do\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000535 00000 n \n0000000641 00000 n \n0000000732 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<E401033F73F5516227E55417FD318969> <E401033F73F5516227E55417FD318969>] >>\nstartxref\n782\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "transforms",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><g transform=\"translate(10, 20) scale(2)\"><rect width=\"5\" height=\"5\" fill=\"#000000\"/></g><g transform=\"rotate(30) translate(5)\"><rect width=\"5\" height=\"5\" fill=\"#000000\"/></g><g transform=\"rotate(45 10 10)\"><rect width=\"5\" height=\"5\" fill=\"#000000\"/></g><g transform=\"matrix(1 0.5 0 1 3 4)\"><rect width=\"5\" height=\"5\" fill=\"#000000\"/></g></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 315 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n2 0 0 2 10 20 cm\nq\n0 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\nQ\nq\n0.866 0.5 -0.5 0.866 4.3301 2.5 cm\nq\n0 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\nQ\nq\n0.7071 0.7071 -0.7071 0.7071 10 -4.1421 cm\nq\n0 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\nQ\nq\n1 0.5 0 1 3 4 cm\nq\n0 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000656 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<680C525012676A5FA53D7FBB444621E9> <680C525012676A5FA53D7FBB444621E9>] >>\nstartxref\n706\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "viewbox_offset",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"10 20 100 50\" width=\"300\" height=\"150\"><rect width=\"5\" height=\"5\" fill=\"#000000\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 225 112.5] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 71 >>\nstream\n2.25 0 0 -2.25 -22.5 157.5 cm\nq\n0 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000272 00000 n \n0000000293 00000 n \n0000000414 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<E8B89881DA64DFED4859C13FB2800B54> <E8B89881DA64DFED4859C13FB2800B54>] >>\nstartxref\n464\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "marker_end",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#123456\"/></marker></defs><path d=\"M 10 10 L 10 60\" fill=\"none\" stroke=\"#000000\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 158 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 RG\n2 w\n4 M\n10 10 m\n10 60 l\nS\nq\n0 1.8 -1.8 0 19 45.6 cm\n0 0 10 10 re W n\nq\n0.0706 0.2039 0.3373 rg\n0 1 m\n10 5 l\n0 9 l\nh\nf\nQ\nQ\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000499 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<908D026F66723FBA36E73957C72EA79F> <908D026F66723FBA36E73957C72EA79F>] >>\nstartxref\n549\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "marker_start",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#123456\"/></marker></defs><path d=\"M 10 10 L 60 10\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-start=\"url(#arrow)\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 161 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 RG\n1 w\n4 M\n10 10 m\n60 10 l\nS\nq\n-0.9 0 0 -0.9 17.2 14.5 cm\n0 0 10 10 re W n\nq\n0.0706 0.2039 0.3373 rg\n0 1 m\n10 5 l\n0 9 l\nh\nf\nQ\nQ\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000502 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<FA724329712BF3D2AE0BE7F7707BF7D6> <FA724329712BF3D2AE0BE7F7707BF7D6>] >>\nstartxref\n552\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "marker_curve",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#123456\"/></marker></defs><path d=\"M 0 0 C 50 0, 100 0, 100 50\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 171 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 RG\n1 w\n4 M\n0 0 m\n50 0 100 0 100 50 c\nS\nq\n0 0.9 -0.9 0 104.5 42.8 cm\n0 0 10 10 re W n\nq\n0.0706 0.2039 0.3373 rg\n0 1 m\n10 5 l\n0 9 l\nh\nf\nQ\nQ\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000512 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<C809BA0A43CEF31EC611CA456B297554> <C809BA0A43CEF31EC611CA456B297554>] >>\nstartxref\n562\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "shadow",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs><filter id=\"shadow\"><feDropShadow dx=\"0\" dy=\"4\" stdDeviation=\"6\" flood-color=\"#000000\" flood-opacity=\"0.4\"/></filter></defs><g filter=\"url(#shadow)\"><rect x=\"50\" y=\"20\" width=\"40\" height=\"30\" fill=\"#FFFFFF\"/></g></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /ExtGState << /G1 << /Type /ExtGState /ca 0.0071 /CA 0.0071 >> /G2 << /Type /ExtGState /ca 0.016 /CA 0.016 >> /G3 << /Type /ExtGState /ca 0.0276 /CA 0.0276 >> /G4 << /Type /ExtGState /ca 0.0396 /CA 0.0396 >> /G5 << /Type /ExtGState /ca 0.047 /CA 0.047 >> /G6 << /Type /ExtGState /ca 0.0525 /CA 0.0525 >> /G7 << /Type /ExtGState /ca 0.0923 /CA 0.0923 >> >> >>\nendobj\n5 0 obj\n<< /Length 447 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\nq\n0 0 0 rg\n0 0 0 RG\n1 j 1 J\n/G1 gs 28.8 w\n50 24 m\n90 24 l\n90 54 l\n50 54 l\nh\nS\n/G2 gs 21.6 w\n50 24 m\n90 24 l\n90 54 l\n50 54 l\nh\nS\n/G3 gs 16.2 w\n50 24 m\n90 24 l\n90 54 l\n50 54 l\nh\nS\n/G4 gs 11.4 w\n50 24 m\n90 24 l\n90 54 l\n50 54 l\nh\nS\n/G5 gs 7.2 w\n50 24 m\n90 24 l\n90 54 l\n50 54 l\nh\nS\n/G6 gs 3.6 w\n50 24 m\n90 24 l\n90 54 l\n50 54 l\nh\nS\n/G7 gs\n50 24 m\n90 24 l\n90 54 l\n50 54 l\nh\nf\nQ\nq\n1 1 1 rg\n50 20 m\n90 20 l\n90 50 l\n50 50 l\nh\nf\nQ\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000646 00000 n \n0000001144 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<C8F405FAD8FEA377A867BF1F31A45FFC> <C8F405FAD8FEA377A867BF1F31A45FFC>] >>\nstartxref\n1194\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "shadow_nested",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs><filter id=\"shadow\"><feDropShadow dx=\"0\" dy=\"4\" stdDeviation=\"6\" flood-color=\"#000000\" flood-opacity=\"0.4\"/></filter></defs><g filter=\"url(#shadow)\"><g transform=\"translate(3 4)\"><circle cx=\"20\" cy=\"20\" r=\"9\" fill=\"#ccc\"/><path d=\"M 0 0 L 9 0 L 9 9 z\" fill=\"none\" stroke=\"#000\"/></g></g></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /ExtGState << /G1 << /Type /ExtGState /ca 0.0071 /CA 0.0071 >> /G2 << /Type /ExtGState /ca 0.016 /CA 0.016 >> /G3 << /Type /ExtGState /ca 0.0276 /CA 0.0276 >> /G4 << /Type /ExtGState /ca 0.0396 /CA 0.0396 >> /G5 << /Type /ExtGState /ca 0.047 /CA 0.047 >> /G6 << /Type /ExtGState /ca 0.0525 /CA 0.0525 >> /G7 << /Type /ExtGState /ca 0.0923 /CA 0.0923 >> >> >>\nendobj\n5 0 obj\n<< /Length 1283 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\nq\n0 0 0 rg\n0 0 0 RG\n1 j 1 J\n/G1 gs 28.8 w\n32 28 m\n32 32.9706 27.9706 37 23 37 c\n18.0294 37 14 32.9706 14 28 c\n14 23.0294 18.0294 19 23 19 c\n27.9706 19 32 23.0294 32 28 c\nh\nS\n/G2 gs 21.6 w\n32 28 m\n32 32.9706 27.9706 37 23 37 c\n18.0294 37 14 32.9706 14 28 c\n14 23.0294 18.0294 19 23 19 c\n27.9706 19 32 23.0294 32 28 c\nh\nS\n/G3 gs 16.2 w\n32 28 m\n32 32.9706 27.9706 37 23 37 c\n18.0294 37 14 32.9706 14 28 c\n14 23.0294 18.0294 19 23 19 c\n27.9706 19 32 23.0294 32 28 c\nh\nS\n/G4 gs 11.4 w\n32 28 m\n32 32.9706 27.9706 37 23 37 c\n18.0294 37 14 32.9706 14 28 c\n14 23.0294 18.0294 19 23 19 c\n27.9706 19 32 23.0294 32 28 c\nh\nS\n/G5 gs 7.2 w\n32 28 m\n32 32.9706 27.9706 37 23 37 c\n18.0294 37 14 32.9706 14 28 c\n14 23.0294 18.0294 19 23 19 c\n27.9706 19 32 23.0294 32 28 c\nh\nS\n/G6 gs 3.6 w\n32 28 m\n32 32.9706 27.9706 37 23 37 c\n18.0294 37 14 32.9706 14 28 c\n14 23.0294 18.0294 19 23 19 c\n27.9706 19 32 23.0294 32 28 c\nh\nS\n/G7 gs\n32 28 m\n32 32.9706 27.9706 37 23 37 c\n18.0294 37 14 32.9706 14 28 c\n14 23.0294 18.0294 19 23 19 c\n27.9706 19 32 23.0294 32 28 c\nh\nf\nQ\nq\n1 0 0 1 3 4 cm\nq\n0.8 0.8 0.8 rg\n29 20 m\n29 24.9706 24.9706 29 20 29 c\n15.0294 29 11 24.9706 11 20 c\n11 15.0294 15.0294 11 20 11 c\n24.9706 11 29 15.0294 29 20 c\nh\nf\nQ\nq\n0 0 0 RG\n1 w\n4 M\n0 0 m\n9 0 l\n9 9 l\nh\nS\nQ\nQ\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000646 00000 n \n0000001981 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<5C4ED542FE2FEA921A3BB3DF76AE1AD3> <5C4ED542FE2FEA921A3BB3DF76AE1AD3>] >>\nstartxref\n2031\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "shadow_unfilled",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs><filter id=\"shadow\"><feDropShadow dx=\"0\" dy=\"4\" stdDeviation=\"6\" flood-color=\"#000000\" flood-opacity=\"0.4\"/></filter></defs><g filter=\"url(#shadow)\"><rect width=\"9\" height=\"9\" fill=\"none\" stroke=\"#000000\"/></g></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 76 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\nq\n0 0 0 RG\n1 w\n4 M\n0 0 m\n9 0 l\n9 9 l\n0 9 l\nh\nS\nQ\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000416 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<214044CA65CD3040A2D545EA99AF6CAB> <214044CA65CD3040A2D545EA99AF6CAB>] >>\nstartxref\n466\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"10\" y=\"30\" fill=\"#000000\" font-family=\"Helvetica, sans-serif\" font-size=\"12\">Hi (x)</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 84 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 12 Tf 1 0 0 -1 10 30 Tm (Hi \\(x\\)) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001660 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<15BD5F12EE64A2CBDA6C141A6C5D6DCC> <15BD5F12EE64A2CBDA6C141A6C5D6DCC>] >>\nstartxref\n1710\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_bold",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"10\" font-size=\"10\" font-weight=\"700\">a</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 333 474 556 556 889 722 238 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 333 333 584 584 584 611 975 722 722 722 722 667 611 778 722 278 556 722 611 833 722 778 667 778 722 667 611 722 667 944 667 667 611 333 278 333 584 556 333 556 611 556 611 556 333 611 611 278 278 556 278 889 611 611 611 611 389 556 333 611 556 778 556 556 500 389 280 389 584 589 589 0 589 589 589 1000 589 589 589 589 667 589 1000 0 611 0 0 278 278 500 500 350 556 1000 589 589 556 589 944 0 500 667 278 333 556 556 556 556 280 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 556 333 333 333 365 556 834 834 834 611 722 722 722 722 722 722 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 556 556 556 556 556 278 278 278 278 611 611 611 611 611 611 611 549 611 611 611 611 611 556 611 556] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica-Bold /Flags 262176 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 140 /FontWeight 700 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 76 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 0 10 Tm (a) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001497 00000 n \n0000001540 00000 n \n0000001666 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<7919FE8A51542869FD6CFBE7E2B94892> <7919FE8A51542869FD6CFBE7E2B94892>] >>\nstartxref\n1716\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_bold_italic",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"10\" font-size=\"10\" font-weight=\"bold\" font-style=\"italic\">a</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 333 474 556 556 889 722 238 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 333 333 584 584 584 611 975 722 722 722 722 667 611 778 722 278 556 722 611 833 722 778 667 778 722 667 611 722 667 944 667 667 611 333 278 333 584 556 333 556 611 556 611 556 333 611 611 278 278 556 278 889 611 611 611 611 389 556 333 611 556 778 556 556 500 389 280 389 584 589 589 0 589 589 589 1000 589 589 589 589 667 589 1000 0 611 0 0 278 278 500 500 350 556 1000 589 589 556 589 944 0 500 667 278 333 556 556 556 556 280 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 556 333 333 333 365 556 834 834 834 611 722 722 722 722 722 722 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 556 556 556 556 556 278 278 278 278 611 611 611 611 611 611 611 549 611 611 611 611 611 556 611 556] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica-BoldOblique /Flags 262240 /FontBBox [-170 -228 1003 962] /ItalicAngle -12 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 140 /FontWeight 700 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 76 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 0 10 Tm (a) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001513 00000 n \n0000001556 00000 n \n0000001682 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<8BED7F70B29ECE85892873965DDCEFC6> <8BED7F70B29ECE85892873965DDCEFC6>] >>\nstartxref\n1732\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_serif",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"10\" font-size=\"10\" font-family=\"'STIX Two Text', Times, serif\" font-weight=\"700\">a</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [250 333 555 500 500 1000 833 278 333 333 500 570 250 333 250 278 500 500 500 500 500 500 500 500 500 500 333 333 570 570 570 500 930 722 667 722 722 667 611 778 778 389 500 778 667 944 722 778 611 778 722 556 667 722 722 1000 722 722 667 333 278 333 581 500 333 500 556 444 556 444 333 500 556 278 333 556 278 833 556 500 556 556 444 389 333 556 500 722 500 500 444 394 220 394 520 589 500 0 333 500 500 1000 500 500 333 1000 556 333 1000 0 667 0 0 333 333 500 500 350 500 1000 333 1000 389 333 722 0 444 722 250 333 500 500 500 500 220 500 333 747 300 500 570 333 747 500 400 549 300 300 333 576 540 333 333 300 330 500 750 750 750 500 722 722 722 722 722 722 1000 722 667 667 667 667 389 389 389 389 722 722 778 778 778 778 778 570 778 722 722 722 722 722 611 556 500 500 500 500 500 500 722 444 444 444 444 444 278 278 278 278 500 556 500 500 500 500 500 549 500 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Times-Bold /Flags 262178 /FontBBox [-200 -218 1000 898] /ItalicAngle 0 /Ascent 683 /Descent -217 /CapHeight 662 /StemV 139 /FontWeight 700 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 76 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 0 10 Tm (a) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001493 00000 n \n0000001536 00000 n \n0000001662 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<EB1CC132411E81B357646873EECB36AA> <EB1CC132411E81B357646873EECB36AA>] >>\nstartxref\n1712\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_serif_italic",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"10\" font-size=\"10\" font-family=\"'STIX Two Text', Times, serif\" font-style=\"italic\">a</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [250 333 420 500 500 833 778 214 333 333 500 675 250 333 250 278 500 500 500 500 500 500 500 500 500 500 333 333 675 675 675 500 920 611 611 667 722 611 611 722 722 333 444 667 556 833 667 722 611 722 611 500 556 722 611 833 611 556 556 389 278 389 422 500 333 500 500 444 500 444 278 500 500 278 278 444 278 722 500 500 500 500 389 389 278 500 444 667 444 444 389 400 275 400 541 556 500 0 333 500 556 889 500 500 333 1000 500 333 944 0 556 0 0 333 333 556 556 350 500 889 333 980 389 333 667 0 389 556 250 389 500 500 500 500 275 500 333 760 276 500 675 333 760 500 400 549 300 300 333 576 523 250 333 300 310 500 750 750 750 500 611 611 611 611 611 611 889 667 611 611 611 611 333 333 333 333 722 667 722 722 722 722 722 675 722 722 722 722 722 556 611 500 500 500 500 500 500 500 667 444 444 444 444 444 278 278 278 278 500 500 500 500 500 500 500 549 500 500 500 500 500 444 500 444] /FontDescriptor << /Type /FontDescriptor /FontName /Times-Italic /Flags 98 /FontBBox [-200 -218 1000 898] /ItalicAngle -15.5 /Ascent 683 /Descent -217 /CapHeight 662 /StemV 84 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 76 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 0 10 Tm (a) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001489 00000 n \n0000001532 00000 n \n0000001658 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<EA4B54F2B0B20973EBA636F0D01DDF5F> <EA4B54F2B0B20973EBA636F0D01DDF5F>] >>\nstartxref\n1708\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_mono",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"10\" font-size=\"10\" font-family=\"Menlo, monospace\">a</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 0 600 600 600 600 600 600 600 600 600 600 600 0 600 0 0 600 600 600 600 600 600 600 600 600 600 600 600 0 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600 600] /FontDescriptor << /Type /FontDescriptor /FontName /Courier /Flags 33 /FontBBox [-113 -250 749 801] /ItalicAngle 0 /Ascent 629 /Descent -157 /CapHeight 562 /StemV 51 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 76 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 0 10 Tm (a) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001473 00000 n \n0000001516 00000 n \n0000001642 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<9C887FC55B9A1F89D3C871A93A999CC0> <9C887FC55B9A1F89D3C871A93A999CC0>] >>\nstartxref\n1692\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_middle",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"100\" y=\"50\" font-size=\"20\" text-anchor=\"middle\">Hello</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 86 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 20 Tf 1 0 0 -1 77.2119 50 Tm (Hello) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001662 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<8AD039DFA6F6D3F44665AB8B9D913624> <8AD039DFA6F6D3F44665AB8B9D913624>] >>\nstartxref\n1712\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_end",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"100\" y=\"50\" font-size=\"20\" text-anchor=\"end\">Hello</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 86 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 20 Tf 1 0 0 -1 54.4238 50 Tm (Hello) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001662 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<07C7324385024687526CC7A35830553E> <07C7324385024687526CC7A35830553E>] >>\nstartxref\n1712\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_length",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"5\" y=\"50\" font-size=\"20\" xml:space=\"preserve\" textLength=\"35.5\" lengthAdjust=\"spacingAndGlyphs\">Hello</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 91 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n77.8916 Tz\n/F1 20 Tf 1 0 0 -1 5 50 Tm (Hello) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001667 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<27F8C6F8BB1FAC125ECAED05D0C7D9F5> <27F8C6F8BB1FAC125ECAED05D0C7D9F5>] >>\nstartxref\n1717\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_serif_length",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"50\" font-size=\"2048\" font-family=\"Times, serif\" textLength=\"1479\">A</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [250 333 408 500 500 833 778 180 333 333 500 564 250 333 250 278 500 500 500 500 500 500 500 500 500 500 278 278 564 564 564 444 921 722 667 667 722 611 556 722 722 333 389 722 611 889 722 722 556 722 667 556 611 722 722 944 722 722 611 333 278 333 469 500 333 444 500 444 500 444 333 500 500 278 278 500 278 778 500 500 500 500 333 389 278 500 500 722 500 500 444 480 200 480 541 556 500 0 333 500 444 1000 500 500 333 1000 556 333 889 0 611 0 0 333 333 444 444 350 500 1000 333 980 389 333 722 0 444 722 250 333 500 500 500 500 200 500 333 760 276 500 564 333 760 500 400 549 300 300 333 576 453 333 333 300 310 500 750 750 750 444 722 722 722 722 722 722 889 667 611 611 611 611 333 333 333 333 722 722 722 722 722 722 722 564 722 722 722 722 722 722 556 500 444 444 444 444 444 444 667 444 444 444 444 444 278 278 278 278 500 500 500 500 500 500 500 549 500 500 500 500 500 500 500 500] /FontDescriptor << /Type /FontDescriptor /FontName /Times-Roman /Flags 34 /FontBBox [-200 -218 1000 898] /ItalicAngle 0 /Ascent 683 /Descent -217 /CapHeight 662 /StemV 84 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 78 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 2048 Tf 1 0 0 -1 0 50 Tm (A) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001485 00000 n \n0000001528 00000 n \n0000001656 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<B99F950946F2000C653779D8826A1B6A> <B99F950946F2000C653779D8826A1B6A>] >>\nstartxref\n1706\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "tspans",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"50\" y=\"20\" font-size=\"10\" text-anchor=\"start\"><tspan x=\"50\" dy=\"0\">one</tspan> <tspan x=\"50\" dy=\"12\">two</tspan></text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 131 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 50 20 Tm (one) Tj\nET\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 50 32 Tm (two) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001708 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<8550696F4D42452C62053D3FCD450DFD> <8550696F4D42452C62053D3FCD450DFD>] >>\nstartxref\n1758\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "whitespace_collapsed",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"9\" font-size=\"9\">  a   b </text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 76 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 9 Tf 1 0 0 -1 0 9 Tm (a b) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001652 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<34D80C04B08AB60A5224B7FA427DFE72> <34D80C04B08AB60A5224B7FA427DFE72>] >>\nstartxref\n1702\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "whitespace_preserved",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"9\" font-size=\"9\" xml:space=\"preserve\"> a  b</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 78 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 9 Tf 1 0 0 -1 0 9 Tm ( a  b) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001654 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<760145AD57A3B643EF1E2E42A2769B0B> <760145AD57A3B643EF1E2E42A2769B0B>] >>\nstartxref\n1704\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "latin1_symbol",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"20\" font-size=\"10\">5° a → b − π</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 6 0 R /Contents 7 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Symbol >>\nendobj\n6 0 obj\n<< /Font << /F1 4 0 R /F2 5 0 R >> >>\nendobj\n7 0 obj\n<< /Length 287 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 0 20 Tm (5\\260 a ) Tj\n/F2 10 Tf 1 0 0 -1 20.6787 20 Tm (\\256) Tj\n/F1 10 Tf 1 0 0 -1 30.6787 20 Tm ( b ) Tj\n/F2 10 Tf 1 0 0 -1 41.7969 20 Tm (-) Tj\n/F1 10 Tf 1 0 0 -1 47.6367 20 Tm ( ) Tj\n/F2 10 Tf 1 0 0 -1 50.415 20 Tm (p) Tj\nET\nQ\n\nendstream\nendobj\n8 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 9\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001550 00000 n \n0000001603 00000 n \n0000001941 00000 n \ntrailer\n<< /Size 9 /Root 1 0 R /Info 8 0 R /ID [<FF1D4328FAB72E7368567E60BE269F81> <FF1D4328FAB72E7368567E60BE269F81>] >>\nstartxref\n1991\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "symbol_greek",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"20\" font-size=\"10\" font-weight=\"bold\" font-style=\"italic\">αβγ ∑ ∫ ≤ ≥ ∞</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 6 0 R /Contents 7 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 333 474 556 556 889 722 238 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 333 333 584 584 584 611 975 722 722 722 722 667 611 778 722 278 556 722 611 833 722 778 667 778 722 667 611 722 667 944 667 667 611 333 278 333 584 556 333 556 611 556 611 556 333 611 611 278 278 556 278 889 611 611 611 611 389 556 333 611 556 778 556 556 500 389 280 389 584 589 589 0 589 589 589 1000 589 589 589 589 667 589 1000 0 611 0 0 278 278 500 500 350 556 1000 589 589 556 589 944 0 500 667 278 333 556 556 556 556 280 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 556 333 333 333 365 556 834 834 834 611 722 722 722 722 722 722 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 556 556 556 556 556 278 278 278 278 611 611 611 611 611 611 611 549 611 611 611 611 611 556 611 556] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica-BoldOblique /Flags 262240 /FontBBox [-170 -228 1003 962] /ItalicAngle -12 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 140 /FontWeight 700 >> >>\nendobj\n5 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Symbol >>\nendobj\n6 0 obj\n<< /Font << /F1 4 0 R /F2 5 0 R >> >>\nendobj\n7 0 obj\n<< /Length 492 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F2 10 Tf 1 0 0 -1 0 20 Tm (abg) Tj\n/F1 10 Tf 1 0 0 -1 17.8125 20 Tm ( ) Tj\n/F2 10 Tf 1 0 0 -1 20.5908 20 Tm (\\345) Tj\n/F1 10 Tf 1 0 0 -1 27.7197 20 Tm ( ) Tj\n/F2 10 Tf 1 0 0 -1 30.498 20 Tm (\\362) Tj\n/F1 10 Tf 1 0 0 -1 33.2373 20 Tm ( ) Tj\n/F2 10 Tf 1 0 0 -1 36.0156 20 Tm (\\243) Tj\n/F1 10 Tf 1 0 0 -1 41.5039 20 Tm ( ) Tj\n/F2 10 Tf 1 0 0 -1 44.2822 20 Tm (\\263) Tj\n/F1 10 Tf 1 0 0 -1 49.7705 20 Tm ( ) Tj\n/F2 10 Tf 1 0 0 -1 52.5488 20 Tm (\\245) Tj\nET\nQ\n\nendstream\nendobj\n8 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 9\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001513 00000 n \n0000001580 00000 n \n0000001633 00000 n \n0000002176 00000 n \ntrailer\n<< /Size 9 /Root 1 0 R /Info 8 0 R /ID [<DBEDDCC1B228E89F0F5CB45A400BF97B> <DBEDDCC1B228E89F0F5CB45A400BF97B>] >>\nstartxref\n2226\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "cp1252_specials",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"20\" font-size=\"10\">€ ‚ „ … † ‡ ˆ ‰ Š ‹ Œ Ž ‘ ’ “ ” • – — ˜ ™ š › œ ž Ÿ</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 204 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 0 20 Tm (\\200 \\202 \\204 \\205 \\206 \\207 \\210 \\211 \\212 \\213 \\214 \\216 \\221 \\222 \\223 \\224 \\225 \\226 \\227 \\230 \\231 \\232 \\233 \\234 \\236 \\237) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001781 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<D60316B0781B83B165A05644C15AF050> <D60316B0781B83B165A05644C15AF050>] >>\nstartxref\n1831\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "unsupported_char",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"20\" font-size=\"10\">a漢</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 77 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 10 Tf 1 0 0 -1 0 20 Tm (a?) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001653 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<22B290D675C4206BEBD66A5966AC34D1> <22B290D675C4206BEBD66A5966AC34D1>] >>\nstartxref\n1703\n%%EOF\n",
+   "warnings": [
+    "PDF export: no standard PDF font has the character(s) 漢; drawn as '?'"
+   ]
+  },
+  {
+   "name": "text_no_fill",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"9\" fill=\"none\">a</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 27 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000367 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<0017D33E906E5D0598A0E166FB5411CA> <0017D33E906E5D0598A0E166FB5411CA>] >>\nstartxref\n417\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "text_opacity",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"9\" font-size=\"9\" fill-opacity=\"0.5\" opacity=\"0.5\">a</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> /ExtGState << /G1 << /Type /ExtGState /ca 0.25 /CA 0.25 >> >> >>\nendobj\n6 0 obj\n<< /Length 81 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n/G1 gs\n0 0 0 rg\nBT\n/F1 9 Tf 1 0 0 -1 0 9 Tm (a) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001588 00000 n \n0000001719 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<68CB9273C52448F65783B220BC01B5A2> <68CB9273C52448F65783B220BC01B5A2>] >>\nstartxref\n1769\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "entities",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"9\" font-size=\"9\">a &amp; b &lt; c &#233; &#x4E2D;</text></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 5 0 R /Contents 6 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /FirstChar 32 /LastChar 255 /Widths [278 278 355 556 556 889 667 191 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 278 278 584 584 584 556 1015 667 667 722 722 667 611 778 722 278 500 667 556 833 722 778 667 778 722 667 611 722 667 944 667 667 611 278 278 278 469 556 333 556 556 500 556 556 278 556 556 222 222 500 222 833 556 556 556 556 333 500 278 556 500 722 500 500 500 334 260 334 584 556 556 0 556 556 556 1000 556 556 556 556 667 556 1000 0 611 0 0 222 222 333 333 350 556 1000 556 556 500 556 944 0 500 667 278 333 556 556 556 556 260 556 333 737 370 556 584 333 737 552 400 549 333 333 333 576 537 333 333 333 365 556 834 834 834 611 667 667 667 667 667 667 1000 722 667 667 667 667 278 278 278 278 722 722 778 778 778 778 778 584 778 722 722 722 722 667 667 611 556 556 556 556 556 556 889 500 556 556 556 556 278 278 278 278 556 556 556 556 556 556 556 549 611 556 556 556 556 500 556 500] /FontDescriptor << /Type /FontDescriptor /FontName /Helvetica /Flags 32 /FontBBox [-170 -228 1003 962] /ItalicAngle 0 /Ascent 718 /Descent -207 /CapHeight 718 /StemV 88 /FontWeight 400 >> >>\nendobj\n5 0 obj\n<< /Font << /F1 4 0 R >> >>\nendobj\n6 0 obj\n<< /Length 89 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\nBT\n/F1 9 Tf 1 0 0 -1 0 9 Tm (a & b < c \\351 ?) Tj\nET\nQ\n\nendstream\nendobj\n7 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 8\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000001483 00000 n \n0000001526 00000 n \n0000001665 00000 n \ntrailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R /ID [<42276E8A39D965FA8E31123C01DD0DF7> <42276E8A39D965FA8E31123C01DD0DF7>] >>\nstartxref\n1715\n%%EOF\n",
+   "warnings": [
+    "PDF export: no standard PDF font has the character(s) 中; drawn as '?'"
+   ]
+  },
+  {
+   "name": "inherited_style",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><g fill=\"#336699\" stroke=\"#cc0000\" stroke-width=\"3\"><rect width=\"9\" height=\"9\"/><g stroke=\"none\"><circle cx=\"20\" cy=\"20\" r=\"4\"/></g></g></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 248 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\nq\n0.2 0.4 0.6 rg\n0.8 0 0 RG\n3 w\n4 M\n0 0 m\n9 0 l\n9 9 l\n0 9 l\nh\nB\nQ\nq\nq\n0.2 0.4 0.6 rg\n24 20 m\n24 22.2091 22.2091 24 20 24 c\n17.7909 24 16 22.2091 16 20 c\n16 17.7909 17.7909 16 20 16 c\n22.2091 16 24 17.7909 24 20 c\nh\nf\nQ\nQ\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000589 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<235BE72ABA1AF713C6AE7065117DEE18> <235BE72ABA1AF713C6AE7065117DEE18>] >>\nstartxref\n639\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "colour_short",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"1\" height=\"1\" fill=\"#F80\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 69 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n1 0.5333 0 rg\n0 0 m\n1 0 l\n1 1 l\n0 1 l\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000409 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<3E2D59F20ED1D6CB8D101E77D1C56DF1> <3E2D59F20ED1D6CB8D101E77D1C56DF1>] >>\nstartxref\n459\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "colour_rgb",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"1\" height=\"1\" fill=\"rgb(255, 0, 0)\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 64 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n1 0 0 rg\n0 0 m\n1 0 l\n1 1 l\n0 1 l\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000404 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<885D5D0CF9E3C641B2507CD9F6818C8C> <885D5D0CF9E3C641B2507CD9F6818C8C>] >>\nstartxref\n454\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "colour_named",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"1\" height=\"1\" fill=\"navy\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 68 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0.502 rg\n0 0 m\n1 0 l\n1 1 l\n0 1 l\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000408 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<145917E48BD6F8EA1EE6D26EB066CC70> <145917E48BD6F8EA1EE6D26EB066CC70>] >>\nstartxref\n458\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "size_only",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"40\" height=\"20\"><rect width=\"5\" height=\"5\" fill=\"red\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 30 15] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 64 >>\nstream\n0.75 0 0 -0.75 0 15 cm\nq\n1 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000268 00000 n \n0000000289 00000 n \n0000000403 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<3A9A64B8B73336B44DA0A04C9F4453E6> <3A9A64B8B73336B44DA0A04C9F4453E6>] >>\nstartxref\n453\n%%EOF\n",
+   "warnings": []
+  },
+  {
+   "name": "comment_and_title",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><title>t</title><desc>d</desc><!-- c --><rect width=\"5\" height=\"5\" fill=\"#000\"/></svg>",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 64 >>\nstream\n0.75 0 0 -0.75 0 75 cm\nq\n0 0 0 rg\n0 0 m\n5 0 l\n5 5 l\n0 5 l\nh\nf\nQ\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000404 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<5EC084E253566A028295DCFEE2E5DC44> <5EC084E253566A028295DCFEE2E5DC44>] >>\nstartxref\n454\n%%EOF\n",
+   "warnings": []
+  }
+ ],
+ "titled": [
+  {
+   "name": "title_ascii",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs></svg>",
+   "title": "Demo",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 23 >>\nstream\n0.75 0 0 -0.75 0 75 cm\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) /Title (Demo) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000363 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<7CD8BA5B379FCB31ADD11A4E61CCDF22> <7CD8BA5B379FCB31ADD11A4E61CCDF22>] >>\nstartxref\n427\n%%EOF\n"
+  },
+  {
+   "name": "title_utf16",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs></svg>",
+   "title": "Größe",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 23 >>\nstream\n0.75 0 0 -0.75 0 75 cm\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) /Title <FEFF0047007200F600DF0065> >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000363 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<C0BD7DFE93EF3ED16F58E2B1FD20FFAB> <C0BD7DFE93EF3ED16F58E2B1FD20FFAB>] >>\nstartxref\n447\n%%EOF\n"
+  },
+  {
+   "name": "title_astral",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs></svg>",
+   "title": "a😀b",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 23 >>\nstream\n0.75 0 0 -0.75 0 75 cm\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) /Title <FEFF0061D83DDE000062> >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000363 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<68C0B3DF6F6A245396FAB669E927E8E5> <68C0B3DF6F6A245396FAB669E927E8E5>] >>\nstartxref\n443\n%%EOF\n"
+  },
+  {
+   "name": "title_parens",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs></svg>",
+   "title": "a(b)c\\d",
+   "pdf": "%PDF-1.4\n%âãÏÓ\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 150 75] /Resources 4 0 R /Contents 5 0 R /Group << /S /Transparency /CS /DeviceRGB >> >>\nendobj\n4 0 obj\n<< >>\nendobj\n5 0 obj\n<< /Length 23 >>\nstream\n0.75 0 0 -0.75 0 75 cm\n\nendstream\nendobj\n6 0 obj\n<< /Producer (diagrams-as-code) /Title (a\\(b\\)c\\\\d) >>\nendobj\nxref\n0 7\n0000000000 65535 f \n0000000015 00000 n \n0000000064 00000 n \n0000000121 00000 n \n0000000269 00000 n \n0000000290 00000 n \n0000000363 00000 n \ntrailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R /ID [<F94129DB21635DA41835B14AEA0D7707> <F94129DB21635DA41835B14AEA0D7707>] >>\nstartxref\n433\n%%EOF\n"
+  }
+ ],
+ "errors": [
+  {
+   "name": "image",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><image/></svg>",
+   "error": "PDFExportError",
+   "message": "SVG element <image> is not supported in PDF export"
+  },
+  {
+   "name": "clip_path",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"1\" height=\"1\" clip-path=\"url(#c)\"/></svg>",
+   "error": "PDFExportError",
+   "message": "SVG attribute(s) clip-path are not supported in PDF export"
+  },
+  {
+   "name": "gradient",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"1\" height=\"1\" fill=\"url(#grad)\"/></svg>",
+   "error": "PDFExportError",
+   "message": "colour 'url(#grad)' is not supported in PDF export; use #RRGGBB"
+  },
+  {
+   "name": "skew",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><g transform=\"skewX(3)\"/></svg>",
+   "error": "PDFExportError",
+   "message": "cannot read transform 'skewX(3)'"
+  },
+  {
+   "name": "marker_bad_ref",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><path d=\"M 0 0 L 1 1\" marker-end=\"arrow\"/></svg>",
+   "error": "PDFExportError",
+   "message": "cannot read marker-end reference 'arrow'"
+  },
+  {
+   "name": "marker_undefined",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><path d=\"M 0 0 L 9 9\" stroke=\"#000000\" marker-end=\"url(#nope)\"/></svg>",
+   "error": "PDFExportError",
+   "message": "marker 'url(#nope)' is not defined"
+  },
+  {
+   "name": "filter_undefined",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><g filter=\"url(#nope)\"/></svg>",
+   "error": "PDFExportError",
+   "message": "filter 'url(#nope)' is not defined"
+  },
+  {
+   "name": "a_in_text",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"0\"><a>x</a></text></svg>",
+   "error": "PDFExportError",
+   "message": "<a> inside <text> is not supported in PDF export"
+  },
+  {
+   "name": "nested_tspan",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"0\"><tspan><tspan>x</tspan></tspan></text></svg>",
+   "error": "PDFExportError",
+   "message": "nested <tspan> is not supported in PDF export"
+  },
+  {
+   "name": "malformed",
+   "svg": "<svg",
+   "error": "PDFExportError",
+   "message": "the SVG is not well-formed: unclosed token: line 1, column 0"
+  },
+  {
+   "name": "not_svg",
+   "svg": "<html/>",
+   "error": "PDFExportError",
+   "message": "not an SVG document"
+  },
+  {
+   "name": "no_size",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\"/>",
+   "error": "PDFExportError",
+   "message": "the SVG needs a viewBox, or a width and a height"
+  },
+  {
+   "name": "zero_area",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 0 5\"/>",
+   "error": "PDFExportError",
+   "message": "the SVG has no area"
+  },
+  {
+   "name": "bad_number",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"abc\" height=\"1\"/></svg>",
+   "error": "PDFExportError",
+   "message": "cannot read width 'abc'"
+  },
+  {
+   "name": "bad_path",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><path d=\"M 0 0 Q\"/></svg>",
+   "error": "PDFExportError",
+   "message": "path command 'Q' needs 4 numbers"
+  },
+  {
+   "name": "odd_points",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><polygon points=\"1,2,3\"/></svg>",
+   "error": "PDFExportError",
+   "message": "odd number of coordinates in points '1,2,3'"
+  },
+  {
+   "name": "negative_dash",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><path d=\"M 0 0 L 9 9\" stroke=\"#000\" stroke-dasharray=\"-1 2\"/></svg>",
+   "error": "PDFExportError",
+   "message": "negative length in stroke-dasharray '-1 2'"
+  },
+  {
+   "name": "two_filter_children",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs><filter id=\"f\"><feDropShadow/><feDropShadow/></filter></defs></svg>",
+   "error": "PDFExportError",
+   "message": "only a single feDropShadow filter is supported in PDF export"
+  },
+  {
+   "name": "rgb_percent",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"1\" height=\"1\" fill=\"rgb(10%, 0, 0)\"/></svg>",
+   "error": "PDFExportError",
+   "message": "colour 'rgb(10%, 0, 0)' is not supported in PDF export; use #RRGGBB"
+  },
+  {
+   "name": "bad_attribute",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"1\" height=\"1\" rotate=\"3\"/></svg>",
+   "error": "PDFExportError",
+   "message": "SVG attribute(s) rotate are not supported in PDF export"
+  }
+ ],
+ "compressed": [
+  {
+   "name": "empty",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs></svg>",
+   "pdf_hex": "255044462d312e340a25e2e3cfd30a312030206f626a0a3c3c202f54797065202f436174616c6f67202f5061676573203220302052203e3e0a656e646f626a0a322030206f626a0a3c3c202f54797065202f5061676573202f4b696473205b33203020525d202f436f756e742031203e3e0a656e646f626a0a332030206f626a0a3c3c202f54797065202f50616765202f506172656e74203220302052202f4d65646961426f78205b302030203135302037355d202f5265736f7572636573203420302052202f436f6e74656e7473203520302052202f47726f7570203c3c202f53202f5472616e73706172656e6379202f4353202f446576696365524742203e3e203e3e0a656e646f626a0a342030206f626a0a3c3c203e3e0a656e646f626a0a352030206f626a0a3c3c202f4c656e677468203234202f46696c746572202f466c6174654465636f6465203e3e0a73747265616d0a78da33d03337553000425d03080b4824e7720100319f04580a656e6473747265616d0a656e646f626a0a362030206f626a0a3c3c202f50726f647563657220287029202f5469746c6520287429203e3e0a656e646f626a0a787265660a3020370a303030303030303030302036353533352066200a30303030303030303135203030303030206e200a30303030303030303634203030303030206e200a30303030303030313231203030303030206e200a30303030303030323639203030303030206e200a30303030303030323930203030303030206e200a30303030303030333835203030303030206e200a747261696c65720a3c3c202f53697a652037202f526f6f74203120302052202f496e666f203620302052202f4944205b3c31303539374436333937433746424245343744353935433336443444323241463e203c31303539374436333937433746424245343744353935433336443444323241463e5d203e3e0a7374617274787265660a3433310a2525454f460a"
+  },
+  {
+   "name": "rect_fill_stroke",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect x=\"10\" y=\"20\" width=\"30\" height=\"40\" fill=\"#FF0000\" stroke=\"#0000FF\" stroke-width=\"2\"/></svg>",
+   "pdf_hex": "255044462d312e340a25e2e3cfd30a312030206f626a0a3c3c202f54797065202f436174616c6f67202f5061676573203220302052203e3e0a656e646f626a0a322030206f626a0a3c3c202f54797065202f5061676573202f4b696473205b33203020525d202f436f756e742031203e3e0a656e646f626a0a332030206f626a0a3c3c202f54797065202f50616765202f506172656e74203220302052202f4d65646961426f78205b302030203135302037355d202f5265736f7572636573203420302052202f436f6e74656e7473203520302052202f47726f7570203c3c202f53202f5472616e73706172656e6379202f4353202f446576696365524742203e3e203e3e0a656e646f626a0a342030206f626a0a3c3c203e3e0a656e646f626a0a352030206f626a0a3c3c202f4c656e677468203731202f46696c746572202f466c6174654465636f6465203e3e0a73747265616d0a78da33d03337553000425d03080b4824e77215721982458bd2b94094a142903b979142399789822f97a181829181422e970998ce01d16620da104a6770397105720100f75b10c50a656e6473747265616d0a656e646f626a0a362030206f626a0a3c3c202f50726f647563657220287029202f5469746c6520287429203e3e0a656e646f626a0a787265660a3020370a303030303030303030302036353533352066200a30303030303030303135203030303030206e200a30303030303030303634203030303030206e200a30303030303030313231203030303030206e200a30303030303030323639203030303030206e200a30303030303030323930203030303030206e200a30303030303030343332203030303030206e200a747261696c65720a3c3c202f53697a652037202f526f6f74203120302052202f496e666f203620302052202f4944205b3c33463834413345454145354543344246363537413743354544333734463630313e203c33463834413345454145354543344246363537413743354544333734463630313e5d203e3e0a7374617274787265660a3437380a2525454f460a"
+  },
+  {
+   "name": "fill_and_stroke_only",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><rect width=\"5\" height=\"5\" fill=\"#000000\"/><line x1=\"0\" y1=\"0\" x2=\"9\" y2=\"9\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"/></svg>",
+   "pdf_hex": "255044462d312e340a25e2e3cfd30a312030206f626a0a3c3c202f54797065202f436174616c6f67202f5061676573203220302052203e3e0a656e646f626a0a322030206f626a0a3c3c202f54797065202f5061676573202f4b696473205b33203020525d202f436f756e742031203e3e0a656e646f626a0a332030206f626a0a3c3c202f54797065202f50616765202f506172656e74203220302052202f4d65646961426f78205b302030203135302037355d202f5265736f7572636573203420302052202f436f6e74656e7473203520302052202f47726f7570203c3c202f53202f5472616e73706172656e6379202f4353202f446576696365524742203e3e203e3e0a656e646f626a0a342030206f626a0a3c3c203e3e0a656e646f626a0a352030206f626a0a3c3c202f4c656e677468203731202f46696c746572202f466c6174654465636f6465203e3e0a73747265616d0a78da33d03337553000425d03080b4824e77215721980458bd2c18c5c2e90540e90340592066032832b8d2b10ae30c89dcb50a19ccb44c117aac152c112a82818a80400b30812d20a656e6473747265616d0a656e646f626a0a362030206f626a0a3c3c202f50726f647563657220287029202f5469746c6520287429203e3e0a656e646f626a0a787265660a3020370a303030303030303030302036353533352066200a30303030303030303135203030303030206e200a30303030303030303634203030303030206e200a30303030303030313231203030303030206e200a30303030303030323639203030303030206e200a30303030303030323930203030303030206e200a30303030303030343332203030303030206e200a747261696c65720a3c3c202f53697a652037202f526f6f74203120302052202f496e666f203620302052202f4944205b3c30443541393432313638453638433933453533363734463141303832433946323e203c30443541393432313638453638433933453533363734463141303832433946323e5d203e3e0a7374617274787265660a3437380a2525454f460a"
+  },
+  {
+   "name": "shadow",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs><filter id=\"shadow\"><feDropShadow dx=\"0\" dy=\"4\" stdDeviation=\"6\" flood-color=\"#000000\" flood-opacity=\"0.4\"/></filter></defs><g filter=\"url(#shadow)\"><rect x=\"50\" y=\"20\" width=\"40\" height=\"30\" fill=\"#FFFFFF\"/></g></svg>",
+   "pdf_hex": "255044462d312e340a25e2e3cfd30a312030206f626a0a3c3c202f54797065202f436174616c6f67202f5061676573203220302052203e3e0a656e646f626a0a322030206f626a0a3c3c202f54797065202f5061676573202f4b696473205b33203020525d202f436f756e742031203e3e0a656e646f626a0a332030206f626a0a3c3c202f54797065202f50616765202f506172656e74203220302052202f4d65646961426f78205b302030203135302037355d202f5265736f7572636573203420302052202f436f6e74656e7473203520302052202f47726f7570203c3c202f53202f5472616e73706172656e6379202f4353202f446576696365524742203e3e203e3e0a656e646f626a0a342030206f626a0a3c3c202f457874475374617465203c3c202f4731203c3c202f54797065202f457874475374617465202f636120302e30303731202f434120302e30303731203e3e202f4732203c3c202f54797065202f457874475374617465202f636120302e303136202f434120302e303136203e3e202f4733203c3c202f54797065202f457874475374617465202f636120302e30323736202f434120302e30323736203e3e202f4734203c3c202f54797065202f457874475374617465202f636120302e30333936202f434120302e30333936203e3e202f4735203c3c202f54797065202f457874475374617465202f636120302e303437202f434120302e303437203e3e202f4736203c3c202f54797065202f457874475374617465202f636120302e30353235202f434120302e30353235203e3e202f4737203c3c202f54797065202f457874475374617465202f636120302e30393233202f434120302e30393233203e3e203e3e203e3e0a656e646f626a0a352030206f626a0a3c3c202f4c656e67746820313434202f46696c746572202f466c6174654465636f6465203e3e0a73747265616d0a78da95d0410a02310c05d07d4e910b18934ed38e271870377a04c1117116eac2eb9bd4e0ba43a03f943e42c35415d96ac7bfce8ecb0a4f2b6ef7af259ad3048277143cc27e125cde98461af103ca9832ae7068f9f0544f8dbcc1d9446a42a8748bc185144add22372194bb85baa81b461407c3865f54031d4faf30dbca05bd6ce50e380007e000fc07337c0128ee59180a656e6473747265616d0a656e646f626a0a362030206f626a0a3c3c202f50726f647563657220287029202f5469746c6520287429203e3e0a656e646f626a0a787265660a3020370a303030303030303030302036353533352066200a30303030303030303135203030303030206e200a30303030303030303634203030303030206e200a30303030303030313231203030303030206e200a30303030303030323639203030303030206e200a30303030303030363436203030303030206e200a30303030303030383632203030303030206e200a747261696c65720a3c3c202f53697a652037202f526f6f74203120302052202f496e666f203620302052202f4944205b3c34423736394230463643463130424337344333344438453239353138393033323e203c34423736394230463643463130424337344333344438453239353138393033323e5d203e3e0a7374617274787265660a3930380a2525454f460a"
+  },
+  {
+   "name": "text",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"10\" y=\"30\" fill=\"#000000\" font-family=\"Helvetica, sans-serif\" font-size=\"12\">Hi (x)</text></svg>",
+   "pdf_hex": "255044462d312e340a25e2e3cfd30a312030206f626a0a3c3c202f54797065202f436174616c6f67202f5061676573203220302052203e3e0a656e646f626a0a322030206f626a0a3c3c202f54797065202f5061676573202f4b696473205b33203020525d202f436f756e742031203e3e0a656e646f626a0a332030206f626a0a3c3c202f54797065202f50616765202f506172656e74203220302052202f4d65646961426f78205b302030203135302037355d202f5265736f7572636573203520302052202f436f6e74656e7473203620302052202f47726f7570203c3c202f53202f5472616e73706172656e6379202f4353202f446576696365524742203e3e203e3e0a656e646f626a0a342030206f626a0a3c3c202f54797065202f466f6e74202f53756274797065202f5479706531202f42617365466f6e74202f48656c766574696361202f456e636f64696e67202f57696e416e7369456e636f64696e67202f466972737443686172203332202f4c6173744368617220323535202f576964746873205b32373820323738203335352035353620353536203838392036363720313931203333332033333320333839203538342032373820333333203237382032373820353536203535362035353620353536203535362035353620353536203535362035353620353536203237382032373820353834203538342035383420353536203130313520363637203636372037323220373232203636372036313120373738203732322032373820353030203636372035353620383333203732322037373820363637203737382037323220363637203631312037323220363637203934342036363720363637203631312032373820323738203237382034363920353536203333332035353620353536203530302035353620353536203237382035353620353536203232322032323220353030203232322038333320353536203535362035353620353536203333332035303020323738203535362035303020373232203530302035303020353030203333342032363020333334203538342035353620353536203020353536203535362035353620313030302035353620353536203535362035353620363637203535362031303030203020363131203020302032323220323232203333332033333320333530203535362031303030203535362035353620353030203535362039343420302035303020363637203237382033333320353536203535362035353620353536203236302035353620333333203733372033373020353536203538342033333320373337203535322034303020353439203333332033333320333333203537362035333720333333203333332033333320333635203535362038333420383334203833342036313120363637203636372036363720363637203636372036363720313030302037323220363637203636372036363720363637203237382032373820323738203237382037323220373232203737382037373820373738203737382037373820353834203737382037323220373232203732322037323220363637203636372036313120353536203535362035353620353536203535362035353620383839203530302035353620353536203535362035353620323738203237382032373820323738203535362035353620353536203535362035353620353536203535362035343920363131203535362035353620353536203535362035303020353536203530305d202f466f6e7444657363726970746f72203c3c202f54797065202f466f6e7444657363726970746f72202f466f6e744e616d65202f48656c766574696361202f466c616773203332202f466f6e7442426f78205b2d313730202d3232382031303033203936325d202f4974616c6963416e676c652030202f417363656e7420373138202f44657363656e74202d323037202f43617048656967687420373138202f5374656d56203838202f466f6e7457656967687420343030203e3e203e3e0a656e646f626a0a352030206f626a0a3c3c202f466f6e74203c3c202f4631203420302052203e3e203e3e0a656e646f626a0a362030206f626a0a3c3c202f4c656e677468203736202f46696c746572202f466c6174654465636f6465203e3e0a73747265616d0a78da33d03337553000425d03080b4824e77215721980458bd2b99c42b8f4dd0c150c8d1442d2140c216a815c0305630385905c050d8f4c85188d8a184d4d85902c2ed710ae402e00c17611460a656e6473747265616d0a656e646f626a0a372030206f626a0a3c3c202f50726f647563657220287029202f5469746c6520287429203e3e0a656e646f626a0a787265660a3020380a303030303030303030302036353533352066200a30303030303030303135203030303030206e200a30303030303030303634203030303030206e200a30303030303030313231203030303030206e200a30303030303030323639203030303030206e200a30303030303031343833203030303030206e200a30303030303031353236203030303030206e200a30303030303031363733203030303030206e200a747261696c65720a3c3c202f53697a652038202f526f6f74203120302052202f496e666f203720302052202f4944205b3c42324546414342463139453132463346383941393631343133354232304235353e203c42324546414342463139453132463346383941393631343133354232304235353e5d203e3e0a7374617274787265660a313731390a2525454f460a"
+  },
+  {
+   "name": "latin1_symbol",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 100\" width=\"200\" height=\"100\"><defs></defs><text x=\"0\" y=\"20\" font-size=\"10\">5° a → b − π</text></svg>",
+   "pdf_hex": "255044462d312e340a25e2e3cfd30a312030206f626a0a3c3c202f54797065202f436174616c6f67202f5061676573203220302052203e3e0a656e646f626a0a322030206f626a0a3c3c202f54797065202f5061676573202f4b696473205b33203020525d202f436f756e742031203e3e0a656e646f626a0a332030206f626a0a3c3c202f54797065202f50616765202f506172656e74203220302052202f4d65646961426f78205b302030203135302037355d202f5265736f7572636573203620302052202f436f6e74656e7473203720302052202f47726f7570203c3c202f53202f5472616e73706172656e6379202f4353202f446576696365524742203e3e203e3e0a656e646f626a0a342030206f626a0a3c3c202f54797065202f466f6e74202f53756274797065202f5479706531202f42617365466f6e74202f48656c766574696361202f456e636f64696e67202f57696e416e7369456e636f64696e67202f466972737443686172203332202f4c6173744368617220323535202f576964746873205b32373820323738203335352035353620353536203838392036363720313931203333332033333320333839203538342032373820333333203237382032373820353536203535362035353620353536203535362035353620353536203535362035353620353536203237382032373820353834203538342035383420353536203130313520363637203636372037323220373232203636372036313120373738203732322032373820353030203636372035353620383333203732322037373820363637203737382037323220363637203631312037323220363637203934342036363720363637203631312032373820323738203237382034363920353536203333332035353620353536203530302035353620353536203237382035353620353536203232322032323220353030203232322038333320353536203535362035353620353536203333332035303020323738203535362035303020373232203530302035303020353030203333342032363020333334203538342035353620353536203020353536203535362035353620313030302035353620353536203535362035353620363637203535362031303030203020363131203020302032323220323232203333332033333320333530203535362031303030203535362035353620353030203535362039343420302035303020363637203237382033333320353536203535362035353620353536203236302035353620333333203733372033373020353536203538342033333320373337203535322034303020353439203333332033333320333333203537362035333720333333203333332033333320333635203535362038333420383334203833342036313120363637203636372036363720363637203636372036363720313030302037323220363637203636372036363720363637203237382032373820323738203237382037323220373232203737382037373820373738203737382037373820353834203737382037323220373232203732322037323220363637203636372036313120353536203535362035353620353536203535362035353620383839203530302035353620353536203535362035353620323738203237382032373820323738203535362035353620353536203535362035353620353536203535362035343920363131203535362035353620353536203535362035303020353536203530305d202f466f6e7444657363726970746f72203c3c202f54797065202f466f6e7444657363726970746f72202f466f6e744e616d65202f48656c766574696361202f466c616773203332202f466f6e7442426f78205b2d313730202d3232382031303033203936325d202f4974616c6963416e676c652030202f417363656e7420373138202f44657363656e74202d323037202f43617048656967687420373138202f5374656d56203838202f466f6e7457656967687420343030203e3e203e3e0a656e646f626a0a352030206f626a0a3c3c202f54797065202f466f6e74202f53756274797065202f5479706531202f42617365466f6e74202f53796d626f6c203e3e0a656e646f626a0a362030206f626a0a3c3c202f466f6e74203c3c202f4631203420302052202f4632203520302052203e3e203e3e0a656e646f626a0a372030206f626a0a3c3c202f4c656e67746820313333202f46696c746572202f466c6174654465636f6465203e3e0a73747265616d0a78da75ccb10ac2400c80e13d4f915187c624bd4bec5ad05db8b18b0a0a42417dffc16beb212a47e072848f9fc923729e86975f7ece233c80e7ebf30a7d82cd5e5018d30565b1d3d27c1871150735c623ae31dd32d45fa84ce65b2f7cd0686ffad76cbf299eaad120e49d754536b56270b2d63ec55a2f32058985dd67b64b7080171a0039480a656e6473747265616d0a656e646f626a0a382030206f626a0a3c3c202f50726f647563657220287029202f5469746c6520287429203e3e0a656e646f626a0a787265660a3020390a303030303030303030302036353533352066200a30303030303030303135203030303030206e200a30303030303030303634203030303030206e200a30303030303030313231203030303030206e200a30303030303030323639203030303030206e200a30303030303031343833203030303030206e200a30303030303031353530203030303030206e200a30303030303031363033203030303030206e200a30303030303031383038203030303030206e200a747261696c65720a3c3c202f53697a652039202f526f6f74203120302052202f496e666f203820302052202f4944205b3c41364444423530454143363430333142454442384231354246313731304534383e203c41364444423530454143363430333142454442384231354246313731304534383e5d203e3e0a7374617274787265660a313835340a2525454f460a"
+  }
+ ],
+ "gallery": [
+  {
+   "case": "specs/01_web_request_path",
+   "sha256": "e99b89c51ac4ba63995675b6c2f63f7800e3142067746dfa476601e29956d894",
+   "length": 13498,
+   "warnings": []
+  },
+  {
+   "case": "specs/02_plant_to_cloud",
+   "sha256": "cff68552e2205aec14cb3649a76384658e20cdfa47524b803a18906fabe6be58",
+   "length": 13753,
+   "warnings": []
+  },
+  {
+   "case": "specs/03_release_gate",
+   "sha256": "f26271b7995ff4f19a803a6b9ee5954005e5d2e669ec6c426e8ab4e6f1e322b0",
+   "length": 7475,
+   "warnings": []
+  },
+  {
+   "case": "examples/_top/01_mockup_slide",
+   "sha256": "d61954a857fbb07548d5678e32610285720365ba718a3c5cf67a2ef4671e611a",
+   "length": 13386,
+   "warnings": []
+  },
+  {
+   "case": "examples/agentic_dev/01_prompt_chaining_gate",
+   "sha256": "cc2ea7477fd5b708fe42612eecade8fa1ae80ed3e5af0dee516e9e8c3a5f37ef",
+   "length": 8879,
+   "warnings": []
+  },
+  {
+   "case": "examples/ai/01_simple_rag_pipeline",
+   "sha256": "59c856cfe43fa764520625229efa4146b66e2153d9c54963d14c3b259c8a5133",
+   "length": 11763,
+   "warnings": []
+  },
+  {
+   "case": "examples/biology/01_central_dogma",
+   "sha256": "f7c06054249c7e2a7a30a4b91cf93b3772a224a26fa225f302c1cc533a8700b1",
+   "length": 18109,
+   "warnings": []
+  },
+  {
+   "case": "examples/business_process/01_order_to_cash",
+   "sha256": "4f58cf2c7f90a0a1c7fd6528b0fd7e040bb6085d59bf9748cc7bb78d1aa29877",
+   "length": 13518,
+   "warnings": []
+  },
+  {
+   "case": "examples/cad/01_third_angle_projection",
+   "sha256": "d519d05758fd4bae7c99bf575d7e643f8138520d81553be2843b623ba8823d40",
+   "length": 20704,
+   "warnings": []
+  },
+  {
+   "case": "examples/calculus_math/01_derivative_limit",
+   "sha256": "a22ce8047b94180dcb2672a5799fb3718a0b65459955b52483c1d763bc08baba",
+   "length": 56626,
+   "warnings": []
+  },
+  {
+   "case": "examples/chemical_engineering/01_simple_process_flow",
+   "sha256": "dc064f388bd90ce29d66a5a1bd6f67dccafe909266b7e572e33a46aaa5a4525c",
+   "length": 19358,
+   "warnings": []
+  },
+  {
+   "case": "examples/chemistry/01_reaction_energy_profile",
+   "sha256": "95ac6001083634687b698a7435dfaf8db05b132da1f683e8a0c6808f0ace2ef8",
+   "length": 51878,
+   "warnings": []
+  },
+  {
+   "case": "examples/cloud/01_simple_vpc_web",
+   "sha256": "351bb3fcdb786ee3c6360aa0c5c39f7a4cf574b85b6ed962dd6b2ab3e1c59fbc",
+   "length": 10861,
+   "warnings": []
+  },
+  {
+   "case": "examples/computer/01_workstation_peripherals",
+   "sha256": "8bc9c7cfbd45bdf93f10949173c488c0bf74cd62fdf61a8d9428470b2473e95d",
+   "length": 12507,
+   "warnings": []
+  },
+  {
+   "case": "examples/computer_science/01_hash_table_chaining",
+   "sha256": "941e43e04c83c440521226a4517ceffd14e715cc54ced9ebc50ce81fbebaecd8",
+   "length": 33023,
+   "warnings": []
+  },
+  {
+   "case": "examples/cybersecurity/01_perimeter_defense_dmz",
+   "sha256": "d7e41018a27d3673b6434602f6e5c081b7f7e630f6dda1291fba061dc9ec4bab",
+   "length": 13935,
+   "warnings": []
+  },
+  {
+   "case": "examples/data_engineering/01_dbt_model_lineage",
+   "sha256": "a37549658af97302ae437baf328c062c1e37cc4a5ca3e590152a15e950e1370c",
+   "length": 11543,
+   "warnings": []
+  },
+  {
+   "case": "examples/database/01_entity_relationship_model",
+   "sha256": "dad38090179e1c3aeb56adb95fdde2db913c22b835e84371840a2e253fb75428",
+   "length": 12524,
+   "warnings": []
+  },
+  {
+   "case": "examples/datacenter/01_single_rack_blade_chassis",
+   "sha256": "abf5a060e5262224da740effe00d4a031297905ca9c00caefbc65997f4e7efa3",
+   "length": 13757,
+   "warnings": []
+  },
+  {
+   "case": "examples/devops/01_gitops_pull_vs_push",
+   "sha256": "f4a9a5c89327aeb74dc2394b697493bda657d0ac1517cb422ac0d43bda88df9d",
+   "length": 18957,
+   "warnings": []
+  },
+  {
+   "case": "examples/differential_equations/01_slope_field",
+   "sha256": "e5958354e8f626e77ec374decbd5b35d52ef14c2d3ecb9f24826867b53effe33",
+   "length": 65278,
+   "warnings": []
+  },
+  {
+   "case": "examples/electronics/01_rc_low_pass_bode",
+   "sha256": "a360b12bc30943a4ede8ec73104f7ab3dbb542cda7dd585bedee774247519089",
+   "length": 73521,
+   "warnings": []
+  },
+  {
+   "case": "examples/engineering/01_plate_section_view",
+   "sha256": "521c6f5f1755f3a9ec5c08107462bd541b83542a75f47fcad6d1002f40b4495f",
+   "length": 16898,
+   "warnings": []
+  },
+  {
+   "case": "examples/enterprise_architecture/01_c4_system_context",
+   "sha256": "e8a74f400f9c4bd633fe5f6d020667df04f676387d7c826225a32b7e0731c4d2",
+   "length": 13877,
+   "warnings": []
+  },
+  {
+   "case": "examples/finance/01_candlestick_chart",
+   "sha256": "f3c456191c1ef8c828343b2be016d80a3d4e3d45ad7b3012a571214b7579e287",
+   "length": 28091,
+   "warnings": []
+  },
+  {
+   "case": "examples/iiot/01_baltimore_plant_to_cloud",
+   "sha256": "17e231897d88d606a795baaf2f63f477dc06e9c9cecaf88cec0a932d177b2af8",
+   "length": 10117,
+   "warnings": []
+  },
+  {
+   "case": "examples/logic/01_truth_tables",
+   "sha256": "05821a3ba7f569c076d3321155a52cdc1f5ec37884f30a0515fe493671d8255b",
+   "length": 27500,
+   "warnings": []
+  },
+  {
+   "case": "examples/manufacturing/01_wafer_fab_process_loop",
+   "sha256": "d9803a2789580bbc88683073f0c3c2226be54ae317c83d9773102c954d44a68e",
+   "length": 18403,
+   "warnings": []
+  },
+  {
+   "case": "examples/medical/01_heart_chambers",
+   "sha256": "dee4a959beb890f2300223bb64fa204760f7dd0df3cf97d40edd0519b281e585",
+   "length": 21388,
+   "warnings": []
+  },
+  {
+   "case": "examples/mind_map/01_product_launch_plan",
+   "sha256": "7ce0a7daa2ec59ae2fb1b2f877c1bb6422d52438bcad1b2e8ae2ee81cebe1166",
+   "length": 9500,
+   "warnings": []
+  },
+  {
+   "case": "examples/ml_models/01_decoder_block",
+   "sha256": "3692ba2f049c15ed485cefde0f124593480b8f4d0fbc726f8b4ac2737b15f99a",
+   "length": 84711,
+   "warnings": []
+  },
+  {
+   "case": "examples/network_engineering/01_three_tier_campus_lan",
+   "sha256": "4421d7af7a258b881b5fcae1139be2c3132d48ec5db7d52be70a8f03f5b9e25d",
+   "length": 12544,
+   "warnings": []
+  },
+  {
+   "case": "examples/org/01_org_chart_dotted_line",
+   "sha256": "1f19d89fafe12b9a0c35c030fa534969f7c1ef8a7d13ed61dfba02ae043ba640",
+   "length": 7551,
+   "warnings": []
+  },
+  {
+   "case": "examples/physics/01_free_body_incline",
+   "sha256": "8e29c8a30de11bde4ad72e0e07ff998215e83937dd67d1cf2dbca984cf0c1312",
+   "length": 46278,
+   "warnings": []
+  },
+  {
+   "case": "examples/primitives/01_text_caption_bracket",
+   "sha256": "1dd0682a253d8142e49719144ad23886f12a6d611bdeaf462d8c3f7a3d2e0551",
+   "length": 14544,
+   "warnings": []
+  },
+  {
+   "case": "examples/project_management/01_gantt_critical_path",
+   "sha256": "f1cb95d1c29cd7c76f1355546b3df9df847760bc351b82abdf8f9cca13b3813b",
+   "length": 22644,
+   "warnings": []
+  },
+  {
+   "case": "examples/semiconductor/01_rtl_to_gdsii_flow",
+   "sha256": "c26a9be76cc0003ee71a20f1b91a7a1a9dcf3cb7372179e03354e6ebf004483b",
+   "length": 21608,
+   "warnings": []
+  },
+  {
+   "case": "examples/sequence/01_http_retry",
+   "sha256": "227da412dda56c1ee3f2de10711cae3e01e953cfa02b1b13a43db6cdc6203f16",
+   "length": 17185,
+   "warnings": []
+  },
+  {
+   "case": "examples/technical/02_control_loop",
+   "sha256": "f8ab7b7271fb0acd7b48a5af4ef29f11b24ce5eb88c06c36fbc760a777a91abe",
+   "length": 32448,
+   "warnings": []
+  }
+ ],
+ "elements": [
+  "circle",
+  "defs",
+  "desc",
+  "ellipse",
+  "feDropShadow",
+  "filter",
+  "g",
+  "line",
+  "marker",
+  "path",
+  "polygon",
+  "polyline",
+  "rect",
+  "svg",
+  "text",
+  "title",
+  "tspan"
+ ],
+ "attributes": [
+  "class",
+  "cx",
+  "cy",
+  "d",
+  "dx",
+  "dy",
+  "fill",
+  "fill-opacity",
+  "filter",
+  "flood-color",
+  "flood-opacity",
+  "font-family",
+  "font-size",
+  "font-style",
+  "font-weight",
+  "height",
+  "id",
+  "lengthAdjust",
+  "marker-end",
+  "marker-start",
+  "markerHeight",
+  "markerWidth",
+  "opacity",
+  "orient",
+  "points",
+  "r",
+  "refX",
+  "refY",
+  "rx",
+  "ry",
+  "space",
+  "stdDeviation",
+  "stroke",
+  "stroke-dasharray",
+  "stroke-linecap",
+  "stroke-linejoin",
+  "stroke-opacity",
+  "stroke-width",
+  "text-anchor",
+  "textLength",
+  "transform",
+  "viewBox",
+  "width",
+  "x",
+  "x1",
+  "x2",
+  "y",
+  "y1",
+  "y2"
+ ],
+ "px_to_pt": 0.75,
+ "zlib": "1.3.1"
+}
