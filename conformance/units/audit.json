@@ -1,0 +1,11148 @@
+{
+ "defects": [
+  "edge_through_node",
+  "edge_through_own_endpoint",
+  "tangent_arrival",
+  "edge_on_edge",
+  "edge_through_badge",
+  "badge_over_node",
+  "badge_over_badge",
+  "badge_over_title",
+  "edge_through_title",
+  "title_overflow",
+  "label_overflow",
+  "node_overlap",
+  "group_overlap",
+  "content_clipped",
+  "canvas_mostly_empty"
+ ],
+ "eps": 0.5,
+ "recipes": [
+  {
+   "name": "clean",
+   "title": "clean",
+   "options": {
+    "width": 400,
+    "height": 200
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "label": "ok"
+     }
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 40,
+     "y": 80,
+     "w": 80,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 280,
+     "y": 80,
+     "w": 80,
+     "h": 40
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       120,
+       100
+      ],
+      [
+       280,
+       100
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "through_node",
+   "title": "through_node",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "Wall",
+     "opts": {
+      "id": "w"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 100,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 320,
+     "y": 100,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "w",
+     "x": 170,
+     "y": 90,
+     "w": 60,
+     "h": 60
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       120
+      ],
+      [
+       320,
+       120
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "own_endpoint",
+   "title": "own_endpoint",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 100,
+     "w": 100,
+     "h": 60
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 300,
+     "y": 100,
+     "w": 60,
+     "h": 60
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       70,
+       130
+      ],
+      [
+       300,
+       130
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "tangent",
+   "title": "tangent",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 20,
+     "w": 80,
+     "h": 60
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 220,
+     "y": 20,
+     "w": 80,
+     "h": 60
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       100,
+       30
+      ],
+      [
+       100,
+       120
+      ],
+      [
+       220,
+       120
+      ],
+      [
+       220,
+       70
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "tangent_arrival_both",
+   "title": "tangent_arrival_both",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 40,
+     "y": 40,
+     "w": 80,
+     "h": 60
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 240,
+     "y": 40,
+     "w": 80,
+     "h": 60
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       120,
+       40
+      ],
+      [
+       120,
+       100
+      ],
+      [
+       240,
+       100
+      ],
+      [
+       240,
+       40
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "fixed_route_tangent",
+   "title": "fixed_route_tangent",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "manualWaypoints": [
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 40,
+     "y": 40,
+     "w": 80,
+     "h": 60
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 240,
+     "y": 40,
+     "w": 80,
+     "h": 60
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       120,
+       40
+      ],
+      [
+       120,
+       100
+      ],
+      [
+       240,
+       100
+      ],
+      [
+       240,
+       40
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "edge_on_edge",
+   "title": "edge_on_edge",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "C",
+     "opts": {
+      "id": "c"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "D",
+     "opts": {
+      "id": "d"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {}
+    },
+    {
+     "op": "edge",
+     "from": "c",
+     "to": "d",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 10,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 330,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 10,
+     "y": 150,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "d",
+     "x": 330,
+     "y": 150,
+     "w": 60,
+     "h": 40
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       70,
+       40
+      ],
+      [
+       200,
+       40
+      ],
+      [
+       200,
+       100
+      ],
+      [
+       330,
+       100
+      ],
+      [
+       330,
+       60
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 1,
+     "kind": "polyline",
+     "points": [
+      [
+       70,
+       170
+      ],
+      [
+       150,
+       170
+      ],
+      [
+       150,
+       100
+      ],
+      [
+       260,
+       100
+      ],
+      [
+       260,
+       170
+      ],
+      [
+       330,
+       170
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "shared_trunk_ok",
+   "title": "shared_trunk_ok",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "C",
+     "opts": {
+      "id": "c"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {}
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "c",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 10,
+     "y": 90,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 300,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 300,
+     "y": 160,
+     "w": 60,
+     "h": 40
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       70,
+       110
+      ],
+      [
+       200,
+       110
+      ],
+      [
+       200,
+       40
+      ],
+      [
+       300,
+       40
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 1,
+     "kind": "polyline",
+     "points": [
+      [
+       70,
+       110
+      ],
+      [
+       200,
+       110
+      ],
+      [
+       200,
+       180
+      ],
+      [
+       300,
+       180
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "badges",
+   "title": "badges",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "C",
+     "opts": {
+      "id": "c"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "D",
+     "opts": {
+      "id": "d"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "Block",
+     "opts": {
+      "id": "blk"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "label": "alpha"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "c",
+     "to": "d",
+     "opts": {
+      "label": "beta"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "d",
+     "opts": {
+      "label": "gamma"
+     }
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 320,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 20,
+     "y": 160,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "d",
+     "x": 320,
+     "y": 160,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "blk",
+     "x": 180,
+     "y": 85,
+     "w": 60,
+     "h": 40
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       40
+      ],
+      [
+       320,
+       40
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 1,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       180
+      ],
+      [
+       320,
+       180
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 2,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       50
+      ],
+      [
+       200,
+       50
+      ],
+      [
+       200,
+       110
+      ],
+      [
+       200,
+       180
+      ],
+      [
+       320,
+       180
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "badge_overlap_and_crossing",
+   "title": "badge_overlap_and_crossing",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "C",
+     "opts": {
+      "id": "c"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "D",
+     "opts": {
+      "id": "d"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "label": "same text"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "c",
+     "to": "d",
+     "opts": {
+      "label": "other text"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "d",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 100,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 320,
+     "y": 100,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 20,
+     "y": 160,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "d",
+     "x": 320,
+     "y": 160,
+     "w": 60,
+     "h": 40
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       120
+      ],
+      [
+       320,
+       120
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 1,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       124
+      ],
+      [
+       320,
+       124
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 2,
+     "kind": "polyline",
+     "points": [
+      [
+       200,
+       20
+      ],
+      [
+       200,
+       200
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "badge_wrapped_and_shared",
+   "title": "badge_wrapped_and_shared",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "C",
+     "opts": {
+      "id": "c"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "label": "a rather long edge label that wraps"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "c",
+     "opts": {
+      "label": "a rather long edge label that wraps"
+     }
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 100,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 320,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 320,
+     "y": 180,
+     "w": 60,
+     "h": 40
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       120
+      ],
+      [
+       200,
+       120
+      ],
+      [
+       200,
+       40
+      ],
+      [
+       320,
+       40
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 1,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       120
+      ],
+      [
+       200,
+       120
+      ],
+      [
+       200,
+       200
+      ],
+      [
+       320,
+       200
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "groups",
+   "title": "groups",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "group",
+     "label": "Left",
+     "opts": {
+      "id": "gl"
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "A",
+       "opts": {
+        "id": "a"
+       }
+      },
+      {
+       "op": "shape",
+       "label": "B",
+       "opts": {
+        "id": "b"
+       }
+      }
+     ]
+    },
+    {
+     "op": "group",
+     "label": "Right with a very long title here",
+     "opts": {
+      "id": "gr"
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "C",
+       "opts": {
+        "id": "c"
+       }
+      }
+     ]
+    },
+    {
+     "op": "shape",
+     "label": "Stray",
+     "opts": {
+      "id": "s"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "c",
+     "opts": {
+      "label": "cross"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "b",
+     "to": "c",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 30,
+     "y": 60,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 30,
+     "y": 140,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 250,
+     "y": 60,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "s",
+     "x": 150,
+     "y": 100,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "gl",
+     "x": 10,
+     "y": 10,
+     "w": 120,
+     "h": 200
+    },
+    {
+     "op": "bounds",
+     "id": "gr",
+     "x": 220,
+     "y": 10,
+     "w": 90,
+     "h": 100
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       90,
+       80
+      ],
+      [
+       250,
+       80
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 1,
+     "kind": "polyline",
+     "points": [
+      [
+       90,
+       160
+      ],
+      [
+       160,
+       160
+      ],
+      [
+       160,
+       80
+      ],
+      [
+       250,
+       80
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "group_overlap",
+   "title": "group_overlap",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "group",
+     "label": "One",
+     "opts": {
+      "id": "g1"
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "A",
+       "opts": {
+        "id": "a"
+       }
+      }
+     ]
+    },
+    {
+     "op": "group",
+     "label": "Two",
+     "opts": {
+      "id": "g2"
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "B",
+       "opts": {
+        "id": "b"
+       }
+      }
+     ]
+    },
+    {
+     "op": "group",
+     "label": "Outer",
+     "opts": {
+      "id": "go"
+     },
+     "ops": [
+      {
+       "op": "group",
+       "label": "Inner",
+       "opts": {
+        "id": "gi"
+       },
+       "ops": [
+        {
+         "op": "shape",
+         "label": "C",
+         "opts": {
+          "id": "c"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 40,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 100,
+     "y": 60,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 250,
+     "y": 60,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "g1",
+     "x": 10,
+     "y": 10,
+     "w": 120,
+     "h": 100
+    },
+    {
+     "op": "bounds",
+     "id": "g2",
+     "x": 90,
+     "y": 30,
+     "w": 120,
+     "h": 100
+    },
+    {
+     "op": "bounds",
+     "id": "go",
+     "x": 230,
+     "y": 10,
+     "w": 140,
+     "h": 120
+    },
+    {
+     "op": "bounds",
+     "id": "gi",
+     "x": 240,
+     "y": 40,
+     "w": 100,
+     "h": 80
+    }
+   ],
+   "routes": []
+  },
+  {
+   "name": "node_overlap",
+   "title": "node_overlap",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "C",
+     "opts": {
+      "id": "c"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "Inside",
+     "opts": {
+      "id": "in"
+     }
+    },
+    {
+     "op": "call",
+     "id": "in",
+     "method": "inside",
+     "args": [
+      {
+       "ref": "c"
+      }
+     ]
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 20,
+     "w": 80,
+     "h": 50
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 60,
+     "y": 40,
+     "w": 80,
+     "h": 50
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 250,
+     "y": 20,
+     "w": 100,
+     "h": 100
+    },
+    {
+     "op": "bounds",
+     "id": "in",
+     "x": 270,
+     "y": 40,
+     "w": 40,
+     "h": 30
+    }
+   ],
+   "routes": []
+  },
+  {
+   "name": "titles",
+   "title": "titles",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "group",
+     "label": "Titled group",
+     "opts": {
+      "id": "g"
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "In",
+       "opts": {
+        "id": "in"
+       }
+      }
+     ]
+    },
+    {
+     "op": "shape",
+     "label": "L",
+     "opts": {
+      "id": "l"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "R",
+     "opts": {
+      "id": "r"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "L2",
+     "opts": {
+      "id": "l2"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "R2",
+     "opts": {
+      "id": "r2"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "l",
+     "to": "r",
+     "opts": {
+      "label": "lbl"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "l2",
+     "to": "r2",
+     "opts": {
+      "label": "other"
+     }
+    },
+    {
+     "op": "bounds",
+     "id": "g",
+     "x": 100,
+     "y": 100,
+     "w": 200,
+     "h": 130
+    },
+    {
+     "op": "bounds",
+     "id": "in",
+     "x": 130,
+     "y": 160,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "l",
+     "x": 10,
+     "y": 100,
+     "w": 20,
+     "h": 30
+    },
+    {
+     "op": "bounds",
+     "id": "r",
+     "x": 370,
+     "y": 100,
+     "w": 20,
+     "h": 30
+    },
+    {
+     "op": "bounds",
+     "id": "l2",
+     "x": 10,
+     "y": 20,
+     "w": 20,
+     "h": 30
+    },
+    {
+     "op": "bounds",
+     "id": "r2",
+     "x": 370,
+     "y": 20,
+     "w": 20,
+     "h": 30
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       30,
+       112
+      ],
+      [
+       370,
+       112
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 1,
+     "kind": "polyline",
+     "points": [
+      [
+       30,
+       35
+      ],
+      [
+       200,
+       35
+      ],
+      [
+       200,
+       112
+      ],
+      [
+       370,
+       35
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "overflow",
+   "title": "overflow",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "This label is far too long for its box",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "Fits",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "",
+     "opts": {
+      "id": "c"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "Icon",
+     "opts": {
+      "id": "d",
+      "icon": "sensor",
+      "kind": "icon"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "DB label that is long",
+     "opts": {
+      "id": "e",
+      "kind": "database"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "Below",
+     "opts": {
+      "id": "f",
+      "labelPosition": "bottom"
+     }
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 20,
+     "w": 40,
+     "h": 20
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 20,
+     "y": 80,
+     "w": 100,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 150,
+     "y": 80,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "op": "bounds",
+     "id": "d",
+     "x": 150,
+     "y": 20,
+     "w": 30,
+     "h": 20
+    },
+    {
+     "op": "bounds",
+     "id": "e",
+     "x": 220,
+     "y": 20,
+     "w": 50,
+     "h": 30
+    },
+    {
+     "op": "bounds",
+     "id": "f",
+     "x": 220,
+     "y": 100,
+     "w": 30,
+     "h": 20
+    }
+   ],
+   "routes": []
+  },
+  {
+   "name": "clipped_and_empty",
+   "title": "clipped_and_empty",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 380,
+     "y": 200,
+     "w": 60,
+     "h": 60
+    }
+   ],
+   "routes": []
+  },
+  {
+   "name": "mostly_empty",
+   "title": "mostly_empty",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 10,
+     "y": 10,
+     "w": 60,
+     "h": 40
+    }
+   ],
+   "routes": []
+  },
+  {
+   "name": "no_route",
+   "title": "no_route",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "label": "x"
+     }
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 300,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    }
+   ],
+   "routes": []
+  },
+  {
+   "name": "pinned_and_nested",
+   "title": "pinned_and_nested",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "Box",
+     "opts": {
+      "id": "box"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "point",
+     "x": 0,
+     "y": 0,
+     "opts": {
+      "id": "pt"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "pt",
+     "opts": {}
+    },
+    {
+     "op": "shape",
+     "label": "Child",
+     "opts": {
+      "id": "child"
+     }
+    },
+    {
+     "op": "call",
+     "id": "child",
+     "method": "inside",
+     "args": [
+      {
+       "ref": "box"
+      }
+     ]
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "child",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "box",
+     "x": 200,
+     "y": 60,
+     "w": 120,
+     "h": 100
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 90,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "pt",
+     "x": 260,
+     "y": 110,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "op": "bounds",
+     "id": "child",
+     "x": 230,
+     "y": 90,
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       110
+      ],
+      [
+       260,
+       110
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 1,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       110
+      ],
+      [
+       230,
+       110
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  },
+  {
+   "name": "bezier_and_degenerate",
+   "title": "bezier_and_degenerate",
+   "options": {
+    "width": 400,
+    "height": 240
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "C",
+     "opts": {
+      "id": "c"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "routing": "curve"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "c",
+     "opts": {}
+    },
+    {
+     "op": "bounds",
+     "id": "a",
+     "x": 20,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "b",
+     "x": 300,
+     "y": 20,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "op": "bounds",
+     "id": "c",
+     "x": 300,
+     "y": 150,
+     "w": 60,
+     "h": 40
+    }
+   ],
+   "routes": [
+    {
+     "edge": 0,
+     "kind": "bezier_chain",
+     "points": [
+      [
+       80,
+       40
+      ],
+      [
+       150,
+       40
+      ],
+      [
+       230,
+       40
+      ],
+      [
+       300,
+       40
+      ]
+     ],
+     "cornerRadius": 0.0
+    },
+    {
+     "edge": 1,
+     "kind": "polyline",
+     "points": [
+      [
+       80,
+       40
+      ]
+     ],
+     "cornerRadius": 0.0
+    }
+   ]
+  }
+ ],
+ "edge_problems": [
+  {
+   "name": "plain/straight/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "plain/straight/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "plain/enters_own/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_own_endpoint",
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "plain/enters_own/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_own_endpoint",
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "plain/tangent_e/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "tangent_arrival"
+   ]
+  },
+  {
+   "name": "plain/tangent_e/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "plain/tangent_both/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "tangent_arrival"
+   ]
+  },
+  {
+   "name": "plain/tangent_both/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "plain/degenerate/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "plain/degenerate/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "plain/bezier/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "plain/bezier/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "plain/bezier_tangent/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "plain/bezier_tangent/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "plain/to_point/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "plain/to_point/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "plain/inf/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "plain/inf/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     0,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "clear/straight/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "clear/straight/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "clear/enters_own/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_own_endpoint"
+   ]
+  },
+  {
+   "name": "clear/enters_own/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_own_endpoint"
+   ]
+  },
+  {
+   "name": "clear/tangent_e/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "tangent_arrival"
+   ]
+  },
+  {
+   "name": "clear/tangent_e/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "clear/tangent_both/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "tangent_arrival"
+   ]
+  },
+  {
+   "name": "clear/tangent_both/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "clear/degenerate/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "clear/degenerate/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "clear/bezier/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "clear/bezier/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "clear/bezier_tangent/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "clear/bezier_tangent/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "clear/to_point/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "clear/to_point/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "clear/inf/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "clear/inf/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     150,
+     100,
+     50,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "nested/straight/auto",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "nested/straight/fixed",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "nested/enters_own/auto",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "nested/enters_own/fixed",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "nested/tangent_e/auto",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "nested/tangent_e/fixed",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "nested/tangent_both/auto",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "nested/tangent_both/fixed",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "nested/degenerate/auto",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "nested/degenerate/fixed",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "nested/bezier/auto",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "nested/bezier/fixed",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "nested/bezier_tangent/auto",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "nested/bezier_tangent/fixed",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "nested/to_point/auto",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "nested/to_point/fixed",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "nested/inf/auto",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "nested/inf/fixed",
+   "a": [
+    0,
+    0,
+    200,
+    200
+   ],
+   "b": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "point_end/straight/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "point_end/straight/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "point_end/enters_own/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_own_endpoint"
+   ]
+  },
+  {
+   "name": "point_end/enters_own/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_own_endpoint"
+   ]
+  },
+  {
+   "name": "point_end/tangent_e/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "tangent_arrival"
+   ]
+  },
+  {
+   "name": "point_end/tangent_e/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "point_end/tangent_both/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "tangent_arrival"
+   ]
+  },
+  {
+   "name": "point_end/tangent_both/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "point_end/degenerate/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "point_end/degenerate/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "point_end/bezier/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "point_end/bezier/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "point_end/bezier_tangent/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "point_end/bezier_tangent/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "point_end/to_point/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "point_end/to_point/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "point_end/inf/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": []
+  },
+  {
+   "name": "point_end/inf/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    25,
+    0,
+    0
+   ],
+   "others": [],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "touch/straight/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/straight/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/enters_own/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_own_endpoint",
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/enters_own/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     50,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_own_endpoint",
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/tangent_e/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "tangent_arrival"
+   ]
+  },
+  {
+   "name": "touch/tangent_e/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "touch/tangent_both/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "tangent_arrival"
+   ]
+  },
+  {
+   "name": "touch/tangent_both/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     300,
+     70
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "fixed": true,
+   "out": []
+  },
+  {
+   "name": "touch/degenerate/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "touch/degenerate/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "degenerate"
+   ]
+  },
+  {
+   "name": "touch/bezier/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/bezier/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     150,
+     25
+    ],
+    [
+     250,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/bezier_tangent/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/bezier_tangent/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "bezier_chain",
+   "points": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     80
+    ],
+    [
+     300,
+     80
+    ],
+    [
+     300,
+     50
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/to_point/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/to_point/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/inf/auto",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": false,
+   "out": [
+    "edge_through_node"
+   ]
+  },
+  {
+   "name": "touch/inf/fixed",
+   "a": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "b": [
+    300,
+    0,
+    100,
+    50
+   ],
+   "others": [
+    [
+     100,
+     0,
+     200,
+     50
+    ]
+   ],
+   "kind": "polyline",
+   "points": [
+    [
+     100,
+     25
+    ],
+    [
+     300,
+     25
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "fixed": true,
+   "out": [
+    "edge_through_node"
+   ]
+  }
+ ],
+ "sides": [
+  {
+   "p": [
+    10,
+    20
+   ],
+   "side": "W"
+  },
+  {
+   "p": [
+    10,
+    50
+   ],
+   "side": "W"
+  },
+  {
+   "p": [
+    110,
+    50
+   ],
+   "side": "E"
+  },
+  {
+   "p": [
+    60,
+    20
+   ],
+   "side": "N"
+  },
+  {
+   "p": [
+    60,
+    80
+   ],
+   "side": "S"
+  },
+  {
+   "p": [
+    10.4,
+    50
+   ],
+   "side": "W"
+  },
+  {
+   "p": [
+    9.5,
+    50
+   ],
+   "side": "W"
+  },
+  {
+   "p": [
+    10.6,
+    50
+   ],
+   "side": null
+  },
+  {
+   "p": [
+    60,
+    80.5
+   ],
+   "side": "S"
+  },
+  {
+   "p": [
+    60,
+    81
+   ],
+   "side": null
+  },
+  {
+   "p": [
+    9,
+    19
+   ],
+   "side": null
+  },
+  {
+   "p": [
+    10,
+    19.5
+   ],
+   "side": "W"
+  },
+  {
+   "p": [
+    10,
+    80.5
+   ],
+   "side": "W"
+  },
+  {
+   "p": [
+    110.5,
+    20
+   ],
+   "side": "E"
+  },
+  {
+   "p": [
+    50,
+    50
+   ],
+   "side": null
+  },
+  {
+   "p": [
+    110,
+    80
+   ],
+   "side": "E"
+  },
+  {
+   "p": [
+    110,
+    81
+   ],
+   "side": null
+  },
+  {
+   "p": [
+    0,
+    0
+   ],
+   "side": null
+  }
+ ],
+ "shared_run": [
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": -100
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 30
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": -50
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 30
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": -120
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": -20
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 150
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 40
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 40
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": -100
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": -50
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": -120
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": -100
+  },
+  {
+   "s1": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": -20
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 20
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 20
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 20
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": -100
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     50,
+     0
+    ],
+    [
+     150,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0.4
+    ],
+    [
+     80,
+     0.4
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     1
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     100
+    ]
+   ],
+   "run": 100
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     50
+    ],
+    [
+     0,
+     200
+    ]
+   ],
+   "run": 50
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     10
+    ],
+    [
+     0.5,
+     90
+    ]
+   ],
+   "run": 80
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     200,
+     0
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     100
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     10.4,
+     20
+    ],
+    [
+     10.4,
+     40
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     100,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 0.0
+  },
+  {
+   "s1": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "s2": [
+    [
+     0,
+     100
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "run": 100
+  }
+ ],
+ "findings": [
+  {
+   "name": "clean",
+   "findings": [],
+   "json": [],
+   "counts": {},
+   "str": [],
+   "overflow": {
+    "a": false,
+    "b": false
+   }
+  },
+  {
+   "name": "through_node",
+   "findings": [
+    {
+     "kind": "edge_through_node",
+     "detail": "'A' -> 'B' crosses 'Wall'",
+     "ids": [
+      "a",
+      "b",
+      "w"
+     ]
+    }
+   ],
+   "json": [
+    {
+     "kind": "edge_through_node",
+     "detail": "'A' -> 'B' crosses 'Wall'",
+     "ids": [
+      "a",
+      "b",
+      "w"
+     ]
+    }
+   ],
+   "counts": {
+    "edge_through_node": 1
+   },
+   "str": [
+    "edge_through_node: 'A' -> 'B' crosses 'Wall'"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "w": false
+   }
+  },
+  {
+   "name": "own_endpoint",
+   "findings": [
+    {
+     "kind": "edge_through_own_endpoint",
+     "detail": "'A' -> 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    }
+   ],
+   "json": [
+    {
+     "kind": "edge_through_own_endpoint",
+     "detail": "'A' -> 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    }
+   ],
+   "counts": {
+    "edge_through_own_endpoint": 1
+   },
+   "str": [
+    "edge_through_own_endpoint: 'A' -> 'B'"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false
+   }
+  },
+  {
+   "name": "tangent",
+   "findings": [
+    {
+     "kind": "tangent_arrival",
+     "detail": "'A' -> 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (300, 80) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "json": [
+    {
+     "kind": "tangent_arrival",
+     "detail": "'A' -> 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (300, 80) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "counts": {
+    "tangent_arrival": 1,
+    "canvas_mostly_empty": 1
+   },
+   "str": [
+    "tangent_arrival: 'A' -> 'B'",
+    "canvas_mostly_empty: content ends at (300, 80) on a 400 x 240 canvas"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false
+   }
+  },
+  {
+   "name": "tangent_arrival_both",
+   "findings": [
+    {
+     "kind": "tangent_arrival",
+     "detail": "'A' -> 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (320, 100) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "json": [
+    {
+     "kind": "tangent_arrival",
+     "detail": "'A' -> 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (320, 100) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "counts": {
+    "tangent_arrival": 1,
+    "canvas_mostly_empty": 1
+   },
+   "str": [
+    "tangent_arrival: 'A' -> 'B'",
+    "canvas_mostly_empty: content ends at (320, 100) on a 400 x 240 canvas"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false
+   }
+  },
+  {
+   "name": "fixed_route_tangent",
+   "findings": [
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (320, 100) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "json": [
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (320, 100) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "counts": {
+    "canvas_mostly_empty": 1
+   },
+   "str": [
+    "canvas_mostly_empty: content ends at (320, 100) on a 400 x 240 canvas"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false
+   }
+  },
+  {
+   "name": "edge_on_edge",
+   "findings": [
+    {
+     "kind": "tangent_arrival",
+     "detail": "'A' -> 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "edge_on_edge",
+     "detail": "'A' -> 'B' runs along 'C' -> 'D'",
+     "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    }
+   ],
+   "json": [
+    {
+     "kind": "tangent_arrival",
+     "detail": "'A' -> 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "edge_on_edge",
+     "detail": "'A' -> 'B' runs along 'C' -> 'D'",
+     "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    }
+   ],
+   "counts": {
+    "tangent_arrival": 1,
+    "edge_on_edge": 1
+   },
+   "str": [
+    "tangent_arrival: 'A' -> 'B'",
+    "edge_on_edge: 'A' -> 'B' runs along 'C' -> 'D'"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "c": false,
+    "d": false
+   }
+  },
+  {
+   "name": "shared_trunk_ok",
+   "findings": [],
+   "json": [],
+   "counts": {},
+   "str": [],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "c": false
+   }
+  },
+  {
+   "name": "badges",
+   "findings": [
+    {
+     "kind": "edge_through_node",
+     "detail": "'A' -> 'D' crosses 'Block'",
+     "ids": [
+      "a",
+      "d",
+      "blk"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'A' -> 'D' crosses label 'beta'",
+     "ids": [
+      "a",
+      "d",
+      "c"
+     ]
+    },
+    {
+     "kind": "badge_over_node",
+     "detail": "label 'gamma' covers 'Block'",
+     "ids": [
+      "a",
+      "d",
+      "blk"
+     ]
+    }
+   ],
+   "json": [
+    {
+     "kind": "edge_through_node",
+     "detail": "'A' -> 'D' crosses 'Block'",
+     "ids": [
+      "a",
+      "d",
+      "blk"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'A' -> 'D' crosses label 'beta'",
+     "ids": [
+      "a",
+      "d",
+      "c"
+     ]
+    },
+    {
+     "kind": "badge_over_node",
+     "detail": "label 'gamma' covers 'Block'",
+     "ids": [
+      "a",
+      "d",
+      "blk"
+     ]
+    }
+   ],
+   "counts": {
+    "edge_through_node": 1,
+    "edge_through_badge": 1,
+    "badge_over_node": 1
+   },
+   "str": [
+    "edge_through_node: 'A' -> 'D' crosses 'Block'",
+    "edge_through_badge: 'A' -> 'D' crosses label 'beta'",
+    "badge_over_node: label 'gamma' covers 'Block'"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "c": false,
+    "d": false,
+    "blk": false
+   }
+  },
+  {
+   "name": "badge_overlap_and_crossing",
+   "findings": [
+    {
+     "kind": "edge_through_badge",
+     "detail": "'C' -> 'D' crosses label 'same text'",
+     "ids": [
+      "c",
+      "d",
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'A' -> 'D' crosses label 'same text'",
+     "ids": [
+      "a",
+      "d",
+      "b"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'A' -> 'B' crosses label 'other text'",
+     "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'A' -> 'D' crosses label 'other text'",
+     "ids": [
+      "a",
+      "d",
+      "c"
+     ]
+    },
+    {
+     "kind": "badge_over_badge",
+     "detail": "labels 'same text' and 'other text' overlap",
+     "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    }
+   ],
+   "json": [
+    {
+     "kind": "edge_through_badge",
+     "detail": "'C' -> 'D' crosses label 'same text'",
+     "ids": [
+      "c",
+      "d",
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'A' -> 'D' crosses label 'same text'",
+     "ids": [
+      "a",
+      "d",
+      "b"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'A' -> 'B' crosses label 'other text'",
+     "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'A' -> 'D' crosses label 'other text'",
+     "ids": [
+      "a",
+      "d",
+      "c"
+     ]
+    },
+    {
+     "kind": "badge_over_badge",
+     "detail": "labels 'same text' and 'other text' overlap",
+     "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    }
+   ],
+   "counts": {
+    "edge_through_badge": 4,
+    "badge_over_badge": 1
+   },
+   "str": [
+    "edge_through_badge: 'C' -> 'D' crosses label 'same text'",
+    "edge_through_badge: 'A' -> 'D' crosses label 'same text'",
+    "edge_through_badge: 'A' -> 'B' crosses label 'other text'",
+    "edge_through_badge: 'A' -> 'D' crosses label 'other text'",
+    "badge_over_badge: labels 'same text' and 'other text' overlap"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "c": false,
+    "d": false
+   }
+  },
+  {
+   "name": "badge_wrapped_and_shared",
+   "findings": [],
+   "json": [],
+   "counts": {},
+   "str": [],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "c": false
+   }
+  },
+  {
+   "name": "groups",
+   "findings": [
+    {
+     "kind": "edge_through_node",
+     "detail": "'B' -> 'C' crosses 'Stray'",
+     "ids": [
+      "b",
+      "c",
+      "s"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'B' -> 'C' crosses label 'cross'",
+     "ids": [
+      "b",
+      "c",
+      "a"
+     ]
+    },
+    {
+     "kind": "title_overflow",
+     "detail": "the title of 'Right with a very long title here' is wider than its frame",
+     "ids": [
+      "gr"
+     ]
+    }
+   ],
+   "json": [
+    {
+     "kind": "edge_through_node",
+     "detail": "'B' -> 'C' crosses 'Stray'",
+     "ids": [
+      "b",
+      "c",
+      "s"
+     ]
+    },
+    {
+     "kind": "edge_through_badge",
+     "detail": "'B' -> 'C' crosses label 'cross'",
+     "ids": [
+      "b",
+      "c",
+      "a"
+     ]
+    },
+    {
+     "kind": "title_overflow",
+     "detail": "the title of 'Right with a very long title here' is wider than its frame",
+     "ids": [
+      "gr"
+     ]
+    }
+   ],
+   "counts": {
+    "edge_through_node": 1,
+    "edge_through_badge": 1,
+    "title_overflow": 1
+   },
+   "str": [
+    "edge_through_node: 'B' -> 'C' crosses 'Stray'",
+    "edge_through_badge: 'B' -> 'C' crosses label 'cross'",
+    "title_overflow: the title of 'Right with a very long title here' is wider than its frame"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "c": false,
+    "s": false
+   }
+  },
+  {
+   "name": "group_overlap",
+   "findings": [
+    {
+     "kind": "group_overlap",
+     "detail": "groups 'One' and 'Two' overlap",
+     "ids": [
+      "g1",
+      "g2"
+     ]
+    },
+    {
+     "kind": "group_overlap",
+     "detail": "'B' overlaps group 'One' without being in it",
+     "ids": [
+      "b",
+      "g1"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (370, 130) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "json": [
+    {
+     "kind": "group_overlap",
+     "detail": "groups 'One' and 'Two' overlap",
+     "ids": [
+      "g1",
+      "g2"
+     ]
+    },
+    {
+     "kind": "group_overlap",
+     "detail": "'B' overlaps group 'One' without being in it",
+     "ids": [
+      "b",
+      "g1"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (370, 130) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "counts": {
+    "group_overlap": 2,
+    "canvas_mostly_empty": 1
+   },
+   "str": [
+    "group_overlap: groups 'One' and 'Two' overlap",
+    "group_overlap: 'B' overlaps group 'One' without being in it",
+    "canvas_mostly_empty: content ends at (370, 130) on a 400 x 240 canvas"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "c": false
+   }
+  },
+  {
+   "name": "node_overlap",
+   "findings": [
+    {
+     "kind": "node_overlap",
+     "detail": "'A' overlaps 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (350, 120) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "json": [
+    {
+     "kind": "node_overlap",
+     "detail": "'A' overlaps 'B'",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (350, 120) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "counts": {
+    "node_overlap": 1,
+    "canvas_mostly_empty": 1
+   },
+   "str": [
+    "node_overlap: 'A' overlaps 'B'",
+    "canvas_mostly_empty: content ends at (350, 120) on a 400 x 240 canvas"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "c": false,
+    "in": false
+   }
+  },
+  {
+   "name": "titles",
+   "findings": [
+    {
+     "kind": "edge_through_badge",
+     "detail": "'L2' -> 'R2' crosses label 'lbl'",
+     "ids": [
+      "l2",
+      "r2",
+      "l",
+      "r"
+     ]
+    },
+    {
+     "kind": "badge_over_title",
+     "detail": "label 'lbl' covers the title of 'Titled group'",
+     "ids": [
+      "l",
+      "r",
+      "g"
+     ]
+    },
+    {
+     "kind": "edge_through_title",
+     "detail": "'L' -> 'R' crosses the title of 'Titled group'",
+     "ids": [
+      "l",
+      "r",
+      "g"
+     ]
+    },
+    {
+     "kind": "label_overflow",
+     "detail": "the label of 'L2' does not fit its shape",
+     "ids": [
+      "l2"
+     ]
+    },
+    {
+     "kind": "label_overflow",
+     "detail": "the label of 'R2' does not fit its shape",
+     "ids": [
+      "r2"
+     ]
+    }
+   ],
+   "json": [
+    {
+     "kind": "edge_through_badge",
+     "detail": "'L2' -> 'R2' crosses label 'lbl'",
+     "ids": [
+      "l2",
+      "r2",
+      "l",
+      "r"
+     ]
+    },
+    {
+     "kind": "badge_over_title",
+     "detail": "label 'lbl' covers the title of 'Titled group'",
+     "ids": [
+      "l",
+      "r",
+      "g"
+     ]
+    },
+    {
+     "kind": "edge_through_title",
+     "detail": "'L' -> 'R' crosses the title of 'Titled group'",
+     "ids": [
+      "l",
+      "r",
+      "g"
+     ]
+    },
+    {
+     "kind": "label_overflow",
+     "detail": "the label of 'L2' does not fit its shape",
+     "ids": [
+      "l2"
+     ]
+    },
+    {
+     "kind": "label_overflow",
+     "detail": "the label of 'R2' does not fit its shape",
+     "ids": [
+      "r2"
+     ]
+    }
+   ],
+   "counts": {
+    "edge_through_badge": 1,
+    "badge_over_title": 1,
+    "edge_through_title": 1,
+    "label_overflow": 2
+   },
+   "str": [
+    "edge_through_badge: 'L2' -> 'R2' crosses label 'lbl'",
+    "badge_over_title: label 'lbl' covers the title of 'Titled group'",
+    "edge_through_title: 'L' -> 'R' crosses the title of 'Titled group'",
+    "label_overflow: the label of 'L2' does not fit its shape",
+    "label_overflow: the label of 'R2' does not fit its shape"
+   ],
+   "overflow": {
+    "in": false,
+    "l": false,
+    "r": false,
+    "l2": true,
+    "r2": true
+   }
+  },
+  {
+   "name": "overflow",
+   "findings": [
+    {
+     "kind": "label_overflow",
+     "detail": "the label of 'This label is far too long for its box' does not fit its shape",
+     "ids": [
+      "a"
+     ]
+    },
+    {
+     "kind": "label_overflow",
+     "detail": "the label of 'DB label that is long' does not fit its shape",
+     "ids": [
+      "e"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (270, 120) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "json": [
+    {
+     "kind": "label_overflow",
+     "detail": "the label of 'This label is far too long for its box' does not fit its shape",
+     "ids": [
+      "a"
+     ]
+    },
+    {
+     "kind": "label_overflow",
+     "detail": "the label of 'DB label that is long' does not fit its shape",
+     "ids": [
+      "e"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (270, 120) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "counts": {
+    "label_overflow": 2,
+    "canvas_mostly_empty": 1
+   },
+   "str": [
+    "label_overflow: the label of 'This label is far too long for its box' does not fit its shape",
+    "label_overflow: the label of 'DB label that is long' does not fit its shape",
+    "canvas_mostly_empty: content ends at (270, 120) on a 400 x 240 canvas"
+   ],
+   "overflow": {
+    "a": true,
+    "b": false,
+    "c": false,
+    "d": false,
+    "e": true,
+    "f": false
+   }
+  },
+  {
+   "name": "clipped_and_empty",
+   "findings": [
+    {
+     "kind": "content_clipped",
+     "detail": "content reaches (440, 260) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "json": [
+    {
+     "kind": "content_clipped",
+     "detail": "content reaches (440, 260) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "counts": {
+    "content_clipped": 1
+   },
+   "str": [
+    "content_clipped: content reaches (440, 260) on a 400 x 240 canvas"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false
+   }
+  },
+  {
+   "name": "mostly_empty",
+   "findings": [
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (70, 50) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "json": [
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (70, 50) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "counts": {
+    "canvas_mostly_empty": 1
+   },
+   "str": [
+    "canvas_mostly_empty: content ends at (70, 50) on a 400 x 240 canvas"
+   ],
+   "overflow": {
+    "a": false
+   }
+  },
+  {
+   "name": "no_route",
+   "findings": [
+    {
+     "kind": "edge_through_node",
+     "detail": "'A' -> 'B' has no route",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (360, 60) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "json": [
+    {
+     "kind": "edge_through_node",
+     "detail": "'A' -> 'B' has no route",
+     "ids": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "kind": "canvas_mostly_empty",
+     "detail": "content ends at (360, 60) on a 400 x 240 canvas",
+     "ids": []
+    }
+   ],
+   "counts": {
+    "edge_through_node": 1,
+    "canvas_mostly_empty": 1
+   },
+   "str": [
+    "edge_through_node: 'A' -> 'B' has no route",
+    "canvas_mostly_empty: content ends at (360, 60) on a 400 x 240 canvas"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false
+   }
+  },
+  {
+   "name": "pinned_and_nested",
+   "findings": [],
+   "json": [],
+   "counts": {},
+   "str": [],
+   "overflow": {
+    "box": false,
+    "a": false,
+    "pt": false,
+    "child": false
+   }
+  },
+  {
+   "name": "bezier_and_degenerate",
+   "findings": [
+    {
+     "kind": "degenerate",
+     "detail": "'A' -> 'C'",
+     "ids": [
+      "a",
+      "c"
+     ]
+    }
+   ],
+   "json": [
+    {
+     "kind": "degenerate",
+     "detail": "'A' -> 'C'",
+     "ids": [
+      "a",
+      "c"
+     ]
+    }
+   ],
+   "counts": {
+    "degenerate": 1
+   },
+   "str": [
+    "degenerate: 'A' -> 'C'"
+   ],
+   "overflow": {
+    "a": false,
+    "b": false,
+    "c": false
+   }
+  }
+ ],
+ "findings_json": [
+  {
+   "kind": "k",
+   "detail": "d",
+   "ids": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "kind": "k2",
+   "detail": "d2",
+   "ids": []
+  },
+  {
+   "kind": "layout_warning",
+   "detail": "warn one",
+   "ids": []
+  },
+  {
+   "kind": "layout_warning",
+   "detail": "2",
+   "ids": []
+  }
+ ],
+ "finding_str": "edge_through_node: A -> B crosses 'C'"
+}

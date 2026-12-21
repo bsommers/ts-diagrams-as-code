@@ -116,6 +116,51 @@
   "units_connections": {
    "edges": 113,
    "share": 7
+  },
+  "units_renderer": {
+   "scenes": 72,
+   "variants": 254,
+   "failures": 0
+  },
+  "units_router": {
+   "scenes": 518,
+   "ops": 15104,
+   "examples": 319
+  },
+  "units_bom": {
+   "recipes": 11
+  },
+  "units_audit": {
+   "edge_problems": 90,
+   "findings": {
+    "edge_through_node": 4,
+    "edge_through_own_endpoint": 1,
+    "tangent_arrival": 3,
+    "canvas_mostly_empty": 8,
+    "edge_on_edge": 1,
+    "edge_through_badge": 7,
+    "badge_over_node": 1,
+    "badge_over_badge": 1,
+    "title_overflow": 1,
+    "group_overlap": 2,
+    "node_overlap": 1,
+    "badge_over_title": 1,
+    "edge_through_title": 1,
+    "label_overflow": 4,
+    "content_clipped": 1,
+    "degenerate": 1
+   }
+  },
+  "units_export": {
+   "to_spec": 12,
+   "errors": 39,
+   "rebuild": [
+    "examples/cloud/09_iot_cloud_fleet_management",
+    "examples/data_engineering/01_dbt_model_lineage",
+    "examples/data_engineering/02_airflow_dag_task_states",
+    "examples/datacenter/04_power_distribution_ups",
+    "examples/iiot/03_sparkplug_b_pipeline"
+   ]
   }
  }
 }

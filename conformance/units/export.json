@@ -1,0 +1,4053 @@
+{
+ "recipes": [
+  {
+   "name": "minimal",
+   "title": "T minimal",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "a",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    }
+   ]
+  },
+  {
+   "name": "defaults_dropped",
+   "title": "T defaults_dropped",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "a",
+     "opts": {
+      "id": "a",
+      "width": 130,
+      "height": 60,
+      "kind": "box"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "Other",
+     "opts": {
+      "id": "o",
+      "width": 131,
+      "height": 60
+     }
+    }
+   ]
+  },
+  {
+   "name": "kinds",
+   "title": "T kinds",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "box",
+     "opts": {
+      "id": "n_box",
+      "kind": "box"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "icon",
+     "opts": {
+      "id": "n_icon",
+      "kind": "icon"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "cylinder",
+     "opts": {
+      "id": "n_cylinder",
+      "kind": "cylinder"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "database",
+     "opts": {
+      "id": "n_database",
+      "kind": "database"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "server_rack",
+     "opts": {
+      "id": "n_server_rack",
+      "kind": "server_rack"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "cloud",
+     "opts": {
+      "id": "n_cloud",
+      "kind": "cloud"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "diamond",
+     "opts": {
+      "id": "n_diamond",
+      "kind": "diamond"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "I",
+     "opts": {
+      "id": "ic",
+      "kind": "icon",
+      "icon": "sensor"
+     }
+    }
+   ]
+  },
+  {
+   "name": "groups",
+   "title": "T groups",
+   "options": {},
+   "ops": [
+    {
+     "op": "group",
+     "label": "Outer",
+     "opts": {
+      "id": "outer"
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "A",
+       "opts": {
+        "id": "a"
+       }
+      },
+      {
+       "op": "group",
+       "label": "Inner",
+       "opts": {
+        "id": "inner"
+       },
+       "ops": [
+        {
+         "op": "shape",
+         "label": "B",
+         "opts": {
+          "id": "b",
+          "metadata": {
+           "k": "v",
+           "z": "9"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "group",
+     "label": "grp",
+     "opts": {
+      "id": "grp"
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "C",
+       "opts": {
+        "id": "c"
+       }
+      }
+     ]
+    },
+    {
+     "op": "shape",
+     "label": "D",
+     "opts": {
+      "id": "d"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "c",
+     "opts": {
+      "label": "x"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "outer",
+     "to": "d",
+     "opts": {}
+    },
+    {
+     "op": "edge",
+     "from": "inner",
+     "to": "grp",
+     "opts": {}
+    }
+   ]
+  },
+  {
+   "name": "pins",
+   "title": "T pins",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "C",
+     "opts": {
+      "id": "c"
+     }
+    },
+    {
+     "op": "call",
+     "id": "a",
+     "method": "at",
+     "args": [
+      10,
+      20
+     ]
+    },
+    {
+     "op": "call",
+     "id": "b",
+     "method": "at",
+     "args": [
+      100.5,
+      50,
+      "top_left"
+     ]
+    },
+    {
+     "op": "call",
+     "id": "c",
+     "method": "at",
+     "args": [
+      5,
+      5
+     ]
+    },
+    {
+     "op": "call",
+     "id": "c",
+     "method": "at",
+     "args": [
+      40,
+      60,
+      "TOP_LEFT"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "edge_options",
+   "title": "T edge_options",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {}
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "label": "dash",
+      "style": "dashed",
+      "color": "#ff8800"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "b",
+     "to": "a",
+     "opts": {
+      "style": "dotted",
+      "arrowHead": false
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "arrowTail": true
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "arrowHead": false,
+      "arrowTail": true
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "arrowHead": false
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "twoWay": true
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "routing": "direct"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "routing": "curve"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "routing": "orthogonal",
+      "label": "o"
+     }
+    }
+   ]
+  },
+  {
+   "name": "caption",
+   "title": "T caption",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "caption",
+     "text": "Figure *one*",
+     "opts": {
+      "id": "cap"
+     }
+    }
+   ]
+  },
+  {
+   "name": "diagram_options",
+   "title": "T diagram_options",
+   "options": {
+    "theme": "paper",
+    "layout": "auto",
+    "direction": "TB",
+    "width": 500,
+    "rankGap": 100
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {}
+    }
+   ]
+  },
+  {
+   "name": "manual_layout",
+   "title": "T manual_layout",
+   "options": {
+    "layout": "manual"
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "call",
+     "id": "a",
+     "method": "at",
+     "args": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "metadata_strings",
+   "title": "T metadata_strings",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a",
+      "metadata": {
+       "owner": "me",
+       "tier": "1"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "empty",
+   "title": "T empty",
+   "options": {},
+   "ops": []
+  },
+  {
+   "name": "labels_equal_ids",
+   "title": "T labels_equal_ids",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "same",
+     "opts": {
+      "id": "same"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "diff",
+     "opts": {
+      "id": "other"
+     }
+    }
+   ]
+  },
+  {
+   "name": "text",
+   "title": "T text",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "text",
+     "text": "note",
+     "opts": {
+      "id": "note"
+     }
+    }
+   ]
+  },
+  {
+   "name": "bracket",
+   "title": "T bracket",
+   "options": {},
+   "ops": [
+    {
+     "op": "bracket",
+     "label": "b",
+     "opts": {
+      "id": "br"
+     }
+    }
+   ]
+  },
+  {
+   "name": "polygon",
+   "title": "T polygon",
+   "options": {},
+   "ops": [
+    {
+     "op": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "opts": {
+      "id": "poly"
+     }
+    }
+   ]
+  },
+  {
+   "name": "point",
+   "title": "T point",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "point",
+     "x": 1,
+     "y": 2,
+     "opts": {
+      "id": "pt"
+     }
+    }
+   ]
+  },
+  {
+   "name": "relative",
+   "title": "T relative",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "call",
+     "id": "b",
+     "method": "right_of",
+     "args": [
+      {
+       "ref": "a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "below_and_pin",
+   "title": "T below_and_pin",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "call",
+     "id": "b",
+     "method": "at",
+     "args": [
+      1,
+      1
+     ]
+    },
+    {
+     "op": "call",
+     "id": "b",
+     "method": "below",
+     "args": [
+      {
+       "ref": "a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "center_pin",
+   "title": "T center_pin",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "call",
+     "id": "a",
+     "method": "at",
+     "args": [
+      10,
+      10,
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "bad_kind",
+   "title": "T bad_kind",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a",
+      "kind": "weird"
+     }
+    }
+   ]
+  },
+  {
+   "name": "nesting",
+   "title": "T nesting",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "call",
+     "id": "b",
+     "method": "inside",
+     "args": [
+      {
+       "ref": "a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "label_position",
+   "title": "T label_position",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a",
+      "labelPosition": "bottom"
+     }
+    }
+   ]
+  },
+  {
+   "name": "fit_label",
+   "title": "T fit_label",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a",
+      "fitLabel": false
+     }
+    }
+   ]
+  },
+  {
+   "name": "metadata_int",
+   "title": "T metadata_int",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a",
+      "metadata": {
+       "n": 5
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "metadata_mixed",
+   "title": "T metadata_mixed",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a",
+      "metadata": {
+       "s": "x",
+       "n": null
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "group_padding",
+   "title": "T group_padding",
+   "options": {},
+   "ops": [
+    {
+     "op": "group",
+     "label": "G",
+     "opts": {
+      "id": "g",
+      "padding": 10
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "A",
+       "opts": {
+        "id": "a"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "group_header",
+   "title": "T group_header",
+   "options": {},
+   "ops": [
+    {
+     "op": "group",
+     "label": "G",
+     "opts": {
+      "id": "g",
+      "headerHeight": 40
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "A",
+       "opts": {
+        "id": "a"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "group_style",
+   "title": "T group_style",
+   "options": {},
+   "ops": [
+    {
+     "op": "group",
+     "label": "G",
+     "opts": {
+      "id": "g",
+      "style": {
+       "$style": {
+        "fill": "#eee"
+       }
+      }
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "A",
+       "opts": {
+        "id": "a"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "group_child_style",
+   "title": "T group_child_style",
+   "options": {},
+   "ops": [
+    {
+     "op": "group",
+     "label": "G",
+     "opts": {
+      "id": "g",
+      "childStyle": {
+       "$style": {
+        "stroke": "#111"
+       }
+      }
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "A",
+       "opts": {
+        "id": "a"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "group_flow",
+   "title": "T group_flow",
+   "options": {},
+   "ops": [
+    {
+     "op": "group",
+     "label": "G",
+     "opts": {
+      "id": "g"
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "A",
+       "opts": {
+        "id": "a"
+       }
+      },
+      {
+       "op": "shape",
+       "label": "B",
+       "opts": {
+        "id": "b"
+       }
+      }
+     ]
+    },
+    {
+     "op": "call",
+     "id": "g",
+     "method": "vertical_flow",
+     "args": []
+    }
+   ]
+  },
+  {
+   "name": "edge_port",
+   "title": "T edge_port",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "sourcePort": "east"
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_target_port",
+   "title": "T edge_target_port",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "targetPort": "north"
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_waypoints",
+   "title": "T edge_waypoints",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "manualWaypoints": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_head",
+   "title": "T edge_head",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "head": "stealth"
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_width",
+   "title": "T edge_width",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "width": 3
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_arrow_size",
+   "title": "T edge_arrow_size",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "arrowSize": 2
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_ellipsis",
+   "title": "T edge_ellipsis",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "ellipsis": true
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_metadata",
+   "title": "T edge_metadata",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "metadata": {
+       "k": "v"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_z",
+   "title": "T edge_z",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "z": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_corner",
+   "title": "T edge_corner",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "cornerRadius": 4
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_corner_zero",
+   "title": "T edge_corner_zero",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "cornerRadius": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_clearance",
+   "title": "T edge_clearance",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "clearance": 3
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_via",
+   "title": "T edge_via",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "via": [
+       [
+        5,
+        5
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_trunk",
+   "title": "T edge_trunk",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "trunk": 20
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_style_bold",
+   "title": "T edge_style_bold",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "style": "bold"
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_routing_spline",
+   "title": "T edge_routing_spline",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "routing": "spline"
+     }
+    }
+   ]
+  },
+  {
+   "name": "two_captions",
+   "title": "T two_captions",
+   "options": {},
+   "ops": [
+    {
+     "op": "caption",
+     "text": "one",
+     "opts": {
+      "id": "c1"
+     }
+    },
+    {
+     "op": "caption",
+     "text": "two",
+     "opts": {
+      "id": "c2"
+     }
+    }
+   ]
+  },
+  {
+   "name": "theme_override",
+   "title": "T theme_override",
+   "options": {
+    "theme": "paper",
+    "themeOverrides": {
+     "background": "#000000"
+    }
+   },
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    }
+   ]
+  },
+  {
+   "name": "group_before_node",
+   "title": "T group_before_node",
+   "options": {},
+   "ops": [
+    {
+     "op": "group",
+     "label": "G",
+     "opts": {
+      "id": "g",
+      "padding": 1
+     },
+     "ops": [
+      {
+       "op": "shape",
+       "label": "A",
+       "opts": {
+        "id": "a",
+        "kind": "weird"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "node_before_edge",
+   "title": "T node_before_edge",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a",
+      "kind": "weird"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "edge",
+     "from": "a",
+     "to": "b",
+     "opts": {
+      "sourcePort": "east"
+     }
+    }
+   ]
+  },
+  {
+   "name": "edge_to_anchor",
+   "title": "T edge_to_anchor",
+   "options": {},
+   "ops": [
+    {
+     "op": "shape",
+     "label": "A",
+     "opts": {
+      "id": "a"
+     }
+    },
+    {
+     "op": "shape",
+     "label": "B",
+     "opts": {
+      "id": "b"
+     }
+    },
+    {
+     "op": "anchor",
+     "id": "a",
+     "side": "right",
+     "fraction": 0.25,
+     "name": "ar"
+    },
+    {
+     "op": "edge",
+     "from": {
+      "ref": "ar"
+     },
+     "to": "b",
+     "opts": {}
+    }
+   ]
+  }
+ ],
+ "to_spec": [
+  {
+   "name": "minimal",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T minimal\",\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"a\"\n    },\n    {\n      \"id\": \"b\",\n      \"label\": \"B\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "defaults_dropped",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T defaults_dropped\",\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"a\"\n    },\n    {\n      \"id\": \"o\",\n      \"label\": \"Other\",\n      \"width\": 131.0\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "kinds",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T kinds\",\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"n_box\",\n      \"label\": \"box\"\n    },\n    {\n      \"id\": \"n_icon\",\n      \"label\": \"icon\",\n      \"kind\": \"icon\"\n    },\n    {\n      \"id\": \"n_cylinder\",\n      \"label\": \"cylinder\",\n      \"kind\": \"cylinder\"\n    },\n    {\n      \"id\": \"n_database\",\n      \"label\": \"database\",\n      \"kind\": \"database\"\n    },\n    {\n      \"id\": \"n_server_rack\",\n      \"label\": \"server_rack\",\n      \"kind\": \"server_rack\"\n    },\n    {\n      \"id\": \"n_cloud\",\n      \"label\": \"cloud\",\n      \"kind\": \"cloud\"\n    },\n    {\n      \"id\": \"n_diamond\",\n      \"label\": \"diamond\",\n      \"kind\": \"diamond\"\n    },\n    {\n      \"id\": \"ic\",\n      \"label\": \"I\",\n      \"kind\": \"icon\",\n      \"icon\": \"sensor\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "groups",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T groups\",\n  \"layout\": \"manual\",\n  \"groups\": [\n    {\n      \"id\": \"outer\",\n      \"label\": \"Outer\"\n    },\n    {\n      \"id\": \"inner\",\n      \"label\": \"Inner\",\n      \"parent\": \"outer\"\n    },\n    {\n      \"id\": \"grp\"\n    }\n  ],\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"A\",\n      \"group\": \"outer\"\n    },\n    {\n      \"id\": \"b\",\n      \"label\": \"B\",\n      \"group\": \"inner\",\n      \"metadata\": {\n        \"k\": \"v\",\n        \"z\": \"9\"\n      }\n    },\n    {\n      \"id\": \"c\",\n      \"label\": \"C\",\n      \"group\": \"grp\"\n    },\n    {\n      \"id\": \"d\",\n      \"label\": \"D\"\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"c\",\n      \"label\": \"x\"\n    },\n    {\n      \"from\": \"outer\",\n      \"to\": \"d\"\n    },\n    {\n      \"from\": \"inner\",\n      \"to\": \"grp\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "pins",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T pins\",\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"A\",\n      \"at\": [\n        10.0,\n        20.0\n      ]\n    },\n    {\n      \"id\": \"b\",\n      \"label\": \"B\",\n      \"at\": [\n        100.5,\n        50.0\n      ]\n    },\n    {\n      \"id\": \"c\",\n      \"label\": \"C\",\n      \"at\": [\n        40.0,\n        60.0\n      ]\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "edge_options",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T edge_options\",\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"A\"\n    },\n    {\n      \"id\": \"b\",\n      \"label\": \"B\"\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"b\"\n    },\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"label\": \"dash\",\n      \"style\": \"dashed\",\n      \"color\": \"#ff8800\"\n    },\n    {\n      \"from\": \"b\",\n      \"to\": \"a\",\n      \"style\": \"dotted\",\n      \"arrow\": \"none\"\n    },\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"arrow\": \"both\"\n    },\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"arrow\": \"back\"\n    },\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"arrow\": \"none\"\n    },\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"arrow\": \"both\"\n    },\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"routing\": \"direct\"\n    },\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"routing\": \"curve\"\n    },\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"label\": \"o\",\n      \"routing\": \"orthogonal\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "caption",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T caption\",\n  \"layout\": \"manual\",\n  \"caption\": \"Figure *one*\",\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"A\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "diagram_options",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T diagram_options\",\n  \"theme\": \"paper\",\n  \"direction\": \"TB\",\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"A\"\n    },\n    {\n      \"id\": \"b\",\n      \"label\": \"B\"\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"b\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "manual_layout",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T manual_layout\",\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"A\",\n      \"at\": [\n        1.0,\n        2.0\n      ]\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "metadata_strings",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T metadata_strings\",\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"A\",\n      \"metadata\": {\n        \"owner\": \"me\",\n        \"tier\": \"1\"\n      }\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "empty",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T empty\",\n  \"layout\": \"manual\",\n  \"nodes\": []\n}\n"
+  },
+  {
+   "name": "labels_equal_ids",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"T labels_equal_ids\",\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"same\"\n    },\n    {\n      \"id\": \"other\",\n      \"label\": \"diff\"\n    }\n  ]\n}\n"
+  }
+ ],
+ "errors": [
+  {
+   "name": "text",
+   "error": "ValueError",
+   "message": "element 'note' is a Text; spec version 1 has nodes of kind box, icon, cylinder, database, server_rack, cloud, diamond only"
+  },
+  {
+   "name": "bracket",
+   "error": "ValueError",
+   "message": "element 'br' is a Bracket; spec version 1 has nodes of kind box, icon, cylinder, database, server_rack, cloud, diamond only"
+  },
+  {
+   "name": "polygon",
+   "error": "ValueError",
+   "message": "element 'poly' is a Polygon; spec version 1 has nodes of kind box, icon, cylinder, database, server_rack, cloud, diamond only"
+  },
+  {
+   "name": "point",
+   "error": "ValueError",
+   "message": "element 'pt' is a Junction; spec version 1 has nodes of kind box, icon, cylinder, database, server_rack, cloud, diamond only"
+  },
+  {
+   "name": "relative",
+   "error": "ValueError",
+   "message": "node 'b' is placed relative to another element; a spec can only pin nodes with 'at'"
+  },
+  {
+   "name": "below_and_pin",
+   "error": "ValueError",
+   "message": "node 'b' is placed relative to another element; a spec can only pin nodes with 'at'"
+  },
+  {
+   "name": "center_pin",
+   "error": "ValueError",
+   "message": "node 'a' is pinned by a non top-left anchor"
+  },
+  {
+   "name": "bad_kind",
+   "error": "ValueError",
+   "message": "node 'a' has kind 'weird'; choose from box, icon, cylinder, database, server_rack, cloud, diamond"
+  },
+  {
+   "name": "nesting",
+   "error": "ValueError",
+   "message": "node 'a' uses nesting or label options a spec cannot express"
+  },
+  {
+   "name": "label_position",
+   "error": "ValueError",
+   "message": "node 'a' uses nesting or label options a spec cannot express"
+  },
+  {
+   "name": "fit_label",
+   "error": "ValueError",
+   "message": "node 'a' uses nesting or label options a spec cannot express"
+  },
+  {
+   "name": "metadata_int",
+   "error": "ValueError",
+   "message": "node 'a' has non-string metadata"
+  },
+  {
+   "name": "metadata_mixed",
+   "error": "ValueError",
+   "message": "node 'a' has non-string metadata"
+  },
+  {
+   "name": "group_padding",
+   "error": "ValueError",
+   "message": "group 'g' has padding, style or flow settings a spec cannot express"
+  },
+  {
+   "name": "group_header",
+   "error": "ValueError",
+   "message": "group 'g' has padding, style or flow settings a spec cannot express"
+  },
+  {
+   "name": "group_style",
+   "error": "ValueError",
+   "message": "group 'g' has padding, style or flow settings a spec cannot express"
+  },
+  {
+   "name": "group_child_style",
+   "error": "ValueError",
+   "message": "group 'g' has padding, style or flow settings a spec cannot express"
+  },
+  {
+   "name": "group_flow",
+   "error": "ValueError",
+   "message": "group 'g' has padding, style or flow settings a spec cannot express"
+  },
+  {
+   "name": "edge_port",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_target_port",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_waypoints",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_head",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_width",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_arrow_size",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_ellipsis",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_metadata",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_z",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_corner",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_corner_zero",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_clearance",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_via",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_trunk",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  },
+  {
+   "name": "edge_style_bold",
+   "error": "ValueError",
+   "message": "edge style 'bold' is not one of solid, dashed, dotted"
+  },
+  {
+   "name": "edge_routing_spline",
+   "error": "ValueError",
+   "message": "edge routing 'spline' is not one of orthogonal, direct, curve"
+  },
+  {
+   "name": "two_captions",
+   "error": "ValueError",
+   "message": "a spec holds at most one caption"
+  },
+  {
+   "name": "theme_override",
+   "error": "ValueError",
+   "message": "theme 'paper_custom' is not a built-in theme"
+  },
+  {
+   "name": "group_before_node",
+   "error": "ValueError",
+   "message": "group 'g' has padding, style or flow settings a spec cannot express"
+  },
+  {
+   "name": "node_before_edge",
+   "error": "ValueError",
+   "message": "node 'a' has kind 'weird'; choose from box, icon, cylinder, database, server_rack, cloud, diamond"
+  },
+  {
+   "name": "edge_to_anchor",
+   "error": "ValueError",
+   "message": "edge 'a' -> 'b' uses ports, waypoints, arrowhead or routing options a spec cannot express"
+  }
+ ],
+ "raws": {
+  "minimal": {
+   "version": 1,
+   "nodes": [
+    {
+     "id": "a"
+    }
+   ]
+  },
+  "defaults_spelled": {
+   "version": 1,
+   "title": "Diagram",
+   "theme": "iiot_dark_gold",
+   "layout": "auto",
+   "direction": "LR",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "a",
+     "kind": "box",
+     "width": 130,
+     "height": 60
+    }
+   ],
+   "edges": [],
+   "groups": []
+  },
+  "kitchen_sink": {
+   "version": 1,
+   "title": "Sink",
+   "theme": "paper",
+   "layout": "auto",
+   "direction": "TB",
+   "caption": "Cap *tion*",
+   "groups": [
+    {
+     "id": "g1",
+     "label": "Group one"
+    },
+    {
+     "id": "g2",
+     "parent": "g1"
+    }
+   ],
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Alpha",
+     "kind": "database",
+     "group": "g2",
+     "metadata": {
+      "k": "v"
+     }
+    },
+    {
+     "id": "b",
+     "kind": "icon",
+     "icon": "sensor",
+     "width": 150,
+     "height": 70,
+     "group": "g1"
+    },
+    {
+     "id": "c",
+     "label": "Gamma",
+     "kind": "cloud"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": "x",
+     "style": "dashed",
+     "color": "#336699",
+     "arrow": "both",
+     "routing": "curve"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "arrow": "back"
+    },
+    {
+     "from": "c",
+     "to": "g1",
+     "arrow": "none",
+     "routing": "direct"
+    }
+   ]
+  },
+  "manual": {
+   "version": 1,
+   "layout": "manual",
+   "nodes": [
+    {
+     "id": "a",
+     "at": [
+      10,
+      20
+     ]
+    },
+    {
+     "id": "b",
+     "at": [
+      300.5,
+      40.25
+     ],
+     "width": 100
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b"
+    }
+   ]
+  },
+  "grown_label": {
+   "version": 1,
+   "layout": "auto",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "A label that is much too long for a narrow node",
+     "width": 40,
+     "height": 24
+    },
+    {
+     "id": "b",
+     "label": "$x^2$ and more text to force growth",
+     "width": 30,
+     "height": 20
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": "link"
+    }
+   ]
+  },
+  "pinned_overlap": {
+   "version": 1,
+   "layout": "auto",
+   "nodes": [
+    {
+     "id": "a",
+     "at": [
+      100,
+      100
+     ]
+    },
+    {
+     "id": "b",
+     "at": [
+      100,
+      100
+     ]
+    },
+    {
+     "id": "c"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "c"
+    }
+   ]
+  },
+  "empty_label": {
+   "version": 1,
+   "nodes": [
+    {
+     "id": "a",
+     "label": ""
+    },
+    {
+     "id": "b",
+     "label": "b"
+    }
+   ]
+  }
+ },
+ "compact": [
+  {
+   "name": "minimal",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "defaults_spelled",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "kitchen_sink",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"Sink\",\n  \"theme\": \"paper\",\n  \"direction\": \"TB\",\n  \"caption\": \"Cap *tion*\",\n  \"groups\": [\n    {\n      \"id\": \"g1\",\n      \"label\": \"Group one\"\n    },\n    {\n      \"id\": \"g2\",\n      \"parent\": \"g1\"\n    }\n  ],\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"Alpha\",\n      \"kind\": \"database\",\n      \"group\": \"g2\",\n      \"metadata\": {\n        \"k\": \"v\"\n      }\n    },\n    {\n      \"id\": \"b\",\n      \"kind\": \"icon\",\n      \"icon\": \"sensor\",\n      \"group\": \"g1\",\n      \"width\": 150.0,\n      \"height\": 70.0\n    },\n    {\n      \"id\": \"c\",\n      \"label\": \"Gamma\",\n      \"kind\": \"cloud\"\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"label\": \"x\",\n      \"style\": \"dashed\",\n      \"arrow\": \"both\",\n      \"color\": \"#336699\",\n      \"routing\": \"curve\"\n    },\n    {\n      \"from\": \"b\",\n      \"to\": \"c\",\n      \"arrow\": \"back\"\n    },\n    {\n      \"from\": \"c\",\n      \"to\": \"g1\",\n      \"arrow\": \"none\",\n      \"routing\": \"direct\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "manual",
+   "out": "{\n  \"version\": 1,\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"at\": [\n        10.0,\n        20.0\n      ]\n    },\n    {\n      \"id\": \"b\",\n      \"width\": 100.0,\n      \"at\": [\n        300.5,\n        40.25\n      ]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"b\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "grown_label",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"A label that is much too long for a narrow node\",\n      \"width\": 40.0,\n      \"height\": 24.0\n    },\n    {\n      \"id\": \"b\",\n      \"label\": \"$x^2$ and more text to force growth\",\n      \"width\": 30.0,\n      \"height\": 20.0\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"label\": \"link\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "pinned_overlap",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"at\": [\n        100.0,\n        100.0\n      ]\n    },\n    {\n      \"id\": \"b\",\n      \"at\": [\n        100.0,\n        100.0\n      ]\n    },\n    {\n      \"id\": \"c\"\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"c\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "empty_label",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"\"\n    },\n    {\n      \"id\": \"b\"\n    }\n  ]\n}\n"
+  }
+ ],
+ "roundtrip": [
+  {
+   "name": "minimal",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "defaults_spelled",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "kitchen_sink",
+   "out": "{\n  \"version\": 1,\n  \"title\": \"Sink\",\n  \"theme\": \"paper\",\n  \"direction\": \"TB\",\n  \"caption\": \"Cap *tion*\",\n  \"groups\": [\n    {\n      \"id\": \"g1\",\n      \"label\": \"Group one\"\n    },\n    {\n      \"id\": \"g2\",\n      \"parent\": \"g1\"\n    }\n  ],\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"Alpha\",\n      \"kind\": \"database\",\n      \"group\": \"g2\",\n      \"metadata\": {\n        \"k\": \"v\"\n      }\n    },\n    {\n      \"id\": \"b\",\n      \"kind\": \"icon\",\n      \"width\": 150.0,\n      \"height\": 70.0,\n      \"icon\": \"sensor\",\n      \"group\": \"g1\"\n    },\n    {\n      \"id\": \"c\",\n      \"label\": \"Gamma\",\n      \"kind\": \"cloud\"\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"label\": \"x\",\n      \"style\": \"dashed\",\n      \"arrow\": \"both\",\n      \"color\": \"#336699\",\n      \"routing\": \"curve\"\n    },\n    {\n      \"from\": \"b\",\n      \"to\": \"c\",\n      \"arrow\": \"back\"\n    },\n    {\n      \"from\": \"c\",\n      \"to\": \"g1\",\n      \"arrow\": \"none\",\n      \"routing\": \"direct\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "manual",
+   "out": "{\n  \"version\": 1,\n  \"layout\": \"manual\",\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"at\": [\n        10.0,\n        20.0\n      ]\n    },\n    {\n      \"id\": \"b\",\n      \"width\": 100.0,\n      \"at\": [\n        300.5,\n        40.25\n      ]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"b\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "grown_label",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"A label that is much too long for a narrow node\",\n      \"width\": 40.0,\n      \"height\": 24.0\n    },\n    {\n      \"id\": \"b\",\n      \"label\": \"$x^2$ and more text to force growth\",\n      \"width\": 30.0,\n      \"height\": 20.0\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"b\",\n      \"label\": \"link\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "pinned_overlap",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"at\": [\n        100.0,\n        100.0\n      ]\n    },\n    {\n      \"id\": \"b\",\n      \"at\": [\n        100.0,\n        100.0\n      ]\n    },\n    {\n      \"id\": \"c\"\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"a\",\n      \"to\": \"c\"\n    }\n  ]\n}\n"
+  },
+  {
+   "name": "empty_label",
+   "out": "{\n  \"version\": 1,\n  \"nodes\": [\n    {\n      \"id\": \"a\",\n      \"label\": \"\"\n    },\n    {\n      \"id\": \"b\"\n    }\n  ]\n}\n"
+  }
+ ],
+ "lint": [
+  {
+   "name": "minimal",
+   "ignore": [],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "minimal",
+   "ignore": [
+    "canvas_mostly_empty"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "minimal",
+   "ignore": [
+    "canvas_mostly_empty",
+    "node_overlap",
+    "nope"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "defaults_spelled",
+   "ignore": [],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "defaults_spelled",
+   "ignore": [
+    "canvas_mostly_empty"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "defaults_spelled",
+   "ignore": [
+    "canvas_mostly_empty",
+    "node_overlap",
+    "nope"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "kitchen_sink",
+   "ignore": [],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "kitchen_sink",
+   "ignore": [
+    "canvas_mostly_empty"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "kitchen_sink",
+   "ignore": [
+    "canvas_mostly_empty",
+    "node_overlap",
+    "nope"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "manual",
+   "ignore": [],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "manual",
+   "ignore": [
+    "canvas_mostly_empty"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "manual",
+   "ignore": [
+    "canvas_mostly_empty",
+    "node_overlap",
+    "nope"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "grown_label",
+   "ignore": [],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "grown_label",
+   "ignore": [
+    "canvas_mostly_empty"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "grown_label",
+   "ignore": [
+    "canvas_mostly_empty",
+    "node_overlap",
+    "nope"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "pinned_overlap",
+   "ignore": [],
+   "out": {
+    "findings": [
+     {
+      "kind": "edge_through_node",
+      "detail": "'a' -> 'c' crosses 'b'",
+      "ids": [
+       "a",
+       "c",
+       "b"
+      ]
+     },
+     {
+      "kind": "node_overlap",
+      "detail": "'a' overlaps 'b'",
+      "ids": [
+       "a",
+       "b"
+      ]
+     },
+     {
+      "kind": "node_overlap",
+      "detail": "'a' overlaps 'c'",
+      "ids": [
+       "a",
+       "c"
+      ]
+     },
+     {
+      "kind": "node_overlap",
+      "detail": "'b' overlaps 'c'",
+      "ids": [
+       "b",
+       "c"
+      ]
+     }
+    ],
+    "warnings": [
+     "pinned 'a' overlaps auto-placed 'c'; move the pin or give both explicit positions",
+     "pinned 'b' overlaps auto-placed 'c'; move the pin or give both explicit positions"
+    ]
+   }
+  },
+  {
+   "name": "pinned_overlap",
+   "ignore": [
+    "canvas_mostly_empty"
+   ],
+   "out": {
+    "findings": [
+     {
+      "kind": "edge_through_node",
+      "detail": "'a' -> 'c' crosses 'b'",
+      "ids": [
+       "a",
+       "c",
+       "b"
+      ]
+     },
+     {
+      "kind": "node_overlap",
+      "detail": "'a' overlaps 'b'",
+      "ids": [
+       "a",
+       "b"
+      ]
+     },
+     {
+      "kind": "node_overlap",
+      "detail": "'a' overlaps 'c'",
+      "ids": [
+       "a",
+       "c"
+      ]
+     },
+     {
+      "kind": "node_overlap",
+      "detail": "'b' overlaps 'c'",
+      "ids": [
+       "b",
+       "c"
+      ]
+     }
+    ],
+    "warnings": [
+     "pinned 'a' overlaps auto-placed 'c'; move the pin or give both explicit positions",
+     "pinned 'b' overlaps auto-placed 'c'; move the pin or give both explicit positions"
+    ]
+   }
+  },
+  {
+   "name": "pinned_overlap",
+   "ignore": [
+    "canvas_mostly_empty",
+    "node_overlap",
+    "nope"
+   ],
+   "out": {
+    "findings": [
+     {
+      "kind": "edge_through_node",
+      "detail": "'a' -> 'c' crosses 'b'",
+      "ids": [
+       "a",
+       "c",
+       "b"
+      ]
+     }
+    ],
+    "warnings": [
+     "pinned 'a' overlaps auto-placed 'c'; move the pin or give both explicit positions",
+     "pinned 'b' overlaps auto-placed 'c'; move the pin or give both explicit positions"
+    ]
+   }
+  },
+  {
+   "name": "empty_label",
+   "ignore": [],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "empty_label",
+   "ignore": [
+    "canvas_mostly_empty"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  },
+  {
+   "name": "empty_label",
+   "ignore": [
+    "canvas_mostly_empty",
+    "node_overlap",
+    "nope"
+   ],
+   "out": {
+    "findings": [],
+    "warnings": []
+   }
+  }
+ ],
+ "models": [
+  {
+   "name": "kitchen_sink",
+   "model": {
+    "title": "Sink",
+    "theme": "paper",
+    "canvas": {
+     "width": 350.0,
+     "height": 727.0
+    },
+    "elements": [
+     {
+      "id": "g1",
+      "type": "Group",
+      "x": 60.0,
+      "y": 80.0,
+      "width": 230.0,
+      "height": 380.0,
+      "parent": null
+     },
+     {
+      "id": "g2",
+      "type": "Group",
+      "x": 85.0,
+      "y": 140.0,
+      "width": 180.0,
+      "height": 145.0,
+      "parent": "g1"
+     },
+     {
+      "id": "a",
+      "type": "Shape",
+      "x": 110.0,
+      "y": 200.0,
+      "width": 130.0,
+      "height": 60.0,
+      "parent": "g2"
+     },
+     {
+      "id": "b",
+      "type": "Shape",
+      "x": 100.0,
+      "y": 365.0,
+      "width": 150.0,
+      "height": 70.0,
+      "parent": "g1"
+     },
+     {
+      "id": "c",
+      "type": "Shape",
+      "x": 110.0,
+      "y": 540.0,
+      "width": 130.0,
+      "height": 60.0,
+      "parent": null
+     },
+     {
+      "id": "caption_6",
+      "type": "Caption",
+      "x": 147.0654296875,
+      "y": 628.0,
+      "width": 55.869140625,
+      "height": 18.75,
+      "parent": null
+     }
+    ],
+    "edges": [
+     {
+      "source": "a",
+      "target": "b",
+      "label": "x",
+      "kind": "bezier_chain",
+      "points": [
+       [
+        175.0,
+        260.0
+       ],
+       [
+        175.0,
+        312.5
+       ],
+       [
+        175.0,
+        312.5
+       ],
+       [
+        175.0,
+        365.0
+       ]
+      ],
+      "corner_radius": 0.0
+     },
+     {
+      "source": "b",
+      "target": "c",
+      "label": "",
+      "kind": "polyline",
+      "points": [
+       [
+        175.0,
+        435.0
+       ],
+       [
+        175.0,
+        487.5
+       ],
+       [
+        153.33333333333334,
+        487.5
+       ],
+       [
+        153.33333333333334,
+        540.0
+       ]
+      ],
+      "corner_radius": 0.0
+     },
+     {
+      "source": "c",
+      "target": "g1",
+      "label": "",
+      "kind": "polyline",
+      "points": [
+       [
+        196.66666666666666,
+        540.0
+       ],
+       [
+        175.0,
+        460.0
+       ]
+      ],
+      "corner_radius": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "manual",
+   "model": {
+    "title": "Diagram",
+    "theme": "iiot_dark_gold",
+    "canvas": {
+     "width": 425.0,
+     "height": 125.0
+    },
+    "elements": [
+     {
+      "id": "a",
+      "type": "Shape",
+      "x": 10.0,
+      "y": 20.0,
+      "width": 130.0,
+      "height": 60.0,
+      "parent": null
+     },
+     {
+      "id": "b",
+      "type": "Shape",
+      "x": 300.5,
+      "y": 40.25,
+      "width": 100.0,
+      "height": 60.0,
+      "parent": null
+     }
+    ],
+    "edges": [
+     {
+      "source": "a",
+      "target": "b",
+      "label": "",
+      "kind": "polyline",
+      "points": [
+       [
+        140.0,
+        50.0
+       ],
+       [
+        220.25,
+        50.0
+       ],
+       [
+        220.25,
+        70.25
+       ],
+       [
+        300.5,
+        70.25
+       ]
+      ],
+      "corner_radius": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "grown_label",
+   "model": {
+    "title": "Diagram",
+    "theme": "iiot_dark_gold",
+    "canvas": {
+     "width": 285.0,
+     "height": 274.0
+    },
+    "elements": [
+     {
+      "id": "a",
+      "type": "Shape",
+      "x": 60.0,
+      "y": 80.0,
+      "width": 42.56640625,
+      "height": 114.0,
+      "parent": null
+     },
+     {
+      "id": "b",
+      "type": "Shape",
+      "x": 182.56640625,
+      "y": 92.0,
+      "width": 42.0146484375,
+      "height": 90.0,
+      "parent": null
+     }
+    ],
+    "edges": [
+     {
+      "source": "a",
+      "target": "b",
+      "label": "link",
+      "kind": "polyline",
+      "points": [
+       [
+        102.56640625,
+        137.0
+       ],
+       [
+        182.56640625,
+        137.0
+       ]
+      ],
+      "corner_radius": 0.0
+     }
+    ]
+   }
+  }
+ ],
+ "rebuild": {
+  "examples/cloud/09_iot_cloud_fleet_management": {
+   "error": "SpecError: /nodes/0/at: is required when layout is 'manual' (and 6 more problems)"
+  },
+  "examples/data_engineering/01_dbt_model_lineage": {
+   "files": {
+    "out.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1460 538\" width=\"2190\" height=\"807\">\n  <defs>\n    <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#000000\"/>\n    </marker>\n    <marker id=\"arrow-tail\" viewBox=\"0 0 10 10\" refX=\"2\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" orient=\"auto\">\n      <path d=\"M 10 1 L 0 5 L 10 9 z\" fill=\"#000000\"/>\n    </marker>\n  </defs>\n  <rect width=\"100%\" height=\"100%\" fill=\"#FFFFFF\"/>\n  <path d=\"M 210 104 L 250 104 L 250 107 L 290 107\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 210 280 L 250 280 L 250 279 L 290 279\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 210 192 L 250 192 L 250 193 L 290 193\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 210 368 L 250 368 L 250 365 L 290 365\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 440 107 L 480 107 L 480 193 L 520 193\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 440 193 L 520 193\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 440 365 L 508 365 L 508 279 L 520 279\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 440 279 L 520 279\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 690 193 L 770 193\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 440 279 L 505 279 L 505 317 L 755 317 L 755 279 L 770 279\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 690 279 L 770 279\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 920 193 L 1000 193\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 1160 193 L 1200 193 L 1200 236 L 1240 236\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 920 279 L 1000 279\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 920 193 L 960 193 L 960 279 L 1000 279\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <g id=\"shape_1\">\n    <path d=\"M 60 92 A 75 12 0 0 1 210 92 L 210 116 A 75 12 0 0 1 60 116 Z\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"/>\n<ellipse cx=\"135\" cy=\"92\" rx=\"75\" ry=\"12\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"/>\n    <text x=\"135\" y=\"116.44\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\">raw.orders</text>\n  </g>\n  <g id=\"shape_2\">\n    <path d=\"M 60 268 A 75 12 0 0 1 210 268 L 210 292 A 75 12 0 0 1 60 292 Z\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"/>\n<ellipse cx=\"135\" cy=\"268\" rx=\"75\" ry=\"12\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"/>\n    <text x=\"135\" y=\"292.44\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\">raw.customers</text>\n  </g>\n  <g id=\"shape_3\">\n    <path d=\"M 60 180 A 75 12 0 0 1 210 180 L 210 204 A 75 12 0 0 1 60 204 Z\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"/>\n<ellipse cx=\"135\" cy=\"180\" rx=\"75\" ry=\"12\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"/>\n    <text x=\"135\" y=\"204.44\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\">raw.payments</text>\n  </g>\n  <g id=\"shape_4\">\n    <path d=\"M 60 356 A 75 12 0 0 1 210 356 L 210 380 A 75 12 0 0 1 60 380 Z\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"/>\n<ellipse cx=\"135\" cy=\"356\" rx=\"75\" ry=\"12\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"/>\n    <text x=\"135\" y=\"380.44\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\">raw.web_sessions</text>\n  </g>\n  <g id=\"shape_5\">\n    <rect x=\"290\" y=\"84\" width=\"150\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"365\" y=\"111.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">stg_orders</text>\n  </g>\n  <g id=\"shape_6\">\n    <rect x=\"290\" y=\"256\" width=\"150\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"365\" y=\"283.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">stg_customers</text>\n  </g>\n  <g id=\"shape_7\">\n    <rect x=\"290\" y=\"170\" width=\"150\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"365\" y=\"197.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">stg_payments</text>\n  </g>\n  <g id=\"shape_8\">\n    <rect x=\"290\" y=\"342\" width=\"150\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"365\" y=\"369.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">stg_sessions</text>\n  </g>\n  <g id=\"shape_9\">\n    <rect x=\"520\" y=\"170\" width=\"170\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"605\" y=\"197.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">int_order_payments</text>\n  </g>\n  <g id=\"shape_10\">\n    <rect x=\"520\" y=\"256\" width=\"170\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"605\" y=\"283.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">int_customer_sessions</text>\n  </g>\n  <g id=\"shape_11\">\n    <rect x=\"770\" y=\"170\" width=\"150\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"845\" y=\"197.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">fct_orders</text>\n  </g>\n  <g id=\"shape_12\">\n    <rect x=\"770\" y=\"256\" width=\"150\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"845\" y=\"283.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">dim_customers</text>\n  </g>\n  <g id=\"shape_13\">\n    <rect x=\"1000\" y=\"170\" width=\"160\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"1080\" y=\"197.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">fct_daily_revenue</text>\n  </g>\n  <g id=\"shape_14\">\n    <rect x=\"1240\" y=\"213\" width=\"160\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <g class=\"icon icon-dashboard\" transform=\"translate(1311.26, 218.46) scale(0.728333)\">\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"15\" rx=\"2\" fill=\"none\" stroke=\"#000000\" stroke-width=\"2\"/>\n  <line x1=\"3\" y1=\"8\" x2=\"21\" y2=\"8\" stroke=\"#000000\" stroke-width=\"2\"/>\n  <polyline points=\"6,15 10,11 13,13 17,9\" fill=\"none\" stroke=\"#000000\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <line x1=\"9\" y1=\"21\" x2=\"15\" y2=\"21\" stroke=\"#000000\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <line x1=\"12\" y1=\"18\" x2=\"12\" y2=\"21\" stroke=\"#000000\" stroke-width=\"2\"/>\n</g>\n    <text x=\"1320\" y=\"250.21\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">Revenue dashboard</text>\n  </g>\n  <g id=\"shape_15\">\n    <rect x=\"1000\" y=\"256\" width=\"160\" height=\"46\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <g class=\"icon icon-model\" transform=\"translate(1071.26, 261.46) scale(0.728333)\">\n  <path d=\"M 12 2 L 14 8 L 20 10 L 14 12 L 12 18 L 10 12 L 4 10 L 10 8 Z\" fill=\"none\" stroke=\"#000000\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n  <path d=\"M 18 2 L 18.8 4.2 L 21 5 L 18.8 5.8 L 18 8 L 17.2 5.8 L 15 5 L 17.2 4.2 Z\" fill=\"none\" stroke=\"#000000\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n</g>\n    <text x=\"1080\" y=\"293.21\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">Churn model features</text>\n  </g>\n  <g id=\"caption_16\">\n    <text x=\"266.26\" y=\"434.53\" xml:space=\"preserve\" fill=\"#000000\" font-family=\"'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif\" font-size=\"15\" font-weight=\"700\" textLength=\"58.33\" lengthAdjust=\"spacingAndGlyphs\">Legend:</text>\n    <text x=\"324.59\" y=\"434.53\" xml:space=\"preserve\" fill=\"#000000\" font-family=\"'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif\" font-size=\"15\" textLength=\"869.15\" lengthAdjust=\"spacingAndGlyphs\"> grey = sources, blue = staging (view), amber = intermediate (ephemeral/view), green = marts (table/incremental), red = exposures.</text>\n    <text x=\"436.51\" y=\"453.28\" xml:space=\"preserve\" fill=\"#000000\" font-family=\"'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif\" font-size=\"15\" textLength=\"586.98\" lengthAdjust=\"spacingAndGlyphs\">dbt build --select +fct_orders+ runs every upstream and downstream node of one model.</text>\n  </g>\n</svg>",
+    "model.json": {
+     "title": "dbt Model Lineage DAG",
+     "theme": "paper",
+     "canvas": {
+      "width": 1460.0,
+      "height": 538.0
+     },
+     "elements": [
+      {
+       "id": "shape_1",
+       "type": "Shape",
+       "x": 60.0,
+       "y": 80.0,
+       "width": 150.0,
+       "height": 48.0,
+       "parent": null
+      },
+      {
+       "id": "shape_2",
+       "type": "Shape",
+       "x": 60.0,
+       "y": 256.0,
+       "width": 150.0,
+       "height": 48.0,
+       "parent": null
+      },
+      {
+       "id": "shape_3",
+       "type": "Shape",
+       "x": 60.0,
+       "y": 168.0,
+       "width": 150.0,
+       "height": 48.0,
+       "parent": null
+      },
+      {
+       "id": "shape_4",
+       "type": "Shape",
+       "x": 60.0,
+       "y": 344.0,
+       "width": 150.0,
+       "height": 48.0,
+       "parent": null
+      },
+      {
+       "id": "shape_5",
+       "type": "Shape",
+       "x": 290.0,
+       "y": 84.0,
+       "width": 150.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_6",
+       "type": "Shape",
+       "x": 290.0,
+       "y": 256.0,
+       "width": 150.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_7",
+       "type": "Shape",
+       "x": 290.0,
+       "y": 170.0,
+       "width": 150.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_8",
+       "type": "Shape",
+       "x": 290.0,
+       "y": 342.0,
+       "width": 150.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_9",
+       "type": "Shape",
+       "x": 520.0,
+       "y": 170.0,
+       "width": 170.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_10",
+       "type": "Shape",
+       "x": 520.0,
+       "y": 256.0,
+       "width": 170.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_11",
+       "type": "Shape",
+       "x": 770.0,
+       "y": 170.0,
+       "width": 150.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_12",
+       "type": "Shape",
+       "x": 770.0,
+       "y": 256.0,
+       "width": 150.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_13",
+       "type": "Shape",
+       "x": 1000.0,
+       "y": 170.0,
+       "width": 160.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_14",
+       "type": "Shape",
+       "x": 1240.0,
+       "y": 213.0,
+       "width": 160.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "shape_15",
+       "type": "Shape",
+       "x": 1000.0,
+       "y": 256.0,
+       "width": 160.0,
+       "height": 46.0,
+       "parent": null
+      },
+      {
+       "id": "caption_16",
+       "type": "Caption",
+       "x": 266.259765625,
+       "y": 420.0,
+       "width": 927.48046875,
+       "height": 37.5,
+       "parent": null
+      }
+     ],
+     "edges": [
+      {
+       "source": "shape_1",
+       "target": "shape_5",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         210.0,
+         104.0
+        ],
+        [
+         250.0,
+         104.0
+        ],
+        [
+         250.0,
+         107.0
+        ],
+        [
+         290.0,
+         107.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_2",
+       "target": "shape_6",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         210.0,
+         280.0
+        ],
+        [
+         250.0,
+         280.0
+        ],
+        [
+         250.0,
+         279.0
+        ],
+        [
+         290.0,
+         279.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_3",
+       "target": "shape_7",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         210.0,
+         192.0
+        ],
+        [
+         250.0,
+         192.0
+        ],
+        [
+         250.0,
+         193.0
+        ],
+        [
+         290.0,
+         193.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_4",
+       "target": "shape_8",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         210.0,
+         368.0
+        ],
+        [
+         250.0,
+         368.0
+        ],
+        [
+         250.0,
+         365.0
+        ],
+        [
+         290.0,
+         365.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_5",
+       "target": "shape_9",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         440.0,
+         107.0
+        ],
+        [
+         480.0,
+         107.0
+        ],
+        [
+         480.0,
+         193.0
+        ],
+        [
+         520.0,
+         193.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_7",
+       "target": "shape_9",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         440.0,
+         193.0
+        ],
+        [
+         520.0,
+         193.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_8",
+       "target": "shape_10",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         440.0,
+         365.0
+        ],
+        [
+         508.0,
+         365.0
+        ],
+        [
+         508.0,
+         279.0
+        ],
+        [
+         520.0,
+         279.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_6",
+       "target": "shape_10",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         440.0,
+         279.0
+        ],
+        [
+         520.0,
+         279.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_9",
+       "target": "shape_11",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         690.0,
+         193.0
+        ],
+        [
+         770.0,
+         193.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_6",
+       "target": "shape_12",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         440.0,
+         279.0
+        ],
+        [
+         505.0,
+         279.0
+        ],
+        [
+         505.0,
+         317.0
+        ],
+        [
+         755.0,
+         317.0
+        ],
+        [
+         755.0,
+         279.0
+        ],
+        [
+         770.0,
+         279.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_10",
+       "target": "shape_12",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         690.0,
+         279.0
+        ],
+        [
+         770.0,
+         279.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_11",
+       "target": "shape_13",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         920.0,
+         193.0
+        ],
+        [
+         1000.0,
+         193.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_13",
+       "target": "shape_14",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         1160.0,
+         193.0
+        ],
+        [
+         1200.0,
+         193.0
+        ],
+        [
+         1200.0,
+         236.0
+        ],
+        [
+         1240.0,
+         236.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_12",
+       "target": "shape_15",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         920.0,
+         279.0
+        ],
+        [
+         1000.0,
+         279.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_11",
+       "target": "shape_15",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         920.0,
+         193.0
+        ],
+        [
+         960.0,
+         193.0
+        ],
+        [
+         960.0,
+         279.0
+        ],
+        [
+         1000.0,
+         279.0
+        ]
+       ],
+       "corner_radius": 0.0
+      }
+     ]
+    },
+    "layout_warnings.json": [],
+    "bom.json": {
+     "title": "dbt Model Lineage DAG",
+     "total_components": 15,
+     "total_connections": 15,
+     "items": [
+      {
+       "id": "shape_1",
+       "label": "raw.orders",
+       "kind": "cylinder",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_2",
+       "label": "raw.customers",
+       "kind": "cylinder",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_3",
+       "label": "raw.payments",
+       "kind": "cylinder",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_4",
+       "label": "raw.web_sessions",
+       "kind": "cylinder",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_5",
+       "label": "stg_orders",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_6",
+       "label": "stg_customers",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_7",
+       "label": "stg_payments",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_8",
+       "label": "stg_sessions",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_9",
+       "label": "int_order_payments",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_10",
+       "label": "int_customer_sessions",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_11",
+       "label": "fct_orders",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_12",
+       "label": "dim_customers",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_13",
+       "label": "fct_daily_revenue",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_14",
+       "label": "Revenue dashboard",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_15",
+       "label": "Churn model features",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      }
+     ],
+     "connections": [
+      {
+       "source": "shape_1",
+       "source_label": "raw.orders",
+       "target": "shape_5",
+       "target_label": "stg_orders",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_2",
+       "source_label": "raw.customers",
+       "target": "shape_6",
+       "target_label": "stg_customers",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_3",
+       "source_label": "raw.payments",
+       "target": "shape_7",
+       "target_label": "stg_payments",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_4",
+       "source_label": "raw.web_sessions",
+       "target": "shape_8",
+       "target_label": "stg_sessions",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_5",
+       "source_label": "stg_orders",
+       "target": "shape_9",
+       "target_label": "int_order_payments",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_7",
+       "source_label": "stg_payments",
+       "target": "shape_9",
+       "target_label": "int_order_payments",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_8",
+       "source_label": "stg_sessions",
+       "target": "shape_10",
+       "target_label": "int_customer_sessions",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_6",
+       "source_label": "stg_customers",
+       "target": "shape_10",
+       "target_label": "int_customer_sessions",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_9",
+       "source_label": "int_order_payments",
+       "target": "shape_11",
+       "target_label": "fct_orders",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_6",
+       "source_label": "stg_customers",
+       "target": "shape_12",
+       "target_label": "dim_customers",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_10",
+       "source_label": "int_customer_sessions",
+       "target": "shape_12",
+       "target_label": "dim_customers",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_11",
+       "source_label": "fct_orders",
+       "target": "shape_13",
+       "target_label": "fct_daily_revenue",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_13",
+       "source_label": "fct_daily_revenue",
+       "target": "shape_14",
+       "target_label": "Revenue dashboard",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_12",
+       "source_label": "dim_customers",
+       "target": "shape_15",
+       "target_label": "Churn model features",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_11",
+       "source_label": "fct_orders",
+       "target": "shape_15",
+       "target_label": "Churn model features",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      }
+     ],
+     "groups": []
+    },
+    "README.md": "# dbt Model Lineage DAG\n\n![Architecture Diagram](./01_dbt_model_lineage.svg)\n\n## Bill of Materials\n\n| Symbol / ID | Label | Kind | Group | Technical Notes / Metadata |\n| :--- | :--- | :--- | :--- | :--- |\n| `shape_1` | **raw.orders** | cylinder | - | - |\n| `shape_2` | **raw.customers** | cylinder | - | - |\n| `shape_3` | **raw.payments** | cylinder | - | - |\n| `shape_4` | **raw.web_sessions** | cylinder | - | - |\n| `shape_5` | **stg_orders** | box | - | - |\n| `shape_6` | **stg_customers** | box | - | - |\n| `shape_7` | **stg_payments** | box | - | - |\n| `shape_8` | **stg_sessions** | box | - | - |\n| `shape_9` | **int_order_payments** | box | - | - |\n| `shape_10` | **int_customer_sessions** | box | - | - |\n| `shape_11` | **fct_orders** | box | - | - |\n| `shape_12` | **dim_customers** | box | - | - |\n| `shape_13` | **fct_daily_revenue** | box | - | - |\n| `shape_14` | **Revenue dashboard** | box | - | - |\n| `shape_15` | **Churn model features** | box | - | - |\n\n## Connections\n\n| Source | Target | Protocol / Label | Style | Routing |\n| :--- | :--- | :--- | :--- | :--- |\n| **raw.orders** (`shape_1`) | **stg_orders** (`shape_5`) | - | solid | orthogonal |\n| **raw.customers** (`shape_2`) | **stg_customers** (`shape_6`) | - | solid | orthogonal |\n| **raw.payments** (`shape_3`) | **stg_payments** (`shape_7`) | - | solid | orthogonal |\n| **raw.web_sessions** (`shape_4`) | **stg_sessions** (`shape_8`) | - | solid | orthogonal |\n| **stg_orders** (`shape_5`) | **int_order_payments** (`shape_9`) | - | solid | orthogonal |\n| **stg_payments** (`shape_7`) | **int_order_payments** (`shape_9`) | - | solid | orthogonal |\n| **stg_sessions** (`shape_8`) | **int_customer_sessions** (`shape_10`) | - | solid | orthogonal |\n| **stg_customers** (`shape_6`) | **int_customer_sessions** (`shape_10`) | - | solid | orthogonal |\n| **int_order_payments** (`shape_9`) | **fct_orders** (`shape_11`) | - | solid | orthogonal |\n| **stg_customers** (`shape_6`) | **dim_customers** (`shape_12`) | - | solid | orthogonal |\n| **int_customer_sessions** (`shape_10`) | **dim_customers** (`shape_12`) | - | solid | orthogonal |\n| **fct_orders** (`shape_11`) | **fct_daily_revenue** (`shape_13`) | - | solid | orthogonal |\n| **fct_daily_revenue** (`shape_13`) | **Revenue dashboard** (`shape_14`) | - | solid | orthogonal |\n| **dim_customers** (`shape_12`) | **Churn model features** (`shape_15`) | - | solid | orthogonal |\n| **fct_orders** (`shape_11`) | **Churn model features** (`shape_15`) | - | solid | orthogonal |\n",
+    "lint.json": []
+   }
+  },
+  "examples/data_engineering/02_airflow_dag_task_states": {
+   "files": {
+    "out.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1757 374\" width=\"2635.5\" height=\"561\">\n  <defs>\n    <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#000000\"/>\n    </marker>\n    <marker id=\"arrow-tail\" viewBox=\"0 0 10 10\" refX=\"2\" refY=\"5\" markerWidth=\"9\" markerHeight=\"9\" orient=\"auto\">\n      <path d=\"M 10 1 L 0 5 L 10 9 z\" fill=\"#000000\"/>\n    </marker>\n  </defs>\n  <rect width=\"100%\" height=\"100%\" fill=\"#FFFFFF\"/>\n  <path d=\"M 220 154 L 260.57 154 L 260.57 107 L 301.14 107\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 220 154 L 260.57 154 L 260.57 201 L 301.14 201\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 461.14 107 L 509.21 107 L 509.21 201 L 557.28 201\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 461.14 201 L 557.28 201\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 717.28 201 L 813.41 201\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 717.28 201 L 765.34 201 L 765.34 107 L 813.41 107\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 973.41 107 L 1013.98 107 L 1013.98 154 L 1054.55 154\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 973.41 201 L 1013.98 201 L 1013.98 154 L 1054.55 154\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 1214.55 154 L 1295.69 154\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 1455.69 154 L 1536.83 154\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#arrow)\" />\n  <path d=\"M 461.14 107 L 542.28 107\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\" stroke-dasharray=\"5,5\" marker-end=\"url(#arrow)\" />\n  <g class=\"badge\">\n  <rect x=\"773.49\" y=\"192\" width=\"31.56\" height=\"18\" rx=\"9\" fill=\"#FFFFFF\" />\n  <text x=\"789.28\" y=\"204.44\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\">yes</text>\n</g>\n  <g class=\"badge\">\n  <rect x=\"751.78\" y=\"145\" width=\"27.12\" height=\"18\" rx=\"9\" fill=\"#FFFFFF\" />\n  <text x=\"765.34\" y=\"157.44\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\">no</text>\n</g>\n  <g class=\"badge\">\n  <rect x=\"474.57\" y=\"85\" width=\"57.14\" height=\"18\" rx=\"9\" fill=\"#FFFFFF\" />\n  <text x=\"503.14\" y=\"97.44\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\">on failure</text>\n</g>\n  <g id=\"shape_1\">\n    <rect x=\"60\" y=\"127\" width=\"160\" height=\"54\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"140\" y=\"150.67\" text-anchor=\"middle\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\"><tspan x=\"140\" dy=\"0\">wait_for_file</tspan> <tspan x=\"140\" dy=\"15.6\">S3KeySensor</tspan></text>\n  </g>\n  <g id=\"shape_2\">\n    <rect x=\"301.14\" y=\"80\" width=\"160\" height=\"54\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"381.14\" y=\"103.67\" text-anchor=\"middle\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\"><tspan x=\"381.14\" dy=\"0\">extract_orders</tspan> <tspan x=\"381.14\" dy=\"15.6\">retry 2 of 3</tspan></text>\n  </g>\n  <g id=\"shape_3\">\n    <rect x=\"301.14\" y=\"174\" width=\"160\" height=\"54\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"381.14\" y=\"205.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">extract_customers</text>\n  </g>\n  <g id=\"shape_4\">\n    <path d=\"M 637.28 174 L 717.28 201 L 637.28 228 L 557.28 201 Z\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"/>\n    <text x=\"637.28\" y=\"204.78\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\">is_full_refresh?</text>\n  </g>\n  <g id=\"shape_5\">\n    <rect x=\"813.41\" y=\"80\" width=\"160\" height=\"54\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"893.41\" y=\"111.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">load_incremental</text>\n  </g>\n  <g id=\"shape_6\">\n    <rect x=\"813.41\" y=\"174\" width=\"160\" height=\"54\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"893.41\" y=\"205.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">load_full_refresh</text>\n  </g>\n  <g id=\"shape_7\">\n    <rect x=\"1054.55\" y=\"127\" width=\"160\" height=\"54\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"1134.55\" y=\"158.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">dbt_run</text>\n  </g>\n  <g id=\"shape_8\">\n    <rect x=\"1295.69\" y=\"127\" width=\"160\" height=\"54\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"1375.69\" y=\"158.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">quality_checks</text>\n  </g>\n  <g id=\"shape_9\">\n    <rect x=\"1536.83\" y=\"127\" width=\"160\" height=\"54\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"1616.83\" y=\"158.47\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\" text-anchor=\"middle\">publish_marts</text>\n  </g>\n  <g id=\"shape_10\">\n    <rect x=\"542.28\" y=\"80\" width=\"190\" height=\"54\" rx=\"0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\" />\n    <text x=\"637.28\" y=\"103.67\" text-anchor=\"middle\" fill=\"#000000\" font-family=\"Arimo, 'Liberation Sans', Helvetica, Arial, sans-serif\" font-size=\"13\" font-weight=\"500\"><tspan x=\"637.28\" dy=\"0\">slack_alert</tspan> <tspan x=\"637.28\" dy=\"15.6\">trigger_rule=one_failed</tspan></text>\n  </g>\n  <g id=\"caption_11\">\n    <text x=\"495.28\" y=\"270.53\" xml:space=\"preserve\" fill=\"#000000\" font-family=\"'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif\" font-size=\"15\" textLength=\"766.26\" lengthAdjust=\"spacingAndGlyphs\">Task-instance colours for run 2026-11-22: success, running, up_for_retry, failed, upstream_failed, skipped, queued.</text>\n    <text x=\"422.35\" y=\"289.28\" xml:space=\"preserve\" fill=\"#000000\" font-family=\"'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif\" font-size=\"15\" textLength=\"912.13\" lengthAdjust=\"spacingAndGlyphs\">extract_orders is up_for_retry (retries=3, retry_delay=5 min); tasks below the running load stay queued or upstream_failed until it finishes.</text>\n  </g>\n</svg>",
+    "model.json": {
+     "title": "Airflow DAG with Task States and Retries",
+     "theme": "paper",
+     "canvas": {
+      "width": 1757.0,
+      "height": 374.0
+     },
+     "elements": [
+      {
+       "id": "shape_1",
+       "type": "Shape",
+       "x": 60.0,
+       "y": 127.0,
+       "width": 160.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "shape_2",
+       "type": "Shape",
+       "x": 301.1376953125,
+       "y": 80.0,
+       "width": 160.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "shape_3",
+       "type": "Shape",
+       "x": 301.1376953125,
+       "y": 174.0,
+       "width": 160.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "shape_4",
+       "type": "Shape",
+       "x": 557.275390625,
+       "y": 174.0,
+       "width": 160.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "shape_5",
+       "type": "Shape",
+       "x": 813.4130859375,
+       "y": 80.0,
+       "width": 160.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "shape_6",
+       "type": "Shape",
+       "x": 813.4130859375,
+       "y": 174.0,
+       "width": 160.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "shape_7",
+       "type": "Shape",
+       "x": 1054.55078125,
+       "y": 127.0,
+       "width": 160.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "shape_8",
+       "type": "Shape",
+       "x": 1295.6884765625,
+       "y": 127.0,
+       "width": 160.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "shape_9",
+       "type": "Shape",
+       "x": 1536.826171875,
+       "y": 127.0,
+       "width": 160.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "shape_10",
+       "type": "Shape",
+       "x": 542.275390625,
+       "y": 80.0,
+       "width": 190.0,
+       "height": 54.0,
+       "parent": null
+      },
+      {
+       "id": "caption_11",
+       "type": "Caption",
+       "x": 422.3486328125,
+       "y": 256.0,
+       "width": 912.12890625,
+       "height": 37.5,
+       "parent": null
+      }
+     ],
+     "edges": [
+      {
+       "source": "shape_1",
+       "target": "shape_2",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         220.0,
+         154.0
+        ],
+        [
+         260.56884765625,
+         154.0
+        ],
+        [
+         260.56884765625,
+         107.0
+        ],
+        [
+         301.1376953125,
+         107.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_1",
+       "target": "shape_3",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         220.0,
+         154.0
+        ],
+        [
+         260.56884765625,
+         154.0
+        ],
+        [
+         260.56884765625,
+         201.0
+        ],
+        [
+         301.1376953125,
+         201.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_2",
+       "target": "shape_4",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         461.1376953125,
+         107.0
+        ],
+        [
+         509.20654296875,
+         107.0
+        ],
+        [
+         509.20654296875,
+         201.0
+        ],
+        [
+         557.275390625,
+         201.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_3",
+       "target": "shape_4",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         461.1376953125,
+         201.0
+        ],
+        [
+         557.275390625,
+         201.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_4",
+       "target": "shape_6",
+       "label": "yes",
+       "kind": "polyline",
+       "points": [
+        [
+         717.275390625,
+         201.0
+        ],
+        [
+         813.4130859375,
+         201.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_4",
+       "target": "shape_5",
+       "label": "no",
+       "kind": "polyline",
+       "points": [
+        [
+         717.275390625,
+         201.0
+        ],
+        [
+         765.34423828125,
+         201.0
+        ],
+        [
+         765.34423828125,
+         107.0
+        ],
+        [
+         813.4130859375,
+         107.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_5",
+       "target": "shape_7",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         973.4130859375,
+         107.0
+        ],
+        [
+         1013.98193359375,
+         107.0
+        ],
+        [
+         1013.98193359375,
+         154.0
+        ],
+        [
+         1054.55078125,
+         154.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_6",
+       "target": "shape_7",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         973.4130859375,
+         201.0
+        ],
+        [
+         1013.98193359375,
+         201.0
+        ],
+        [
+         1013.98193359375,
+         154.0
+        ],
+        [
+         1054.55078125,
+         154.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_7",
+       "target": "shape_8",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         1214.55078125,
+         154.0
+        ],
+        [
+         1295.6884765625,
+         154.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_8",
+       "target": "shape_9",
+       "label": "",
+       "kind": "polyline",
+       "points": [
+        [
+         1455.6884765625,
+         154.0
+        ],
+        [
+         1536.826171875,
+         154.0
+        ]
+       ],
+       "corner_radius": 0.0
+      },
+      {
+       "source": "shape_2",
+       "target": "shape_10",
+       "label": "on failure",
+       "kind": "polyline",
+       "points": [
+        [
+         461.1376953125,
+         107.0
+        ],
+        [
+         542.275390625,
+         107.0
+        ]
+       ],
+       "corner_radius": 0.0
+      }
+     ]
+    },
+    "layout_warnings.json": [],
+    "bom.json": {
+     "title": "Airflow DAG with Task States and Retries",
+     "total_components": 10,
+     "total_connections": 11,
+     "items": [
+      {
+       "id": "shape_1",
+       "label": "wait_for_file\nS3KeySensor",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_2",
+       "label": "extract_orders\nretry 2 of 3",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_3",
+       "label": "extract_customers",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_4",
+       "label": "is_full_refresh?",
+       "kind": "diamond",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_5",
+       "label": "load_incremental",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_6",
+       "label": "load_full_refresh",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_7",
+       "label": "dbt_run",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_8",
+       "label": "quality_checks",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_9",
+       "label": "publish_marts",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      },
+      {
+       "id": "shape_10",
+       "label": "slack_alert\ntrigger_rule=one_failed",
+       "kind": "box",
+       "group": null,
+       "metadata": {}
+      }
+     ],
+     "connections": [
+      {
+       "source": "shape_1",
+       "source_label": "wait_for_file\nS3KeySensor",
+       "target": "shape_2",
+       "target_label": "extract_orders\nretry 2 of 3",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_1",
+       "source_label": "wait_for_file\nS3KeySensor",
+       "target": "shape_3",
+       "target_label": "extract_customers",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_2",
+       "source_label": "extract_orders\nretry 2 of 3",
+       "target": "shape_4",
+       "target_label": "is_full_refresh?",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_3",
+       "source_label": "extract_customers",
+       "target": "shape_4",
+       "target_label": "is_full_refresh?",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_4",
+       "source_label": "is_full_refresh?",
+       "target": "shape_6",
+       "target_label": "load_full_refresh",
+       "protocol": "yes",
+       "label": "yes",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_4",
+       "source_label": "is_full_refresh?",
+       "target": "shape_5",
+       "target_label": "load_incremental",
+       "protocol": "no",
+       "label": "no",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_5",
+       "source_label": "load_incremental",
+       "target": "shape_7",
+       "target_label": "dbt_run",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_6",
+       "source_label": "load_full_refresh",
+       "target": "shape_7",
+       "target_label": "dbt_run",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_7",
+       "source_label": "dbt_run",
+       "target": "shape_8",
+       "target_label": "quality_checks",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_8",
+       "source_label": "quality_checks",
+       "target": "shape_9",
+       "target_label": "publish_marts",
+       "protocol": "",
+       "label": "",
+       "style": "solid",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      },
+      {
+       "source": "shape_2",
+       "source_label": "extract_orders\nretry 2 of 3",
+       "target": "shape_10",
+       "target_label": "slack_alert\ntrigger_rule=one_failed",
+       "protocol": "on failure",
+       "label": "on failure",
+       "style": "dashed",
+       "color": null,
+       "routing": "orthogonal",
+       "source_port": null,
+       "target_port": null,
+       "arrow_head": true,
+       "arrow_tail": false,
+       "metadata": {}
+      }
+     ],
+     "groups": []
+    },
+    "README.md": "# Airflow DAG with Task States and Retries\n\n![Architecture Diagram](./02_airflow_dag_task_states.svg)\n\n## Bill of Materials\n\n| Symbol / ID | Label | Kind | Group | Technical Notes / Metadata |\n| :--- | :--- | :--- | :--- | :--- |\n| `shape_1` | **wait_for_file S3KeySensor** | box | - | - |\n| `shape_2` | **extract_orders retry 2 of 3** | box | - | - |\n| `shape_3` | **extract_customers** | box | - | - |\n| `shape_4` | **is_full_refresh?** | diamond | - | - |\n| `shape_5` | **load_incremental** | box | - | - |\n| `shape_6` | **load_full_refresh** | box | - | - |\n| `shape_7` | **dbt_run** | box | - | - |\n| `shape_8` | **quality_checks** | box | - | - |\n| `shape_9` | **publish_marts** | box | - | - |\n| `shape_10` | **slack_alert trigger_rule=one_failed** | box | - | - |\n\n## Connections\n\n| Source | Target | Protocol / Label | Style | Routing |\n| :--- | :--- | :--- | :--- | :--- |\n| **wait_for_file S3KeySensor** (`shape_1`) | **extract_orders retry 2 of 3** (`shape_2`) | - | solid | orthogonal |\n| **wait_for_file S3KeySensor** (`shape_1`) | **extract_customers** (`shape_3`) | - | solid | orthogonal |\n| **extract_orders retry 2 of 3** (`shape_2`) | **is_full_refresh?** (`shape_4`) | - | solid | orthogonal |\n| **extract_customers** (`shape_3`) | **is_full_refresh?** (`shape_4`) | - | solid | orthogonal |\n| **is_full_refresh?** (`shape_4`) | **load_full_refresh** (`shape_6`) | yes | solid | orthogonal |\n| **is_full_refresh?** (`shape_4`) | **load_incremental** (`shape_5`) | no | solid | orthogonal |\n| **load_incremental** (`shape_5`) | **dbt_run** (`shape_7`) | - | solid | orthogonal |\n| **load_full_refresh** (`shape_6`) | **dbt_run** (`shape_7`) | - | solid | orthogonal |\n| **dbt_run** (`shape_7`) | **quality_checks** (`shape_8`) | - | solid | orthogonal |\n| **quality_checks** (`shape_8`) | **publish_marts** (`shape_9`) | - | solid | orthogonal |\n| **extract_orders retry 2 of 3** (`shape_2`) | **slack_alert trigger_rule=one_failed** (`shape_10`) | on failure | dashed | orthogonal |\n",
+    "lint.json": []
+   }
+  },
+  "examples/datacenter/04_power_distribution_ups": {
+   "error": "SpecError: /nodes/0/at: is required when layout is 'manual' (and 6 more problems)"
+  },
+  "examples/iiot/03_sparkplug_b_pipeline": {
+   "error": "SpecError: /nodes/0/at: is required when layout is 'manual' (and 3 more problems)"
+  }
+ }
+}

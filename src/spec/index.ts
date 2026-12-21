@@ -12,16 +12,24 @@
  * 1. `parseSpec` (parse): text to data, with size, depth, duplicate key and NaN checks.
  * 2. `validateSpec` (validate): data to a normalized spec, or a `SpecError` listing every problem
  *    with a JSON pointer.
- * 3. `buildDiagram` (build, a later wave): normalized spec to `Diagram`.
+ * 3. `buildDiagram` (build): normalized spec to `Diagram`.
  *
- * This module holds the pure front end: `loadSpec`, `specSummary` and `dumps`. `loadDiagram`,
- * `buildDiagram`, `toSpec` and `loadSpecFile` need the Diagram class or file I/O and arrive later.
+ * `loadDiagram` runs all three; `toSpec` goes back from a `Diagram`. Importing this module
+ * wires the theme list, icon lookup and label-markup check that validation needs.
  */
+import { diagramIO } from "../diagram.js";
+import { auditFindings, findingsJson } from "../audit.js";
+import { setLayoutWarningHandler } from "../layout/base.js";
+import { buildDiagram } from "./build.js";
+import { compact, toSpec } from "./export.js";
+import type { Diagram } from "../diagram.js";
 import { parseSpec } from "./parse.js";
 import { type PyValue, isDict, jsonDumps } from "./pyvalue.js";
 import { type NormSpec, validateSpec } from "./validate.js";
 
 export * from "./model.js";
+export { buildDiagram } from "./build.js";
+export { compact, toSpec } from "./export.js";
 export { parseSpec } from "./parse.js";
 export { specSchema, SCHEMA_ID } from "./schema.js";
 export { OverflowError, type NormEdge, type NormGroup, type NormNode, type NormSpec, type SpecHooks, getSpecHooks, setSpecHooks, validateSpec } from "./validate.js";
@@ -55,3 +63,33 @@ export function dumps(spec: unknown): string {
   return jsonDumps(spec, 2) + "\n";
 }
 
+
+/** The `Diagram` that spec `source` (JSON text, bytes or a decoded dict) describes; `SpecError` for a bad spec. */
+export function loadDiagram(source: SpecInput): Diagram {
+  return buildDiagram(loadSpec(source));
+}
+
+/** `loadSpec` on the bytes of the file at `path` (read through the installed `diagramIO`; `output.ts` installs one). */
+export function loadSpecFile(path: string): NormSpec {
+  if (diagramIO.readBytes === null) throw new Error("loadSpecFile: no file reader installed (import output.ts)");
+  return loadSpec(diagramIO.readBytes(path));
+}
+
+/** Lay out a normalized spec and return `{findings, warnings}` (as `agent_api` dicts). */
+export function lintDiagramSpec(
+  spec: NormSpec,
+  ignore: Iterable<string> = [],
+): { findings: { kind: string; detail: string; ids: string[] }[]; warnings: string[] } {
+  const skip = new Set(ignore);
+  const caught: string[] = [];
+  const restore = setLayoutWarningHandler((w) => {
+    caught.push(w.message);
+  });
+  try {
+    const diag = buildDiagram(spec);
+    const findings = findingsJson(auditFindings(diag).filter((f) => !skip.has(f.kind)));
+    return { findings, warnings: caught };
+  } finally {
+    restore();
+  }
+}
