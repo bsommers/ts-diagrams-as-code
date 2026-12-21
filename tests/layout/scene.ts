@@ -115,6 +115,8 @@ export class FakeDiagram implements LayoutDiagram {
       body(g);
     } finally {
       this.active = prev;
+      // Python's group context manager fits the group to its children on exit.
+      if (g.isAutoSized && g.children.length > 0) g.calculateBounds();
     }
     return g;
   }

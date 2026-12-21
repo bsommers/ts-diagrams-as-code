@@ -12,10 +12,11 @@ Last updated: 2026-12-20
   on every artifact, 0 fail, 5 known (see "Next").
 
 ## Next (start here after /clear)
-1. Fix the constraints.ts solver bug, which the layout agent found. Repro: a group placed relative to
-   a shape (`above(n1, 60)`), containing a shape plus a nested group, with another shape `below`
-   that group. TS leaves the outer group at 120x60, while Python gives 200x220. Two layout tests
-   (`random_013`, `random_039` in tests/layout/layout.test.ts) are `it.fails` and must flip.
+1. DONE (uncommitted): the "constraints.ts solver bug" was not in the solver. `ConstraintSolver` and
+   `Group` match Python line for line. The test double `FakeDiagram.group` (tests/layout/scene.ts)
+   skipped the `calculateBounds()` that Python's group context manager runs on exit, so a nested
+   group was solved with stale 120x60 bounds. Fixed there; `random_013` and `random_039` now pass
+   as plain tests (the `it.fails` markers are gone). The real `Diagram` already did this.
 2. Have Diagram provide `layoutEntries` or `readLayoutFile`, so the pipeline loads layout files (see
    `LayoutDiagram` in src/layout/base.ts; diagram.ts has only `layoutFile`).
 3. Change tools/corpus/examples.py to drop spec.json when Python's own load_diagram of it does not

@@ -15,12 +15,8 @@ describe("run_layout scenes (Python pipeline, bit for bit)", () => {
   it("has 60+ scenes", () => {
     expect(corpus.scenes.length).toBeGreaterThanOrEqual(60);
   });
-  // These two differ from Python in `ConstraintSolver.solve` itself (a group that is placed relative
-  // to a shape and holds a nested group is left at its default size), not in the layout modules.
-  const solverBug = new Set(["random_013", "random_039"]);
   corpus.scenes.forEach((sc: Json, i: number) => {
-    const t = solverBug.has(sc.name) ? it.fails : it;
-    t(sc.name, () => {
+    it(sc.name, () => {
       expect(runScene(sc)).toEqual(corpus.results[i]);
     });
   });
