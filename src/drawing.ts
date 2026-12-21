@@ -7,24 +7,10 @@
  */
 import { KeyError, ValueError } from "./errors.js";
 import { CubicBezier, Point, Rect, ZeroDivisionError, pyFloat, pyStrRepr } from "./geometry.js";
-import { pyRepr } from "./py/format.js";
+import { pyMax, pyMin, pyRepr } from "./py/format.js";
 import { pyAtan2, pyCos, pyHypot, pyRadians, pySin, pyTan } from "./py/math.js";
 import { SANS_STACK, TextBlock } from "./text/index.js";
 import { codePoints, isSpace } from "./text/pystr.js";
-
-/** Python `min(a, b, ...)`: keeps the first of equal values. */
-function pyMin(...xs: number[]): number {
-  let r = xs[0]!;
-  for (let i = 1; i < xs.length; i++) if (xs[i]! < r) r = xs[i]!;
-  return r;
-}
-
-/** Python `max(a, b, ...)`: keeps the first of equal values. */
-function pyMax(...xs: number[]): number {
-  let r = xs[0]!;
-  for (let i = 1; i < xs.length; i++) if (xs[i]! > r) r = xs[i]!;
-  return r;
-}
 
 /** `("M", x, y) | ("L", x, y) | ("C", x1, y1, x2, y2, x, y) | ("Z",)`. */
 export type Command = readonly [string, ...number[]];

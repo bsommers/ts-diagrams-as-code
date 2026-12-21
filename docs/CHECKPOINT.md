@@ -20,11 +20,13 @@ Last updated: 2026-12-20
 2. DONE: `Diagram.layoutEntries` already existed (wave 3: a getter that reads `layoutFile` through
    `diagramIO.readText`, installed by output.ts). The checkpoint was stale. Tests added in
    tests/diagram/api.test.ts: file applied, missing file = no overrides, bad version throws.
-3. Change tools/corpus/examples.py to drop spec.json when Python's own load_diagram of it does not
-   reproduce out.svg. That covers 5 cases: cloud/09, datacenter/04, iiot/03 and data_engineering/01, 02.
-4. Housekeeping: move the duplicated pyMin/pyMax into py/format.ts (geometry, text/rich,
-   text/math, solids_mesh, router). The `EPS` name collides between audit, solids and solids_mesh,
-   so index.ts exports audit by explicit names.
+3. HELD, needs a decision: dropping `spec.json` for the 5 cases (cloud/09, datacenter/04, iiot/03,
+   data_engineering/01, 02) would remove real coverage. tests/conformance/specs.test.ts already
+   checks them against what Python's own `load_diagram` produces (`rebuild` in units/export.json),
+   counted as "known". Dropping would leave `loadDiagram` untested on those specs.
+4. DONE: `pyMin`/`pyMax` live in py/format.ts (geometry, drawing, router, labels, solids_mesh,
+   primitives, solids import them). audit's `EPS` is now `AUDIT_EPS`; solids re-exports mesh's `EPS`.
+   index.ts still lists audit exports by name, which keeps its internals out of the public API.
 5. Wave 4 (5 Sonnet agents): sequence; gantt; plot+draft; pdf+rasterize; cli+cli_spec+mcp+
    agent_api+sandbox. Then wave 5 (examples: first settle the int marker) and wave 6 (docs/site/pkg).
 - Tests run on the build host through a helper script kept outside the repo (rsync the tree, then

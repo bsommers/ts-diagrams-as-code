@@ -21,7 +21,7 @@ import { Point, Rect, pyStrRepr, toPx } from "./geometry.js";
 import { Group } from "./groups.js";
 import { pySum } from "./py/format.js";
 import * as solids from "./solids.js";
-import { pyMax, pyMin } from "./solids_mesh.js";
+import { pyMax, pyMin } from "./py/format.js";
 import { Style } from "./style.js";
 import type { Theme } from "./theme.js";
 import { TextStyle, layout } from "./text/index.js";

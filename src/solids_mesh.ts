@@ -14,26 +14,12 @@
  * Hidden lines for these solids are in `solids_view`.
  */
 import { ValueError } from "./errors.js";
-import { pyFormatFixed, pySum } from "./py/format.js";
+import { pyFormatFixed, pyMax, pyMin, pySum } from "./py/format.js";
 
 export type Vec3 = readonly [number, number, number];
 export type Pt2 = readonly [number, number];
 export type Face = readonly number[];
 export const EPS = 1e-7;
-
-/** Python `min` over numbers: keeps the first of equal values. */
-export function pyMin(...xs: number[]): number {
-  let r = xs[0]!;
-  for (let i = 1; i < xs.length; i++) if (xs[i]! < r) r = xs[i]!;
-  return r;
-}
-
-/** Python `max` over numbers: keeps the first of equal values. */
-export function pyMax(...xs: number[]): number {
-  let r = xs[0]!;
-  for (let i = 1; i < xs.length; i++) if (xs[i]! > r) r = xs[i]!;
-  return r;
-}
 
 /** Python `f"{x:.3g}"` for a finite float. */
 export function formatG3(x: number): string {

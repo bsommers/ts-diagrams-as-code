@@ -11,7 +11,7 @@ import { PathKind, Point, Rect, RoutedPath, flatten, segmentEnters } from "./geo
 import { edgeBadgeRect, groupTitleRect, nodeLabel } from "./labels.js";
 import { pyFormatFixed } from "./py/format.js";
 
-export const EPS = 0.5;
+export const AUDIT_EPS = 0.5;
 
 /** Every count `auditDiagram` can report, in display order. */
 export const DEFECTS: readonly string[] = [
@@ -39,10 +39,10 @@ type Box = [number, number, number, number];
 
 /** Which side of `r` the point `p` lies on (`"W"`, `"E"`, `"N"`, `"S"`), or `null`. */
 export function side(p: Point, r: Rect): string | null {
-  if (Math.abs(p.x - r.left) <= EPS && r.top - EPS <= p.y && p.y <= r.bottom + EPS) return "W";
-  if (Math.abs(p.x - r.right) <= EPS && r.top - EPS <= p.y && p.y <= r.bottom + EPS) return "E";
-  if (Math.abs(p.y - r.top) <= EPS && r.left - EPS <= p.x && p.x <= r.right + EPS) return "N";
-  if (Math.abs(p.y - r.bottom) <= EPS && r.left - EPS <= p.x && p.x <= r.right + EPS) return "S";
+  if (Math.abs(p.x - r.left) <= AUDIT_EPS && r.top - AUDIT_EPS <= p.y && p.y <= r.bottom + AUDIT_EPS) return "W";
+  if (Math.abs(p.x - r.right) <= AUDIT_EPS && r.top - AUDIT_EPS <= p.y && p.y <= r.bottom + AUDIT_EPS) return "E";
+  if (Math.abs(p.y - r.top) <= AUDIT_EPS && r.left - AUDIT_EPS <= p.x && p.x <= r.right + AUDIT_EPS) return "N";
+  if (Math.abs(p.y - r.bottom) <= AUDIT_EPS && r.left - AUDIT_EPS <= p.x && p.x <= r.right + AUDIT_EPS) return "S";
   return null;
 }
 
@@ -80,8 +80,8 @@ export function edgeProblems(edge: Any, path: RoutedPath, others: readonly Rect[
       ] as [Point, Point, Rect][]) {
         if (box.width <= 0.0 || box.height <= 0.0) continue; // a point has no side to arrive along
         const s = side(endPt, box);
-        const alongEW = Math.abs(nxt.x - endPt.x) <= EPS && Math.abs(nxt.y - endPt.y) > EPS;
-        const alongNS = Math.abs(nxt.y - endPt.y) <= EPS && Math.abs(nxt.x - endPt.x) > EPS;
+        const alongEW = Math.abs(nxt.x - endPt.x) <= AUDIT_EPS && Math.abs(nxt.y - endPt.y) > AUDIT_EPS;
+        const alongNS = Math.abs(nxt.y - endPt.y) <= AUDIT_EPS && Math.abs(nxt.x - endPt.x) > AUDIT_EPS;
         if (((s === "E" || s === "W") && alongEW) || ((s === "N" || s === "S") && alongNS)) {
           out.push("tangent_arrival");
           break;
@@ -105,12 +105,12 @@ export function box(r: Rect): Box {
 export function sharedRun(s1: readonly [Point, Point], s2: readonly [Point, Point]): number {
   const [a, b] = s1;
   const [c, d] = s2;
-  if (Math.abs(a.y - b.y) <= EPS && Math.abs(c.y - d.y) <= EPS && Math.abs(a.y - c.y) <= EPS) {
+  if (Math.abs(a.y - b.y) <= AUDIT_EPS && Math.abs(c.y - d.y) <= AUDIT_EPS && Math.abs(a.y - c.y) <= AUDIT_EPS) {
     const lo = Math.max(Math.min(a.x, b.x), Math.min(c.x, d.x));
     const hi = Math.min(Math.max(a.x, b.x), Math.max(c.x, d.x));
     return hi - lo;
   }
-  if (Math.abs(a.x - b.x) <= EPS && Math.abs(c.x - d.x) <= EPS && Math.abs(a.x - c.x) <= EPS) {
+  if (Math.abs(a.x - b.x) <= AUDIT_EPS && Math.abs(c.x - d.x) <= AUDIT_EPS && Math.abs(a.x - c.x) <= AUDIT_EPS) {
     const lo = Math.max(Math.min(a.y, b.y), Math.min(c.y, d.y));
     const hi = Math.min(Math.max(a.y, b.y), Math.max(c.y, d.y));
     return hi - lo;
@@ -356,7 +356,7 @@ export function auditFindings(diagram: Any): Finding[] {
     const right = Math.max(...extents.map((r) => r.right));
     const bottom = Math.max(...extents.map((r) => r.bottom));
     const f0 = (x: number): string => pyFormatFixed(x, 0);
-    if (right > diagram.width + EPS || bottom > diagram.height + EPS) {
+    if (right > diagram.width + AUDIT_EPS || bottom > diagram.height + AUDIT_EPS) {
       add("content_clipped", `content reaches (${f0(right)}, ${f0(bottom)}) on a ${f0(diagram.width)} x ${f0(diagram.height)} canvas`);
     }
     if (right < diagram.width * 0.6 || bottom < diagram.height * 0.6) {

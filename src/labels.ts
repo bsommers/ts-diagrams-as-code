@@ -7,17 +7,8 @@
  * of the element classes, so this module does not depend on `elements.ts`.
  */
 import { Rect } from "./geometry.js";
-import { pyInt } from "./py/format.js";
+import { pyInt, pyMax, pyMin } from "./py/format.js";
 import { TextBlock, TextStyle, layout } from "./text/index.js";
-
-/** Python `max(a, b)`: keeps `a` unless `b` is strictly larger. */
-function pyMax(a: number, b: number): number {
-  return b > a ? b : a;
-}
-/** Python `min(a, b)`: keeps `a` unless `b` is strictly smaller. */
-function pyMin(a: number, b: number): number {
-  return b < a ? b : a;
-}
 
 /** Font sizes tried, largest first, for a label drawn inside its shape. */
 export const INSIDE_SIZES: readonly number[] = [13.0, 12.0, 11.0, 10.0];

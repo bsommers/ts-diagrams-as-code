@@ -224,3 +224,17 @@ export function svgNum(value: number): string {
   const n = pyRound(value, 3);
   return Number.isInteger(n) ? pyStr(n === 0 ? 0 : n, false) : pyRepr(n);
 }
+
+/** Python `min(a, b, ...)`: keeps the first of equal values (so `min(0.0, -0.0)` is `0.0`). */
+export function pyMin(...xs: number[]): number {
+  let r = xs[0]!;
+  for (let i = 1; i < xs.length; i++) if (xs[i]! < r) r = xs[i]!;
+  return r;
+}
+
+/** Python `max(a, b, ...)`: keeps the first of equal values. */
+export function pyMax(...xs: number[]): number {
+  let r = xs[0]!;
+  for (let i = 1; i < xs.length; i++) if (xs[i]! > r) r = xs[i]!;
+  return r;
+}

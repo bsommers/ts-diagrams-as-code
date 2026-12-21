@@ -9,7 +9,7 @@
  */
 import { TypeError_, ValueError } from "./errors.js";
 import { pyHypot, pyPow } from "./py/math.js";
-import { pyInt, pyRepr, pySum } from "./py/format.js";
+import { pyInt, pyMax, pyMin, pyRepr, pySum } from "./py/format.js";
 
 /** Python `ZeroDivisionError`. */
 export class ZeroDivisionError extends Error {
@@ -24,20 +24,6 @@ export class IndexError extends Error {
 // ---------------------------------------------------------------------------
 // Python helpers (private unless noted)
 // ---------------------------------------------------------------------------
-
-/** Python `min(a, b, ...)`: keeps the first of equal values (so `min(0.0, -0.0)` is `0.0`). */
-function pyMin(...xs: number[]): number {
-  let r = xs[0]!;
-  for (let i = 1; i < xs.length; i++) if (xs[i]! < r) r = xs[i]!;
-  return r;
-}
-
-/** Python `max(a, b, ...)`: keeps the first of equal values. */
-function pyMax(...xs: number[]): number {
-  let r = xs[0]!;
-  for (let i = 1; i < xs.length; i++) if (xs[i]! > r) r = xs[i]!;
-  return r;
-}
 
 /** Python `bisect.bisect_right(a, x)` for a sorted list of numbers. */
 function bisectRight(a: readonly number[], x: number): number {

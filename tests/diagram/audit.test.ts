@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import {
-  DEFECTS, EPS, Finding, auditDiagram, auditFindings, edgeProblems, findingsJson, labelOverflows, sharedRun, side,
+  DEFECTS, AUDIT_EPS as EPS, Finding, auditDiagram, auditFindings, edgeProblems, findingsJson, labelOverflows, sharedRun, side,
 } from "../../src/audit.js";
 import { Edge } from "../../src/connections.js";
 import { Shape } from "../../src/elements.js";

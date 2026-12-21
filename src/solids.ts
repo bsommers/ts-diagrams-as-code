@@ -20,11 +20,12 @@ import { pySum } from "./py/format.js";
 import { pyAtan2, pyCos, pySin } from "./py/math.js";
 import * as mesh from "./solids_mesh.js";
 import * as view from "./solids_view.js";
-import { pyMax, pyMin, tupleRepr, type EdgeEntry } from "./solids_mesh.js";
+import { EPS, tupleRepr, type EdgeEntry } from "./solids_mesh.js";
+import { pyMax, pyMin } from "./py/format.js";
 
 export type Vec3 = readonly [number, number, number];
 export type Face = readonly number[];
-export const EPS = 1e-7;
+export { EPS };
 
 function sub(a: Vec3, b: Vec3): Vec3 {
   return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];

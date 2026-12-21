@@ -18,22 +18,8 @@ import { Element } from "./elements.js";
 import { TypeError_, ValueError } from "./errors.js";
 import { CubicBezier, PathKind, Point, Rect, RoutedPath, pyStrRepr } from "./geometry.js";
 import type { Group } from "./groups.js";
-import { pySum } from "./py/format.js";
+import { pyMax, pyMin, pySum } from "./py/format.js";
 import { pyHypot } from "./py/math.js";
-
-/** Python `min(a, b, ...)`: the first of equal values wins. */
-function pyMin(...xs: number[]): number {
-  let r = xs[0]!;
-  for (let i = 1; i < xs.length; i++) if (xs[i]! < r) r = xs[i]!;
-  return r;
-}
-
-/** Python `max(a, b, ...)`: the first of equal values wins. */
-function pyMax(...xs: number[]): number {
-  let r = xs[0]!;
-  for (let i = 1; i < xs.length; i++) if (xs[i]! > r) r = xs[i]!;
-  return r;
-}
 
 /** Python truthiness of an optional obstacle iterable (an empty list is falsy). */
 function truthyIterable(x: unknown): boolean {
