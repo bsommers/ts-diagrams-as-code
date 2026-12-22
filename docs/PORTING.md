@@ -100,11 +100,12 @@ only that module (`--only units_<module>`), and commits the JSON with the port.
 
 ## Open issues found while porting
 
-- **Int-valued numbers that users pass in.** Python prints `stroke_width=2` as `2`
-  and `2.0` as `2.0`. In TS both are `2`, which the port prints as a float (`2.0`).
-  Example scripts that pass Python ints where they reach output need an explicit
-  marker. Settle this before wave 5 (examples), for example with an `int(2)`
-  wrapper accepted by `Style` and the edge options.
+- **Int-valued numbers that users pass in: settled, no marker.** Python prints `2` and `2.0`
+  differently, but checked across all 373 examples (2026-12-21) the difference never reaches an
+  artifact through the library: SVG numbers go through `svgNum` (no trailing `.0`), and no
+  `model.json`/`bom.json`/README value depends on it. It reaches output only through strings
+  the example script formats itself (Python f-strings), and the script decides that: a
+  float is `pyRepr(x)` (`200.0`), an int is `String(n)`.
 - **`pyMin`/`pyMax`** (Python `min`/`max`, where the first of equal values wins,
   so `-0.0` survives) are defined privately in `geometry.ts`, `text/rich.ts` and
   `text/math.ts`, and exported from `solids_mesh.ts`. Move them into
@@ -114,3 +115,17 @@ only that module (`--only units_<module>`), and commits the JSON with the port.
   instead of exact.
 - **Python 3.13 "Did you mean" suffixes** on `TypeError` messages are not
   reproduced; tests strip them.
+
+## Example scripts (wave 5)
+
+`examples/<domain>/<stem>.ts` ports `examples/<domain>/<stem>.py` (`_top` is the top-level
+scripts and `main.py`). `examples/biology/01_central_dogma.ts` is the reference port.
+- Export `diagram(): Diagram`. Python's `with Diagram(...) as d:` is `Diagram.run(title, options, (d) => ...)`.
+- End with `runIfMain(import.meta.url, diagram)` from `examples/_run.ts` (Python's `__main__` block).
+- Keyword arguments become camelCase options; positional `shape(label, w, h)` becomes `{ width, height }`
+  options. Keep the Python constants, comments and docstring (as TSDoc).
+- Every number inside a string the script builds follows the Python type at that point:
+  `pyRepr(x)` for a float, `String(n)` for an int. Python `round`, `%` and `int()` are
+  `pyRound`, `pyMod` and `pyInt` from `src/py/format.ts`; `math.*` comes from `src/py/math.ts`.
+- `tests/conformance/examples.test.ts` compares all six artifacts. A failure that is not the
+  script's fault goes in `tests/conformance/known.json` with the reason.
