@@ -135,7 +135,7 @@ npx tsx src/cli.ts render script.ts --layout-file script.layout.json
 The `layoutFile` option accepts the same file. The core does no file I/O (it must run in a
 browser), so reading the file needs the reader that `ts-diagrams-as-code/output` installs when it is
 imported (the CLI, the MCP server and the sandbox already import it). In a script that imports only
-the core from `.`, `layoutFile` is silently ignored and `diag.layoutEntries` is an empty map until
+the core from `.`, `layoutFile` is ignored with a `LayoutWarning` and `diag.layoutEntries` is an empty map until
 `import "ts-diagrams-as-code/output"` (or `setDiagramIO({ readText })`) has run. `render`, `lint` and the spec commands share
 `--layout {manual,auto}`, `--direction {LR,TB}` and `--layout-file`.
 

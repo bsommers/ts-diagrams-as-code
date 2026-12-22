@@ -20,6 +20,7 @@ import { Anchor, Point, RoutedPath, Size, UnitBasis, pyStrRepr, toPx } from "./g
 import { Group } from "./groups.js";
 import type { GroupOptions } from "./groups.js";
 import { DIRECTIONS } from "./layout/layered.js";
+import { warnLayout } from "./layout/base.js";
 import type { LayoutDiagram, LayoutState } from "./layout/base.js";
 import "./layout/index.js"; // registers the group flow engines
 import { runLayout } from "./layout/pipeline.js";
@@ -497,6 +498,8 @@ export function setDiagramIO(io: Partial<DiagramIO>): void {
 /** Fluent container for directed diagrams. */
 export class Diagram implements LayoutDiagram, RenderDiagram {
   static readonly LAYOUT_MODES: readonly string[] = ["manual", "auto"];
+  /** The `layoutFile` already reported as ignored for lack of a reader. */
+  #unreadLayoutFile: string | null = null;
 
   /** Get the innermost active Diagram from the context stack. */
   static getCurrent(): Diagram | null {
@@ -699,11 +702,23 @@ export class Diagram implements LayoutDiagram, RenderDiagram {
    * The parsed layout file (`null` when none is configured; a missing file or no installed
    * reader is an empty map). The layout pipeline reads this. The core does no file I/O: the
    * reader is installed by importing `output.ts` (`ts-diagrams-as-code/output`) or by
-   * {@link setDiagramIO}; with the core alone, a configured `layoutFile` is ignored (size 0).
+   * {@link setDiagramIO}; with the core alone, a configured `layoutFile` is ignored (size 0)
+   * and a `LayoutWarning` says so, once per diagram and file.
    */
   get layoutEntries(): ReadonlyMap<string, readonly [number, number]> | null {
     if (this.layoutFile === null) return null;
-    const text = diagramIO.readText ? diagramIO.readText(this.layoutFile) : null;
+    if (diagramIO.readText === null) {
+      // Every solve reads this getter, so repeat the warning only when the file changes.
+      if (this.#unreadLayoutFile !== this.layoutFile) {
+        this.#unreadLayoutFile = this.layoutFile;
+        warnLayout(
+          `layoutFile ${pyStrRepr(this.layoutFile)} ignored: no file reader installed; ` +
+            "import the package's output module or call setDiagramIO({ readText })",
+        );
+      }
+      return new Map();
+    }
+    const text = diagramIO.readText(this.layoutFile);
     return text === null ? new Map() : parseLayoutText(text, this.layoutFile);
   }
 

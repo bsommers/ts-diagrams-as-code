@@ -10,7 +10,8 @@ Last updated: 2026-12-22
 - CI and Pages on 857ad3a: both passed (Node 22, 24 and latest; package check on 22.13 and 22; Pages deployed).
 - The user approved the 857ad3a push ("push it"). That approval is used up: ask before any new push.
 - No planned work remains. Open items, all for the user to decide:
-  1. `layoutEntries` is silently empty without output.ts/setDiagramIO. Warn instead?
+  1. DONE (user asked): `layoutEntries` without a reader now emits a `LayoutWarning`, once per diagram
+     and file. Full gate passed on the build host (4,911 tests, 373 exact, package 8/8, site ok).
   2. Whether to use Fable for router/pipeline/parity debugging (asked earlier, no answer).
   3. Monorepo with the Python package: to be reconsidered at parity, which the examples now meet.
 - Several sessions have shared this tree. Before editing or running the gate, check for other writers
@@ -66,8 +67,8 @@ Last updated: 2026-12-22
 - Follow-ups 1-6 DONE (857ad3a, pushed 2026-12-22): ./plot ./draft ./sequence ./gantt
   subpath exports (api listing tested against exports); `source cad/01` fails in Python too (not a bug);
   docs/capabilities.json hand-written like Python's, shipped, MCP falls back to it; Shape extra keys = metadata
-  as in Python (docs fixed); layoutEntries empty without output.ts/setDiagramIO (documented + tested; open
-  question: warn instead of silently ignoring?); typedoc 0 warnings. Gate on the build host: 4,911 tests,
+  as in Python (docs fixed); layoutEntries empty without output.ts/setDiagramIO (documented + tested; now
+  warns, see the top section); typedoc 0 warnings. Gate on the build host: 4,911 tests,
   373 exact, package 8/8, site build clean.
 - Follow-ups found by the docs agent (all handled, see the line above):
   1. Plot and Draft are not exported (no index re-export, no ./plot or ./draft subpath); `api` lists a
@@ -112,3 +113,9 @@ Last updated: 2026-12-22
   debugging; no answer yet.
 - The build host is reached through a helper outside the repo, which falls back to `ssh -6`. It
   is intermittently unreachable, and agents fall back to running locally and say so.
+
+## 2026-12-22
+- USER DECISION (verbatim: "yes push and add the warning"): a `layoutFile` with no installed reader now emits a
+  LayoutWarning once per diagram and file (src/diagram.ts layoutEntries; test in tests/diagram/api.test.ts).
+  Build-host gate: typecheck clean, 4,911 tests pass, 373/373 examples exact, package test 8/8, site build clean.
+  Pushed with 857ad3a and 8bb21e2. Nothing pending.

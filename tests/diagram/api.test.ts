@@ -3,6 +3,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { Diagram, diagramIO } from "../../src/diagram.js";
+import { setLayoutWarningHandler } from "../../src/layout/base.js";
 import { renderAll, writeReadme, writeSvg } from "../../src/output.js";
 import { loadSpecFile } from "../../src/spec/index.js";
 
@@ -100,22 +101,38 @@ describe("output", () => {
     });
 
     it("a missing file means no overrides; no layoutFile means null entries", () => {
+      const caught: string[] = [];
+      const restore = setLayoutWarningHandler((w) => caught.push(w.message));
       const d = build(join(tmpdir(), "tsdac-does-not-exist.layout.json"));
       expect([...d.layoutEntries!]).toEqual([]);
+      restore();
+      expect(caught).toEqual([]);
       expect(xy(d, "a")).toEqual([0, 0]);
       expect(new Diagram("T").layoutEntries).toBeNull();
     });
 
-    it("without an installed reader (core only) the file is ignored: empty entries", () => {
+    it("without an installed reader (core only) the file is ignored with one warning: empty entries", () => {
       const f = join(mkdtempSync(join(tmpdir(), "tsdac-")), "t.layout.json");
       writeFileSync(f, JSON.stringify({ version: 1, positions: { a: { x: 40, y: 50 } } }));
       const saved = diagramIO.readText;
+      const caught: string[] = [];
+      const restore = setLayoutWarningHandler((w) => caught.push(w.message));
       diagramIO.readText = null;
       try {
+        expect(new Diagram("T").layoutEntries).toBeNull();
+        expect(caught).toEqual([]);
         const d = build(f);
         expect(d.layoutEntries!.size).toBe(0);
         expect(xy(d, "a")).toEqual([0, 0]);
+        d.solve();
+        expect(caught).toHaveLength(1);
+        expect(caught[0]).toContain(f);
+        expect(caught[0]).toContain("no file reader installed");
+        d.layoutFile = "other.layout.json";
+        expect(d.layoutEntries!.size).toBe(0);
+        expect(caught).toHaveLength(2);
       } finally {
+        restore();
         diagramIO.readText = saved;
       }
     });
