@@ -143,6 +143,42 @@ def _pow_args(rnd: random.Random) -> list[tuple[float, float]]:
     return out
 
 
+def _unit_args(rnd: random.Random) -> list[float]:
+    out = [0.0, -0.0, 1.0, -1.0, 0.5, -0.5, 1e-300, 5e-324, 1e-10, 2.0 ** -27, 2.0 ** -28, 2.0 ** -26, 0.7071067811865476,
+           0.7071067811865475, 0.9999999999999999, -0.9999999999999999, 1.0000000000000002, 0.25, 0.8660254037844386,
+           0.1, 0.3, 0.9, 0.99, 0.999999, 1e-5]
+    for k in range(1, 21):
+        out.append(math.cos(k * math.pi / 20))
+        out.append(math.sin(k * math.pi / 20))
+    while len(out) < N:
+        r = rnd.random()
+        if r < 0.5:
+            out.append(rnd.uniform(-1, 1))
+        elif r < 0.7:
+            out.append(rnd.choice((-1, 1)) * (1 - 10 ** rnd.uniform(-16, -1)))
+        elif r < 0.85:
+            out.append(rnd.uniform(-1, 1) * 10 ** rnd.randint(-12, -1))
+        else:
+            out.append(math.cos(math.radians(rnd.randint(0, 360) + rnd.choice((0, 0.5, 0.25)))))
+    return out
+
+
+def _erfc_args(rnd: random.Random) -> list[float]:
+    out = [0.0, -0.0, 1e-300, 5e-324, 0.5, 1.0, -1.0, 6.0, -6.0, 5.9, -5.9, 10.0, 20.0, 26.0, 26.5, 27.0, 27.2, 27.3,
+           27.5, 28.0, -26.0, 1e-8, 3.0, 4.0, 5.0, 0.84506, 0.4769362762044699, 2.5]
+    while len(out) < 6000:
+        r = rnd.random()
+        if r < 0.5:
+            out.append(rnd.uniform(-4, 4))
+        elif r < 0.7:
+            out.append(rnd.uniform(-6.5, 6.5))
+        elif r < 0.85:
+            out.append(rnd.uniform(-1, 1) * 10 ** rnd.randint(-20, -1))
+        else:
+            out.append(rnd.uniform(0, 28))
+    return out
+
+
 def export(ctx) -> dict:
     rnd = random.Random(20261221)
     data: dict[str, list] = {}
@@ -175,5 +211,10 @@ def export(ctx) -> dict:
     run("log_base", math.log, lb)
     run("erf", math.erf, [(x,) for x in _erf_args(rnd)])
     run("pow", lambda x, y: x ** y if not isinstance(x ** y, complex) else math.nan, _pow_args(rnd))
+    urnd = random.Random(20261223)  # drawn after everything above so earlier samples are unchanged
+    ua = [(x,) for x in _unit_args(urnd)]
+    run("asin", math.asin, ua)
+    run("acos", math.acos, ua)
+    run("erfc", math.erfc, [(x,) for x in _erfc_args(urnd)])
     ctx.write_json("units/py_math.json", {"python": sys.version.split()[0], "platform": sys.platform, **data})
     return {k: len(v) for k, v in data.items()}

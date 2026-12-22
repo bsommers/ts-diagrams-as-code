@@ -7,9 +7,8 @@
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
 import type { Pt as PlotPt } from "../../src/plot.js";
-import { pyFormatFixed, pyMod } from "../../src/py/format.js";
+import { pyFormatFixed, pyMod, pyFormatG } from "../../src/py/format.js";
 import { pyExp, pyLog } from "../../src/py/math.js";
-import { pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
 import { WHITE, WIRE, capacitor, circleInt, ground, resistor, seg } from "./_symbols.js";
 import type { Pt } from "./_symbols.js";
@@ -74,22 +73,22 @@ export function diagram(): Diagram {
       ["1", 338, by1 + 6, "top_left"], ["5", 298, by1 + 6, "top_left"],
     ];
     for (const [s, x, yy, a] of pinsB) text(s, x, yy, a, 11, "#555555");
-    text(`$V_{CC} = +${pyG(VCC)}$ V`, 110, rail - 8, "bottom_left");
-    text(`$R_1 = ${pyG(R1 / 1e3)}\\,\\mathrm{k}\\Omega$`, 136, rail + 30, "right_center");
-    text(`$R_2 = ${pyG(R2 / 1e3)}\\,\\mathrm{k}\\Omega$`, 136, 215, "right_center");
-    text(`$C = ${pyG(C * 1e9)}\\,\\mathrm{nF}$`, 126, 294, "right_center");
+    text(`$V_{CC} = +${pyFormatG(VCC)}$ V`, 110, rail - 8, "bottom_left");
+    text(`$R_1 = ${pyFormatG(R1 / 1e3)}\\,\\mathrm{k}\\Omega$`, 136, rail + 30, "right_center");
+    text(`$R_2 = ${pyFormatG(R2 / 1e3)}\\,\\mathrm{k}\\Omega$`, 136, 215, "right_center");
+    text(`$C = ${pyFormatG(C * 1e9)}\\,\\mathrm{nF}$`, 126, 294, "right_center");
     text("10 nF", 264, 318, "right_center", 12);
     text("$v_{out}$", 460, 204, "bottom_center", 15);
     text("$v_C$", 176, 242, "bottom_center", 14, GREEN);
 
     text(
-      `**Timing** ($V_{CC} = ${pyG(VCC)}$ V, $R_1 = ${pyG(R1 / 1e3)}$ k$\\Omega$, $R_2 = ${pyG(R2 / 1e3)}$ k$\\Omega$, $C = ${pyG(C * 1e9)}$ nF)\n` +
+      `**Timing** ($V_{CC} = ${pyFormatG(VCC)}$ V, $R_1 = ${pyFormatG(R1 / 1e3)}$ k$\\Omega$, $R_2 = ${pyFormatG(R2 / 1e3)}$ k$\\Omega$, $C = ${pyFormatG(C * 1e9)}$ nF)\n` +
         `$t_H = \\ln 2\\,(R_1 + R_2)\\,C = ${fx(tH * 1e3, 3)}$ ms (charge through $R_1 + R_2$)\n` +
         `$t_L = \\ln 2\\,R_2\\,C = ${fx(tL * 1e3, 3)}$ ms (discharge through $R_2$ into DIS)\n` +
         `$T = t_H + t_L = ${fx(period * 1e3, 3)}$ ms, $f = 1/T = ${fx(freq, 1)}$ Hz\n` +
         `(shortcut $1.44 / ((R_1 + 2R_2) C) = ${fx(1.44 / ((R1 + 2 * R2) * C), 1)}$ Hz)\n` +
         `duty $= t_H / T = (R_1 + R_2)/(R_1 + 2R_2) = ${fx(duty * 100, 1)}\\%$\n` +
-        `$v_C$ swings between $V_{CC}/3 = ${pyG(lo)}$ V and $2V_{CC}/3 = ${pyG(hi)}$ V,\n` +
+        `$v_C$ swings between $V_{CC}/3 = ${pyFormatG(lo)}$ V and $2V_{CC}/3 = ${pyFormatG(hi)}$ V,\n` +
         "so the timing does not depend on $V_{CC}$",
       540, 70, "top_left", 13,
     );
@@ -97,12 +96,12 @@ export function diagram(): Diagram {
     const p = new Plot(diag, { x: [0, 4e-3], y: [0, 10], origin: [100, 670], size: [560, 230] });
     p.grid({ xstep: 0.5e-3, ystep: 2 });
     const tl = new Map<number, string>();
-    for (let k = 0; k < 9; k++) tl.set(k * 0.5e-3, pyG(k * 0.5));
+    for (let k = 0; k < 9; k++) tl.set(k * 0.5e-3, pyFormatG(k * 0.5));
     p.axes({ xlabel: "$t$ (ms)", ylabel: "$v$ (V)", xstep: 0.5e-3, ystep: 2, throughZero: false, xtickLabels: tl });
     p.hline(hi, { stroke: "#8A5A00" });
     p.hline(lo, { stroke: "#8A5A00" });
-    p.label(4e-3, hi, `$2V_{CC}/3$ = ${pyG(hi)} V`, { size: 12, anchor: "left_center", dx: 8, color: "#8A5A00" });
-    p.label(4e-3, lo, `$V_{CC}/3$ = ${pyG(lo)} V`, { size: 12, anchor: "left_center", dx: 8, color: "#8A5A00" });
+    p.label(4e-3, hi, `$2V_{CC}/3$ = ${pyFormatG(hi)} V`, { size: 12, anchor: "left_center", dx: 8, color: "#8A5A00" });
+    p.label(4e-3, lo, `$V_{CC}/3$ = ${pyFormatG(lo)} V`, { size: 12, anchor: "left_center", dx: 8, color: "#8A5A00" });
     const pts: PlotPt[] = [];
     for (let k = 0; k * period < 4e-3; k++) {
       const t0 = k * period;

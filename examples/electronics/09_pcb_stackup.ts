@@ -7,10 +7,9 @@
  * drawing is not to scale: thin layers are drawn at least 10 px tall so they stay legible.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr, pySum } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pySum, pyFormatG } from "../../src/py/format.js";
 import { pyLog } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
-import { pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
 import { INK, seg } from "./_symbols.js";
 
@@ -90,8 +89,8 @@ export function diagram(): Diagram {
       const yc = (ya + yb) / 2;
       diag.path(seg([X1 + 4, yc], [X1 + 24, yc]), { style: new Style({ fill: "none", stroke: GREY, strokeWidth: 0.8 }), obstacle: false });
       const tag = key in COPPER_OZ
-        ? `${label}: Cu ${pyG(COPPER_OZ[key]!)} oz, ${pyG(thick * 1e3)} $\\mu$m`
-        : `${label}, ${pyG(thick)} mm`;
+        ? `${label}: Cu ${pyFormatG(COPPER_OZ[key]!)} oz, ${pyFormatG(thick * 1e3)} $\\mu$m`
+        : `${label}, ${pyFormatG(thick)} mm`;
       text(tag, X1 + 30, yc, "left_center", 12);
     }
     // vias: hole, then the two plated walls
@@ -107,7 +106,7 @@ export function diagram(): Diagram {
     }
     // microstrip dimensions
     const tx = (traceX[0] + traceX[1]) / 2;
-    text(`$w$ = ${pyG(W_TRACE)} mm`, tx, ys["L1"]![0] - 22, "bottom_center", 12);
+    text(`$w$ = ${pyFormatG(W_TRACE)} mm`, tx, ys["L1"]![0] - 22, "bottom_center", 12);
     const [ya, yb] = [ys["L1"]![1], ys["L2"]![0]];
     const dx = traceX[1] - 14;
     diag.path(
@@ -116,15 +115,15 @@ export function diagram(): Diagram {
         ` M ${pyRepr(dx - 3)} ${pyRepr(yb - 7)} L ${pyRepr(dx)} ${pyRepr(yb)} L ${pyRepr(dx + 3)} ${pyRepr(yb - 7)}`,
       { style: new Style({ fill: "none", stroke: INK, strokeWidth: 1.0 }), z: 5, obstacle: false },
     );
-    text(`$h$ = ${pyG(hPre)} mm`, traceX[1] - 22, (ya + yb) / 2, "right_center", 12);
+    text(`$h$ = ${pyFormatG(hPre)} mm`, traceX[1] - 22, (ya + yb) / 2, "right_center", 12);
 
     text(
       `**Stackup:** ${Object.keys(COPPER_OZ).length} copper layers, total thickness = ${fx(total, 3)} mm\n` +
         `mask ${fx(2 * 0.025, 3)} + copper ${fx(pySum(Object.keys(COPPER_OZ).map((k) => COPPER_OZ[k]! * 0.035)), 3)} + prepreg ${fx(2 * 0.2, 3)} + core ${fx(1.045, 3)} mm\n` +
         `**Microstrip on L1** over the L2 ground plane (IPC-2141):\n` +
         `$Z_0 = \\dfrac{87}{\\sqrt{\\varepsilon_r + 1.41}} \\ln \\dfrac{5.98\\,h}{0.8\\,w + t}` +
-        ` = ${fx(z0, 1)}\\,\\Omega$ with $h$ = ${pyG(hPre)}, $w$ = ${pyG(W_TRACE)}, $t$ = ${pyG(tCu)} mm, $\\varepsilon_r$ = ${pyG(EPS_PRE)}\n` +
-        `Through-via aspect ratio = ${fx(total, 1)} mm / ${pyG(DRILL)} mm drill = ${fx(total / DRILL, 1)}:1\n` +
+        ` = ${fx(z0, 1)}\\,\\Omega$ with $h$ = ${pyFormatG(hPre)}, $w$ = ${pyFormatG(W_TRACE)}, $t$ = ${pyFormatG(tCu)} mm, $\\varepsilon_r$ = ${pyFormatG(EPS_PRE)}\n` +
+        `Through-via aspect ratio = ${fx(total, 1)} mm / ${pyFormatG(DRILL)} mm drill = ${fx(total / DRILL, 1)}:1\n` +
         "A buried L2-L3 via would short GND to PWR, so this stack uses none.",
       X0, ys["mask_b"]![1] + 40, "top_left", 13,
     );

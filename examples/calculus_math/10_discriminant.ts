@@ -7,9 +7,8 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG, pyFormatGSigned } from "../../src/py/format.js";
 import { runIfMain } from "../_run.js";
-import { fmtG, fmtGSigned } from "./_fmt.js";
 
 const [A, B] = [1.0, -2.0];
 const CASES: [number, string][] = [[-1.0, "#1F2F57"], [1.0, "#2E8B57"], [3.0, "#C0392B"]];
@@ -43,14 +42,14 @@ export function diagram(): Diagram {
       const capitalized = note.charAt(0).toUpperCase() + note.slice(1).toLowerCase();
       diag.text(`**${capitalized}**`, { size: 13, color: colour }).at(ox, 340 - SIZE[1] - 58, "left_center");
       diag.text(kind, { size: 12 }).at(ox, 340 - SIZE[1] - 36, "left_center");
-      diag.text(`$y = x^2 ${fmtGSigned(B)}x ${fmtGSigned(c)}$`.replaceAll("-", "\u2212"), { size: 12 }).at(ox, 382, "left_center");
-      diag.text(`$b^2 - 4ac = ${fmtG(disc)}$`, { size: 12, color: colour }).at(ox, 406, "left_center");
+      diag.text(`$y = x^2 ${pyFormatGSigned(B)}x ${pyFormatGSigned(c)}$`.replaceAll("-", "\u2212"), { size: 12 }).at(ox, 382, "left_center");
+      diag.text(`$b^2 - 4ac = ${pyFormatG(disc)}$`, { size: 12, color: colour }).at(ox, 406, "left_center");
       if (roots.length) {
         const shown = roots.map((r) => pyFormatFixed(r, 3).replace(/0+$/, "").replace(/\.$/, "").replaceAll("-", "\u2212")).join("$ and $");
         diag.text(`$x = ${shown}$`, { size: 12 }).at(ox, 430, "left_center");
       } else {
         const [re, im] = [-B / (2 * A), Math.sqrt(-disc) / (2 * A)];
-        diag.text(`$x = ${fmtG(re)} \\pm ${pyFormatFixed(im, 3)}\\,i$`.replaceAll(".000", ""), { size: 12 }).at(ox, 430, "left_center");
+        diag.text(`$x = ${pyFormatG(re)} \\pm ${pyFormatFixed(im, 3)}\\,i$`.replaceAll(".000", ""), { size: 12 }).at(ox, 430, "left_center");
       }
     });
     diag.caption(

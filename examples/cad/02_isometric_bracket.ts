@@ -2,7 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
 import type { Pt } from "../../src/draft.js";
-import { pyFormatFixed as ff, pyRepr as r } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyRepr as r, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyRadians, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -15,8 +15,6 @@ const INK = "#1F2F57";
 const ORIGIN: Pt = [330.0, 150.0];
 const TAU = 2 * Math.PI;
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 function iso(x: number, y: number, z: number): Pt {
   return [ORIGIN[0] + (x - z) * C30 * S, ORIGIN[1] + (-y + (x + z) * S30) * S];
@@ -45,12 +43,12 @@ export function diagram(): Diagram {
       k.centerline(iso(hx! - 9, T_, hz), iso(hx! + 9, T_, hz));
     }
     // Dimensions.
-    k.dimension(iso(0, 0, D), iso(W, 0, D), `$${g(W)}$`, { offset: 26, side: 1 });
-    k.dimension(iso(W, 0, D), iso(W, 0, 0), `$${g(D)}$`, { offset: 26, side: 1 });
-    k.dimension(iso(W, 0, 0), iso(W, H, 0), `$${g(H)}$`, { offset: 30, side: 1 });
-    k.dimension(iso(0, T_, D), iso(0, 0, D), `$${g(T_)}$`, { offset: 30, side: 1 });
-    k.leader(iso(HOLE_X[0]!, T_, hz - 2), [iso(0, 0, D)[0] - 105, iso(0, T_, D)[1] - 70], `2 $\\times$ $\\emptyset${g(DH)}$ THRU`, { anchor: "right_center" });
-    k.leader(iso(0, H, 0.5 * T_), [iso(0, H, 0)[0] - 60, iso(0, H, 0)[1] - 42], `wall $t = ${g(T_)}$`, { anchor: "right_center" });
+    k.dimension(iso(0, 0, D), iso(W, 0, D), `$${pyFormatG(W)}$`, { offset: 26, side: 1 });
+    k.dimension(iso(W, 0, D), iso(W, 0, 0), `$${pyFormatG(D)}$`, { offset: 26, side: 1 });
+    k.dimension(iso(W, 0, 0), iso(W, H, 0), `$${pyFormatG(H)}$`, { offset: 30, side: 1 });
+    k.dimension(iso(0, T_, D), iso(0, 0, D), `$${pyFormatG(T_)}$`, { offset: 30, side: 1 });
+    k.leader(iso(HOLE_X[0]!, T_, hz - 2), [iso(0, 0, D)[0] - 105, iso(0, T_, D)[1] - 70], `2 $\\times$ $\\emptyset${pyFormatG(DH)}$ THRU`, { anchor: "right_center" });
+    k.leader(iso(0, H, 0.5 * T_), [iso(0, H, 0)[0] - 60, iso(0, H, 0)[1] - 42], `wall $t = ${pyFormatG(T_)}$`, { anchor: "right_center" });
     // Axis triad.
     const o: Pt = [90.0, 330.0];
     for (const [lab, v] of [["$x$", [C30, S30]], ["$z$", [-C30, S30]], ["$y$", [0, -1]]] as const) {

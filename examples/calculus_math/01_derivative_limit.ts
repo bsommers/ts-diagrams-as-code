@@ -7,10 +7,9 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { pyPow } from "../../src/py/math.js";
 import { runIfMain } from "../_run.js";
-import { fmtG } from "./_fmt.js";
 
 const A = 1.5;
 const STEPS: [number, string][] = [[2.0, "#7F99C4"], [1.0, "#5A7DB4"], [0.5, "#2F5799"]];
@@ -42,12 +41,12 @@ export function diagram(): Diagram {
     let y = 170;
     for (const [h, colour] of STEPS) {
       const m = (f(A + h) - f(A)) / h;
-      diag.text(`$h = ${fmtG(h)}$:  $m = ${pyFormatFixed(m, 3)}$`, { size: 13, color: colour }).at(540, y, "left_center");
+      diag.text(`$h = ${pyFormatG(h)}$:  $m = ${pyFormatFixed(m, 3)}$`, { size: 13, color: colour }).at(540, y, "left_center");
       y += 28;
     }
     diag.text(`$h \\to 0$:  $f'(a) = ${pyFormatFixed(slope, 3)}$`, { size: 13, color: "#8A5A00" }).at(540, y, "left_center");
     diag.text("$f'(a) = \\lim_{h \\to 0} (f(a+h) - f(a)) / h$", { size: 12 }).at(540, y + 44, "left_center");
-    diag.text(`with $f(x) = 0.2x^2 + 0.5$, $a = ${fmtG(A)}$`, { size: 12 }).at(540, y + 80, "left_center");
+    diag.text(`with $f(x) = 0.2x^2 + 0.5$, $a = ${pyFormatG(A)}$`, { size: 12 }).at(540, y + 80, "left_center");
     diag.caption(
       "**Figure 1:** Secant lines tilt toward the tangent as the step shrinks; " +
         "their computed slopes converge to the derivative",

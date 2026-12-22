@@ -10,7 +10,7 @@
  * (30.7 kJ/mol) and of toluene (33.2 kJ/mol).
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr, pyRound } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyRound, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -25,19 +25,6 @@ const SIGNAL = { width: 1.2, color: BLUE, style: "dashed" };
 
 type Pt = [number, number];
 
-/** Python `format(x, "g")`: six significant digits, trailing zeros dropped. */
-function fmtG(x: number): string {
-  if (x === 0) return Object.is(x, -0) ? "-0" : "0";
-  const exp = Number(x.toExponential(5).split("e")[1]);
-  if (exp < -4 || exp >= 6) {
-    const [m, e] = x.toExponential(5).split("e") as [string, string];
-    const mant = m.includes(".") ? m.replace(/0+$/, "").replace(/\.$/, "") : m;
-    const en = Number(e);
-    return `${mant}e${en < 0 ? "-" : "+"}${String(Math.abs(en)).padStart(2, "0")}`;
-  }
-  const s = x.toFixed(Math.max(0, 5 - exp));
-  return s.includes(".") ? s.replace(/0+$/, "").replace(/\.$/, "") : s;
-}
 
 function _arc(cx: number, cy: number, rx: number, ry: number, a0: number, a1: number, n = 24): Pt[] {
   const out: Pt[] = [];
@@ -163,7 +150,7 @@ export function diagram(): Diagram {
     // Feed.
     stream(d, [[100, 330], [lw + 2, 330]]);
     note(d, 100, 318, "Feed F, saturated liquid", { anchor: "bottom_left" });
-    note(d, 100, 346, `${fmtG(F)} kmol/h, ${pct(XF)} benzene`, { anchor: "top_left" });
+    note(d, 100, 346, `${pyFormatG(F)} kmol/h, ${pct(XF)} benzene`, { anchor: "top_left" });
     // Overhead: vapour to condenser E-101, condensate to reflux drum V-101.
     stream(d, [[cx, top], [cx, 100], [498, 100]], false);
     exchanger(d, 520, 100);
@@ -184,9 +171,9 @@ export function diagram(): Diagram {
     stream(d, [[430, 300], [430, 172], [rw + 2, 172]]);
     stream(d, [[430, 300], [430, 400], [780, 400]]);
     d.point(430, 300, { dot: true, radius: 3.5 });
-    note(d, 442, 240, `Reflux L =\n${fmtG(L)} kmol/h`, { anchor: "left_center" });
+    note(d, 442, 240, `Reflux L =\n${pyFormatG(L)} kmol/h`, { anchor: "left_center" });
     note(d, 786, 400, "Distillate D", { anchor: "left_center", size: 12 });
-    note(d, 786, 418, `${fmtG(D)} kmol/h, ${pct(XD)} benzene`, { anchor: "left_center" });
+    note(d, 786, 418, `${pyFormatG(D)} kmol/h, ${pct(XD)} benzene`, { anchor: "left_center" });
     // Bottoms: reboiler E-102 (thermosyphon) and product draw.
     stream(d, [[cx, bot], [cx, 600]], false);
     stream(d, [[cx, 600], [620, 600], [620, 567]]);
@@ -200,16 +187,16 @@ export function diagram(): Diagram {
     stream(d, [[cx, 600], [cx, 650], [200, 650]]);
     d.point(cx, 600, { dot: true, radius: 3.5 });
     note(d, 194, 650, "Bottoms B", { anchor: "right_center", size: 12 });
-    note(d, 194, 668, `${fmtG(B)} kmol/h, ${pct(XB)} benzene`, { anchor: "right_center" });
+    note(d, 194, 668, `${pyFormatG(B)} kmol/h, ${pct(XB)} benzene`, { anchor: "right_center" });
     note(d, 342, 625, "109 °C", { anchor: "left_center" });
     // Design basis.
     note(
       d, 800, 120,
       "**Design basis, benzene / toluene**\n" +
-        `F = ${fmtG(F)} kmol/h, z = ${pyFormatFixed(XF, 2)}, saturated liquid\n` +
-        `D = ${fmtG(D)} kmol/h, xD = ${pyFormatFixed(XD, 2)}\n` +
-        `B = ${fmtG(B)} kmol/h, xB = ${pyFormatFixed(XB, 2)}\n` +
-        `R = L/D = ${fmtG(R)}, L = ${fmtG(L)}, V = ${fmtG(V)} kmol/h\n` +
+        `F = ${pyFormatG(F)} kmol/h, z = ${pyFormatFixed(XF, 2)}, saturated liquid\n` +
+        `D = ${pyFormatG(D)} kmol/h, xD = ${pyFormatFixed(XD, 2)}\n` +
+        `B = ${pyFormatG(B)} kmol/h, xB = ${pyFormatFixed(XB, 2)}\n` +
+        `R = L/D = ${pyFormatG(R)}, L = ${pyFormatG(L)}, V = ${pyFormatG(V)} kmol/h\n` +
         `Qc = ${pyFormatFixed(QC, 2)} MW, Qr = ${pyFormatFixed(QR, 2)} MW\n` +
         "P = 1.013 bar (top), feed on tray 9 (figure 9)",
       { anchor: "top_left", lineHeight: 1.5 },

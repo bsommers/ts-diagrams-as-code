@@ -9,10 +9,9 @@
  * spent waiting, which is the usual finding and the reason to draw the map.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRound } from "../../src/py/format.js";
+import { pyFormatFixed, pyRound, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
-import { fmtG } from "../calculus_math/_fmt.js";
 
 const TAKT_H = 8.0; // one item arrives every 8 working hours
 const pct0 = (x: number): string => `${pyFormatFixed(x * 100, 0)}%`;
@@ -72,7 +71,7 @@ export function diagram(): Diagram {
     diag.text("**Product owner**", { size: 12 }).at(X0 + 60, 62, "center");
     diag.polygon(rect(endX - 100, 40, endX, 84), { style: new Style({ fill: "#E4E8EF", stroke: INK, strokeWidth: 1.4 }), z: 0 });
     diag.text("**Customers**", { size: 12 }).at(endX - 50, 62, "center");
-    diag.text(`1 change per ${fmtG(TAKT_H)} h`, { size: 11, color: MUTED }).at(X0 + 128, 62, "left_center");
+    diag.text(`1 change per ${pyFormatG(TAKT_H)} h`, { size: 11, color: MUTED }).at(X0 + 128, 62, "left_center");
     arrow(diag, gapX[0]! + GAP / 2, 84, gapX[0]! + GAP / 2, 152);
     arrow(diag, boxX[boxX.length - 1]! + BOX_W / 2, Y_BOX, boxX[boxX.length - 1]! + BOX_W / 2, 84);
     STEPS.forEach(([name, ct, people, fpq, wait], i) => {

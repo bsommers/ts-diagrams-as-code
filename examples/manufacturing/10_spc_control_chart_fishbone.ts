@@ -11,7 +11,7 @@
  * first signal under the six M's.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
 
@@ -111,7 +111,7 @@ export function diagram(): Diagram {
     diag.text("$m_j - 25.000$ mm, in $\\mu$m", { size: 12 }).at(X0 - 20, TOP - 12, "bottom_center");
     diag.text(
       `$\\mathrm{UCL}, \\mathrm{LCL} = \\mu_0 \\pm A_2 R_{\\mathrm{avg}}$, ` +
-        `$A_2 = ${r(A2)}$, $R_{\\mathrm{avg}} = ${String(Number(R_AVG.toPrecision(6)))}\\,\\mu\\mathrm{m}$, $n = 5$`,
+        `$A_2 = ${r(A2)}$, $R_{\\mathrm{avg}} = ${pyFormatG(R_AVG)}\\,\\mu\\mathrm{m}$, $n = 5$`,
       { size: 12 },
     ).at(X_END, TOP - 12, "bottom_right");
 

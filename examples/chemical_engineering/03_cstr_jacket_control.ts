@@ -10,7 +10,7 @@
  * basis, so the printed duties are consistent.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr, pyRound } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyRound, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyLog, pyPow, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -25,19 +25,6 @@ const SIGNAL = { width: 1.2, color: BLUE, style: "dashed" };
 
 type Pt = [number, number];
 
-/** Python `format(x, "g")`: six significant digits, trailing zeros dropped. */
-function fmtG(x: number): string {
-  if (x === 0) return Object.is(x, -0) ? "-0" : "0";
-  const exp = Number(x.toExponential(5).split("e")[1]);
-  if (exp < -4 || exp >= 6) {
-    const [m, e] = x.toExponential(5).split("e") as [string, string];
-    const mant = m.includes(".") ? m.replace(/0+$/, "").replace(/\.$/, "") : m;
-    const en = Number(e);
-    return `${mant}e${en < 0 ? "-" : "+"}${String(Math.abs(en)).padStart(2, "0")}`;
-  }
-  const s = x.toFixed(Math.max(0, 5 - exp));
-  return s.includes(".") ? s.replace(/0+$/, "").replace(/\.$/, "") : s;
-}
 
 function _arc(cx: number, cy: number, rx: number, ry: number, a0: number, a1: number, n = 24): Pt[] {
   const out: Pt[] = [];
@@ -175,31 +162,31 @@ export function diagram(): Diagram {
     note(d, 307, 300, "cooling\njacket", { anchor: "right_center" });
     // Feed in, product out.
     stream(d, [[130, 195], [cx - w / 2 + 2, 195]]);
-    note(d, 130, 183, `Feed A, ${fmtG(T_F)} °C`, { anchor: "bottom_left" });
-    note(d, 130, 210, `${fmtG(Q_VOL * 60)} m³/h, ${fmtG(CA0)} kmol/m³`, { anchor: "top_left" });
+    note(d, 130, 183, `Feed A, ${pyFormatG(T_F)} °C`, { anchor: "bottom_left" });
+    note(d, 130, 210, `${pyFormatG(Q_VOL * 60)} m³/h, ${pyFormatG(CA0)} kmol/m³`, { anchor: "top_left" });
     stream(d, [[cx, bot], [cx, 470], [560, 470]]);
-    note(d, 566, 470, `Product A + B, ${fmtG(T_R)} °C`, { anchor: "left_center" });
+    note(d, 566, 470, `Product A + B, ${pyFormatG(T_R)} °C`, { anchor: "left_center" });
     note(d, 566, 488, `conversion X = ${pyFormatFixed(x, 2)}`, { anchor: "left_center" });
     // Coolant: in through TV-201 at the jacket bottom, out at the top.
     stream(d, [[720, 345], [cx + rj, 345]]);
     controlValve(d, 640, 345);
-    note(d, 720, 360, `Cooling water in, ${fmtG(T_IN)} °C`, { anchor: "top_right" });
+    note(d, 720, 360, `Cooling water in, ${pyFormatG(T_IN)} °C`, { anchor: "top_right" });
     tag(d, 654, 322, "TV-201", "fail open", "bottom_left");
     stream(d, [[cx - rj, 250], [200, 250]]);
-    note(d, 200, 262, `CW out, ${fmtG(T_OUT)} °C`, { anchor: "top_left" });
+    note(d, 200, 262, `CW out, ${pyFormatG(T_OUT)} °C`, { anchor: "top_left" });
     // Control loop: thermowell -> TT-201 -> TIC-201 -> TV-201.
     d.polyline([[430, 270], [430, 110], [454, 110]], { style: new Style({ fill: "none", stroke: INK, strokeWidth: 1.2 }), z: 2 });
     bubble(d, 470, 110, "TT", "201");
     bubble(d, 640, 170, "TIC", "201", 16.0, true);
     d.connect([486, 110], [640, 154], { via: [[640, 110]], arrowHead: true, ...SIGNAL });
     d.connect([640, 186], [640, 312], { routing: "direct", arrowHead: true, ...SIGNAL });
-    note(d, 662, 170, `SP = ${fmtG(T_R)} °C`, { anchor: "left_center" });
+    note(d, 662, 170, `SP = ${pyFormatG(T_R)} °C`, { anchor: "left_center" });
     // Basis and steady-state energy balance.
     note(
       d, 130, 530,
       "**Steady-state basis**\n" +
-        `V = ${fmtG(VOL)} m³, q = ${fmtG(Q_VOL)} m³/min, $\\tau = V/q = ${fmtG(tau)}$ min, ` +
-        `k = ${fmtG(K)} min$^{-1}$, $X = k\\tau/(1+k\\tau) = ${pyFormatFixed(x, 3)}$\n` +
+        `V = ${pyFormatG(VOL)} m³, q = ${pyFormatG(Q_VOL)} m³/min, $\\tau = V/q = ${pyFormatG(tau)}$ min, ` +
+        `k = ${pyFormatG(K)} min$^{-1}$, $X = k\\tau/(1+k\\tau) = ${pyFormatFixed(x, 3)}$\n` +
         `Reaction heat ${pyFormatFixed(qRxn, 0)} kW, feed warm-up ${pyFormatFixed(qSens, 0)} kW, ` +
         `jacket duty $Q_j$ = ${pyFormatFixed(qJac, 0)} kW, cooling water ${pyFormatFixed(mCw, 2)} kg/s`,
       { anchor: "top_left", lineHeight: 1.5, size: 12 },

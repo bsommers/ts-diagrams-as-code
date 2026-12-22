@@ -5,10 +5,9 @@
  * 1/f = 1/d_o + 1/d_i gives d_i, and the magnification is m = -d_i / d_o.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
-import { pyG } from "./_fmt.js";
 
 type Pt = [number, number];
 
@@ -97,8 +96,8 @@ export function diagram(): Diagram {
     const arrow = { routing: "direct", twoWay: true, width: 0.8, arrowSize: 0.6 };
     diag.connect([X(-DO), dimY], [LENS_X, dimY], arrow);
     diag.connect([LENS_X, dimY], [X(di), dimY], arrow);
-    diag.text(`$d_o = ${pyG(DO)}$ cm`, { size: 13 }).at((X(-DO) + LENS_X) / 2, dimY + 6, "top_center");
-    diag.text(`$d_i = ${pyG(di)}$ cm`, { size: 13 }).at((X(di) + LENS_X) / 2, dimY + 6, "top_center");
+    diag.text(`$d_o = ${pyFormatG(DO)}$ cm`, { size: 13 }).at((X(-DO) + LENS_X) / 2, dimY + 6, "top_center");
+    diag.text(`$d_i = ${pyFormatG(di)}$ cm`, { size: 13 }).at((X(di) + LENS_X) / 2, dimY + 6, "top_center");
 
     diag
       .text(
@@ -111,8 +110,8 @@ export function diagram(): Diagram {
       .at(X(-DO) - 20, Y(112), "top_left");
     diag
       .text(
-        `$f = ${pyG(F)}$ cm,  $h = ${pyG(H)}$ cm\n` +
-          `$1/d_i = 1/f - 1/d_o$,  so $d_i = ${pyG(di)}$ cm\n` +
+        `$f = ${pyFormatG(F)}$ cm,  $h = ${pyFormatG(H)}$ cm\n` +
+          `$1/d_i = 1/f - 1/d_o$,  so $d_i = ${pyFormatG(di)}$ cm\n` +
           `$m = -d_i / d_o = ${pyFormatFixed(mag, 3)}$,  $h_i = ${pyFormatFixed(hi, 1)}$ cm`,
         { size: 12 },
       )

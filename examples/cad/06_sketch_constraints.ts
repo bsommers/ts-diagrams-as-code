@@ -2,7 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
 import type { Pt } from "../../src/draft.js";
-import { pyFormatFixed as ff, pyRepr as r } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyRepr as r, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyRadians, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -15,8 +15,6 @@ const GREEN = "#2E6B3F";
 const BLUE = "#1F4FA8";
 const O: Pt = [110.0, 330.0]; // sketch origin (slot centre C1), pixels
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 function p(a: Pt, b: Pt, k = 1.0): Pt {
   return [a[0] + b[0] * k, a[1] + b[1] * k];
@@ -80,17 +78,17 @@ export function diagram(): Diagram {
     glyph(diag, "$\\perp$", [rx0 + 52, O[1] - 24], GREEN, 12);
     // Driving dimensions (blue).
     const kb = new Draft(diag, { ink: BLUE });
-    kb.dimension(c1, c2, `$${g(L)}$`, { offset: 112, side: -1 });
-    kb.radiusDim(c2, rad, 50, { text: `$R${g(R)}$`, overshoot: 40 });
-    kb.dimension([rx0, O[1]], [rx0 + RW * S, O[1]], `$${g(RW)}$`, { offset: 62, side: 1 });
+    kb.dimension(c1, c2, `$${pyFormatG(L)}$`, { offset: 112, side: -1 });
+    kb.radiusDim(c2, rad, 50, { text: `$R${pyFormatG(R)}$`, overshoot: 40 });
+    kb.dimension([rx0, O[1]], [rx0 + RW * S, O[1]], `$${pyFormatG(RW)}$`, { offset: 62, side: 1 });
     kb.dimension([rx0 + RW * S, O[1]], [rx0 + RW * S, O[1] - RH * S], "", { offset: 66, side: 1 });
-    diag.text(`$${g(RH)}$`, { size: 11, color: BLUE }).at(rx0 + RW * S + 66 + 12, O[1] - (RH * S) / 2, "left_center");
-    kb.dimension(O, [rx0, O[1]], `$${g(RX)}$`, { offset: 96, side: 1 });
+    diag.text(`$${pyFormatG(RH)}$`, { size: 11, color: BLUE }).at(rx0 + RW * S + 66 + 12, O[1] - (RH * S) / 2, "left_center");
+    kb.dimension(O, [rx0, O[1]], `$${pyFormatG(RX)}$`, { offset: 96, side: 1 });
     const arcR = 98.0;
     diag.path(`M ${ff(O[0] + arcR, 2)} ${ff(O[1], 2)} A ${r(arcR)} ${r(arcR)} 0 0 0 ${ff(O[0] + arcR * u[0], 2)} ${ff(O[1] + arcR * u[1], 2)}`, {
       style: new Style({ fill: "none", stroke: BLUE, strokeWidth: 0.9 }),
     });
-    diag.text(`$${g(ANG)}^\\circ$`, { size: 12, color: BLUE }).at(O[0] + arcR + 12, O[1] - 16, "left_center");
+    diag.text(`$${pyFormatG(ANG)}^\\circ$`, { size: 12, color: BLUE }).at(O[0] + arcR + 12, O[1] - 16, "left_center");
     // Legend.
     const [lx, ly] = [730.0, 110.0];
     diag.text("Constraint key", { size: 14 }).at(lx, ly - 28, "left_center");

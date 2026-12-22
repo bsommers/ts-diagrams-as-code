@@ -358,6 +358,21 @@ export function pyTan(x: number): number {
 // atan2
 // ---------------------------------------------------------------------------
 
+/** atan(t / 2**F) * 2**F for a fixed point `t` in [0, 1]: three argument halvings, then the Taylor series. */
+function atanFixed(t: bigint, F: number): bigint {
+  const one = 1n << B(F);
+  const one2 = 1n << B(2 * F);
+  for (let i = 0; i < 3; i++) t = (t << B(F)) / (one + isqrt(one2 + t * t));
+  const t2 = mulF(t, t, F);
+  let pw = t;
+  let sum = t;
+  for (let j = 1; pw !== 0n; j++) {
+    pw = -mulF(pw, t2, F);
+    sum += pw / B(2 * j + 1);
+  }
+  return sum << 3n;
+}
+
 export function pyAtan2(y: number, x: number): number {
   if (x !== x || y !== y) return NaN;
   const ySign = y < 0 || Object.is(y, -0) ? -1 : 1;
@@ -381,21 +396,63 @@ export function pyAtan2(y: number, x: number): number {
     const F = P + 80 + T;
     const one = 1n << B(F);
     const one2 = 1n << B(2 * F);
-    let t = (ma << B(F + ea - eb)) / mb;
-    for (let i = 0; i < 3; i++) t = (t << B(F)) / (one + isqrt(one2 + t * t));
-    const t2 = mulF(t, t, F);
-    let pw = t;
-    let sum = t;
-    for (let j = 1; pw !== 0n; j++) {
-      pw = -mulF(pw, t2, F);
-      sum += pw / B(2 * j + 1);
-    }
-    let theta = sum << 3n;
+    let theta = atanFixed((ma << B(F + ea - eb)) / mb, F);
     if (swap) theta = (piFixed(F) >> 1n) - theta;
     if (xNeg) theta = piFixed(F) - theta;
     if (ySign < 0) theta = -theta;
     return decide(theta, -F, 10);
   });
+}
+
+// ---------------------------------------------------------------------------
+// asin, acos
+// ---------------------------------------------------------------------------
+
+/**
+ * `asin` (kind 0) or `acos` (kind 1) of `|x|` as `theta * 2**-F`, for 0 < |x| < 1, from
+ * `atan(a / b)` with `a = |x|` and `b = sqrt(1 - x**2)`, both exact enough in fixed point.
+ */
+function arcFixed(m: bigint, e: number, F: number, kind: 0 | 1): bigint {
+  const sh = e + F;
+  const X = sh >= 0 ? m << B(sh) : m >> B(-sh);
+  const Bf = isqrt((1n << B(2 * F)) - X * X);
+  const halfPi = piFixed(F) >> 1n;
+  // asin = atan(X / Bf), acos = atan(Bf / X); take the ratio that is at most 1.
+  const xSmall = X <= Bf;
+  const ratio = xSmall ? (X << B(F)) / Bf : (Bf << B(F)) / X;
+  const at = atanFixed(ratio, F);
+  const asinV = xSmall ? at : halfPi - at;
+  return kind === 0 ? asinV : halfPi - asinV;
+}
+
+function arc(x: number, kind: 0 | 1): number {
+  if (x !== x) return NaN;
+  const ax = Math.abs(x);
+  if (ax > 1) return NaN;
+  if (kind === 0) {
+    if (x === 0) return x;
+    if (ax === 1) return x * (Math.PI / 2);
+    if (ax < 7.450580596923828e-9) return x; // 2**-27: x + x**3/6 rounds back to x
+  } else {
+    if (x === 1) return 0;
+    if (x === -1) return Math.PI;
+    if (x === 0) return Math.PI / 2;
+  }
+  const [m, e] = decompose(ax);
+  return ziv((P) => {
+    const F = P + 80;
+    const v = arcFixed(m, e, F, kind);
+    if (kind === 0) return decide(x < 0 ? -v : v, -F, 12);
+    return decide(x < 0 ? piFixed(F) - v : v, -F, 12);
+  });
+}
+
+export function pyAsin(x: number): number {
+  return arc(x, 0);
+}
+
+export function pyAcos(x: number): number {
+  return arc(x, 1);
 }
 
 // ---------------------------------------------------------------------------
@@ -500,6 +557,38 @@ export function pyErf(x: number): number {
     let v = mulF(mulF(c, sum, F), vG >> 24n, F);
     if (neg) v = -v;
     return decide(v, k - F, 14);
+  });
+}
+
+/** `erfc(x) = 1 - erf(x)`, with the working precision raised so the cancellation near `x = 27` is covered. */
+export function pyErfc(x: number): number {
+  if (x !== x) return NaN;
+  if (x === 0) return 1;
+  const neg = x < 0;
+  const ax = Math.abs(x);
+  if (ax >= 28) return neg ? 2 : 0;
+  if (neg && ax >= 6) return 2;
+  const [m, e] = decompose(ax);
+  const ex = bitLen(m) + e;
+  const cancel = Math.ceil(1.4427 * ax * ax) + 16;
+  return ziv((P) => {
+    const F = P + 80 + cancel + Math.abs(ex);
+    const sh = e + F;
+    const X = sh >= 0 ? m << B(sh) : m >> B(-sh);
+    const X2 = mulF(X, X, F);
+    let t = X;
+    let sum = X;
+    for (let n = 1; t !== 0n; n++) {
+      t = (mulF(t, X2, F) << 1n) / B(2 * n + 1);
+      sum += t;
+    }
+    const [vG, k] = expFixed(-X2, F);
+    const sqrtPi = isqrt(piFixed(F) << B(F));
+    const c = (1n << B(2 * F + 1)) / sqrtPi;
+    const v = mulF(mulF(c, sum, F), vG >> 24n, F); // erf(|x|) = v * 2**(k - F)
+    const erfF = k >= 0 ? v << B(k) : v >> B(-k);
+    const one = 1n << B(F);
+    return decide(neg ? one + erfF : one - erfF, -F, 24);
   });
 }
 

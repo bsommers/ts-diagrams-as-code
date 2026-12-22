@@ -28,7 +28,7 @@
 import type { Diagram } from "./diagram.js";
 import { ValueError } from "./errors.js";
 import { ZeroDivisionError } from "./geometry.js";
-import { pyFormatFixed, pyMax, pyMin, pyRepr, pyRound } from "./py/format.js";
+import { pyFormatFixed, pyFormatG, pyMax, pyMin, pyRepr, pyRound } from "./py/format.js";
 import { pyCos, pyHypot, pyIsClose, pyLog, pyLog10, pyPow, pySin } from "./py/math.js";
 import { Style } from "./style.js";
 
@@ -38,45 +38,6 @@ export const INK = "#1F2F57";
 export const GRID = "#D9DDE6";
 
 const f2 = (v: number): string => pyFormatFixed(v, 2);
-
-/** Python `format(v, ".6g")`. */
-function formatG6(v: number): string {
-  const prec = 6;
-  if (Number.isNaN(v)) return "nan";
-  if (v === Infinity) return "inf";
-  if (v === -Infinity) return "-inf";
-  if (v === 0) return Object.is(v, -0) ? "-0" : "0";
-  const neg = v < 0;
-  const m = /^(\d)\.(\d+)e([+-]\d+)$/.exec(Math.abs(v).toExponential(60));
-  if (!m) throw new Error("unexpected exponential form");
-  let digits = m[1]! + m[2]!;
-  let exp = Number(m[3]);
-  const rest = digits.slice(prec);
-  digits = digits.slice(0, prec);
-  const lastOdd = (digits.charCodeAt(prec - 1) - 48) % 2 === 1;
-  const up = rest[0]! > "5" || (rest[0] === "5" && (/[1-9]/.test(rest.slice(1)) || lastOdd));
-  if (up) {
-    digits = (BigInt(digits) + 1n).toString();
-    if (digits.length > prec) {
-      digits = digits.slice(0, prec);
-      exp += 1;
-    }
-  }
-  let body: string;
-  if (exp < -4 || exp >= prec) {
-    const frac = digits.slice(1).replace(/0+$/, "");
-    const ae = Math.abs(exp);
-    body = digits[0]! + (frac ? "." + frac : "") + "e" + (exp < 0 ? "-" : "+") + (ae < 10 ? "0" : "") + ae;
-  } else if (exp >= 0) {
-    const ip = digits.slice(0, exp + 1);
-    const frac = digits.slice(exp + 1).replace(/0+$/, "");
-    body = ip + (frac ? "." + frac : "");
-  } else {
-    const frac = ("0".repeat(-exp - 1) + digits).replace(/0+$/, "");
-    body = "0." + frac;
-  }
-  return (neg ? "-" : "") + body;
-}
 
 /** A 1/2/5 x 10^n tick step giving roughly `target` ticks over `span`. */
 export function niceStep(span: number, target = 6): number {
@@ -121,7 +82,7 @@ export function ticks(lo: number, hi: number, step: number | null = null, scale 
 
 function fmt(v: number): string {
   if (Math.abs(v) < 1e-12) return "0";
-  return formatG6(v).replaceAll("-", "\u2212");
+  return pyFormatG(v).replaceAll("-", "\u2212");
 }
 
 type Fn = (x: number) => number;

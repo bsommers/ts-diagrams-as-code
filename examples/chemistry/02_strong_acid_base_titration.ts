@@ -1,6 +1,6 @@
 /** Strong acid - strong base titration (chemistry domain). */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed as ff } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyFormatG } from "../../src/py/format.js";
 import { pyLog10 } from "../../src/py/math.js";
 import { Plot } from "../../src/plot.js";
 import { runIfMain } from "../_run.js";
@@ -9,8 +9,6 @@ const [CA, VA, CB] = [0.100, 25.00, 0.100]; // mol/L, mL, mol/L
 const KW = 1.0e-14;
 const [RED, BLUE] = ["#9C2F2F", "#1F2F57"];
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 /** pH after `vb` mL of base has been added. */
 function ph(vb: number): number {
@@ -35,7 +33,7 @@ export function diagram(): Diagram {
     p.hline(7, { stroke: "#888888", width: 0.9 });
     p.vline(vEq, { stroke: "#888888", width: 0.9 });
     p.function(ph, 0, 50, { stroke: BLUE, width: 2.6, n: 1200 });
-    p.dot(vEq, ph(vEq), { radius: 4.5, label: `equivalence point\n$V = ${g(vEq)}$ mL, pH ${ff(ph(vEq), 2)}`, size: 12, dx: 10, dy: 18, anchor: "top_left" });
+    p.dot(vEq, ph(vEq), { radius: 4.5, label: `equivalence point\n$V = ${pyFormatG(vEq)}$ mL, pH ${ff(ph(vEq), 2)}`, size: 12, dx: 10, dy: 18, anchor: "top_left" });
     p.dot(0, ph(0), { radius: 3.5, label: `start: pH ${ff(ph(0), 2)}`, size: 12, dx: 8, dy: -8, anchor: "bottom_left" });
     p.dot(24.9, ph(24.9), { radius: 3.0 });
     p.dot(25.1, ph(25.1), { radius: 3.0 });

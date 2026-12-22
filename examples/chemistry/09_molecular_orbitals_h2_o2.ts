@@ -2,14 +2,13 @@
 import { Diagram } from "../../src/diagram.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
+import { pyFormatG } from "../../src/py/format.js";
 
 const [INK, RED, BLUE, GREY] = ["#111111", "#9C2F2F", "#1F2F57", "#999999"];
 
 type P = [number, number];
 type Orbital = [string, number, number, boolean];
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 // (label, y, number of degenerate orbitals, bonding?) from low energy up; y is pixels (down is low energy).
 const H2_MO: Orbital[] = [["$\\sigma_{1s}$", 370, 1, true], ["$\\sigma^*_{1s}$", 230, 1, false]];
@@ -152,7 +151,7 @@ export function diagram(): Diagram {
 
     diag
       .text(
-        `**Bond order ${g(boH)}**\n` +
+        `**Bond order ${pyFormatG(boH)}**\n` +
           `(${bH} bonding $-$ ${aH} antibonding) / 2\n` +
           "no unpaired electrons: diamagnetic\n" +
           "bond length 74 pm, 436 kJ/mol",
@@ -161,7 +160,7 @@ export function diagram(): Diagram {
       .at(190, 600, "top_center");
     diag
       .text(
-        `**Bond order ${g(boO)}**:  (${bO} bonding $-$ ${aO} antibonding) / 2\n` +
+        `**Bond order ${pyFormatG(boO)}**:  (${bO} bonding $-$ ${aO} antibonding) / 2\n` +
           `${unpaired} unpaired electrons in $\\pi^*_{2p}$: paramagnetic\n` +
           "bond length 121 pm, 498 kJ/mol",
         { size: 13 },

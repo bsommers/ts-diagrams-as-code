@@ -7,9 +7,8 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { pySin } from "../../src/py/math.js";
-import { pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
 import { WHITE, WIRE, circle, ground, resistor, seg } from "./_symbols.js";
 import type { Pt } from "./_symbols.js";
@@ -26,7 +25,7 @@ function opamp(x: number, y: number): string {
 }
 
 function kohm(r: number): string {
-  return `${pyG(r / 1e3)}\\,\\mathrm{k}\\Omega`;
+  return `${pyFormatG(r / 1e3)}\\,\\mathrm{k}\\Omega`;
 }
 
 export function diagram(): Diagram {
@@ -89,27 +88,27 @@ export function diagram(): Diagram {
     text("**Inverting**", 200, 30, "center", 15);
     text("**Non-inverting**", 640, 30, "center", 15);
     text(
-      `$A_v = v_{out} / v_{in} = -R_f / R_{in} = -${kohm(RF)} / ${kohm(RIN)} = ${pyG(INV_GAIN)}$\n` +
-        `input resistance $R_{in} = ${pyG(RIN / 1e3)}\\,\\mathrm{k}\\Omega$ (virtual ground at $v_-$)\n` +
-        `$0.2\\,\\mathrm{V}$ peak in gives $v_{out} = ${pyG(VIN_PK * INV_GAIN)}$ V peak, inverted`,
+      `$A_v = v_{out} / v_{in} = -R_f / R_{in} = -${kohm(RF)} / ${kohm(RIN)} = ${pyFormatG(INV_GAIN)}$\n` +
+        `input resistance $R_{in} = ${pyFormatG(RIN / 1e3)}\\,\\mathrm{k}\\Omega$ (virtual ground at $v_-$)\n` +
+        `$0.2\\,\\mathrm{V}$ peak in gives $v_{out} = ${pyFormatG(VIN_PK * INV_GAIN)}$ V peak, inverted`,
       60, 372, "top_left", 13,
     );
     text(
-      `$A_v = 1 + R_f / R_g = 1 + ${kohm(RF)} / ${kohm(RIN)} = ${pyG(NON_GAIN)}$\n` +
+      `$A_v = 1 + R_f / R_g = 1 + ${kohm(RF)} / ${kohm(RIN)} = ${pyFormatG(NON_GAIN)}$\n` +
         `input resistance is the op-amp's own (very high)\n` +
         `$0.2\\,\\mathrm{V}$ peak in gives $v_{out} = ${pyFormatFixed(VIN_PK * NON_GAIN, 1)}$ V peak, in phase`,
       500, 372, "top_left", 13,
     );
     text(
-      `Both stages have noise gain $1 + R_f / R_{in} = ${pyG(1 + RF / RIN)}$, so with $\\mathrm{GBW} = 1$ MHz ` +
-        `the bandwidth is $\\approx \\mathrm{GBW} / ${pyG(1 + RF / RIN)} = ${pyFormatFixed(bw / 1e3, 0)}$ kHz.`,
+      `Both stages have noise gain $1 + R_f / R_{in} = ${pyFormatG(1 + RF / RIN)}$, so with $\\mathrm{GBW} = 1$ MHz ` +
+        `the bandwidth is $\\approx \\mathrm{GBW} / ${pyFormatG(1 + RF / RIN)} = ${pyFormatFixed(bw / 1e3, 0)}$ kHz.`,
       60, 452, "top_left", 13, undefined, { font: "serif", italic: true },
     );
 
     const p = new Plot(diag, { x: [0, 2e-3], y: [-2.5, 2.5], origin: [100, 712], size: [520, 190] });
     p.grid({ xstep: 0.5e-3, ystep: 1 });
     const tickLabels = new Map<number, string>();
-    for (let k = 0; k < 5; k++) tickLabels.set(k * 0.5e-3, pyG(k * 0.5));
+    for (let k = 0; k < 5; k++) tickLabels.set(k * 0.5e-3, pyFormatG(k * 0.5));
     p.axes({ xlabel: "$t$ (ms)", ylabel: "$v$ (V)", xstep: 0.5e-3, ystep: 1, size: 11, throughZero: false, xtickLabels: tickLabels });
     p.hline(0, { stroke: "#8A8F9C", dash: "" });
     for (const [gain, colour] of [[1.0, BLUE], [INV_GAIN, RED], [NON_GAIN, GREEN]] as [number, string][]) {
@@ -118,8 +117,8 @@ export function diagram(): Diagram {
     p.legend(
       [
         ["$v_{in}$ (0.2 V peak, 1 kHz)", BLUE, ""],
-        [`inverting, $v_{out}$ (${pyG(INV_GAIN)}\u00d7)`, RED, ""],
-        [`non-inverting, $v_{out}$ (${pyG(NON_GAIN)}\u00d7)`, GREEN, ""],
+        [`inverting, $v_{out}$ (${pyFormatG(INV_GAIN)}\u00d7)`, RED, ""],
+        [`non-inverting, $v_{out}$ (${pyFormatG(NON_GAIN)}\u00d7)`, GREEN, ""],
       ],
       [680, 612],
     );

@@ -2,7 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
 import type { Pt } from "../../src/draft.js";
-import { pyRepr as r } from "../../src/py/format.js";
+import { pyRepr as r, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
 
@@ -13,8 +13,6 @@ const INK = "#1F2F57";
 const FILL = "#DCE6F2";
 const PROJ = new Style({ fill: "none", stroke: "#8A93A6", strokeWidth: 0.6, dash: "2,3" });
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 export function diagram(): Diagram {
   const hz = (T_ + D) / 2.0; // hole centre depth from the back face
@@ -77,12 +75,12 @@ export function diagram(): Diagram {
       diag.path(`M ${r(front(W, y)[0] + 4)} ${r(front(W, y)[1])} L ${r(right(D, y)[0] - 4)} ${r(right(D, y)[1])}`, { style: PROJ });
     }
     // Dimensions (generously offset).
-    k.dimension(front(0, 0), front(W, 0), `$${g(W)}$`, { offset: 30, side: 1 });
-    k.dimension(front(0, 0), front(0, H), `$${g(H)}$`, { offset: 34, side: -1 });
-    k.dimension(top(W, D), top(W, 0), `$${g(D)}$`, { offset: 30, side: 1 });
-    k.dimension(right(D, 0), right(0, 0), `$${g(D)}$`, { offset: 30, side: 1 });
-    k.dimension(right(0, H), right(0, 0), `$${g(H)}$`, { offset: 34, side: -1 });
-    k.dimension(right(T_, H), right(0, H), `$${g(T_)}$`, { offset: 22, side: -1 });
+    k.dimension(front(0, 0), front(W, 0), `$${pyFormatG(W)}$`, { offset: 30, side: 1 });
+    k.dimension(front(0, 0), front(0, H), `$${pyFormatG(H)}$`, { offset: 34, side: -1 });
+    k.dimension(top(W, D), top(W, 0), `$${pyFormatG(D)}$`, { offset: 30, side: 1 });
+    k.dimension(right(D, 0), right(0, 0), `$${pyFormatG(D)}$`, { offset: 30, side: 1 });
+    k.dimension(right(0, H), right(0, 0), `$${pyFormatG(H)}$`, { offset: 34, side: -1 });
+    k.dimension(right(T_, H), right(0, H), `$${pyFormatG(T_)}$`, { offset: 22, side: -1 });
     // View titles.
     diag.text("FRONT", { size: 12 }).at(front(W / 2, 0)[0], fy + 62, "center");
     diag.text("TOP", { size: 12 }).at(top(W / 2, 0)[0], ty + 20 + 2 * 0, "center");
@@ -100,7 +98,7 @@ export function diagram(): Diagram {
     });
     diag.text("THIRD-ANGLE", { size: 10 }).at(sx + 45, sy + 60, "center");
     diag
-      .text(`All dimensions in mm. Wall $t = ${g(T_)}$, two $\\emptyset${g(DH)}$ through holes at $x = ${g(HOLE_X[0]!)}$ and $${g(HOLE_X[1]!)}$.`, { size: 12 })
+      .text(`All dimensions in mm. Wall $t = ${pyFormatG(T_)}$, two $\\emptyset${pyFormatG(DH)}$ through holes at $x = ${pyFormatG(HOLE_X[0]!)}$ and $${pyFormatG(HOLE_X[1]!)}$.`, { size: 12 })
       .at(fx, fy + 100, "left_center");
     diag.caption(
       "**Figure 1:** Third-angle orthographic projection of an L-bracket; the top view sits above the front view and the right view to its right",

@@ -7,10 +7,9 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyMax, pySum } from "../../src/py/format.js";
+import { pyMax, pySum, pyFormatG } from "../../src/py/format.js";
 import { pyPow, pySin } from "../../src/py/math.js";
 import { runIfMain } from "../_run.js";
-import { fmtG } from "./_fmt.js";
 
 const DEGREES = [1, 3, 5, 7, 9];
 const COLOURS = ["#C0392B", "#D9822B", "#2E8B57", "#2F7FB5", "#6B4BA1"];
@@ -57,7 +56,7 @@ export function diagram(): Diagram {
     DEGREES.forEach((n, i) => {
       const colour = COLOURS[i]!;
       diag.text(`$T_{${n}}(x)$`, { size: 13, color: colour }).at(660, y, "left_center");
-      diag.text(fmtG(maxError(n), 3), { size: 12, color: colour }).at(790, y, "left_center");
+      diag.text(pyFormatG(maxError(n), 3), { size: 12, color: colour }).at(790, y, "left_center");
       y += 28;
     });
     diag.caption(

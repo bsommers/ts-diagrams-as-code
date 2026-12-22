@@ -11,7 +11,7 @@
  * computed from these numbers.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr, pyRound } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyRound, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyLog, pyPow, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -26,19 +26,6 @@ const SIGNAL = { width: 1.2, color: BLUE, style: "dashed" };
 
 type Pt = [number, number];
 
-/** Python `format(x, "g")`: six significant digits, trailing zeros dropped. */
-function fmtG(x: number): string {
-  if (x === 0) return Object.is(x, -0) ? "-0" : "0";
-  const exp = Number(x.toExponential(5).split("e")[1]);
-  if (exp < -4 || exp >= 6) {
-    const [m, e] = x.toExponential(5).split("e") as [string, string];
-    const mant = m.includes(".") ? m.replace(/0+$/, "").replace(/\.$/, "") : m;
-    const en = Number(e);
-    return `${mant}e${en < 0 ? "-" : "+"}${String(Math.abs(en)).padStart(2, "0")}`;
-  }
-  const s = x.toFixed(Math.max(0, 5 - exp));
-  return s.includes(".") ? s.replace(/0+$/, "").replace(/\.$/, "") : s;
-}
 
 function _arc(cx: number, cy: number, rx: number, ry: number, a0: number, a1: number, n = 24): Pt[] {
   const out: Pt[] = [];
@@ -193,9 +180,9 @@ export function diagram(): Diagram {
     note(d, 440, yr + 34, "unreacted n-butane", { anchor: "top_center" });
     // Block balances.
     const checks: [number, string][] = [
-      [200, `in ${fmtG(tot[1]!)} + ${fmtG(tot[5]!)} = out ${fmtG(tot[2]!)}`],
-      [440, `in ${fmtG(tot[2]!)} = out ${fmtG(tot[3]!)}`],
-      [680, `in ${fmtG(tot[3]!)} = out ${fmtG(tot[4]!)} + ${fmtG(tot[5]!)}`],
+      [200, `in ${pyFormatG(tot[1]!)} + ${pyFormatG(tot[5]!)} = out ${pyFormatG(tot[2]!)}`],
+      [440, `in ${pyFormatG(tot[2]!)} = out ${pyFormatG(tot[3]!)}`],
+      [680, `in ${pyFormatG(tot[3]!)} = out ${pyFormatG(tot[4]!)} + ${pyFormatG(tot[5]!)}`],
     ];
     for (const [x, text] of checks) note(d, x, y - 52, text + " kmol/h", { anchor: "bottom_center", size: 11 });
     // Stream table.
@@ -217,8 +204,8 @@ export function diagram(): Diagram {
       style: new Style({ fill: "none", stroke: INK, strokeWidth: 0.8 }), z: 1,
     });
     d.text(
-      `Overall: in ${fmtG(tot[1]!)} kmol/h = out ${fmtG(tot[4]!)} kmol/h (${commaFixed0(tot[1]! * MW)} kg/h). ` +
-        `Recycle ratio R/F = ${fmtG(tot[5]! / tot[1]!)}; reactor feed = F/X = ${fmtG(tot[2]!)} kmol/h. ` +
+      `Overall: in ${pyFormatG(tot[1]!)} kmol/h = out ${pyFormatG(tot[4]!)} kmol/h (${commaFixed0(tot[1]! * MW)} kg/h). ` +
+        `Recycle ratio R/F = ${pyFormatG(tot[5]! / tot[1]!)}; reactor feed = F/X = ${pyFormatG(tot[2]!)} kmol/h. ` +
         `M = ${pyRepr(MW)} kg/kmol.`,
       { size: 12, italic: true },
     ).at(70, ty + 30 + 24 * 5 + 14, "top_left");

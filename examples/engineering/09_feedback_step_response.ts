@@ -1,7 +1,7 @@
 /** A unity-feedback loop and its underdamped closed-loop step response with overshoot and settling time. */
 import { Diagram } from "../../src/diagram.js";
 import { pyFormatFixed } from "../../src/py/format.js";
-import { pyCos, pyExp, pyPow, pySin } from "../../src/py/math.js";
+import { pyCos, pyExp, pyPow, pySin, pyAcos } from "../../src/py/math.js";
 import { Plot } from "../../src/plot.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -12,7 +12,7 @@ const [BLUE, GREEN, INK] = ["#1F2F57", "#2E6B3F", "#111111"];
 
 function step(t: number): number {
   const wd = WN * Math.sqrt(1 - pyPow(ZETA, 2));
-  return 1 - (pyExp(-ZETA * WN * t) / Math.sqrt(1 - pyPow(ZETA, 2))) * pySin(wd * t + Math.acos(ZETA));
+  return 1 - (pyExp(-ZETA * WN * t) / Math.sqrt(1 - pyPow(ZETA, 2))) * pySin(wd * t + pyAcos(ZETA));
 }
 
 function box(diag: Diagram, x: number, y: number, w: number, h: number, text: string | [string, string], fill = "#DCE6F2"): void {

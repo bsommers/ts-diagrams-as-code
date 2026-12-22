@@ -6,11 +6,10 @@
  * leaving it bends away, so the second case can be totally reflected past the critical angle.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed } from "../../src/py/format.js";
-import { pyCos, pyDegrees, pyRadians, pySin } from "../../src/py/math.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
+import { pyCos, pyDegrees, pyRadians, pySin, pyAsin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
-import { pyG } from "./_fmt.js";
 
 type Pt = [number, number];
 
@@ -24,7 +23,7 @@ const f2 = (x: number): string => pyFormatFixed(x, 2);
 /** The refraction angle in radians, or null past the critical angle. */
 function snell(n1: number, n2: number, theta1: number): number | null {
   const s = (n1 * pySin(theta1)) / n2;
-  return Math.abs(s) <= 1 ? Math.asin(s) : null;
+  return Math.abs(s) <= 1 ? pyAsin(s) : null;
 }
 
 function panel(diag: Diagram, cx: number, cy: number, n1: number, n2: number, theta1Deg: number, names: [string, string], tag: string): void {
@@ -78,14 +77,14 @@ function panel(diag: Diagram, cx: number, cy: number, n1: number, n2: number, th
   diag
     .text(
       `$n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$\n` +
-        `$${f2(n1)} \\sin ${pyG(theta1Deg)}^\\circ = ${f2(n2)} \\sin ${pyFormatFixed(pyDegrees(th2), 1)}^\\circ$`,
+        `$${f2(n1)} \\sin ${pyFormatG(theta1Deg)}^\\circ = ${f2(n2)} \\sin ${pyFormatFixed(pyDegrees(th2), 1)}^\\circ$`,
       { size: 13, align: "center" },
     )
     .at(cx, cy + DEPTH + 16, "top_center");
 }
 
 export function diagram(): Diagram {
-  const crit = pyDegrees(Math.asin(N_AIR / N_GLASS));
+  const crit = pyDegrees(pyAsin(N_AIR / N_GLASS));
   return Diagram.run("Refraction at an interface", { theme: "paper" }, (diag) => {
     panel(diag, 250, 250, N_AIR, N_GLASS, 50.0, ["air", "glass"], "**(a)** air to glass: bends towards the normal");
     panel(diag, 250 + 2 * HALF + 70, 250, N_GLASS, N_AIR, 35.0, ["glass", "air"], "**(b)** glass to air: bends away from the normal");

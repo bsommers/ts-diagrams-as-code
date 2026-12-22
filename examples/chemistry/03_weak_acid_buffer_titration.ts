@@ -1,6 +1,6 @@
 /** Weak acid titration with buffer region (chemistry domain). */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed as ff } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyFormatG } from "../../src/py/format.js";
 import { pyLog10, pyPow } from "../../src/py/math.js";
 import { Plot } from "../../src/plot.js";
 import { runIfMain } from "../_run.js";
@@ -11,8 +11,6 @@ const PKA = -pyLog10(KA);
 const KW = 1.0e-14;
 const [BLUE, GREEN, GREY] = ["#1F2F57", "#2E6B3F", "#888888"];
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 function ph(vb: number): number {
   const vt = VA + vb;
@@ -58,8 +56,8 @@ export function diagram(): Diagram {
     p.vline(vHalf, { stroke: GREY, width: 0.9 });
     p.vline(vEq, { stroke: GREY, width: 0.9 });
     p.dot(vHalf, PKA, { radius: 4.5 });
-    p.label(vHalf + 0.5, 9.0, `**half equivalence**\n$V = ${g(vHalf)}$ mL\npH = $\\mathrm{p}K_a$ = ${ff(PKA, 2)}`, { size: 12, anchor: "top_left" });
-    p.dot(vEq, ph(vEq), { radius: 4.5, label: `equivalence point\n$V = ${g(vEq)}$ mL, pH ${ff(ph(vEq), 2)}`, size: 12, dx: 10, dy: 18, anchor: "top_left" });
+    p.label(vHalf + 0.5, 9.0, `**half equivalence**\n$V = ${pyFormatG(vHalf)}$ mL\npH = $\\mathrm{p}K_a$ = ${ff(PKA, 2)}`, { size: 12, anchor: "top_left" });
+    p.dot(vEq, ph(vEq), { radius: 4.5, label: `equivalence point\n$V = ${pyFormatG(vEq)}$ mL, pH ${ff(ph(vEq), 2)}`, size: 12, dx: 10, dy: 18, anchor: "top_left" });
     p.dot(0, ph(0), { radius: 3.5 });
 
     const x0 = 700;
@@ -67,7 +65,7 @@ export function diagram(): Diagram {
       .text(
         "**Why the shape**\n" +
           `Start: $[\\ce{H+}] \\approx \\sqrt{K_a C_a}$,\npH ${ff(ph(0), 2)} (weak acid, not pH 1)\n` +
-          `Buffer: $V = ${g(vbLo)}$ to $${g(vbHi)}$ mL,\n` +
+          `Buffer: $V = ${pyFormatG(vbLo)}$ to $${pyFormatG(vbHi)}$ mL,\n` +
           `pH ${ff(ph(vbLo), 2)} to ${ff(ph(vbHi), 2)}\n` +
           "Equivalence: only $\\ce{A-}$ left, with\n" +
           `$K_b = K_w / K_a = ${ff((KW / KA) * 1e10, 2)} \\times 10^{-10}$,\npH ${ff(ph(vEq), 2)}`,

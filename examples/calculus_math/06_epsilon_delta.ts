@@ -7,10 +7,9 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
-import { fmtG } from "./_fmt.js";
 
 const [A, EPS] = [1.0, 0.6];
 const [ORANGE, BLUE] = ["#8A5A00", "#2F5799"];
@@ -51,7 +50,7 @@ export function diagram(): Diagram {
 
     diag.text("**Computed**", { size: 13 }).at(560, 130, "left_center");
     diag.text("$f(x) = x^2$,  $a = 1$,  $L = 1$", { size: 13 }).at(560, 160, "left_center");
-    diag.text(`$\\varepsilon = ${fmtG(EPS)}$`, { size: 13, color: ORANGE }).at(560, 196, "left_center");
+    diag.text(`$\\varepsilon = ${pyFormatG(EPS)}$`, { size: 13, color: ORANGE }).at(560, 196, "left_center");
     diag.text(`left reach $= ${pyFormatFixed(left, 4)}$`, { size: 13, color: BLUE }).at(560, 226, "left_center");
     diag.text(`right reach $= ${pyFormatFixed(right, 4)}$`, { size: 13, color: BLUE }).at(560, 252, "left_center");
     diag.text(`$\\delta = \\min = ${pyFormatFixed(delta, 4)}$`, { size: 14, color: BLUE }).at(560, 290, "left_center");

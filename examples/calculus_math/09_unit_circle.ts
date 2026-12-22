@@ -7,10 +7,9 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyDegrees, pyRadians, pySin, pyTan } from "../../src/py/math.js";
 import { runIfMain } from "../_run.js";
-import { fmtG } from "./_fmt.js";
 
 const THETA = pyRadians(40);
 const [BLUE, RED, GREEN, ORANGE] = ["#1F2F57", "#C0392B", "#2E8B57", "#8A5A00"];
@@ -41,7 +40,7 @@ export function diagram(): Diagram {
     p.label(0, -1, "$-1$", { size: 12, anchor: "top_left", dx: 6, dy: 2 });
 
     diag.text("**Computed**", { size: 13 }).at(520, 120, "left_center");
-    diag.text(`$\\theta = ${fmtG(pyDegrees(THETA))}^\\circ = ${pyFormatFixed(THETA, 4)}$ rad`, { size: 13 }).at(520, 152, "left_center");
+    diag.text(`$\\theta = ${pyFormatG(pyDegrees(THETA))}^\\circ = ${pyFormatFixed(THETA, 4)}$ rad`, { size: 13 }).at(520, 152, "left_center");
     diag.text(`$\\cos\\theta = ${pyFormatFixed(c, 4)}$`, { size: 13, color: GREEN }).at(520, 186, "left_center");
     diag.text(`$\\sin\\theta = ${pyFormatFixed(s, 4)}$`, { size: 13, color: RED }).at(520, 212, "left_center");
     diag.text(`$\\tan\\theta = ${pyFormatFixed(t, 4)}$`, { size: 13, color: ORANGE }).at(520, 238, "left_center");

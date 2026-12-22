@@ -4,6 +4,7 @@ import type { Shape } from "../../src/elements.js";
 import { pyLog10 } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
+import { pyFormatThousandsInt } from "../../src/py/format.js";
 
 const INK = "#1F2F57";
 const LEVELS: [string, string, number, number][] = [
@@ -65,7 +66,7 @@ export function diagram(): Diagram {
     for (const [name, fill, energy, y] of LEVELS) {
       const w = PW * pyLog10(energy);
       diag
-        .shape(`**${name}**\n${energy.toLocaleString("en-US")} kJ`, { width: w, height: 84, style: new Style({ fill, stroke: INK, strokeWidth: 1.6 }), fitLabel: false })
+        .shape(`**${name}**\n${pyFormatThousandsInt(energy)} kJ`, { width: w, height: 84, style: new Style({ fill, stroke: INK, strokeWidth: 1.6 }), fitLabel: false })
         .at(PX, y, "center");
     }
     // The 10% transfer between tiers.

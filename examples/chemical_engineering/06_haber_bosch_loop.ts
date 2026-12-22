@@ -11,7 +11,7 @@
  * neglected.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr, pyRound } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyRound, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyLog, pyPow, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -26,19 +26,6 @@ const SIGNAL = { width: 1.2, color: BLUE, style: "dashed" };
 
 type Pt = [number, number];
 
-/** Python `format(x, "g")`: six significant digits, trailing zeros dropped. */
-function fmtG(x: number): string {
-  if (x === 0) return Object.is(x, -0) ? "-0" : "0";
-  const exp = Number(x.toExponential(5).split("e")[1]);
-  if (exp < -4 || exp >= 6) {
-    const [m, e] = x.toExponential(5).split("e") as [string, string];
-    const mant = m.includes(".") ? m.replace(/0+$/, "").replace(/\.$/, "") : m;
-    const en = Number(e);
-    return `${mant}e${en < 0 ? "-" : "+"}${String(Math.abs(en)).padStart(2, "0")}`;
-  }
-  const s = x.toFixed(Math.max(0, 5 - exp));
-  return s.includes(".") ? s.replace(/0+$/, "").replace(/\.$/, "") : s;
-}
 
 function _arc(cx: number, cy: number, rx: number, ry: number, a0: number, a1: number, n = 24): Pt[] {
   const out: Pt[] = [];
@@ -168,7 +155,7 @@ export function diagram(): Diagram {
   return Diagram.run("Haber-Bosch Ammonia Loop with Recycle and Purge", { theme: "paper" }, (d) => {
     // Make-up gas, compressor C-401, mixing point, preheater E-401.
     stream(d, [[30, yf], [92, yf]]);
-    note(d, 30, yf - 30, `**Make-up gas**\n${fmtG(N2_MAKE)} N$_2$ + ${fmtG(H2_MAKE)} H$_2$ + ${fmtG(AR_MAKE)} Ar kmol/h`, { anchor: "bottom_left", size: 11 });
+    note(d, 30, yf - 30, `**Make-up gas**\n${pyFormatG(N2_MAKE)} N$_2$ + ${pyFormatG(H2_MAKE)} H$_2$ + ${pyFormatG(AR_MAKE)} Ar kmol/h`, { anchor: "bottom_left", size: 11 });
 
     compressor(d, 110, yf);
     tag(d, 110, yf + 30, "C-401", "make-up\ncompressor");
@@ -216,10 +203,10 @@ export function diagram(): Diagram {
     note(
       d, 30, 350,
       "**Loop basis**\n" +
-        `Argon ${pct(Y_AR)} in loop gas sets purge = ${fmtG(AR_MAKE)}/${fmtG(Y_AR)} = ${pyFormatFixed(purge, 0)} kmol/h\n` +
+        `Argon ${pct(Y_AR)} in loop gas sets purge = ${pyFormatG(AR_MAKE)}/${pyFormatG(Y_AR)} = ${pyFormatFixed(purge, 0)} kmol/h\n` +
         `N$_2$ converted per pass ${pct(CONV)}; N$_2$ reacted = ${pyFormatFixed(N2_MAKE - (purge * (1 - Y_AR)) / 4, 1)} kmol/h\n` +
         `NH$_3$ = 2 x N$_2$ reacted = ${pyFormatFixed(nh3, 1)} kmol/h\n` +
-        `Reactor feed ${pyFormatFixed(feed, 0)} = make-up ${fmtG(N2_MAKE + H2_MAKE + AR_MAKE)} + recycle ${pyFormatFixed(recycle, 0)}`,
+        `Reactor feed ${pyFormatFixed(feed, 0)} = make-up ${pyFormatG(N2_MAKE + H2_MAKE + AR_MAKE)} + recycle ${pyFormatFixed(recycle, 0)}`,
       { anchor: "top_left", lineHeight: 1.5, size: 12 },
     );
     d.caption("**Figure 6:** Ammonia synthesis loop: make-up compression, converter, condensation, recycle and argon purge", { smallCaps: true });

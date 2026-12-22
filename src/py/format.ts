@@ -120,6 +120,96 @@ export function pyFormatFixed(x: number, digits: number): string {
   return roundDecimalText(x, digits);
 }
 
+const dv = new DataView(new ArrayBuffer(8));
+
+/** The exact decimal digits of a finite `x > 0`: `x = 0.d1d2d3... * 10**(exp + 1)`, `digits[0] != "0"`. */
+function exactDigits(x: number): { digits: string; exp: number } {
+  dv.setFloat64(0, x);
+  const hi = dv.getUint32(0);
+  const lo = dv.getUint32(4);
+  const biased = (hi >>> 20) & 0x7ff;
+  const frac = (BigInt(hi & 0xfffff) << 32n) | BigInt(lo);
+  const m = biased === 0 ? frac : frac | (1n << 52n);
+  const e = biased === 0 ? -1074 : biased - 1075;
+  if (e >= 0) {
+    const s = (m << BigInt(e)).toString();
+    return { digits: s, exp: s.length - 1 };
+  }
+  const k = -e;
+  const s = (m * 5n ** BigInt(k)).toString();
+  return { digits: s, exp: s.length - 1 - k };
+}
+
+/**
+ * Python `format(x, f".{precision}g")` for a float `x` (and `f"{x:g}"` with the default of six
+ * significant digits): exact decimal value rounded half to even, trailing zeros dropped,
+ * exponent form below 1e-4 and from 10**precision. A precision of 0 means 1, as in Python.
+ */
+export function pyFormatG(x: number, precision = 6): string {
+  if (Number.isNaN(x)) return "nan";
+  if (x === Infinity) return "inf";
+  if (x === -Infinity) return "-inf";
+  const prec = precision === 0 ? 1 : precision;
+  if (x === 0) return Object.is(x, -0) ? "-0" : "0";
+  const sign = x < 0 ? "-" : "";
+  let { digits, exp } = exactDigits(Math.abs(x));
+  if (digits.length > prec) {
+    const keep = digits.slice(0, prec);
+    const rest = digits.slice(prec);
+    digits = roundsUp(keep, rest) ? incrementDigits(keep) : keep;
+    if (digits.length > prec) {
+      digits = digits.slice(0, prec);
+      exp += 1;
+    }
+  }
+  digits = digits.replace(/0+$/, "") || "0";
+  if (exp < -4 || exp >= prec) {
+    const frac = digits.slice(1);
+    const ae = Math.abs(exp);
+    return sign + digits[0] + (frac ? "." + frac : "") + "e" + (exp < 0 ? "-" : "+") + (ae < 10 ? "0" : "") + ae;
+  }
+  if (exp >= 0) {
+    const ip = digits.slice(0, exp + 1).padEnd(exp + 1, "0");
+    const fp = digits.slice(exp + 1);
+    return sign + ip + (fp ? "." + fp : "");
+  }
+  return sign + "0." + "0".repeat(-exp - 1) + digits;
+}
+
+/** Python `f"{x:+.{precision}g}"`: a sign is always written. */
+export function pyFormatGSigned(x: number, precision = 6): string {
+  const s = pyFormatG(x, precision);
+  return s.startsWith("-") ? s : "+" + s;
+}
+
+/** Python `f"{x:+.{digits}f}"`: a sign is always written. */
+export function pyFormatFixedSigned(x: number, digits: number): string {
+  const s = pyFormatFixed(x, digits);
+  return s.startsWith("-") ? s : "+" + s;
+}
+
+/** Insert thousands separators into the integer part of a formatted decimal. */
+function groupThousands(s: string): string {
+  const neg = s.startsWith("-");
+  const body = neg ? s.slice(1) : s;
+  const dot = body.indexOf(".");
+  const int = dot < 0 ? body : body.slice(0, dot);
+  if (!/^\d+$/.test(int)) return s;
+  const grouped = int.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  return (neg ? "-" : "") + grouped + (dot < 0 ? "" : body.slice(dot));
+}
+
+/** Python `f"{x:,.{digits}f}"` for a float `x`. */
+export function pyFormatThousands(x: number, digits: number): string {
+  return groupThousands(pyFormatFixed(x, digits));
+}
+
+/** Python `f"{n:,}"` for an int (pass a `bigint` beyond 2**53). */
+export function pyFormatThousandsInt(n: number | bigint): string {
+  if (typeof n === "number" && !Number.isInteger(n)) throw new TypeError(`pyFormatThousandsInt: ${n} is not an integer`);
+  return groupThousands(BigInt(n).toString());
+}
+
 /** Python `repr(x)` (equivalently `str(x)`) for a float `x`. */
 export function pyRepr(x: number): string {
   if (Number.isNaN(x)) return "nan";

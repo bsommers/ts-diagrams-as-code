@@ -63,9 +63,38 @@ def export(ctx) -> dict:
         '<polyline points="0.001,0.0049 100.9999,200.0051"/>',
     ]
     precision = [{"in": m, "places": p, "out": fix_precision(m, p)} for m in markup for p in (0, 1, 2, 3)]
+    # format(x, "g") / "+g" / ",.nf" / "{n:,}" (py/format.ts: pyFormatG, pyFormatGSigned, pyFormatThousands, ...)
+    grnd = random.Random(20261222)
+    gx = list(floats[:40]) + [float("inf"), float("-inf"), float("nan"), 0.5, 1e5, 123456.0, 1234567.0, 999999.5,
+                              9999995.0, 0.00001, 0.0001, 0.000099999949, 0.0000999999501, 1e100, 1.5e-100,
+                              2.5, 0.25, 0.375, 1e22, 12345.65, 1e-320, 2.2250738585072014e-308]
+    for _ in range(300):
+        gx.append(grnd.uniform(-1, 1) * 10 ** grnd.randint(-12, 22))
+    for k in range(0, 400):
+        gx.append(k / 16.0)            # exact ties at several precisions
+        gx.append(k * 125.0 / 1000.0)
+    gcases = []
+    for x in gx:
+        c = {"x": x if math.isfinite(x) else repr(x), "g": {}, "gs": {}}  # non-finite as "inf"/"-inf"/"nan"
+        for p in range(1, 18):
+            c["g"][str(p)] = f"{x:.{p}g}"
+            c["gs"][str(p)] = f"{x:+.{p}g}"
+        c["g_default"] = f"{x:g}"
+        c["gs_default"] = f"{x:+g}"
+        c["g0"] = f"{x:.0g}"
+        if True:
+            c["fixed_signed2"] = f"{x:+.2f}"
+            c["fixed_signed0"] = f"{x:+.0f}"
+            c["thousands"] = {str(d): f"{x:,.{d}f}" for d in (0, 1, 2, 3, 6)}
+        gcases.append(c)
+    ints = [0, 1, -1, 12, 999, 1000, -1000, 1234, 12345, 123456, 1234567, -1234567, 2 ** 30, 2 ** 53, 2 ** 63,
+            -(2 ** 64), 10 ** 21, 10 ** 30 + 7]
+    ints += [grnd.randint(-10 ** 12, 10 ** 12) for _ in range(40)]
+    int_cases = [{"n": str(n), "thousands": f"{n:,}"} for n in ints]
     ctx.write_json("units/py_format.json", {
         "python": sys.version.split()[0],
         "floats": cases, "sums": sums, "math": hyp, "divmod": divmod_cases,
         "fix_precision": precision,
+        "g_cases": gcases, "int_thousands": int_cases,
     })
     return {"floats": len(cases), "sums": len(sums), "math": len(hyp)}

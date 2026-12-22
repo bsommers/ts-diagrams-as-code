@@ -8,10 +8,9 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed, pyRepr } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyFormatG } from "../../src/py/format.js";
 import { pyPow } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
-import { pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
 import { INK, WHITE, WIRE, capacitor, circle, ground, resistor, seg } from "./_symbols.js";
 
@@ -98,15 +97,15 @@ export function diagram(): Diagram {
     }
     text("$v_{in}$", 30, gy - 14, "bottom_center", 15);
     text("$v_{out}$", dx_ + 170, gy - 90, "bottom_center", 15);
-    text(`$V_{DD} = ${pyG(VDD)}$ V`, 124, rail - 8, "bottom_left");
-    text(`$R_1 = ${pyG(R1 / 1e3)}\\,\\mathrm{k}\\Omega$`, 136, rail + 40, "right_center");
-    text(`$R_2 = ${pyG(R2 / 1e3)}\\,\\mathrm{k}\\Omega$`, 136, gy + 40, "right_center");
-    text(`$R_D = ${pyG(RD / 1e3)}\\,\\mathrm{k}\\Omega$`, dx_ - 14, rail + 35, "right_center");
-    text(`$R_S = ${pyG(RS / 1e3)}\\,\\mathrm{k}\\Omega$`, dx_ - 14, gy + 115, "right_center");
+    text(`$V_{DD} = ${pyFormatG(VDD)}$ V`, 124, rail - 8, "bottom_left");
+    text(`$R_1 = ${pyFormatG(R1 / 1e3)}\\,\\mathrm{k}\\Omega$`, 136, rail + 40, "right_center");
+    text(`$R_2 = ${pyFormatG(R2 / 1e3)}\\,\\mathrm{k}\\Omega$`, 136, gy + 40, "right_center");
+    text(`$R_D = ${pyFormatG(RD / 1e3)}\\,\\mathrm{k}\\Omega$`, dx_ - 14, rail + 35, "right_center");
+    text(`$R_S = ${pyFormatG(RS / 1e3)}\\,\\mathrm{k}\\Omega$`, dx_ - 14, gy + 115, "right_center");
     text("$C_S$", dx_ + 96, gy + 115, "left_center");
     text("$C_{in}$", 85, gy - 24, "bottom_center");
     text("$C_{out}$", dx_ + 85, gy - 100, "bottom_center");
-    text(`$R_L = ${pyG(RL / 1e3)}\\,\\mathrm{k}\\Omega$`, dx_ + 154, gy - 8, "left_center");
+    text(`$R_L = ${pyFormatG(RL / 1e3)}\\,\\mathrm{k}\\Omega$`, dx_ + 154, gy - 8, "left_center");
     text("$V_G$", 205, gy - 14, "bottom_center", 14, RED);
     text("$V_D$", dx_ + 12, gy - 90, "bottom_left", 14, RED);
     text("$V_S$", dx_ + 12, gy + 66, "bottom_left", 14, RED);
@@ -124,7 +123,7 @@ export function diagram(): Diagram {
       "**Small signal** ($C_S$ bypasses $R_S$)\n" +
         `$g_m = K V_{ov} = ${fx(gm * 1e3, 2)}$ mS\n` +
         `$A_v = -g_m (R_D \\parallel R_L) = -${fx(gm * 1e3, 2)}\\,\\mathrm{mS} \\times ${fx(rPar / 1e3, 2)}\\,\\mathrm{k}\\Omega = ${fx(av, 2)}$\n` +
-        `$R_{in} = R_1 \\parallel R_2 = ${fx(rIn / 1e3, 0)}\\,\\mathrm{k}\\Omega$,  $R_{out} = R_D = ${pyG(RD / 1e3)}\\,\\mathrm{k}\\Omega$`,
+        `$R_{in} = R_1 \\parallel R_2 = ${fx(rIn / 1e3, 0)}\\,\\mathrm{k}\\Omega$,  $R_{out} = R_D = ${pyFormatG(RD / 1e3)}\\,\\mathrm{k}\\Omega$`,
       600, 230, "top_left", 13,
     );
 
@@ -133,7 +132,7 @@ export function diagram(): Diagram {
     p.axes({ xlabel: "$V_{DS}$ (V)", ylabel: "$I_D$ (mA)", xstep: 2, ystep: 0.5, throughZero: false });
     for (const [v, colour] of [[2.5, GREY], [3.5, GREY], [vgs, BLUE]] as [number, string][]) {
       p.function((x) => drainCurrent(v, x) * 1e3, { stroke: colour, width: v === vgs ? 2.0 : 1.3, n: 240 });
-      p.label(VDD, drainCurrent(v, VDD) * 1e3, v === vgs ? `$V_{GS} = ${fx(v, 2)}$ V` : `${pyG(v)} V`, {
+      p.label(VDD, drainCurrent(v, VDD) * 1e3, v === vgs ? `$V_{GS} = ${fx(v, 2)}$ V` : `${pyFormatG(v)} V`, {
         size: 11, anchor: "left_center", dx: 6, color: v === vgs ? BLUE : "#555555",
       });
     }

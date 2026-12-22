@@ -6,8 +6,7 @@
  * ratio zeta = 1/(2Q).
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyCommaFixed, pyG } from "./_fmt.js";
-import { pyFormatFixed, pyRepr } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyFormatG, pyFormatThousands } from "../../src/py/format.js";
 import { pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -96,9 +95,9 @@ export function diagram(): Diagram {
     };
 
     text("$v_s(t)$", LEFT - rad - 10, midY, "right_center", 15);
-    text(`$R = ${pyG(R)}\\,\\Omega$`, (r0 + r1) / 2, TOP - 26, "bottom_center");
-    text(`$L = ${pyG(L * 1e3)}\\,\\mathrm{mH}$`, (l0 + l1) / 2, TOP - 26, "bottom_center");
-    text(`$C = ${pyG(C * 1e6)}\\,\\mu\\mathrm{F}$`, RIGHT + 40, midY, "left_center");
+    text(`$R = ${pyFormatG(R)}\\,\\Omega$`, (r0 + r1) / 2, TOP - 26, "bottom_center");
+    text(`$L = ${pyFormatG(L * 1e3)}\\,\\mathrm{mH}$`, (l0 + l1) / 2, TOP - 26, "bottom_center");
+    text(`$C = ${pyFormatG(C * 1e6)}\\,\\mu\\mathrm{F}$`, RIGHT + 40, midY, "left_center");
     // Voltage drops under each part, current arrow on the top wire.
     text("$v_R$", (r0 + r1) / 2, TOP + 24, "top_center", 14, "#9C2F2F");
     text("$v_L$", (l0 + l1) / 2, TOP + 24, "top_center", 14, "#9C2F2F");
@@ -116,9 +115,9 @@ export function diagram(): Diagram {
       LEFT - rad, BOTTOM + 36, "top_left", 13,
     );
     text(
-      `$\\omega_0 = (LC)^{-1/2} = ${pyCommaFixed(w0, 0)}$ rad/s  ($f_0 = ${pyCommaFixed(f0, 0)}$ Hz)\n` +
+      `$\\omega_0 = (LC)^{-1/2} = ${pyFormatThousands(w0, 0)}$ rad/s  ($f_0 = ${pyFormatThousands(f0, 0)}$ Hz)\n` +
         `$Q = \\omega_0 L / R = ${f2(q)}$,  $\\zeta = 1 / 2Q = ${f2(zeta)}$\n` +
-        `decay rate $R / 2L = ${pyCommaFixed(alpha, 0)}$ s$^{-1}$,  $\\omega_d = ${pyCommaFixed(wd, 0)}$ rad/s`,
+        `decay rate $R / 2L = ${pyFormatThousands(alpha, 0)}$ s$^{-1}$,  $\\omega_d = ${pyFormatThousands(wd, 0)}$ rad/s`,
       RIGHT + 40, TOP + 10, "top_left", 13,
     );
     diag.caption("**Figure 3:** A series RLC circuit driven by an AC source, with the quantities that set its resonance", { smallCaps: true });

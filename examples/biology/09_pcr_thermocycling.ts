@@ -4,6 +4,7 @@ import type { Shape } from "../../src/elements.js";
 import { Plot } from "../../src/plot.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
+import { pyFormatThousandsInt } from "../../src/py/format.js";
 
 type Pt = [number, number];
 const INK = "#1F2F57";
@@ -83,7 +84,7 @@ export function diagram(): Diagram {
     });
     diag.text("repeat 25-35 cycles", { size: 12 }).at((xs[0]! + xs[2]!) / 2 + 100, 56, "bottom_center");
     diag
-      .text(`Each cycle ideally doubles the target: $n$ cycles give $2^n$ copies ($2^{30} = ${copies.toLocaleString("en-US")}$)`, { size: 12, color: "#333333" })
+      .text(`Each cycle ideally doubles the target: $n$ cycles give $2^n$ copies ($2^{30} = ${pyFormatThousandsInt(copies)}$)`, { size: 12, color: "#333333" })
       .at(110, 300, "top_left");
 
     // ---------------------------------------------------------- temperature trace

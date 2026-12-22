@@ -2,7 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
 import type { Pt } from "../../src/draft.js";
-import { pyFormatFixed as ff, pyRepr as r } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyRepr as r, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyRadians, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -15,8 +15,6 @@ const INK = "#1F2F57";
 const FILL = new Style({ fill: "#DCE6F2", stroke: INK, strokeWidth: 2.0 });
 const TAU = 2 * Math.PI;
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 const X = (cx: number, x: number): number => cx + x * S;
 const Y = (y: number): number => BASE - y * S;
@@ -77,10 +75,10 @@ export function diagram(): Diagram {
       k.centerline([X(cx, (sg * PCD) / 2), Y(-4)], [X(cx, (sg * PCD) / 2), Y(FT + 4)]);
     }
     topView(diag, k, cx, 140.0, "A");
-    k.dimension([X(cx, -FD / 2), Y(0)], [X(cx, FD / 2), Y(0)], `$\\emptyset${g(FD)}$`, { offset: 22, side: 1 });
-    k.dimension([X(cx, BORE / 2), Y(HT)], [X(cx, -BORE / 2), Y(HT)], `$\\emptyset${g(BORE)}$`, { offset: 22, side: 1 });
+    k.dimension([X(cx, -FD / 2), Y(0)], [X(cx, FD / 2), Y(0)], `$\\emptyset${pyFormatG(FD)}$`, { offset: 22, side: 1 });
+    k.dimension([X(cx, BORE / 2), Y(HT)], [X(cx, -BORE / 2), Y(HT)], `$\\emptyset${pyFormatG(BORE)}$`, { offset: 22, side: 1 });
     k.dimension([X(cx, FD / 2), Y(HT)], [X(cx, FD / 2), Y(0)], "", { offset: 18, side: -1 });
-    diag.text(`$${g(HT)}$`, { size: 11 }).at(X(cx, FD / 2) + 18 + 12, (Y(0) + Y(HT)) / 2, "left_center");
+    diag.text(`$${pyFormatG(HT)}$`, { size: 11 }).at(X(cx, FD / 2) + 18 + 12, (Y(0) + Y(HT)) / 2, "left_center");
 
     // 2: half section: left cut, right exterior.
     cx = cxs[1]!;
@@ -91,7 +89,7 @@ export function diagram(): Diagram {
       style: new Style({ fill: "#EEF2F8", stroke: INK, strokeWidth: 2.0 }), z: -3,
     });
     topView(diag, k, cx, 140.0, "B");
-    k.dimension([X(cx, -FD / 2), Y(0)], [X(cx, 0), Y(0)], `$R${g(FD / 2)}$`, { offset: 22, side: 1 });
+    k.dimension([X(cx, -FD / 2), Y(0)], [X(cx, 0), Y(0)], `$R${pyFormatG(FD / 2)}$`, { offset: 22, side: 1 });
 
     // 3: broken-out section: exterior view with a local cut window at the right wall.
     cx = cxs[2]!;

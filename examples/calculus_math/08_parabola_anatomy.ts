@@ -7,10 +7,9 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG, pyFormatGSigned } from "../../src/py/format.js";
 import { pyHypot } from "../../src/py/math.js";
 import { runIfMain } from "../_run.js";
-import { fmtG, fmtGSigned } from "./_fmt.js";
 
 const [A, B, C] = [0.2, -0.4, -1.6];
 const PX = 3.4; // the abscissa of the sample point P
@@ -42,24 +41,24 @@ export function diagram(): Diagram {
     p.dot(r1, 0, { radius: 4.0 });
     p.dot(r2, 0, { radius: 4.0 });
     p.dot(PX, py, { radius: 4.0 });
-    p.label(h, k, `vertex $(${fmtG(h)}, ${fmtG(k)})$`, { size: 12, anchor: "top_left", dx: 10, dy: 8 });
-    p.label(focus[0], focus[1], `focus $(${fmtG(focus[0])}, ${fmtG(focus[1])})$`, { size: 12, color: GREEN, anchor: "top_left", dx: 8, dy: 7 });
-    p.label(r1, 0, `$(${fmtG(r1)}, 0)$`, { size: 12, anchor: "top_center", dx: -12, dy: 10 });
-    p.label(r2, 0, `$(${fmtG(r2)}, 0)$`, { size: 12, anchor: "top_center", dy: 10 });
+    p.label(h, k, `vertex $(${pyFormatG(h)}, ${pyFormatG(k)})$`, { size: 12, anchor: "top_left", dx: 10, dy: 8 });
+    p.label(focus[0], focus[1], `focus $(${pyFormatG(focus[0])}, ${pyFormatG(focus[1])})$`, { size: 12, color: GREEN, anchor: "top_left", dx: 8, dy: 7 });
+    p.label(r1, 0, `$(${pyFormatG(r1)}, 0)$`, { size: 12, anchor: "top_center", dx: -12, dy: 10 });
+    p.label(r2, 0, `$(${pyFormatG(r2)}, 0)$`, { size: 12, anchor: "top_center", dy: 10 });
     p.label(PX, py, "$P$", { size: 13, anchor: "top_left", dx: 8, dy: 6 });
-    p.label(-3, directrix, `directrix $y = ${fmtG(directrix)}$`, { size: 12, color: ORANGE, anchor: "bottom_left", dx: 8, dy: -5 });
+    p.label(-3, directrix, `directrix $y = ${pyFormatG(directrix)}$`, { size: 12, color: ORANGE, anchor: "bottom_left", dx: 8, dy: -5 });
     p.label(h, 4, "axis $x = 1$", { size: 12, color: "#566180", anchor: "left_center", dx: 8, dy: 14 });
 
     diag.text("**Computed**", { size: 13 }).at(590, 110, "left_center");
     const rows = [
-      `$y = ${fmtG(A)}x^2 ${fmtGSigned(B)}x ${fmtGSigned(C)}$`.replaceAll("-", "\u2212"),
-      `vertex $x = -b / 2a = ${fmtG(h)}$`,
-      `$y$ at vertex $= ${fmtG(k)}$`,
-      `$b^2 - 4ac = ${fmtG(disc)}$`,
-      `roots $x = ${fmtG(r1)}$ and $${fmtG(r2)}$`,
-      `$1 / 4a = ${fmtG(pdist)}$`,
-      `focus height $= ${fmtG(focus[1])}$`,
-      `directrix $y = ${fmtG(directrix)}$`,
+      `$y = ${pyFormatG(A)}x^2 ${pyFormatGSigned(B)}x ${pyFormatGSigned(C)}$`.replaceAll("-", "\u2212"),
+      `vertex $x = -b / 2a = ${pyFormatG(h)}$`,
+      `$y$ at vertex $= ${pyFormatG(k)}$`,
+      `$b^2 - 4ac = ${pyFormatG(disc)}$`,
+      `roots $x = ${pyFormatG(r1)}$ and $${pyFormatG(r2)}$`,
+      `$1 / 4a = ${pyFormatG(pdist)}$`,
+      `focus height $= ${pyFormatG(focus[1])}$`,
+      `directrix $y = ${pyFormatG(directrix)}$`,
     ];
     rows.forEach((row, i) => {
       diag.text(row, { size: 12 }).at(590, 140 + 26 * i, "left_center");

@@ -9,7 +9,7 @@
  * temperatures of each unit (counter-current), and areas from A = Q / (U LMTD).
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr, pyRound } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyRound, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyLog, pyPow, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -24,19 +24,6 @@ const SIGNAL = { width: 1.2, color: BLUE, style: "dashed" };
 
 type Pt = [number, number];
 
-/** Python `format(x, "g")`: six significant digits, trailing zeros dropped. */
-function fmtG(x: number): string {
-  if (x === 0) return Object.is(x, -0) ? "-0" : "0";
-  const exp = Number(x.toExponential(5).split("e")[1]);
-  if (exp < -4 || exp >= 6) {
-    const [m, e] = x.toExponential(5).split("e") as [string, string];
-    const mant = m.includes(".") ? m.replace(/0+$/, "").replace(/\.$/, "") : m;
-    const en = Number(e);
-    return `${mant}e${en < 0 ? "-" : "+"}${String(Math.abs(en)).padStart(2, "0")}`;
-  }
-  const s = x.toFixed(Math.max(0, 5 - exp));
-  return s.includes(".") ? s.replace(/0+$/, "").replace(/\.$/, "") : s;
-}
 
 function _arc(cx: number, cy: number, rx: number, ry: number, a0: number, a1: number, n = 24): Pt[] {
   const out: Pt[] = [];
@@ -176,28 +163,28 @@ export function diagram(): Diagram {
     stream(d, [[x2 + 22, yc], [800, yc]], true, { color: COLD });
     exchanger(d, x1, yc);
     exchanger(d, x2, yc);
-    note(d, 60, yc - 14, `Cold feed, ${fmtG(CP_C)} kW/K`, { anchor: "bottom_left", size: 12 });
-    note(d, 60, yc + 14, `${fmtG(TC_IN)} °C`, { anchor: "top_left" });
+    note(d, 60, yc - 14, `Cold feed, ${pyFormatG(CP_C)} kW/K`, { anchor: "bottom_left", size: 12 });
+    note(d, 60, yc + 14, `${pyFormatG(TC_IN)} °C`, { anchor: "top_left" });
     note(d, (x1 + x2) / 2, yc - 12, "110 °C", { anchor: "bottom_center" });
-    note(d, 806, yc, `${fmtG(TC_OUT)} °C to reactor`, { anchor: "left_center", size: 12 });
+    note(d, 806, yc, `${pyFormatG(TC_OUT)} °C to reactor`, { anchor: "left_center", size: 12 });
     // Hot effluent: shell side of E-301, then tube side of cooler E-303.
     stream(d, [[920, yh], [x1, yh], [x1, yc - 22]], true, { color: HOT });
-    note(d, 920, yh - 14, `Hot reactor effluent, ${fmtG(CP_H)} kW/K`, { anchor: "bottom_right", size: 12 });
-    note(d, 760, yh + 14, `${fmtG(TH_IN)} °C`, { anchor: "top_center" });
+    note(d, 920, yh - 14, `Hot reactor effluent, ${pyFormatG(CP_H)} kW/K`, { anchor: "bottom_right", size: 12 });
+    note(d, 760, yh + 14, `${pyFormatG(TH_IN)} °C`, { anchor: "top_center" });
     stream(d, [[x1, yc + 22], [x1, 498]], true, { color: HOT });
     note(d, x1 + 12, 462, `${pyFormatFixed(thMid, 0)} °C`, { anchor: "left_center" });
     exchanger(d, x1, 520, 22.0, true);
     stream(d, [[x1, 542], [x1, 620]], true, { color: HOT });
-    note(d, x1 + 12, 600, `${fmtG(TH_OUT)} °C to storage`, { anchor: "left_center", size: 12 });
+    note(d, x1 + 12, 600, `${pyFormatG(TH_OUT)} °C to storage`, { anchor: "left_center", size: 12 });
     // Cooling water on the shell side of E-303.
     stream(d, [[170, 520], [x1 - 22, 520]], true, { color: COLD });
     stream(d, [[x1 + 22, 520], [470, 520]], true, { color: COLD });
-    note(d, 170, 508, `cooling water in, ${fmtG(TW_IN)} °C`, { anchor: "bottom_left" });
-    note(d, 470, 508, `out, ${fmtG(TW_OUT)} °C`, { anchor: "bottom_right" });
+    note(d, 170, 508, `cooling water in, ${pyFormatG(TW_IN)} °C`, { anchor: "bottom_left" });
+    note(d, 470, 508, `out, ${pyFormatG(TW_OUT)} °C`, { anchor: "bottom_right" });
     // Steam and condensate on the shell side of E-302.
     stream(d, [[x2, 290], [x2, yc - 22]], true, { color: "#555555" });
     stream(d, [[x2, yc + 22], [x2, 500]], true, { color: "#555555" });
-    note(d, x2 + 12, 276, `steam, 10 bar, ${fmtG(T_STEAM)} °C`, { anchor: "left_center" });
+    note(d, x2 + 12, 276, `steam, 10 bar, ${pyFormatG(T_STEAM)} °C`, { anchor: "left_center" });
     note(d, x2 + 12, 490, "condensate", { anchor: "left_center" });
     // Equipment tags with duty and area.
     tag(d, x1 - 16, 340, "E-301", `recovery\nQ = ${pyFormatFixed(q301, 0)} kW\nA = ${pyFormatFixed(a301, 0)} m²`, "top_right");
@@ -211,15 +198,15 @@ export function diagram(): Diagram {
       d.text(`**${h}**`, { size: 11 }).at(cols[i]!, ty, "left_center");
     });
     units.forEach(([n, q, lm, u, a], r) => {
-      [n, pyFormatFixed(q, 0), pyFormatFixed(lm, 1), fmtG(u), pyFormatFixed(a, 0)].forEach((v, i) => {
+      [n, pyFormatFixed(q, 0), pyFormatFixed(lm, 1), pyFormatG(u), pyFormatFixed(a, 0)].forEach((v, i) => {
         d.text(v, { size: 11 }).at(cols[i]!, ty + 22 * (r + 1), "left_center");
       });
     });
     d.polyline([[cols[0]!, ty + 11], [cols[cols.length - 1]! + 50, ty + 11]], { style: new Style({ fill: "none", stroke: INK, strokeWidth: 0.8 }), z: 1 });
     note(
       d, 640, 640,
-      `Hot: ${fmtG(CP_H)} x (${fmtG(TH_IN)} - ${fmtG(TH_OUT)}) = ${pyFormatFixed(CP_H * (TH_IN - TH_OUT), 0)} kW = ${pyFormatFixed(q301, 0)} + ${pyFormatFixed(q303, 0)}\n` +
-        `Cold: ${fmtG(CP_C)} x (${fmtG(TC_OUT)} - ${fmtG(TC_IN)}) = ${pyFormatFixed(CP_C * (TC_OUT - TC_IN), 0)} kW = ${pyFormatFixed(q301, 0)} + ${pyFormatFixed(q302, 0)}`,
+      `Hot: ${pyFormatG(CP_H)} x (${pyFormatG(TH_IN)} - ${pyFormatG(TH_OUT)}) = ${pyFormatFixed(CP_H * (TH_IN - TH_OUT), 0)} kW = ${pyFormatFixed(q301, 0)} + ${pyFormatFixed(q303, 0)}\n` +
+        `Cold: ${pyFormatG(CP_C)} x (${pyFormatG(TC_OUT)} - ${pyFormatG(TC_IN)}) = ${pyFormatFixed(CP_C * (TC_OUT - TC_IN), 0)} kW = ${pyFormatFixed(q301, 0)} + ${pyFormatFixed(q302, 0)}`,
       { anchor: "top_left", lineHeight: 1.5 },
     );
     d.caption("**Figure 4:** Heat recovery network with steam trim heater and cooling-water cooler", { smallCaps: true });

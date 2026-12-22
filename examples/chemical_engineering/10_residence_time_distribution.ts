@@ -10,7 +10,7 @@
  * (CSTR: k tau/(1 + k tau); N tanks: 1 - (1 + k tau/N)^-N; PFR: 1 - exp(-k tau)).
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr, pyRound, pySum } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyRound, pySum, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyExp, pyPow, pySin } from "../../src/py/math.js";
 import { Plot } from "../../src/plot.js";
 import { Style } from "../../src/style.js";
@@ -26,19 +26,6 @@ const SIGNAL = { width: 1.2, color: BLUE, style: "dashed" };
 
 type Pt = [number, number];
 
-/** Python `format(x, "g")`: six significant digits, trailing zeros dropped. */
-function fmtG(x: number): string {
-  if (x === 0) return Object.is(x, -0) ? "-0" : "0";
-  const exp = Number(x.toExponential(5).split("e")[1]);
-  if (exp < -4 || exp >= 6) {
-    const [m, e] = x.toExponential(5).split("e") as [string, string];
-    const mant = m.includes(".") ? m.replace(/0+$/, "").replace(/\.$/, "") : m;
-    const en = Number(e);
-    return `${mant}e${en < 0 ? "-" : "+"}${String(Math.abs(en)).padStart(2, "0")}`;
-  }
-  const s = x.toFixed(Math.max(0, 5 - exp));
-  return s.includes(".") ? s.replace(/0+$/, "").replace(/\.$/, "") : s;
-}
 
 function _arc(cx: number, cy: number, rx: number, ry: number, a0: number, a1: number, n = 24): Pt[] {
   const out: Pt[] = [];
@@ -236,7 +223,7 @@ export function diagram(): Diagram {
     q.label(0.62, fSeries(0.62), "N = 3", { dx: -8, dy: 6, anchor: "right_center", size: 12, color: GREEN });
     // Comparison table.
     const rows: [string, string, string][] = [
-      ["", "variance $\\sigma_\\theta^2$", `conversion, $k\\tau$ = ${fmtG(KT)}`],
+      ["", "variance $\\sigma_\\theta^2$", `conversion, $k\\tau$ = ${pyFormatG(KT)}`],
       ["CSTR", "1", pyFormatFixed(xCstr, 3)],
       ["3 CSTRs", pyFormatFixed(1 / N_SERIES, 2), pyFormatFixed(xSer, 3)],
       ["PFR", "0", pyFormatFixed(xPfr, 3)],

@@ -7,9 +7,8 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed, pySum } from "../../src/py/format.js";
+import { pyFormatFixed, pySum, pyFormatG } from "../../src/py/format.js";
 import { runIfMain } from "../_run.js";
-import { fmtG } from "./_fmt.js";
 
 const STRIP = -1.5;
 
@@ -54,16 +53,16 @@ export function diagram(): Diagram {
       p.dot(x, g(x), { radius: 3.5 });
       p.line([x, 0], [x, g(x)], { stroke: "#8A5A00", dash: "5,4", width: 1.0 });
     }
-    p.label(x1, g(x1), `$(${fmtG(x1)}, ${fmtG(g(x1))})$`, { size: 12, anchor: "right_center", dx: -8, dy: -12 });
-    p.label(x2, f(x2), `$(${fmtG(x2)}, ${fmtG(f(x2))})$`, { size: 12, anchor: "top_left", dx: 16, dy: 8 });
+    p.label(x1, g(x1), `$(${pyFormatG(x1)}, ${pyFormatG(g(x1))})$`, { size: 12, anchor: "right_center", dx: -8, dy: -12 });
+    p.label(x2, f(x2), `$(${pyFormatG(x2)}, ${pyFormatG(f(x2))})$`, { size: 12, anchor: "top_left", dx: 16, dy: 8 });
     p.label(-1.15, f(-1.15), "$y = f(x)$", { size: 13, anchor: "bottom_right", dx: -10, dy: -10 });
     p.label(2.3, g(2.3), "$y = g(x)$", { size: 13, color: "#8A5A00", anchor: "top_left", dx: 2, dy: 14 });
 
     diag.text("**Computed**", { size: 13 }).at(560, 130, "left_center");
     diag.text("$f(x) = 4 - x^2$", { size: 13 }).at(560, 160, "left_center");
     diag.text("$g(x) = x + 2$", { size: 13, color: "#8A5A00" }).at(560, 186, "left_center");
-    diag.text(`crossings at $x = ${fmtG(x1)}$ and $x = ${fmtG(x2)}$`, { size: 13 }).at(560, 222, "left_center");
-    diag.text(`red strip at $x = ${fmtG(STRIP)}$: $f - g = ${fmtG(d(STRIP))}$`, { size: 12, color: "#C0392B" }).at(560, 244, "left_center");
+    diag.text(`crossings at $x = ${pyFormatG(x1)}$ and $x = ${pyFormatG(x2)}$`, { size: 13 }).at(560, 222, "left_center");
+    diag.text(`red strip at $x = ${pyFormatG(STRIP)}$: $f - g = ${pyFormatG(d(STRIP))}$`, { size: 12, color: "#C0392B" }).at(560, 244, "left_center");
     diag.text("$A = \\int_{a}^{b} (f(x) - g(x))\\,dx$", { size: 13 }).at(560, 284, "left_center");
     diag.text(`$A = ${pyFormatFixed(area, 4)}$`, { size: 15 }).at(560, 318, "left_center");
     diag.caption(

@@ -6,12 +6,11 @@
  * with its horizontal (blue) and vertical (green) components.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyDegrees, pyRadians, pySin } from "../../src/py/math.js";
 import { Plot } from "../../src/plot.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
-import { pyG } from "./_fmt.js";
 
 type Pt = [number, number];
 
@@ -91,7 +90,7 @@ export function diagram(): Diagram {
     const at = p.px(28, 17);
     diag
       .text(
-        `$v_0 = ${pyG(V0)}$ m/s, $\\theta = ${pyG(pyDegrees(THETA))}^\\circ$, $h_0 = ${pyG(H0)}$ m\n` +
+        `$v_0 = ${pyFormatG(V0)}$ m/s, $\\theta = ${pyFormatG(pyDegrees(THETA))}^\\circ$, $h_0 = ${pyFormatG(H0)}$ m\n` +
           `$v_x = v_0\\cos\\theta = ${f1(VX)}$ m/s (constant)\n` +
           `$v_y = v_0\\sin\\theta - g t$: from ${f1(VY0)} m/s to \u2212${f1(Math.abs(vyEnd))} m/s at $t = 4.6$ s\n` +
           `Apex at $t = ${f2(tApex)}$ s; lands at $t = ${f2(tLand)}$ s`,

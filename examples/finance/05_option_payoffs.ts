@@ -1,7 +1,7 @@
 /** Profit at expiry of a long call, long put, long straddle and bull call spread. */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyMax, pyMin, pyRepr } from "../../src/py/format.js";
+import { pyMax, pyMin, pyRepr, pyFormatG } from "../../src/py/format.js";
 import { runIfMain } from "../_run.js";
 
 const INK = "#1F2F57";
@@ -9,11 +9,6 @@ const [K, CALL, PUT] = [100.0, 6.0, 5.0]; // strike and premiums of the single-o
 const [K1, K2, C1, C2] = [95.0, 110.0, 9.0, 2.5]; // bull spread: buy the K1 call, sell the K2 call
 const [LO, HI] = [70.0, 130.0];
 
-/** Python `f"{x:g}"` for the small floats used here. */
-function g(x: number): string {
-  const s = pyRepr(x);
-  return s.endsWith(".0") ? s.slice(0, -2) : s;
-}
 
 const call = (s: number, k: number): number => pyMax(s - k, 0.0);
 const put = (s: number, k: number): number => pyMax(k - s, 0.0);
@@ -39,7 +34,7 @@ export function diagram(): Diagram {
       p.area((s) => pyMin(f(s), 0), LO - 5, HI, { fill: "#F3D9D5", opacity: 0.9 });
       for (const be of breakevens) {
         p.dot(be, 0, { radius: 3.5 });
-        p.label(be, 0, g(be), { size: 10, anchor: "bottom_center", dy: -8, color: "#8A5A00" });
+        p.label(be, 0, pyFormatG(be), { size: 10, anchor: "bottom_center", dy: -8, color: "#8A5A00" });
       }
       diag.text(`**${name}**`, { size: 13 }).at(origin[0] + 130, origin[1] - 160 - 30, "bottom_center");
       diag.text("$S_T$", { size: 12 }).at(origin[0] + 285, origin[1] - 160 * 15 / 45, "left_center");
@@ -48,8 +43,8 @@ export function diagram(): Diagram {
     diag.caption(
       "**Figure 5:** Profit at expiry against the underlying price $S_T$, premiums included. " +
         "Break-evens (amber) are computed from the premiums:\n" +
-        `call $${g(K)} + ${g(CALL)}$, put $${g(K)} - ${g(PUT)}$, straddle $${g(K)} \\pm ${g(CALL + PUT)}$, ` +
-        `bull spread $${g(K1)} + (${g(C1)} - ${g(C2)})$. Strike ${g(K)}, spread strikes ${g(K1)} and ${g(K2)}.`,
+        `call $${pyFormatG(K)} + ${pyFormatG(CALL)}$, put $${pyFormatG(K)} - ${pyFormatG(PUT)}$, straddle $${pyFormatG(K)} \\pm ${pyFormatG(CALL + PUT)}$, ` +
+        `bull spread $${pyFormatG(K1)} + (${pyFormatG(C1)} - ${pyFormatG(C2)})$. Strike ${pyFormatG(K)}, spread strikes ${pyFormatG(K1)} and ${pyFormatG(K2)}.`,
       { smallCaps: true },
     );
   });

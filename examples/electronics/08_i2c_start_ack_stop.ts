@@ -6,9 +6,8 @@
  * STOP (SDA rises while SCL is high) conditions; the peripheral pulls SDA low for each ACK.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
-import { pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
 import { seg } from "./_symbols.js";
 import type { Pt } from "./_symbols.js";
@@ -105,10 +104,10 @@ export function diagram(): Diagram {
     }
     const tRise = 0.8473 * RP * CB;
     text(
-      `Standard mode, $f_{SCL}$ = ${pyG(F_SCL / 1e3)} kHz: one bit = ${pyG(tBit)} $\\mu$s, so the 9-clock address phase takes ${pyG(9 * tBit)} $\\mu$s\n` +
-        `and the whole 18-clock frame ${pyG(18 * tBit)} $\\mu$s. Address 0x${hex2(ADDR7)} = ${ADDR7.toString(2).padStart(7, "0")}b goes out as 0x${hex2(ADDR7 << 1)} with R/W = 0 (write).\n` +
+      `Standard mode, $f_{SCL}$ = ${pyFormatG(F_SCL / 1e3)} kHz: one bit = ${pyFormatG(tBit)} $\\mu$s, so the 9-clock address phase takes ${pyFormatG(9 * tBit)} $\\mu$s\n` +
+        `and the whole 18-clock frame ${pyFormatG(18 * tBit)} $\\mu$s. Address 0x${hex2(ADDR7)} = ${ADDR7.toString(2).padStart(7, "0")}b goes out as 0x${hex2(ADDR7 << 1)} with R/W = 0 (write).\n` +
         `The peripheral ACKs by holding SDA low for the 9th clock; the controller then sends 0x${hex2(DATA)} = ${DATA.toString(2).padStart(8, "0")}b.\n` +
-        `Pull-ups ($R_p$ = ${pyG(RP / 1e3)} k$\\Omega$ to ${pyG(VDD)} V) with ${pyG(CB * 1e12)} pF of bus capacitance give a 30%-70% rise time ` +
+        `Pull-ups ($R_p$ = ${pyFormatG(RP / 1e3)} k$\\Omega$ to ${pyFormatG(VDD)} V) with ${pyFormatG(CB * 1e12)} pF of bus capacitance give a 30%-70% rise time ` +
         `$0.847\\,R_p C_b$ = ${pyFormatFixed(tRise * 1e9, 0)} ns, inside the 1000 ns limit.`,
       XS - 130, ySda + 118, "top_left", 13,
     );

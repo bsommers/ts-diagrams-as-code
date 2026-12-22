@@ -2,7 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
 import type { Pt } from "../../src/draft.js";
-import { pyFormatFixed as ff } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyRadians, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -15,8 +15,6 @@ const [W, H, BASE, TOWER] = [70.0, 50.0, 20.0, 30.0]; // overall width, height, 
 const [R_OUT, R_TIP, R_IN] = [6.0, 2.0, 4.0];
 const [C_BASE, C_TOP] = [4.0, 3.0];
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 const px = (x: number, y: number): Pt => [OX + x * S, OY - y * S];
 
@@ -54,19 +52,19 @@ export function diagram(): Diagram {
     }
     const kr = new Draft(diag, { ink: RED });
     // Fillet radii: leader from the centre through the arc.
-    kr.radiusDim(px(R_OUT, R_OUT), R_OUT * S, 225, { text: `$R${g(R_OUT)}$`, overshoot: 34 });
-    kr.radiusDim(px(W - R_TIP, BASE - R_TIP), R_TIP * S, 45, { text: `$R${g(R_TIP)}$`, overshoot: 34 });
+    kr.radiusDim(px(R_OUT, R_OUT), R_OUT * S, 225, { text: `$R${pyFormatG(R_OUT)}$`, overshoot: 34 });
+    kr.radiusDim(px(W - R_TIP, BASE - R_TIP), R_TIP * S, 45, { text: `$R${pyFormatG(R_TIP)}$`, overshoot: 34 });
     const tip = px(TOWER + R_IN + R_IN * pyCos(pyRadians(225)), BASE + R_IN + R_IN * pySin(pyRadians(225)));
-    kr.leader(tip, [tip[0] + 70, tip[1] - 20], `$R${g(R_IN)}$`);
+    kr.leader(tip, [tip[0] + 70, tip[1] - 20], `$R${pyFormatG(R_IN)}$`);
     // Chamfer callouts.
-    k.leader(px(W - C_BASE / 2, C_BASE / 2), [px(W, 0)[0] + 50, px(W, 0)[1] + 54], `chamfer $${g(C_BASE)}\\times45^\\circ$`);
-    k.leader(px(TOWER - C_TOP / 2, H - C_TOP / 2), [px(TOWER, H)[0] + 44, px(TOWER, H)[1] - 38], `chamfer $${g(C_TOP)}\\times45^\\circ$`);
+    k.leader(px(W - C_BASE / 2, C_BASE / 2), [px(W, 0)[0] + 50, px(W, 0)[1] + 54], `chamfer $${pyFormatG(C_BASE)}\\times45^\\circ$`);
+    k.leader(px(TOWER - C_TOP / 2, H - C_TOP / 2), [px(TOWER, H)[0] + 44, px(TOWER, H)[1] - 38], `chamfer $${pyFormatG(C_TOP)}\\times45^\\circ$`);
     // Overall dimensions, offset well clear.
-    k.dimension(px(0, 0), px(W, 0), `$${g(W)}$`, { offset: 70, side: 1 });
+    k.dimension(px(0, 0), px(W, 0), `$${pyFormatG(W)}$`, { offset: 70, side: 1 });
     k.dimension(px(0, 0), px(0, H), "", { offset: 44, side: -1 });
-    diag.text(`$${g(H)}$`, { size: 11 }).at(OX - 44 - 14, OY - (H * S) / 2, "right_center");
+    diag.text(`$${pyFormatG(H)}$`, { size: 11 }).at(OX - 44 - 14, OY - (H * S) / 2, "right_center");
     k.dimension(px(W, 0), px(W, BASE), "", { offset: 40, side: 1 });
-    diag.text(`$${g(BASE)}$`, { size: 11 }).at(px(W, 0)[0] + 40 + 12, OY - (BASE * S) / 2 + 0, "left_center");
+    diag.text(`$${pyFormatG(BASE)}$`, { size: 11 }).at(px(W, 0)[0] + 40 + 12, OY - (BASE * S) / 2 + 0, "left_center");
     // Chamfer detail inset (x 8): the cut legs and the 45 degree angle.
     const [ix, iy, z] = [640.0, 300.0, 14.0];
     const c = C_BASE * z;
@@ -74,9 +72,9 @@ export function diagram(): Diagram {
     diag.polygon(cut, { style: new Style({ fill: "#DCE6F2", stroke: "none" }), z: -3 });
     k.hatch(cut, { angle: 45, gap: 8 });
     k.outline(cut);
-    k.dimension([ix + 120 - c, iy], [ix + 120, iy], `$${g(C_BASE)}$`, { offset: 26, side: 1 });
+    k.dimension([ix + 120 - c, iy], [ix + 120, iy], `$${pyFormatG(C_BASE)}$`, { offset: 26, side: 1 });
     k.dimension([ix + 120, iy], [ix + 120, iy - c], "", { offset: 34, side: 1 });
-    diag.text(`$${g(C_BASE)}$`, { size: 11 }).at(ix + 120 + 34 + 12, iy - c / 2, "left_center");
+    diag.text(`$${pyFormatG(C_BASE)}$`, { size: 11 }).at(ix + 120 + 34 + 12, iy - c / 2, "left_center");
     diag.text("$45^\\circ$", { size: 12 }).at(ix + 120 - c - 34, iy + 16, "center");
     diag.text("Detail of the chamfer", { size: 12 }).at(ix + 60, iy - 150, "center");
     diag.text("Section, mm. Red = fillet radii, dots = arc centres.", { size: 12 }).at(OX, 500, "left_center");

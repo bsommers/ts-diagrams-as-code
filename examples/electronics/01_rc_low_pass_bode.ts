@@ -7,9 +7,8 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG, pyFormatThousands } from "../../src/py/format.js";
 import { pyAtan2, pyDegrees, pyLog10, pyPow } from "../../src/py/math.js";
-import { pyCommaFixed, pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
 import { WHITE, WIRE, capacitor, circle, ground, resistor, seg } from "./_symbols.js";
 
@@ -45,8 +44,8 @@ export function diagram(): Diagram {
 
     text("$v_{in}$", xIn, y - 14, "bottom_center", 15);
     text("$v_{out}$", xOut, y - 14, "bottom_center", 15);
-    text(`$R = ${pyG(R / 1e3)}\\,\\mathrm{k}\\Omega$`, (xR0 + xR1) / 2, y - 22, "bottom_center");
-    text(`$C = ${pyG(C * 1e9)}\\,\\mathrm{nF}$`, xN + 30, y + 65, "left_center");
+    text(`$R = ${pyFormatG(R / 1e3)}\\,\\mathrm{k}\\Omega$`, (xR0 + xR1) / 2, y - 22, "bottom_center");
+    text(`$C = ${pyFormatG(C * 1e9)}\\,\\mathrm{nF}$`, xN + 30, y + 65, "left_center");
     text(
       "**Transfer function**\n" +
         "$H(j\\omega) = v_{out} / v_{in} = 1 / (1 + j\\omega RC)$\n" +
@@ -54,10 +53,10 @@ export function diagram(): Diagram {
       470, 70, "top_left", 13,
     );
     text(
-      `$f_c = 1 / (2\\pi RC) = ${pyCommaFixed(FC, 0)}$ Hz\n` +
+      `$f_c = 1 / (2\\pi RC) = ${pyFormatThousands(FC, 0)}$ Hz\n` +
         `$\\tau = RC = ${pyFormatFixed(tau * 1e6, 0)}\\,\\mu\\mathrm{s}$\n` +
         `at $f_c$: $|H| = ${pyFormatFixed(magDb(FC), 2)}$ dB, $\\angle H = ${pyFormatFixed(phaseDeg(FC), 0)}^\\circ$\n` +
-        `one decade up (${pyCommaFixed(FC * 10, 0)} Hz): ${pyFormatFixed(magDb(FC * 10), 1)} dB`,
+        `one decade up (${pyFormatThousands(FC * 10, 0)} Hz): ${pyFormatFixed(magDb(FC * 10), 1)} dB`,
       470, 150, "top_left", 13,
     );
 

@@ -2,6 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
 import { runIfMain } from "../_run.js";
+import { pyFormatG } from "../../src/py/format.js";
 
 const [INK, RED, BLUE, GREEN] = ["#111111", "#9C2F2F", "#1F2F57", "#2E6B3F"];
 // name, reactants, transition state, products, catalysed transition state (kJ/mol)
@@ -11,8 +12,6 @@ const PANELS: [string, number, number, number, number][] = [
 ];
 const XT = 0.5; // reaction coordinate of the transition state
 
-/** Python `f"{x:g}"` for the whole-number energies used here. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 function smooth(t: number): number {
   t = Math.min(Math.max(t, 0.0), 1.0);
@@ -44,15 +43,15 @@ export function diagram(): Diagram {
 
       const [a0, a1] = [p.px(0.04, er), p.px(0.04, et)];
       diag.connect(a0, a1, { routing: "direct", twoWay: true, width: 1.1, arrowSize: 0.7, color: RED });
-      diag.text(`$E_a = ${g(ea)}$`, { size: 13, color: RED }).at(a0[0] + 7, a1[1] + 18, "left_center");
+      diag.text(`$E_a = ${pyFormatG(ea)}$`, { size: 13, color: RED }).at(a0[0] + 7, a1[1] + 18, "left_center");
       const [c0, c1] = [p.px(XT, er), p.px(XT, ecat)];
       diag.connect(c0, c1, { routing: "direct", twoWay: true, width: 1.1, arrowSize: 0.7, color: GREEN });
       const yC = er + 0.2 * (ecat - er);
-      diag.text(`$E_a' = ${g(eaCat)}$`, { size: 12, color: GREEN }).at(c0[0] - 7, p.px(XT, yC)[1], "right_center");
+      diag.text(`$E_a' = ${pyFormatG(eaCat)}$`, { size: 12, color: GREEN }).at(c0[0] - 7, p.px(XT, yC)[1], "right_center");
       const [d0, d1] = [p.px(0.97, er), p.px(0.97, ep)];
       diag.connect(d0, d1, { routing: "direct", width: 1.4, arrowSize: 0.8, color: BLUE });
       const sign = dh > 0 ? "+" : "\u2212";
-      diag.text(`$\\Delta H = ${sign}${g(Math.abs(dh))}$`, { size: 13, color: BLUE }).at(d0[0] + 8, (d0[1] + d1[1]) / 2, "left_center");
+      diag.text(`$\\Delta H = ${sign}${pyFormatG(Math.abs(dh))}$`, { size: 13, color: BLUE }).at(d0[0] + 8, (d0[1] + d1[1]) / 2, "left_center");
       p.legend([["uncatalysed", INK, ""], ["catalysed", GREEN, "6,4"]], [p.ox + 215, 118], { size: 12 });
 
       diag.text(`**${name}**: $\\Delta H ${dh < 0 ? "<" : ">"} 0$`, { size: 15 }).at(p.px(0.5, 0)[0], 90, "center");

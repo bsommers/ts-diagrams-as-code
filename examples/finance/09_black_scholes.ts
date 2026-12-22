@@ -1,7 +1,7 @@
 /** Black-Scholes European call price against spot, with the delta that is its slope. */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed, pyMax, pyRepr } from "../../src/py/format.js";
+import { pyFormatFixed, pyMax, pyRepr, pyFormatG } from "../../src/py/format.js";
 import { pyErf, pyExp, pyLog } from "../../src/py/math.js";
 import { runIfMain } from "../_run.js";
 
@@ -9,11 +9,6 @@ const INK = "#1F2F57";
 const AMBER = "#8A5A00";
 const [K, R, SIGMA, T] = [100.0, 0.05, 0.20, 1.0];
 
-/** Python `f"{x:g}"` for the small floats used here. */
-function g(x: number): string {
-  const s = pyRepr(x);
-  return s.endsWith(".0") ? s.slice(0, -2) : s;
-}
 
 function normCdf(x: number): number {
   return 0.5 * (1.0 + pyErf(x / Math.sqrt(2.0)));
@@ -66,7 +61,7 @@ export function diagram(): Diagram {
     bot.dot(s0, d0, { radius: 4.0 });
     bot.label(s0, d0, `$\\Delta = ${pyFormatFixed(d0, 3)}$`, { size: 12, anchor: "right_center", dx: -10, dy: -12 });
     diag.caption(
-      `**Figure 9:** Black-Scholes European call, strike ${g(K)}, rate ${pyFormatFixed(R * 100, 0)}%, volatility ${pyFormatFixed(SIGMA * 100, 0)}%. ` +
+      `**Figure 9:** Black-Scholes European call, strike ${pyFormatG(K)}, rate ${pyFormatFixed(R * 100, 0)}%, volatility ${pyFormatFixed(SIGMA * 100, 0)}%. ` +
         "Price (top) and delta $N(d_1)$ (bottom) against the spot $S$.\n" +
         `At $S = K$ the call costs ${pyFormatFixed(c0, 2)} and its tangent has slope ${pyFormatFixed(slope, 3)} = $\\Delta$; ` +
         "a shorter expiry (dotted) hugs the intrinsic value and makes delta steeper.",

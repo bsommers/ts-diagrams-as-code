@@ -10,7 +10,7 @@
  * from these constants.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { pyPow } from "../../src/py/math.js";
 import { Plot } from "../../src/plot.js";
 import { runIfMain } from "../_run.js";
@@ -21,19 +21,6 @@ const [Q_BEP, ETA_MAX] = [240.0, 0.78];
 const Q_THR = 150.0; // throttled flow, m3/h
 const [BLUE, RED, GREEN, GREY] = ["#1F4E8C", "#A33A3A", "#2E6B3F", "#777777"];
 
-/** Python `format(x, "g")`: six significant digits, trailing zeros dropped. */
-function fmtG(x: number): string {
-  if (x === 0) return Object.is(x, -0) ? "-0" : "0";
-  const exp = Number(x.toExponential(5).split("e")[1]);
-  if (exp < -4 || exp >= 6) {
-    const [m, e] = x.toExponential(5).split("e") as [string, string];
-    const mant = m.includes(".") ? m.replace(/0+$/, "").replace(/\.$/, "") : m;
-    const en = Number(e);
-    return `${mant}e${en < 0 ? "-" : "+"}${String(Math.abs(en)).padStart(2, "0")}`;
-  }
-  const s = x.toFixed(Math.max(0, 5 - exp));
-  return s.includes(".") ? s.replace(/0+$/, "").replace(/\.$/, "") : s;
-}
 
 function pumpHead(q: number): number {
   return H0 - A_P * q * q;
@@ -80,7 +67,7 @@ export function diagram(): Diagram {
     p.label(0, H_ST, "static head", { dx: 8, dy: -8, anchor: "bottom_left", size: 11, color: RED });
     diag
       .text(
-        `Pump $H = ${fmtG(H0)} - ${fmtG(A_P * 1e4)}\\times 10^{-4}\\,Q^2$     System $H = ${fmtG(H_ST)} + ${fmtG(K_S * 1e4)}\\times 10^{-4}\\,Q^2$     ` +
+        `Pump $H = ${pyFormatG(H0)} - ${pyFormatG(A_P * 1e4)}\\times 10^{-4}\\,Q^2$     System $H = ${pyFormatG(H_ST)} + ${pyFormatG(K_S * 1e4)}\\times 10^{-4}\\,Q^2$     ` +
           `Throttled $k = ${pyFormatFixed(kThr * 1e4, 1)}\\times 10^{-4}$`,
         { size: 13 },
       )
@@ -88,7 +75,7 @@ export function diagram(): Diagram {
     diag
       .text(
         `At A $\\eta$ = ${pyFormatFixed(eta(qOp) * 100, 1)}%; hydraulic power $\\rho g Q H$ = ${pyFormatFixed(power * eta(qOp), 1)} kW, ` +
-          `shaft power = ${pyFormatFixed(power, 1)} kW.   Throttling to B (${fmtG(Q_THR)} m$^3$/h, ${pyFormatFixed(hThr, 1)} m) burns ` +
+          `shaft power = ${pyFormatFixed(power, 1)} kW.   Throttling to B (${pyFormatG(Q_THR)} m$^3$/h, ${pyFormatFixed(hThr, 1)} m) burns ` +
           `${pyFormatFixed(hThr - (H_ST + K_S * pyPow(Q_THR, 2)), 1)} m of head across the valve.`,
         { size: 12, font: "serif", italic: true },
       )

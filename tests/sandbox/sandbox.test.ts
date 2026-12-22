@@ -147,12 +147,20 @@ describe("isolation of the environment", () => {
   });
 
   it("removes its scratch directory", async () => {
-    const { readdirSync } = await import("node:fs");
+    // A private TMPDIR: other test files run the sandbox in parallel in the shared one.
+    const { mkdtempSync, readdirSync } = await import("node:fs");
     const { tmpdir } = await import("node:os");
-    const before = readdirSync(tmpdir()).filter((n) => n.startsWith("dac-sandbox-"));
-    await run({ op: "lint", source: TINY_FILE.replace(/^import.*\n/, 'import { Diagram } from "ts-diagrams-as-code";\n') });
-    const after = readdirSync(tmpdir()).filter((n) => n.startsWith("dac-sandbox-"));
-    expect(after.length).toBeLessThanOrEqual(before.length);
+    const own = mkdtempSync(join(tmpdir(), "dac-tmpdir-"));
+    const saved = process.env.TMPDIR;
+    process.env.TMPDIR = own;
+    try {
+      expect(tmpdir()).toBe(own);
+      await run({ op: "lint", source: TINY_FILE.replace(/^import.*\n/, 'import { Diagram } from "ts-diagrams-as-code";\n') });
+      expect(readdirSync(own)).toEqual([]);
+    } finally {
+      if (saved === undefined) delete process.env.TMPDIR;
+      else process.env.TMPDIR = saved;
+    }
   });
 });
 

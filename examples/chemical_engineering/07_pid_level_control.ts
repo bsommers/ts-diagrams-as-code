@@ -11,7 +11,7 @@
  * display.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr, pyRound } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyRound, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyLog, pyPow, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -26,19 +26,6 @@ const SIGNAL = { width: 1.2, color: BLUE, style: "dashed" };
 
 type Pt = [number, number];
 
-/** Python `format(x, "g")`: six significant digits, trailing zeros dropped. */
-function fmtG(x: number): string {
-  if (x === 0) return Object.is(x, -0) ? "-0" : "0";
-  const exp = Number(x.toExponential(5).split("e")[1]);
-  if (exp < -4 || exp >= 6) {
-    const [m, e] = x.toExponential(5).split("e") as [string, string];
-    const mant = m.includes(".") ? m.replace(/0+$/, "").replace(/\.$/, "") : m;
-    const en = Number(e);
-    return `${mant}e${en < 0 ? "-" : "+"}${String(Math.abs(en)).padStart(2, "0")}`;
-  }
-  const s = x.toFixed(Math.max(0, 5 - exp));
-  return s.includes(".") ? s.replace(/0+$/, "").replace(/\.$/, "") : s;
-}
 
 function _arc(cx: number, cy: number, rx: number, ry: number, a0: number, a1: number, n = 24): Pt[] {
   const out: Pt[] = [];
@@ -182,7 +169,7 @@ export function diagram(): Diagram {
     d.connect([520, 248], [520, 372], { routing: "direct", arrowHead: true, ...SIGNAL });
     d.connect([520, 150], [520, 216], { routing: "direct", arrowHead: true, ...SIGNAL });
     note(d, 520, 140, "SP = 50 % (1.5 m)", { anchor: "bottom_center" });
-    note(d, 534, 300, `PI: Kc = ${fmtG(KC)} %/%, Ti = ${fmtG(TI)} s`, { anchor: "left_center" });
+    note(d, 534, 300, `PI: Kc = ${pyFormatG(KC)} %/%, Ti = ${pyFormatG(TI)} s`, { anchor: "left_center" });
     note(d, 590, 232, "PV = level, 0 to 3 m", { anchor: "left_center" });
     // Block diagram of the same loop.
     const yb = 540.0;
@@ -216,7 +203,7 @@ export function diagram(): Diagram {
     note(d, 118, 520, "$+$", { anchor: "bottom_right", size: 12 });
     note(d, 118, 566, "$-$", { anchor: "top_right", size: 12 });
     d.text(
-      `Tank area $A = \\pi D^2/4 = ${pyFormatFixed(area, 2)}\\,\\mathrm{m}^2$; valve gain ${fmtG(Q_MAX)} m³/h per 100 %; ` +
+      `Tank area $A = \\pi D^2/4 = ${pyFormatFixed(area, 2)}\\,\\mathrm{m}^2$; valve gain ${pyFormatG(Q_MAX)} m³/h per 100 %; ` +
         `$K_p = ${pyFormatFixed(kp * 1e4, 2)}\\times 10^{-4}$ (%/s)/%.   Closed loop: $\\omega_n = \\sqrt{K_p K_c/T_i} = ${pyFormatFixed(wn, 4)}$ rad/s, ` +
         `$\\zeta = \\tfrac{1}{2}\\sqrt{K_p K_c T_i} = ${pyFormatFixed(zeta, 2)}$`,
       { size: 12 },

@@ -10,7 +10,7 @@
  * inputs, so they always agree.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyMod, pyRepr } from "../../src/py/format.js";
+import { pyFormatFixed, pyMod, pyRepr, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
 
@@ -25,10 +25,6 @@ const LOSS = new Style({ fill: "#F1D3D3", stroke: "#A33A3A", strokeWidth: 0.8, d
 const STOP = new Style({ fill: "#E2E2E2", stroke: "#777777", strokeWidth: 0.8, dash: "3,2" });
 const AXIS = new Style({ fill: "none", strokeWidth: 0.9 });
 
-/** Python's `format(x, "g")` for a float. */
-function g(x: number): string {
-  return String(Number(x.toPrecision(6)));
-}
 const f1 = (x: number): string => pyFormatFixed(x, 1);
 const f3 = (x: number): string => pyFormatFixed(x, 3);
 
@@ -40,8 +36,8 @@ export function diagram(): Diagram {
   const [a, p, q] = [run / planned, net / run, GOOD / TOTAL];
   const rows: [string, number, Style | null, string][] = [
     ["Shift length", SHIFT, null, ""],
-    ["Planned production time", planned, STOP, `planned stops ${g(PLANNED_STOPS)} min`],
-    ["Run time", run, LOSS, `availability loss ${g(DOWNTIME)} min`],
+    ["Planned production time", planned, STOP, `planned stops ${pyFormatG(PLANNED_STOPS)} min`],
+    ["Run time", run, LOSS, `availability loss ${pyFormatG(DOWNTIME)} min`],
     ["Net run time", net, LOSS, `performance loss ${f1(run - net)} min`],
     ["Fully productive time", productive, LOSS, `quality loss ${f1(net - productive)} min`],
   ];
@@ -56,7 +52,7 @@ export function diagram(): Diagram {
       const y = Y0 + k * PITCH;
       const end = X0 + minutes * SCALE;
       rect(X0, end, y, VALUE);
-      diag.text(pyMod(minutes, 1) ? `${f1(minutes)} min` : `${g(minutes)} min`, { size: 12 }).at(
+      diag.text(pyMod(minutes, 1) ? `${f1(minutes)} min` : `${pyFormatG(minutes)} min`, { size: 12 }).at(
         end - 8, y + BAR / 2, "right_center");
       if (lossStyle !== null) {
         rect(end, X0 + previous * SCALE, y, lossStyle);
@@ -81,9 +77,9 @@ export function diagram(): Diagram {
     // The three ratios and their product.
     const eqY = axisY + 50;
     const lines = [
-      `$A = t_{\\mathrm{run}} / t_{\\mathrm{plan}} = ${g(run)} / ${g(planned)} = ${f3(a)}$`,
+      `$A = t_{\\mathrm{run}} / t_{\\mathrm{plan}} = ${pyFormatG(run)} / ${pyFormatG(planned)} = ${f3(a)}$`,
       `$P = (t_{\\mathrm{ideal}} \\cdot n_{\\mathrm{total}}) / t_{\\mathrm{run}}` +
-        ` = ${f1(net)} / ${g(run)} = ${f3(p)}$`,
+        ` = ${f1(net)} / ${pyFormatG(run)} = ${f3(p)}$`,
       `$Q = n_{\\mathrm{good}} / n_{\\mathrm{total}} = ${GOOD} / ${TOTAL} = ${f3(q)}$`,
     ];
     lines.forEach((line, k) => {
@@ -102,8 +98,8 @@ export function diagram(): Diagram {
       { size: 17 },
     ).at(X0, eqY + 3 * 32 + 12, "top_left");
     diag.text(
-      `Check: fully productive / planned = ${f1(productive)} / ${g(planned)} = ${f3(productive / planned)}. ` +
-        `Ideal cycle time ${g(IDEAL_CYCLE)} s per part.`,
+      `Check: fully productive / planned = ${f1(productive)} / ${pyFormatG(planned)} = ${f3(productive / planned)}. ` +
+        `Ideal cycle time ${pyFormatG(IDEAL_CYCLE)} s per part.`,
       { size: 12, font: "serif", italic: true },
     ).at(X0, eqY + 4 * 32 + 30, "top_left");
 

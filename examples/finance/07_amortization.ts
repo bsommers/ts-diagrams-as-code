@@ -1,7 +1,7 @@
 /** Yearly interest and principal paid on a 30-year fixed-rate mortgage. */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed, pySum } from "../../src/py/format.js";
+import { pyFormatFixed, pySum, pyFormatThousands } from "../../src/py/format.js";
 import { pyPow } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -9,14 +9,6 @@ import { runIfMain } from "../_run.js";
 const INK = "#1F2F57";
 const [LOAN, RATE, YEARS] = [200_000.0, 0.06, 30];
 const [PRINCIPAL_FILL, INTEREST_FILL] = ["#8FB3DE", "#E3A9A0"];
-
-/** Python `f"{x:,.{digits}f}"`. */
-function comma(x: number, digits: number): string {
-  const [int, frac] = pyFormatFixed(x, digits).split(".");
-  const neg = int!.startsWith("-");
-  const body = (neg ? int!.slice(1) : int!).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
-  return (neg ? "-" : "") + body + (frac !== undefined ? "." + frac : "");
-}
 
 /** Monthly payment, and (interest, principal) summed per year. */
 function schedule(): [number, Array<[number, number]>] {
@@ -57,7 +49,7 @@ export function diagram(): Diagram {
       }
     });
     p.hline(paid, { stroke: "#8A5A00" });
-    p.label(YEARS + 1, paid, `payments ${comma(paid, 0)} a year`, { size: 12, anchor: "bottom_right", dy: -4, dx: -2 });
+    p.label(YEARS + 1, paid, `payments ${pyFormatThousands(paid, 0)} a year`, { size: 12, anchor: "bottom_right", dy: -4, dx: -2 });
     // Legend.
     const legend: Array<[string, string]> = [["Interest", INTEREST_FILL], ["Principal", PRINCIPAL_FILL]];
     legend.forEach(([name, fill], k) => {
@@ -68,9 +60,9 @@ export function diagram(): Diagram {
       diag.text(name, { size: 12 }).at(x + 26, y, "left_center");
     });
     diag.caption(
-      `**Figure 7:** Amortization of a ${comma(LOAN, 0)} loan at ${pyFormatFixed(RATE * 100, 0)}% over ${YEARS} years ` +
-        `(monthly payment ${comma(payment, 2)}, paid annually ${comma(paid, 0)}).\n` +
-        `Early payments are mostly interest; total interest over the term is ${comma(totalInterest, 0)}.`,
+      `**Figure 7:** Amortization of a ${pyFormatThousands(LOAN, 0)} loan at ${pyFormatFixed(RATE * 100, 0)}% over ${YEARS} years ` +
+        `(monthly payment ${pyFormatThousands(payment, 2)}, paid annually ${pyFormatThousands(paid, 0)}).\n` +
+        `Early payments are mostly interest; total interest over the term is ${pyFormatThousands(totalInterest, 0)}.`,
       { smallCaps: true },
     );
   });

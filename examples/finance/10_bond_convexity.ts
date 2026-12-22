@@ -1,7 +1,7 @@
 /** Bond price against yield: convexity, and the duration tangent that approximates it. */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed, pyRepr, pySum } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pySum, pyFormatG } from "../../src/py/format.js";
 import { pyPow } from "../../src/py/math.js";
 import { runIfMain } from "../_run.js";
 
@@ -10,11 +10,6 @@ const AMBER = "#8A5A00";
 const [FACE, COUPON, YEARS] = [100.0, 0.05, 10]; // annual coupons
 const Y0 = 5.0; // yield at which the tangent touches, %
 
-/** Python `f"{x:g}"` for the small floats used here. */
-function g(x: number): string {
-  const s = pyRepr(x);
-  return s.endsWith(".0") ? s.slice(0, -2) : s;
-}
 
 function range1(n: number): number[] {
   return Array.from({ length: n }, (_, i) => i + 1);
@@ -47,7 +42,7 @@ export function diagram(): Diagram {
     p.function(price, 0, 12, { stroke: INK, width: 2.4 });
     p.line([Y0 - 5.0, tangent(Y0 - 5.0)], [Y0 + 6.5, tangent(Y0 + 6.5)], { stroke: AMBER, width: 1.6 });
     p.dot(Y0, p0, { radius: 4.5 });
-    p.label(Y0, p0, `$y = ${g(Y0)}$%, $P = ${pyFormatFixed(p0, 2)}$ (par)`, { size: 12, anchor: "bottom_left", dx: 12, dy: -12 });
+    p.label(Y0, p0, `$y = ${pyFormatG(Y0)}$%, $P = ${pyFormatFixed(p0, 2)}$ (par)`, { size: 12, anchor: "bottom_left", dx: 12, dy: -12 });
     p.label(12, price(12), "price", { size: 13, anchor: "left_center", dx: 8, color: INK });
     p.label(9.6, tangent(9.6), "duration tangent", { size: 12, anchor: "top_right", dx: 0, dy: 12, color: AMBER });
     const [tx, ty] = p.px(6.3, 138);
@@ -60,7 +55,7 @@ export function diagram(): Diagram {
     diag.leader("convexity gap", p.px(0.9, (price(0.9) + tangent(0.9)) / 2), p.px(2.6, 152), { size: 12 });
     diag.caption(
       `**Figure 10:** Price of a ${YEARS}-year 5% annual-coupon bond against its yield, with the tangent at ` +
-        `${g(Y0)}% whose slope is the modified duration ($D_{\\mathrm{mod}} = ${pyFormatFixed(mod, 2)}$; Macaulay duration ${pyFormatFixed(mac, 2)} years).\n` +
+        `${pyFormatG(Y0)}% whose slope is the modified duration ($D_{\\mathrm{mod}} = ${pyFormatFixed(mod, 2)}$; Macaulay duration ${pyFormatFixed(mac, 2)} years).\n` +
         "The shaded gap between curve and tangent is convexity: yield falls raise the price more than duration predicts, " +
         "rises cut it less.",
       { smallCaps: true },

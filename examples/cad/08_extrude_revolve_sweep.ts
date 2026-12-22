@@ -2,7 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
 import type { Pt } from "../../src/draft.js";
-import { pyFormatFixed as ff, pyMod, pyRepr as r, pySum } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyMod, pyRepr as r, pySum, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyHypot, pyPow, pyRadians, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -15,8 +15,6 @@ const TAU = 2 * Math.PI;
 
 type P3 = [number, number, number];
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 /** Python `f"{x:,.0f}"` with the commas replaced by a thin space, as the script does. */
 /** Python `f"{x:,.0f}"`. */
@@ -50,7 +48,7 @@ function extrude(diag: Diagram, k: Draft, x0: number): void {
   k.dimension(sk[0]!, sk[1]!, "$36$", { offset: -22, side: 1 });
   diag.text("Sketch", { size: 12 }).at(x0 + 20 + 18 * s2, 300, "center");
   arrow(diag, [x0 + 130, 250], [x0 + 168, 250]);
-  diag.text(`extrude\n${g(h)} mm`, { size: 11 }).at(x0 + 149, 280, "center");
+  diag.text(`extrude\n${pyFormatG(h)} mm`, { size: 11 }).at(x0 + 149, 280, "center");
   const iso = makeIso(x0 + 300, 300);
   let acc = 0;
   for (let i = 0; i < L.length; i++) acc += L[i]![0] * L[(i + 1) % L.length]![1] - L[(i + 1) % L.length]![0] * L[i]![1];
@@ -71,7 +69,7 @@ function extrude(diag: Diagram, k: Draft, x0: number): void {
   }
   diag.polygon(L.map(([x, z]) => iso(x, h, z)), { style: new Style({ fill: "#EAF0F8", stroke: INK, strokeWidth: 1.8 }) });
   diag.text("1  Extrude", { size: 15 }).at(x0 + 160, 60, "center");
-  diag.text(`profile area $= ${g(Math.abs(area))}$ mm$^2$, volume $= ${thousands(Math.abs(area) * h)}$ mm$^3$`.replaceAll(",", "\\,"), { size: 11 }).at(x0 + 160, 420, "center");
+  diag.text(`profile area $= ${pyFormatG(Math.abs(area))}$ mm$^2$, volume $= ${thousands(Math.abs(area) * h)}$ mm$^3$`.replaceAll(",", "\\,"), { size: 11 }).at(x0 + 160, 420, "center");
 }
 
 function ellipsePts(iso: (x: number, y: number, z: number) => Pt, rad: number, y: number, n = 40): Pt[] {

@@ -6,11 +6,10 @@
  * normal to the plane.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyInt, pyRepr } from "../../src/py/format.js";
+import { pyFormatFixed, pyInt, pyRepr, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyDegrees, pyHypot, pyRadians, pySin, pyTan } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
-import { pyG } from "./_fmt.js";
 
 type Pt = [number, number];
 
@@ -106,7 +105,7 @@ export function diagram(): Diagram {
 
     diag
       .text(
-        `$m = ${pyG(MASS)}\\,\\mathrm{kg}$, $\\theta = ${pyG(pyDegrees(THETA))}^\\circ$, $g = ${pyRepr(G)}$ m/s$^2$\n` +
+        `$m = ${pyFormatG(MASS)}\\,\\mathrm{kg}$, $\\theta = ${pyFormatG(pyDegrees(THETA))}^\\circ$, $g = ${pyRepr(G)}$ m/s$^2$\n` +
           `At rest: $N = mg\\cos\\theta$ and $f = mg\\sin\\theta$,\n` +
           `so $\\mu_s \\geq \\tan\\theta = ${f2(muMin)}$.`,
         { size: 13 },

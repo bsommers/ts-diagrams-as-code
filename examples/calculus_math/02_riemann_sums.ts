@@ -7,10 +7,9 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed, pySum } from "../../src/py/format.js";
+import { pyFormatFixed, pySum, pyFormatFixedSigned, pyFormatG } from "../../src/py/format.js";
 import { pySin } from "../../src/py/math.js";
 import { runIfMain } from "../_run.js";
-import { fmtG, fmtSigned } from "./_fmt.js";
 
 const [LO, HI, N] = [0.0, 3.0, 6];
 const SIZE: [number, number] = [250.0, 140.0];
@@ -47,14 +46,14 @@ export function diagram(): Diagram {
         text = `area $= ${pyFormatFixed(exact, 4)}$`;
       } else {
         const total = p.bars(LO, HI, f, N, { rule });
-        text = `sum $= ${pyFormatFixed(total, 4)}$,  error $= ${fmtSigned(total - exact, 4, pyFormatFixed)}$`.replaceAll("-", "\u2212");
+        text = `sum $= ${pyFormatFixed(total, 4)}$,  error $= ${pyFormatFixedSigned(total - exact, 4)}$`.replaceAll("-", "\u2212");
       }
       p.function(f, { stroke: "#1F2F57", width: 2.0, lo: LO, hi: HI });
       diag.text(`**${title}**`, { size: 13 }).at(origin[0], origin[1] - SIZE[1] - 24, "left_center");
       diag.text(text, { size: 12 }).at(origin[0], origin[1] + 32, "left_center");
     }
     diag
-      .text(`$n = ${N}$ rectangles of width $\\Delta x = ${fmtG((HI - LO) / N)}$ on $[${fmtG(LO)}, ${fmtG(HI)}]$`, { size: 12 })
+      .text(`$n = ${N}$ rectangles of width $\\Delta x = ${pyFormatG((HI - LO) / N)}$ on $[${pyFormatG(LO)}, ${pyFormatG(HI)}]$`, { size: 12 })
       .at(70, 478, "left_center");
     diag.caption(
       "**Figure 2:** Left, right and midpoint rectangle sums for the same curve; " +

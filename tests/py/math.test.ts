@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { pyRepr } from "../../src/py/format.js";
 import {
-  pyAtan2, pyCos, pyErf, pyExp, pyHypot, pyLog, pyLog10, pyPow, pySin, pyTan,
+  pyAcos, pyAsin, pyAtan2, pyCos, pyErf, pyErfc, pyExp, pyHypot, pyLog, pyLog10, pyPow, pySin, pyTan,
 } from "../../src/py/math.js";
 
 // Corpus: conformance/units/py_math.json, recorded from CPython 3.13 on Linux/glibc by
@@ -16,7 +16,7 @@ const corpus = JSON.parse(readFileSync(new URL("../../conformance/units/py_math.
 // correctly rounded value because reproducing glibc's rounding errors would mean porting
 // its (LGPL) sin/cos/tan/atan2 or its table driven exp/pow. The test asserts the mismatch
 // set is exactly this list, so any other difference, or a fix, fails.
-// Not listed (zero mismatches): hypot, hypot3, log, log10, erf.
+// Not listed (zero mismatches): hypot, hypot3, log, log10, erf, erfc.
 // Why per function:
 //   sin: glibc sin is accurate to about 0.55 ULP, not correctly rounded; these are 1 ULP differences where the correctly rounded value (computed here, checked against 80 digit decimal arithmetic) differs
 //   cos: glibc cos is not correctly rounded (about 0.55 ULP); mostly arguments near odd multiples of pi/2
@@ -24,6 +24,7 @@ const corpus = JSON.parse(readFileSync(new URL("../../conformance/units/py_math.
 //   atan2: glibc atan2 is not correctly rounded in rare cases
 //   exp: glibc exp has up to 0.511 ULP error; includes exp(2**-53), exactly 1 + 2**-53 + 2**-107, where glibc returns 1.0 and the correctly rounded result is 1.0000000000000002
 //   log_base: one sample with both arguments near 1, where the quotient of two tiny logs amplifies a 1 ULP difference in glibc log
+//   asin, acos: glibc 2.4x asin/acos are not correctly rounded (about 0.52 ULP, 1 ULP results on a handful of samples); the values here were checked against 200 bit mpmath
 //   pow: glibc pow has up to 0.52 ULP error; includes 10.0 ** 23, an exact tie (rounds to even here, glibc rounds up)
 const KNOWN: Record<string, string[]> = {
   sin: [
@@ -366,6 +367,32 @@ const KNOWN: Record<string, string[]> = {
   log_base: [
     "0.99999999999947,1.00720122494005 -> -7.386612589486244e-11",
   ],
+  asin: [
+    "-0.5686667694379492 -> -0.6048841303828835",
+    "-0.11948355960128954 -> -0.11976969930888857",
+    "-0.05481882130614624 -> -0.05484631453700349",
+    "0.174398566552304 -> 0.17529494131041506",
+    "0.8319111503159025 -> 0.9825429249666411",
+    "-0.14771692598293962 -> -0.14825947477427803",
+    "0.225754639716788 -> 0.22771760435151622",
+    "-0.03810450086453021 -> -0.038113727885178444",
+    "0.4250457277493893 -> 0.4390124033159962",
+  ],
+  acos: [
+    "0.4889825121846474 -> 1.0598734068347822",
+    "0.9797642608830239 -> 0.2015160407003142",
+    "0.895541226385506 -> 0.4611503110597902",
+    "-0.17880840620649274 -> 1.7505715322473465",
+    "0.9670459389139431 -> 0.2574360646691638",
+    "0.7896620961207892 -> 0.660538267621295",
+    "0.7061139966812682 -> 0.7868011889294726",
+    "-0.47296949002731004 -> 2.0634543567081938",
+    "0.562853066821388 -> 0.9729628185992032",
+    "0.6178189877857212 -> 0.9048303503633837",
+    "0.6707947716711744 -> 0.8355164215681936",
+    "0.13701195045175063 -> 1.4333520431552351",
+    "0.9670459389139431 -> 0.2574360646691638",
+  ],
   pow: [
     "10.0,23.0 -> 1.0000000000000001e+23",
     "1.6712367259845013,-267.6667410800233 -> 1.9959663134761185e-60",
@@ -403,12 +430,13 @@ const FUNCS: Array<[string, (...a: number[]) => number]> = [
   ["hypot", pyHypot], ["hypot3", pyHypot], ["atan2", pyAtan2],
   ["exp", pyExp], ["log", (x) => pyLog(x)], ["log10", pyLog10],
   ["log_base", pyLog], ["erf", pyErf], ["pow", pyPow],
+  ["asin", pyAsin], ["acos", pyAcos], ["erfc", pyErfc],
 ];
 
 describe("py/math against CPython", () => {
   for (const [name, fn] of FUNCS) {
     it(`${name}: exact match on every sample except the documented list`, { timeout: 120000 }, () => {
-      expect(corpus[name].length).toBeGreaterThanOrEqual(3999);
+      expect(corpus[name].length).toBeGreaterThanOrEqual(name === "erfc" ? 5999 : 3999);
       const bad = mismatches(name, fn);
       expect(bad).toEqual(KNOWN[name] ?? []);
     });
@@ -438,5 +466,17 @@ describe("py/math against CPython", () => {
     expect(pyPow(0, 0)).toBe(1);
     expect(pyPow(-8, 1 / 3)).toBeNaN();
     expect(pyPow(2, -1074)).toBe(5e-324);
+    expect(Object.is(pyAsin(-0), -0)).toBe(true);
+    expect(pyAsin(1)).toBe(Math.PI / 2);
+    expect(pyAsin(-1)).toBe(-Math.PI / 2);
+    expect(pyAsin(1.0000001)).toBeNaN();
+    expect(pyAcos(1)).toBe(0);
+    expect(pyAcos(-1)).toBe(Math.PI);
+    expect(pyAcos(0)).toBe(Math.PI / 2);
+    expect(pyAcos(NaN)).toBeNaN();
+    expect(pyErfc(0)).toBe(1);
+    expect(pyErfc(-Infinity)).toBe(2);
+    expect(pyErfc(Infinity)).toBe(0);
+    expect(pyErfc(30)).toBe(0);
   });
 });

@@ -4,6 +4,7 @@
  */
 export * from "./py/format.js";
 export * from "./py/math.js";
+export * from "./py/random.js";
 export * from "./errors.js";
 export * from "./geometry.js";
 export * from "./metrics.js";

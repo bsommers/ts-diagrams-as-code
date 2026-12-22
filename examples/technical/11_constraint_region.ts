@@ -7,7 +7,7 @@
  * Dashed level lines of the objective show why that vertex is the last one reached.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyRepr } from "../../src/py/format.js";
+import { pyRepr, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
 
@@ -26,8 +26,6 @@ const LINE = new Style({ fill: "none", stroke: "#1F2F57", strokeWidth: 1.3 });
 const LEVEL = new Style({ fill: "none", stroke: "#8A5A00", strokeWidth: 0.9, dash: "5,4" });
 const AXIS = { routing: "direct", width: 1.2, head: "stealth" };
 
-/** Python's `format(x, "g")` for a float. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 function px(p: P): P {
   return [ORIGIN[0] + p[0] * SCALE, ORIGIN[1] - p[1] * SCALE];
@@ -79,7 +77,7 @@ export function diagram(): Diagram {
       diag.polyline([px(low), px(high)], { style: LEVEL });
       const name = z === zBest ? "z^*" : "z";
       const end = px(high);
-      diag.text(`$${name} = ${g(z)}$`, { size: 11, color: "#8A5A00" }).at(end[0], end[1] + 9, "top_center");
+      diag.text(`$${name} = ${pyFormatG(z)}$`, { size: 11, color: "#8A5A00" }).at(end[0], end[1] + 9, "top_center");
     }
     const anchors = ["left_center", "bottom_center", "bottom_center"];
     const dxs = [6, 0, 0];
@@ -108,8 +106,8 @@ export function diagram(): Diagram {
 
     const model = diag.shape("**Model**\n$\\max\\; z = x_1 + x_2$\n$A x \\leq b,\\; x \\geq 0$", { width: 150, height: 66 }).at(550, 282);
     const solver = diag.shape("**Solver**\nsimplex method", { width: 150, height: 50 }).at(550, 182);
-    const [x, y] = best.map(g);
-    const solution = diag.shape(`**Solution**\n$x^* = (${x}, ${y}),\\; z^* = ${g(zBest)}$`, { width: 150, height: 50 });
+    const [x, y] = best.map((v) => pyFormatG(v));
+    const solution = diag.shape(`**Solution**\n$x^* = (${x}, ${y}),\\; z^* = ${pyFormatG(zBest)}$`, { width: 150, height: 50 });
     solution.at(550, above[1], "left_center");
     diag.edge({ width: 1.2 }).connect(model, solver);
     diag.edge({ width: 1.2 }).connect(solver, solution);

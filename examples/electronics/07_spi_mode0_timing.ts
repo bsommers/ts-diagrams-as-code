@@ -7,10 +7,10 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Style } from "../../src/style.js";
-import { pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
 import { INK, seg } from "./_symbols.js";
 import type { Pt } from "./_symbols.js";
+import { pyFormatG } from "../../src/py/format.js";
 
 const F_SCLK = 1e6; // hertz
 const [MOSI_BYTE, MISO_BYTE] = [0xa5, 0x3c];
@@ -96,10 +96,10 @@ export function diagram(): Diagram {
     // clock period and bit time
     const yb = ys["sclk"]! + 42;
     diag.connect([X0 + SLOT * 2.5, yb], [X0 + SLOT * 3.5, yb], { routing: "direct", twoWay: true, width: 0.9, arrowSize: 0.6 });
-    text(`$T_{SCLK} = ${pyG(tBit)}\\,\\mu\\mathrm{s}$`, X0 + SLOT * 3.0, yb + 4, "top_center", 12);
+    text(`$T_{SCLK} = ${pyFormatG(tBit)}\\,\\mu\\mathrm{s}$`, X0 + SLOT * 3.0, yb + 4, "top_center", 12);
     diag.connect([X0 - 18, ys["cs"]! + 34], [xe + 24, ys["cs"]! + 34], { routing: "direct", twoWay: true, width: 0.9, arrowSize: 0.6 });
     text(
-      `CS low for 8 bits = ${pyG(8 * tBit)} $\\mu$s at $f_{SCLK}$ = ${pyG(F_SCLK / 1e6)} MHz`,
+      `CS low for 8 bits = ${pyFormatG(8 * tBit)} $\\mu$s at $f_{SCLK}$ = ${pyFormatG(F_SCLK / 1e6)} MHz`,
       (X0 - 18 + xe + 24) / 2, ys["cs"]! + 38, "top_center", 12,
     );
 

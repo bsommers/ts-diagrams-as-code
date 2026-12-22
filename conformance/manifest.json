@@ -1,5 +1,5 @@
 {
- "python": "3.13.7",
+ "python": "3.13.18",
  "diagrams_as_code": "0.24.0",
  "py_commit": "8ee0c6ee2dae600ce569cbbe6386aadc535e2653",
  "modules": {
@@ -35,7 +35,10 @@
    "log10": 20000,
    "log_base": 19749,
    "erf": 20000,
-   "pow": 19999
+   "pow": 19999,
+   "asin": 19999,
+   "acos": 19999,
+   "erfc": 6000
   },
   "units_geometry": {
    "point": 32,
@@ -195,6 +198,9 @@
    "choose_step": 40,
    "charts": 74,
    "timelines": 56
+  },
+  "units_py_random": {
+   "cases": 136
   }
  }
 }

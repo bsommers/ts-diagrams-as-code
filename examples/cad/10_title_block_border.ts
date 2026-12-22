@@ -2,7 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
 import type { Pt } from "../../src/draft.js";
-import { pyFormatFixed as ff } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
 
@@ -14,8 +14,6 @@ const INK = "#1F2F57";
 const M = 0.5; // drawing scale 1:2
 const [W, D, H, T_, DH] = [80.0, 50.0, 45.0, 10.0, 10.0];
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 const P = (x: number, y: number): Pt => [OX + x * K, OY + y * K];
 const rect = (x0: number, y0: number, x1: number, y1: number): Pt[] => [P(x0, y0), P(x1, y0), P(x1, y1), P(x0, y1)];
@@ -148,10 +146,10 @@ export function diagram(): Diagram {
     diag.polygon(rv, { style: fill, z: -2 });
     k.outline(rv);
     // Dimensions with the true part sizes.
-    k.dimension(front(0, 0), front(W, 0), `$${g(W)}$`, { offset: 26, side: 1 });
+    k.dimension(front(0, 0), front(W, 0), `$${pyFormatG(W)}$`, { offset: 26, side: 1 });
     k.dimension(front(0, 0), front(0, H), "", { offset: 30, side: -1 });
-    diag.text(`$${g(H)}$`, { size: 11 }).at(front(0, H / 2)[0] - 30 - 12, front(0, H / 2)[1], "right_center");
-    k.dimension(right(D, 0), right(0, 0), `$${g(D)}$`, { offset: 26, side: 1 });
+    diag.text(`$${pyFormatG(H)}$`, { size: 11 }).at(front(0, H / 2)[0] - 30 - 12, front(0, H / 2)[1], "right_center");
+    k.dimension(right(D, 0), right(0, 0), `$${pyFormatG(D)}$`, { offset: 26, side: 1 });
     diag.text("FRONT", { size: 10 }).at(front(W / 2, 0)[0], front(0, 0)[1] + 62, "center");
     diag.text("TOP", { size: 10 }).at(front(W / 2, 0)[0], top(0, 0)[1] + 20, "center");
     diag.text("RIGHT", { size: 10 }).at(right(D / 2, 0)[0], front(0, 0)[1] + 62, "center");

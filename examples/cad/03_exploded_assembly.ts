@@ -2,7 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
 import type { Pt } from "../../src/draft.js";
-import { pyFormatFixed as ff, pyInt, pyRepr as r } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyInt, pyRepr as r, pyFormatG } from "../../src/py/format.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
 
@@ -15,8 +15,6 @@ const NUT_M = 8.4;
 const GAP = 34.0;
 const CX = 230.0;
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 function rect(x0: number, y0: number, x1: number, y1: number): Pt[] {
   return [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
@@ -92,16 +90,16 @@ export function diagram(): Diagram {
       diag.text(String(n), { size: 13, z: 3 }).at(bx, by, "center");
     }
     // Dimensions on the bolt and plate.
-    k.dimension([CX - (AF * S) / 2, parts.get("bolt")![0] + hh], [CX - (AF * S) / 2, parts.get("bolt")![1]], `$L = ${g(L_BOLT)}$`, { offset: 44, side: 1 });
-    k.dimension([CX - (PL_W * S) / 2, parts.get("plate")![0]], [CX - (PL_W * S) / 2, parts.get("plate")![1]], `$${g(PL_T)}$`, { offset: 34, side: 1 });
+    k.dimension([CX - (AF * S) / 2, parts.get("bolt")![0] + hh], [CX - (AF * S) / 2, parts.get("bolt")![1]], `$L = ${pyFormatG(L_BOLT)}$`, { offset: 44, side: 1 });
+    k.dimension([CX - (PL_W * S) / 2, parts.get("plate")![0]], [CX - (PL_W * S) / 2, parts.get("plate")![1]], `$${pyFormatG(PL_T)}$`, { offset: 34, side: 1 });
     // Parts list.
     const [tx, ty] = [bx + 70, 70.0];
     const cols: [string, number][] = [["ITEM", 44], ["QTY", 40], ["DESCRIPTION", 210]];
     const rows: string[][] = [
-      ["1", "1", `Hex bolt M10 $\\times$ ${g(L_BOLT)}`],
-      ["2", "1", `Plate ${g(PL_W)} $\\times$ ${g(PL_T)}, $\\emptyset${g(PL_HOLE)}$ hole`],
-      ["3", "1", `Washer $\\emptyset${g(WA_ID)}$ / $\\emptyset${g(WA_OD)}$ $\\times$ ${g(WA_T)}`],
-      ["4", "1", `Hex nut M10, $m = ${g(NUT_M)}$`],
+      ["1", "1", `Hex bolt M10 $\\times$ ${pyFormatG(L_BOLT)}`],
+      ["2", "1", `Plate ${pyFormatG(PL_W)} $\\times$ ${pyFormatG(PL_T)}, $\\emptyset${pyFormatG(PL_HOLE)}$ hole`],
+      ["3", "1", `Washer $\\emptyset${pyFormatG(WA_ID)}$ / $\\emptyset${pyFormatG(WA_OD)}$ $\\times$ ${pyFormatG(WA_T)}`],
+      ["4", "1", `Hex nut M10, $m = ${pyFormatG(NUT_M)}$`],
     ];
     const rh = 28.0;
     const cell = new Style({ fill: "#FFFFFF", stroke: INK, strokeWidth: 1.0 });
@@ -117,8 +115,8 @@ export function diagram(): Diagram {
     });
     diag
       .text(
-        `Grip length $= ${g(PL_T)} + ${g(WA_T)} = ${g(grip)}$ mm.\n` +
-          `Thread projecting past the nut $= ${g(L_BOLT)} - ${g(grip)} - ${g(NUT_M)} = ${ff(proj, 1)}$ mm.`,
+        `Grip length $= ${pyFormatG(PL_T)} + ${pyFormatG(WA_T)} = ${pyFormatG(grip)}$ mm.\n` +
+          `Thread projecting past the nut $= ${pyFormatG(L_BOLT)} - ${pyFormatG(grip)} - ${pyFormatG(NUT_M)} = ${ff(proj, 1)}$ mm.`,
         { size: 12 },
       )
       .at(tx, ty + 6 * rh, "top_left");

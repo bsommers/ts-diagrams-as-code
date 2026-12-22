@@ -9,9 +9,8 @@
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
 import type { Pt as PlotPt } from "../../src/plot.js";
-import { pyFormatFixed, pyMod } from "../../src/py/format.js";
+import { pyFormatFixed, pyMod, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pySin } from "../../src/py/math.js";
-import { pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
 import { WHITE, WIRE, capacitor, circleIntXR, frame, ground, resistor, seg } from "./_symbols.js";
 import type { Pt } from "./_symbols.js";
@@ -81,23 +80,23 @@ export function diagram(): Diagram {
     for (const [jx, jy] of [[270, rail], [440, rail], [530, rail]] as Pt[]) diag.point(jx, jy, { dot: true, radius: 4 });
     text("+", 80, rail + 33, "center", 15);
     text("\u2212", 80, rail + 69, "center", 15);
-    text(`$V_{in} = ${pyG(VIN)}$ V`, 54, rail + 50, "right_center");
+    text(`$V_{in} = ${pyFormatG(VIN)}$ V`, 54, rail + 50, "right_center");
     text("$Q_1$", 180, rail - 30, "bottom_center");
     text("$D_1$", 288, (rail + gnd) / 2, "left_center");
-    text(`$L = ${pyG(L_H * 1e6)}\\,\\mu\\mathrm{H}$`, 330, rail - 22, "bottom_center");
-    text(`$C = ${pyG(C_F * 1e6)}\\,\\mu\\mathrm{F}$`, 418, rail + 62, "right_center");
-    text(`$R = ${pyG(rLoad)}\\,\\Omega$`, 546, rail + 67, "left_center");
+    text(`$L = ${pyFormatG(L_H * 1e6)}\\,\\mu\\mathrm{H}$`, 330, rail - 22, "bottom_center");
+    text(`$C = ${pyFormatG(C_F * 1e6)}\\,\\mu\\mathrm{F}$`, 418, rail + 62, "right_center");
+    text(`$R = ${pyFormatG(rLoad)}\\,\\Omega$`, 546, rail + 67, "left_center");
     text("$v_{sw}$", 270, rail - 14, "bottom_right", 14, RED);
     text("$i_L$", 405, rail + 16, "top_center", 14, GREEN);
     text("$V_{out}$", 560, rail - 14, "bottom_center", 15);
 
     text(
-      `**Ideal CCM relations** (f$_{sw}$ = ${pyG(FSW / 1e3)} kHz, T = ${pyG(periodUs)} $\\mu$s)\n` +
+      `**Ideal CCM relations** (f$_{sw}$ = ${pyFormatG(FSW / 1e3)} kHz, T = ${pyFormatG(periodUs)} $\\mu$s)\n` +
         `$D = V_{out} / V_{in} = ${fx(duty, 3)}$, so $t_{on} = ${fx(ton, 3)}\\,\\mu\\mathrm{s}$\n` +
         `on-ramp $(V_{in} - V_{out}) / L = +${fx(up, 3)}$ A/$\\mu$s\n` +
         `off-ramp $-V_{out} / L = -${fx(down, 3)}$ A/$\\mu$s\n` +
         `$\\Delta I_L = (V_{in} - V_{out}) D / (L f_{sw}) = ${fx(dIl, 3)}$ A p-p\n` +
-        `$I_L$ runs ${fx(iMin, 3)} to ${fx(iMax, 3)} A about $I_{out} = ${pyG(IOUT)}$ A\n` +
+        `$I_L$ runs ${fx(iMin, 3)} to ${fx(iMax, 3)} A about $I_{out} = ${pyFormatG(IOUT)}$ A\n` +
         `CCM holds: $I_{out} > \\Delta I_L / 2 = ${fx(dIl / 2, 3)}$ A\n` +
         `$\\Delta V_{out} = \\Delta I_L / (8 f_{sw} C) = ${fx(dV * 1e3, 2)}$ mV p-p (ESR ignored)`,
       650, 60, "top_left", 13,
@@ -133,7 +132,7 @@ export function diagram(): Diagram {
         p.hline(iMin, { stroke: "#8A8F9C", dash: "3,3" });
         p.label(2 * periodUs, iMax, `${fx(iMax, 3)} A`, { size: 12, anchor: "left_center", dx: 8 });
         p.label(2 * periodUs, iMin, `${fx(iMin, 3)} A`, { size: 12, anchor: "left_center", dx: 8 });
-        p.label(2 * periodUs, IOUT, `$I_{out}$ = ${pyG(IOUT)} A`, { size: 12, anchor: "left_center", dx: 8, color: "#8A5A00" });
+        p.label(2 * periodUs, IOUT, `$I_{out}$ = ${pyFormatG(IOUT)} A`, { size: 12, anchor: "left_center", dx: 8, color: "#8A5A00" });
         p.label(0.2, 2.17, `$\\Delta I_L$ = ${fx(dIl, 3)} A p-p`, { size: 12, anchor: "left_center" });
       }
     });

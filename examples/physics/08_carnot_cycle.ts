@@ -7,11 +7,10 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { pyLog, pyPow } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
-import { pyG } from "./_fmt.js";
 
 type Pt = [number, number];
 
@@ -100,8 +99,8 @@ export function diagram(): Diagram {
       p.dot(v, pr, { radius: 4, label: `**${name}**`, size: 14, dx, dy, anchor: anc });
     }
 
-    p.label(9.0, pressure(TH, 9.0), `isotherm $T_h = ${pyG(TH)}$ K`, { dy: -10, anchor: "bottom_left", color: RED, size: 13 });
-    p.label(11.0, pressure(TC, 11.0), `isotherm $T_c = ${pyG(TC)}$ K`, { dy: -16, anchor: "bottom_left", color: BLUE, size: 13 });
+    p.label(9.0, pressure(TH, 9.0), `isotherm $T_h = ${pyFormatG(TH)}$ K`, { dy: -10, anchor: "bottom_left", color: RED, size: 13 });
+    p.label(11.0, pressure(TC, 11.0), `isotherm $T_c = ${pyFormatG(TC)}$ K`, { dy: -16, anchor: "bottom_left", color: BLUE, size: 13 });
     xm = (VD + VA) / 2;
     p.label(xm, adiabat(pts["D"]!)(xm), "adiabat", { dx: -14, anchor: "right_center", size: 12 });
     const xq = (VA + VB) / 2;

@@ -10,8 +10,8 @@
 import { Diagram } from "../../src/diagram.js";
 import { pyHypot } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
-import { pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
+import { pyFormatG } from "../../src/py/format.js";
 
 const VERTICES: Record<string, [number, number]> = {
   s: [90, 220], a: [290, 100], b: [290, 340], c: [510, 100], d: [510, 340], t: [710, 220],
@@ -66,7 +66,7 @@ export function diagram(): Diagram {
   return Diagram.run("Dijkstra shortest paths on a weighted digraph", { theme: "paper" }, (diag) => {
     const nodes: Record<string, ReturnType<typeof diag.shape>> = {};
     for (const [name, [x, y]] of Object.entries(VERTICES)) {
-      const label = `$\\mathbf{${name}}$\n$d = ${pyG(dist.get(name)!)}$`;
+      const label = `$\\mathbf{${name}}$\n$d = ${pyFormatG(dist.get(name)!)}$`;
       nodes[name] = diag.shape(label, { width: D, height: D, style: name === "s" ? SOURCE : NODE }).at(x, y, "center");
     }
 
@@ -96,7 +96,7 @@ export function diagram(): Diagram {
       diag.shape(`${row}: $${settled}$`, { width: CELL_W + 14, height: CELL_H, style: PLAIN, fitLabel: false }).at(x0, y);
       order.forEach((name, c) => {
         const col = c + 1;
-        const value = vector.get(name) === Infinity ? "$\\infty$" : pyG(vector.get(name)!);
+        const value = vector.get(name) === Infinity ? "$\\infty$" : pyFormatG(vector.get(name)!);
         diag
           .shape(value, { width: CELL_W, height: CELL_H, style: name === settled ? SETTLED : PLAIN, fitLabel: false })
           .at(x0 + col * CELL_W + 14, y);

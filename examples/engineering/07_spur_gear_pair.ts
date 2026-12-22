@@ -1,7 +1,7 @@
 /** A spur gear pair with pitch circles, centre distance and a 2:1 speed reduction. */
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { pyCos, pyHypot, pyRadians, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -39,7 +39,6 @@ export function diagram(): Diagram {
   const c2: Pt = [c1[0] + c * K, c1[1]];
   const ratio = N2 / N1;
   const f1 = (v: number): string => pyFormatFixed(v, 1);
-  const g = String; // `:g` of these whole-number values
   return Diagram.run("Spur gear pair", { theme: "paper" }, (diag) => {
     const k = new Draft(diag, { size: 13 });
     // Gear 1 has a tooth at angle 0 (toward gear 2); gear 2 has a gap at angle pi.
@@ -79,16 +78,16 @@ export function diagram(): Diagram {
     spin(c2, r2 + 26, false);
     diag.text("$\\omega_1$", { size: 15, color: BLUE }).at(c1[0] + 4, c1[1] - r1 - 44, "bottom_center");
     diag.text("$\\omega_2$", { size: 15, color: BLUE }).at(c2[0] + 4, c2[1] - r2 - 44, "bottom_center");
-    diag.text(`**Pinion**, $N_1 = ${String(N1)}$, $d_1 = mN_1 = ${g(MOD * N1)}$ mm`, { size: 13 }).at(c1[0], c1[1] + r1 + 56, "top_center");
-    diag.text(`**Gear**, $N_2 = ${String(N2)}$, $d_2 = mN_2 = ${g(MOD * N2)}$ mm`, { size: 13 }).at(c2[0] + 18, c2[1] + r2 + 60, "top_left");
+    diag.text(`**Pinion**, $N_1 = ${String(N1)}$, $d_1 = mN_1 = ${pyFormatG(MOD * N1)}$ mm`, { size: 13 }).at(c1[0], c1[1] + r1 + 56, "top_center");
+    diag.text(`**Gear**, $N_2 = ${String(N2)}$, $d_2 = mN_2 = ${pyFormatG(MOD * N2)}$ mm`, { size: 13 }).at(c2[0] + 18, c2[1] + r2 + 60, "top_left");
     // Centre distance, with its extension lines drawn through both centres.
     const yd = c1[1] + r2 + 100;
     for (const cc of [c1, c2]) {
       diag.path(`M ${f1(cc[0])} ${f1(cc[1] + r2 + 46)} L ${f1(cc[0])} ${f1(yd + 4)}`, { style: new Style({ fill: "none", stroke: INK, strokeWidth: 0.7 }) });
     }
-    k.dimension([c1[0], yd], [c2[0], yd], `$C = (d_1 + d_2)/2 = ${g(c)}$ mm`, { offset: 0 });
+    k.dimension([c1[0], yd], [c2[0], yd], `$C = (d_1 + d_2)/2 = ${pyFormatG(c)}$ mm`, { offset: 0 });
     diag
-      .text(`Speed ratio $\\omega_1/\\omega_2 = N_2/N_1 = ${g(ratio)}$:1\n` + `Module $m = ${g(MOD)}$ mm; addendum $m$, dedendum $1.25\\,m$`, { size: 14 })
+      .text(`Speed ratio $\\omega_1/\\omega_2 = N_2/N_1 = ${pyFormatG(ratio)}$:1\n` + `Module $m = ${pyFormatG(MOD)}$ mm; addendum $m$, dedendum $1.25\\,m$`, { size: 14 })
       .at(c2[0] + r2 + 30, c1[1] - 150, "top_left");
     diag.caption("**Figure 7:** Spur gear pair with pitch circles, centre distance and a 2:1 speed reduction", { smallCaps: true });
   });

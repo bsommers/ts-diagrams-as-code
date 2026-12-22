@@ -2,7 +2,7 @@
 import { Diagram } from "../../src/diagram.js";
 import { Draft } from "../../src/draft.js";
 import type { Pt } from "../../src/draft.js";
-import { pyFormatFixed as ff } from "../../src/py/format.js";
+import { pyFormatFixed as ff, pyFormatG } from "../../src/py/format.js";
 import { pyRadians, pyTan } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
@@ -19,8 +19,6 @@ const Y_REF = 400.0;
 const N = 3;
 const INK = "#1F2F57";
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 const X = (x: number): number => X0 + x * S;
 const Y = (r: number): number => Y_REF - (r - R_REF) * S;
@@ -96,7 +94,7 @@ export function diagram(): Diagram {
       diag.text(label, { size: 12 }).at(right + 8, Y(r), "left_center");
     }
     // Pitch and thread depth.
-    k.dimension([X(2 * P), Y(D / 2)], [X(3 * P), Y(D / 2)], `$P = ${g(P)}$`, { offset: -64, side: 1 });
+    k.dimension([X(2 * P), Y(D / 2)], [X(3 * P), Y(D / 2)], `$P = ${pyFormatG(P)}$`, { offset: -64, side: 1 });
     k.dimension([X(0) - 30, Y(D3 / 2)], [X(0) - 30, Y(D / 2)], "", { offset: 34, side: -1 });
     diag.text(`$h_3 = ${ff((D - D3) / 2, 3)}$`, { size: 11 }).at(X(0) - 90, Y(4.55), "right_center");
     diag.text("nut (internal thread)", { size: 12, color: "#7A5A2B" }).at(X(xmax) + 30, Y(5.5), "left_center");

@@ -10,7 +10,7 @@
  * from the equilibrium point on the q-line.
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed } from "../../src/py/format.js";
+import { pyFormatFixed, pyFormatG } from "../../src/py/format.js";
 import { Plot } from "../../src/plot.js";
 import { runIfMain } from "../_run.js";
 
@@ -18,8 +18,6 @@ const [ALPHA, R] = [2.5, 2.0];
 const [XD, ZF, XB] = [0.95, 0.5, 0.05];
 const [BLUE, RED, GREEN, GREY, INK] = ["#1F4E8C", "#A33A3A", "#2E6B3F", "#777777", "#111111"];
 
-/** Python `format(x, "g")` for the short values used here. */
-const fmtG = (x: number): string => String(Number(x.toPrecision(6)));
 
 function eq(x: number): number {
   return (ALPHA * x) / (1 + (ALPHA - 1) * x);
@@ -106,7 +104,7 @@ export function diagram(): Diagram {
       "**Design basis**\n" +
         `$x_D$ = ${pyFormatFixed(XD, 2)}, $z_F$ = ${pyFormatFixed(ZF, 2)}, $x_B$ = ${pyFormatFixed(XB, 2)}\n` +
         "saturated liquid feed, $q = 1$\n" +
-        `reflux ratio $R = ${fmtG(R)}$\n` +
+        `reflux ratio $R = ${pyFormatG(R)}$\n` +
         `$R_{\\mathrm{min}} = ${pyFormatFixed(rMin, 2)}$, so $R/R_{\\mathrm{min}} = ${pyFormatFixed(R / rMin, 2)}$\n` +
         `rectifying line meets the q-line at $y = ${pyFormatFixed(yq, 3)}$\n\n` +
         `**Theoretical stages: ${nStages}**\n` +

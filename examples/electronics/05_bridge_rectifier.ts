@@ -8,10 +8,9 @@
  */
 import { Diagram } from "../../src/diagram.js";
 import { Plot } from "../../src/plot.js";
-import { pyFormatFixed, pyMax, pyMin } from "../../src/py/format.js";
+import { pyFormatFixed, pyMax, pyMin, pyFormatG, pyFormatThousands } from "../../src/py/format.js";
 import { pyExp, pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
-import { pyCommaFixed, pyG } from "../physics/_fmt.js";
 import { runIfMain } from "../_run.js";
 import { INK, WHITE, WIRE, capacitor, circleInt, frame, ground, resistor, seg } from "./_symbols.js";
 import type { Pt } from "./_symbols.js";
@@ -93,20 +92,20 @@ export function diagram(): Diagram {
     for (const p of [top, bot, lft, rgt, [460, rgt[1]], [580, rgt[1]]] as Pt[]) {
       diag.point(p[0], p[1], { dot: true, radius: 4 });
     }
-    text(`$v_s$ = ${pyG(VRMS)} V rms\n${pyG(FMAINS)} Hz`, 54, 200, "right_center");
+    text(`$v_s$ = ${pyFormatG(VRMS)} V rms\n${pyFormatG(FMAINS)} Hz`, 54, 200, "right_center");
     text("$D_1$", 238, 148, "bottom_right");
     text("$D_2$", 238, 252, "top_right");
     text("$D_3$", 362, 148, "bottom_left");
     text("$D_4$", 362, 252, "top_left");
     text("+", 418, 186, "bottom_left", 15);
-    text(`$C = ${pyCommaFixed(C_F * 1e6, 0)}\\,\\mu\\mathrm{F}$`, 484, 262, "left_center");
-    text(`$R = ${pyG(R_LOAD)}\\,\\Omega$`, 596, 262, "left_center");
+    text(`$C = ${pyFormatThousands(C_F * 1e6, 0)}\\,\\mu\\mathrm{F}$`, 484, 262, "left_center");
+    text(`$R = ${pyFormatG(R_LOAD)}\\,\\Omega$`, 596, 262, "left_center");
     text("$v_{out}$", 520, 184, "bottom_center", 15);
 
     text(
-      `$V_{pk} = \\sqrt{2} \\times ${pyG(VRMS)} = ${fx(vpk, 2)}$ V\n` +
+      `$V_{pk} = \\sqrt{2} \\times ${pyFormatG(VRMS)} = ${fx(vpk, 2)}$ V\n` +
         `two diodes conduct: $V_{out,pk} = V_{pk} - 2V_F = ${fx(vPeakOut, 2)}$ V\n` +
-        `ripple frequency $2f = ${pyG(2 * FMAINS)}$ Hz ($T = ${fx(1e3 / (2 * FMAINS), 2)}$ ms)\n` +
+        `ripple frequency $2f = ${pyFormatG(2 * FMAINS)}$ Hz ($T = ${fx(1e3 / (2 * FMAINS), 2)}$ ms)\n` +
         `$I_{load} \\approx V_{out,pk} / R = ${fx((vPeakOut / R_LOAD) * 1e3, 0)}$ mA\n` +
         `estimate $\\Delta V \\approx V_{out,pk} / (2 f R C) = ${fx(estimate, 2)}$ V\n` +
         `simulated: ${fx(vLo, 2)} to ${fx(vHi, 2)} V, $\\Delta V = ${fx(ripple, 2)}$ V p-p\n` +

@@ -6,11 +6,10 @@
  * snapshot (dashed).
  */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed, pyRepr } from "../../src/py/format.js";
+import { pyFormatFixed, pyRepr, pyFormatG } from "../../src/py/format.js";
 import { pySin } from "../../src/py/math.js";
 import { Style } from "../../src/style.js";
 import { runIfMain } from "../_run.js";
-import { pyG } from "./_fmt.js";
 
 type Pt = [number, number];
 
@@ -56,7 +55,7 @@ export function diagram(): Diagram {
       diag.text(`$n = ${n}$  ${name}`, { size: 13, align: "right" }).at(X0 - 30, y0, "right_center");
       const lam = n === 1 ? "2L" : `2L/${n}`;
       diag
-        .text(`$\\lambda_${n} = ${lam}$ = ${pyFormatFixed((2 * LENGTH_M) / n, 3)} m\n$f_${n} = ${n}f_1$ = ${pyG(n * F1)} Hz`, { size: 12 })
+        .text(`$\\lambda_${n} = ${lam}$ = ${pyFormatFixed((2 * LENGTH_M) / n, 3)} m\n$f_${n} = ${n}f_1$ = ${pyFormatG(n * F1)} Hz`, { size: 12 })
         .at(X0 + L_PX + 40, y0, "left_center");
     }
 
@@ -66,7 +65,7 @@ export function diagram(): Diagram {
     diag.leader("antinode", [X0 + L_PX / 2, TOP - AMP], [X0 + L_PX / 2 + 40, TOP - AMP - 28], { anchor: "bottom_left", head: "circle" });
     diag.leader("node", [X0 + L_PX / 2, TOP + PITCH], [X0 + L_PX / 2 + 30, TOP + PITCH - AMP - 14], { anchor: "bottom_left", head: "circle" });
     diag
-      .text(`Wave speed $v = 2 L f_1 = ${pyG(v)}$ m/s. Solid: extreme displacements; dashed: partway between them.`, {
+      .text(`Wave speed $v = 2 L f_1 = ${pyFormatG(v)}$ m/s. Solid: extreme displacements; dashed: partway between them.`, {
         size: 12, font: "serif", italic: true,
       })
       .at(X0 + L_PX / 2, bottom + 34, "top_center");

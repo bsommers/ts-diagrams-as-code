@@ -1,7 +1,7 @@
 /** Maxwell-Boltzmann distribution (chemistry domain). */
 import { Diagram } from "../../src/diagram.js";
-import { pyFormatFixed as ff } from "../../src/py/format.js";
-import { pyErf, pyExp, pyPow } from "../../src/py/math.js";
+import { pyFormatFixed as ff, pyFormatG } from "../../src/py/format.js";
+import { pyErfc, pyExp, pyPow } from "../../src/py/math.js";
 import { Plot } from "../../src/plot.js";
 import { runIfMain } from "../_run.js";
 
@@ -10,8 +10,6 @@ const EA = 10.0; // activation energy, kJ/mol
 const TEMPS: [number, string, string][] = [[300.0, "#1F2F57", "#9FB2DB"], [600.0, "#9C2F2F", "#E3A5A5"]];
 const INK = "#111111";
 
-/** Python `f"{x:g}"`. */
-const g = (x: number): string => String(Number(x.toPrecision(6)));
 
 function f(e: number, t: number): number {
   const rt = R * t;
@@ -21,8 +19,8 @@ function f(e: number, t: number): number {
 /** Fraction of molecules with E > ea. */
 function tail(t: number, ea = EA): number {
   const x = ea / (R * t);
-  // math.erfc(sqrt(x)); src/py/math.ts has no erfc, so it is 1 - erf here.
-  return 1 - pyErf(Math.sqrt(x)) + 2 * Math.sqrt(x / Math.PI) * pyExp(-x);
+  // math.erfc(sqrt(x))
+  return pyErfc(Math.sqrt(x)) + 2 * Math.sqrt(x / Math.PI) * pyExp(-x);
 }
 
 export function diagram(): Diagram {
@@ -37,7 +35,7 @@ export function diagram(): Diagram {
     for (const [t, line] of TEMPS) {
       p.function((e) => f(e, t), 0, 40, { stroke: line, width: 2.6 });
     }
-    p.label(EA, 0.21, `$E_a = ${g(EA)}$ kJ/mol`, { size: 13, anchor: "left_center", dx: 8 });
+    p.label(EA, 0.21, `$E_a = ${pyFormatG(EA)}$ kJ/mol`, { size: 13, anchor: "left_center", dx: 8 });
     p.label(4.2, 0.17, "300 K", { size: 13, anchor: "left_center", color: TEMPS[0]![1] });
     p.label(18, 0.035, "600 K", { size: 13, anchor: "bottom_center", color: TEMPS[1]![1] });
 
@@ -45,7 +43,7 @@ export function diagram(): Diagram {
     diag.text("**Molecules able to react ($E > E_a$)**", { size: 13 }).at(x0, 110, "top_left");
     TEMPS.forEach(([t, line], k) => {
       const y = 140 + 34 * k;
-      diag.text(`$T = ${g(t)}$ K:  ${ff(100 * tail(t), 1)} %\n$RT = ${ff(R * t, 2)}$ kJ/mol`, { size: 13, color: line }).at(x0, y, "top_left");
+      diag.text(`$T = ${pyFormatG(t)}$ K:  ${ff(100 * tail(t), 1)} %\n$RT = ${ff(R * t, 2)}$ kJ/mol`, { size: 13, color: line }).at(x0, y, "top_left");
     });
     diag
       .text(
