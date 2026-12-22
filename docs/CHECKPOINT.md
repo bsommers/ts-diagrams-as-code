@@ -18,8 +18,11 @@ Last updated: 2026-12-20
   ranges (13 GB). It now skips those scales for ranges over 4 days. conformance/units/gantt.json is 7 MB.
 - gantt is exported from index.ts as the `gantt` namespace (avoids Task/Palette/date collisions).
   mcp/cli are not in index.ts (they import node:*). `Diagram.connect` takes `manualWaypoints` (ConnectOptions).
-- Sandbox caveat: a worker thread, not a process; a script can `fs.writeSync(1, ...)` to real stdout.
-  Untrusted scripts need a container or separate user (documented in sandbox.ts).
+- Sandbox (fixed 2026-12-21): now a child process like Python's (process-group kill, ulimit -t/-d, heap cap,
+  fd 1 discarded) plus Node's permission model: reads only package/script dir/scratch, writes only scratch,
+  no child processes/addons, no network on Node 25+. PNG is rasterized by the server from the child's SVG.
+  Source mode allows workers (tsx needs one; permissions are inherited). Still not an OS sandbox: the MCP
+  server warns on stderr when Node cannot confine; docs say to use a container/low-privilege user.
 
 ## Wave 5 status (2026-12-21): DONE, committed (not pushed)
 - All 373 examples ported to examples/<domain>/<stem>.ts; exact on all 6 artifacts (0 near, 0 fail, 0 known).

@@ -31,7 +31,7 @@ export const ERROR_CODES: readonly string[] = [
   "script_error", // the script raised, exited or defined no diagram()
   "timeout", // the script ran past the wall-clock limit
   "resource_limit", // the script was killed for CPU or memory
-  "sandbox_failure", // the worker ended without a result
+  "sandbox_failure", // the sandboxed process ended without a result
   "output_error", // a file could not be written or an output name is unsafe
   "internal_error", // a bug in the server, not in the request
 ];

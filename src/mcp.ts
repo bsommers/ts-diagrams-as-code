@@ -12,9 +12,11 @@
  *
  * Rendering runs a diagram script, which is arbitrary code (this includes the `source` text given to
  * `render_source` / `lint_source`), so every script and output path is confined to `--root` (default:
- * the current directory), and each script runs in a resource-limited worker thread (see
- * {@link ./sandbox.ts}): a wall-clock timeout, a heap cap, no stdin and no stdout. A worker thread is
- * not a security boundary; see the sandbox module for what it does not give.
+ * the current directory), and each script runs in a resource-limited child process (see
+ * {@link ./sandbox.ts}): a wall-clock timeout, CPU, heap and data limits, no stdin and no stdout, and
+ * (Node 22+) Node's permission model, which confines its file access and denies child processes and
+ * (Node 25+) the network. That is not an OS sandbox: for scripts you did not write, also run the
+ * server in a container or as a separate low-privilege user.
  *
  * Failures are structured: a tool error result carries `{"error": {"code", "message", "line"?}}` as
  * both its text and its `structuredContent`. `code` is one of `ERROR_CODES`; `line` is the line of the
@@ -32,7 +34,7 @@ import { DEFECTS } from "./audit.js";
 import { discover } from "./cli.js";
 import { ISSUES, SPEC, SPEC_PATH, type Args, type ToolContext, toolLintSpec, toolRenderSpec, toolValidateSpec } from "./mcp_spec.js";
 import { FORMATS } from "./output.js";
-import { Limits, SandboxError, type SandboxResult, run as runSandboxed } from "./sandbox.js";
+import { Limits, SandboxError, type SandboxResult, confinement, run as runSandboxed } from "./sandbox.js";
 import { ShapeLibrary } from "./shapes.js";
 import { listThemes } from "./theme.js";
 import { ValueError } from "./errors.js";
@@ -765,6 +767,15 @@ export async function serve(root: string, options: ServeOptions = {}): Promise<n
   const timeout = options.timeout ?? 60;
   const limits = new Limits({ timeout, cpu: Math.max(1, Math.trunc(timeout)), memoryMb: options.memoryMb ?? 2048 });
   const server = new Server(root, { limits });
+  const confined = confinement();
+  if (!confined.files || !confined.network) {
+    // stderr only: stdout is the protocol stream.
+    process.stderr.write(
+      `diagrams-as-code mcp: Node ${process.version} cannot confine scripts' ` +
+        `${confined.files ? "network access" : "file, process and network access"} (needs Node ${confined.files ? "25" : "22"}+); ` +
+        "run untrusted scripts in a container or as a low-privilege user\n",
+    );
+  }
   const input = options.input ?? (process.stdin as AsyncIterable<Uint8Array>);
   const output = options.output ?? process.stdout;
   const maxLine = options.maxLine ?? MAX_LINE;

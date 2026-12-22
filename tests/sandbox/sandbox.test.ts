@@ -1,7 +1,7 @@
-/** The worker-thread sandbox (the Python tests exercise it through the MCP server; these go direct). */
+/** The child-process sandbox (the Python tests exercise it through the MCP server; these go direct). */
 import { join } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
-import { Limits, SandboxError, run } from "../../src/sandbox.js";
+import { Limits, SandboxError, confinement, run } from "../../src/sandbox.js";
 import { MAX_STDERR } from "../../src/sandbox.js";
 import { OVERLAP, SPEC_OK, TINY, TINY_FILE, cleanup, good, put, tmp } from "../mcp/fixtures.js";
 import { loadSpec } from "../../src/spec/index.js";
@@ -64,7 +64,7 @@ describe("render", () => {
     expect(e.message).toContain("not a plain file stem");
   });
 
-  it("runs jobs one after another in clean workers (module state does not carry over)", async () => {
+  it("runs jobs one after another in clean processes (module state does not carry over)", async () => {
     const src = "globalThis.__n = (globalThis.__n ?? 0) + 1;\nif (globalThis.__n > 1) throw new Error('state leaked');\n" + TINY;
     await run({ op: "render", source: src, formats: ["svg"] });
     await run({ op: "render", source: src, formats: ["svg"] });
@@ -112,7 +112,7 @@ describe("failures", () => {
     expect(Date.now() - t0).toBeLessThan(15000);
   });
 
-  it("kills a worker that exits without a result", async () => {
+  it("reports a child that exits without a result", async () => {
     const e = await fails(run({ op: "lint", source: "process.exit(3);\n" + TINY }));
     expect(e.code).toBe("sandbox_failure");
   });
@@ -131,7 +131,7 @@ describe("failures", () => {
 });
 
 describe("isolation of the environment", () => {
-  it("gives the worker a scrubbed environment and no stdin", async () => {
+  it("gives the child a scrubbed environment and no stdin", async () => {
     process.env.DAC_TEST_SECRET = "hunter2";
     try {
       const src = "if (process.env.DAC_TEST_SECRET !== undefined) throw new Error('secret visible');\n" + TINY;
@@ -154,4 +154,47 @@ describe("isolation of the environment", () => {
     const after = readdirSync(tmpdir()).filter((n) => n.startsWith("dac-sandbox-"));
     expect(after.length).toBeLessThanOrEqual(before.length);
   });
+});
+
+describe("confinement", () => {
+  // Each probe throws from inside the script when the action succeeds, so a passing run means it was denied.
+  const denied = (action: string): string =>
+    `let ok = false;\ntry { ${action}; ok = true; } catch (e) { if (e.code !== "ERR_ACCESS_DENIED") throw e; }\n` +
+    `if (ok) throw new Error("not confined");\n` + TINY;
+  const files = confinement().files;
+
+  it("writing straight to file descriptor 1 never reaches the caller's stdout", async () => {
+    const r = await run({ op: "lint", source: "import { writeSync } from 'node:fs';\nwriteSync(1, 'garbage\\n');\n" + TINY });
+    expect(r.findings).toBeDefined();
+  });
+
+  it.runIf(files)("cannot read files outside the package, its own directory and the scratch directory", async () => {
+    await run({ op: "lint", source: "import { readFileSync } from 'node:fs';\n" + denied("readFileSync('/etc/hostname')") });
+  });
+
+  it.runIf(files)("cannot write outside the scratch directory", async () => {
+    const target = join(tmp(), "escaped.txt");
+    await run({ op: "lint", source: `import { writeFileSync } from 'node:fs';\n` + denied(`writeFileSync(${JSON.stringify(target)}, 'x')`) });
+    const { existsSync } = await import("node:fs");
+    expect(existsSync(target)).toBe(false);
+  });
+
+  it.runIf(files)("cannot start child processes", async () => {
+    await run({ op: "lint", source: "import { execSync } from 'node:child_process';\n" + denied("execSync('true')") });
+  });
+
+  it.runIf(confinement().network)("cannot open network connections", async () => {
+    const src =
+      "import { connect } from 'node:net';\n" +
+      "await new Promise((resolve, reject) => { const s = connect(9, '127.0.0.1');\n" +
+      "  s.on('error', (e) => e.code === 'ERR_ACCESS_DENIED' ? resolve() : reject(new Error('not confined: ' + e.code)));\n" +
+      "  s.on('connect', () => reject(new Error('not confined'))); });\n" + TINY;
+    await run({ op: "lint", source: src });
+  });
+
+  it.runIf(process.platform !== "win32")("stops a script at the CPU limit", async () => {
+    const e = await fails(run({ op: "lint", source: "for (;;) {}\n" + TINY }, new Limits({ timeout: 30, cpu: 1 })));
+    expect(e.code).toBe("resource_limit");
+    expect(e.message).toContain("CPU");
+  }, 40_000);
 });

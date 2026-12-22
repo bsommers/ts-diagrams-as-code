@@ -71,7 +71,7 @@ model parity and byte-identical SVG, BOM and lint output.
 4. `pdf.ts` (zlib from `node:zlib`, behind an injectable deflate for browsers) and
    `rasterize.ts` (optional `@resvg/resvg-js` peer).
 5. `cli.ts`, `cli_spec.ts`, `mcp.ts`, `mcp_spec.ts`, `agent_api.ts`, `sandbox.ts`
-   (TS scripts run in a `node:worker_threads` worker with resource limits).
+   (TS scripts run in a child process with resource limits and Node's permission model).
 
 ### Wave 5: examples (up to 6 agents, split by domain)
 Translate the 373 example scripts to `examples/<domain>/<stem>.ts`. Each must
