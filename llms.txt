@@ -1,0 +1,47 @@
+# ts-diagrams-as-code
+
+> TypeScript port of the Python diagrams-as-code package: a declarative vector diagramming engine. Describe a diagram in TypeScript or as JSON; get SVG, PNG, PDF and a Markdown Bill of Materials. Constraint and auto layout, Manhattan and Bezier routing, 14 themes, 92 icons, lint for visual defects. No runtime dependencies; the core runs in Node and browsers. Output matches the Python reference byte for byte. Not yet on npm; install from a clone (Node 22.13 or newer).
+
+Import from the source tree in a clone (`./src/index.js`, `./src/output.js`, `./src/plot.js`, `./src/draft.js`) and run with `npx tsx`. A diagram script is a module that exports `diagram(): Diagram`. Scripts are arbitrary code: run untrusted ones in a container or as a low-privilege user. Prefer JSON specs for untrusted input.
+
+## Docs
+
+- [Guide](docs/guide.md): install, first diagram, Diagram API, layout, themes and icons, spec JSON, kits, outputs, CLI, MCP server, security, agent API, browser use, differences from Python
+- [README](README.md): overview, quick start, conformance status, license
+- [Porting rules](docs/PORTING.md): how Python maps to TypeScript (options objects, Diagram.run callbacks, number formatting)
+- [Plan](docs/PLAN.md): waves and ownership of the port
+- [Changelog](CHANGELOG.md)
+
+## API (see `npx tsx src/cli.ts api [NAME] [--json]` for the full list)
+
+- `Diagram.run(title, options, (d) => {...})`, `new Diagram(title, options)`: build a diagram. Options: theme, layout ("manual"|"auto"), direction ("LR"|"TB"), layoutFile, width, height, interactive, shadow, scale
+- `d.shape(label, {id, kind, icon, metadata, style})`, `d.group(label, () => {...})`, `d.text`, `d.caption`, `d.polygon`, `d.path`, `d.cuboid`
+- Placement: `at`, `rightOf`, `leftOf`, `below`, `above`, `alignWith`, `flow`, `grid`
+- Edges: `d.connect(a, b, {label, style, routing, ...})`, `a.to(b)`, `d.edge(label).connect(a, b)`, `d.fanOut`, `d.fanIn`
+- Output: `diag.renderSvg()`, `diag.renderPng(path)`, `diag.renderPdf(path?)`, `diag.generateReadme(svgName)`, `renderAll(diag, dir, stem, formats)` from `src/output.ts` (formats: svg, png, pdf, bom)
+- Specs: `spec.loadDiagram(json)`, `spec.loadSpec(json)`, `spec.toSpec(diag)`, `spec.specSchema`; errors list every problem with a JSON pointer
+- Lint: `auditFindings(diag)` returns visual defects (kind, detail, element ids)
+- Kits: `SequenceDiagram`, `gantt.GanttChart`, `gantt.Timeline`, `Plot` (src/plot.ts), `Draft` (src/draft.ts)
+- Themes and icons: `listThemes()`, `createTheme`, `registerTheme`, `Style`, `ShapeLibrary.ICON_CATALOG`
+- Agent helpers (src/agent_api.ts): `apiReference(name?)`, `formatApi`, `errorDict`, `listExamples`, `readExample`
+
+## CLI (`npx tsx src/cli.ts <command>`)
+
+- `render PATH... [--out DIR] [--format svg,png,pdf,bom] [--theme T] [--layout-file F] [--json]`, `lint PATH... [--ignore KIND]`, `layout export SCRIPT -o FILE`
+- `render-spec`, `lint-spec`, `validate-spec`: JSON specs (files, directories or `-`)
+- `themes`, `icons`, `api [NAME]`, `examples [--domain D]`, `source EXAMPLE`, `mcp [--root DIR] [--timeout S] [--memory-mb MB]`
+
+## MCP server (stdio: `mcp --root DIR`)
+
+- Tools: render, lint, render_source, lint_source, render_spec, lint_spec, validate_spec, list_examples, get_example, list_domains, describe_api, capabilities, list_themes, list_icons
+- Scripts run in a confined child process (timeout, CPU and memory limits, Node permission model; network denied on Node 25+). Not an OS sandbox.
+
+## Examples
+
+- [examples/](examples/): 373 scripts in 35 domains plus `_top`, each exporting `diagram()`; reference port: examples/biology/01_central_dogma.ts
+- [conformance/specs/](conformance/specs/): sample JSON specs with their expected SVG and BOM
+
+## Optional
+
+- [Conformance corpus](conformance/): Python-generated expected outputs; never hand-edit
+- [Agent rules](CLAUDE.md): rules for changing this repository

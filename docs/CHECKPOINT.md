@@ -33,14 +33,21 @@ Last updated: 2026-12-20
   finance/01 carries a local MT19937 `PyRandom`; physics/05 and engineering/09 use Math.asin/acos and
   chemistry/04 computes erfc as 1 - pyErf (py/math.ts has no asin/acos/erfc). Consider src/py homes for these.
 
-## Wave 6 status (2026-12-21, in progress)
-- Done before it: sandbox confined child process (436c5e2); src/py helpers consolidated, examples use them (406141c).
-  Gate: 4,906 tests pass, 373/373 examples exact. Local main is ahead of origin by 9+ commits; NOT pushed
-  (pushing needs the user's OK).
-- 3 Sonnet agents: (A) README, docs/guide.md, llms.txt, CHANGELOG; (B) package.json, tsconfig.build.json,
-  .github/workflows/ci.yml, a package smoke test (npm pack -> install -> import/cli/mcp); (C) site/ playground
-  + typedoc API reference + .github/workflows/pages.yml (C does not edit package.json: it reports devDeps).
-  Nothing is published or pushed; package stays private until the user decides.
+## Wave 6 status (2026-12-21): DONE, committed and pushed
+- Playground + API docs (site/, tools/site/, typedoc.json, pages.yml), packaging + CI (exports ., ./output,
+  ./sandbox, ./mcp, ./cli; sideEffects removed; engines >=22.13 by the user's decision; CI matrix 22.13/22/24/
+  newest + package job; tests/package behind DAC_PACKAGE_TEST=1), docs (README, docs/guide.md, llms.txt,
+  CHANGELOG.md). Gate on the build host: typecheck, 4,906 tests, 373/373 examples exact, build, package
+  test 7/7, site build (typedoc 0 errors, 17 warnings).
+- USER DECISIONS (2026-12-21, verbatim: "yes raise to 22.13 and push").
+- Follow-ups found by the docs agent (not done):
+  1. Plot and Draft are not exported (no index re-export, no ./plot or ./draft subpath); `api` lists a
+     nonexistent `ts-diagrams-as-code/plot` path. Docs currently say to import from src/plot.js.
+  2. CLI `source cad/01` fails ("no example '01'") though help says the numeric prefix is optional.
+  3. MCP `capabilities` reads docs/capabilities.json, which this repo lacks (returns not_found).
+  4. Some examples pass Shape metadata as extra top-level keys; PORTING.md says `metadata: {...}`.
+  5. `layoutEntries?.size` was 0 after loading a valid layout file via `layoutFile` (uninvestigated).
+  6. typedoc warns about 17 referenced-but-unexported types (Box, Pt, Dict, WarningHandler...).
 
 ## Next (start here after /clear)
 1. DONE (uncommitted): the "constraints.ts solver bug" was not in the solver. `ConstraintSolver` and
@@ -70,7 +77,7 @@ Last updated: 2026-12-20
   this directory as cwd (ps + readlink /proc/PID/cwd), and "Diagrams-as-code TypeScript rewrite
   evaluation" is the session that built waves 0-3.
 - Wave 4 agents: pass `model: "sonnet"`. Each owns disjoint files; run typecheck plus the full suite
-  on the build host between agents' work. Python reference: /home/bill/src/ai/diagrams-as-code.
+  on the build host between agents' work. Python reference: the checkout named by DAC_PY_REPO.
 - Dead end: do not look for the layout bug in constraints.ts or groups.ts; both match Python.
 
 ## Decisions

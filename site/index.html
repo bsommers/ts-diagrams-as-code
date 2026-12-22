@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>diagrams-as-code playground</title>
+<style>
+  body { margin: 0; font: 14px system-ui, sans-serif; display: flex; flex-direction: column; height: 100vh; }
+  header { display: flex; gap: .75rem; align-items: center; padding: .5rem 1rem; border-bottom: 1px solid #ccc; flex-wrap: wrap; }
+  header h1 { font-size: 1rem; margin: 0 1rem 0 0; }
+  main { flex: 1; display: grid; grid-template-columns: 1fr 1fr; min-height: 0; }
+  #left { display: flex; flex-direction: column; border-right: 1px solid #ccc; min-width: 0; }
+  #editor { flex: 1; font: 13px ui-monospace, monospace; border: 0; padding: .75rem; resize: none; outline: none; tab-size: 2; }
+  #status { padding: .4rem .75rem; font-family: ui-monospace, monospace; white-space: pre-wrap; border-top: 1px solid #ccc; max-height: 10rem; overflow: auto; }
+  #status.ok { color: #1a7f37; } #status.err { color: #b3261e; background: #fdecea; }
+  #out { overflow: auto; padding: .5rem; } #out svg { max-width: 100%; height: auto; }
+  @media (max-width: 800px) { main { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>diagrams-as-code playground</h1>
+  <label>Sample <select id="sample"></select></label>
+  <label>Theme <select id="theme"></select></label>
+  <button id="download" type="button">Download SVG</button>
+  <a href="api/">API reference</a>
+</header>
+<main>
+  <section id="left"><textarea id="editor" spellcheck="false" aria-label="Diagram spec (JSON)"></textarea><div id="status"></div></section>
+  <section id="out" aria-label="Rendered SVG"></section>
+</main>
+<script type="module" src="playground.js"></script>
+</body>
+</html>

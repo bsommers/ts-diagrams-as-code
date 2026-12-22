@@ -156,7 +156,8 @@ describe("isolation of the environment", () => {
     try {
       expect(tmpdir()).toBe(own);
       await run({ op: "lint", source: TINY_FILE.replace(/^import.*\n/, 'import { Diagram } from "ts-diagrams-as-code";\n') });
-      expect(readdirSync(own)).toEqual([]);
+      // tsx (source mode) keeps its transform cache in TMPDIR; that is not the sandbox's.
+      expect(readdirSync(own).filter((n) => !n.startsWith("tsx-"))).toEqual([]);
     } finally {
       if (saved === undefined) delete process.env.TMPDIR;
       else process.env.TMPDIR = saved;

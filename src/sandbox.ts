@@ -10,7 +10,7 @@
  * no stdin, stdout discarded, stderr capped, and a scrubbed environment. The child reports through
  * a result file, never through a pipe a script could write to.
  *
- * Beyond the Python reference, where Node supports it (`--permission`, Node 22+), the child is
+ * Beyond the Python reference, where Node supports it (`--permission`, Node 22.13+), the child is
  * confined by Node's permission model: it may read only the library's package directory, the
  * script's own directory and its scratch directory, write only the scratch directory, and may not
  * start child processes, load native addons or use the inspector. Node 25+ also denies network

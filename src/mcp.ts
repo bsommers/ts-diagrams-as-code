@@ -14,7 +14,7 @@
  * `render_source` / `lint_source`), so every script and output path is confined to `--root` (default:
  * the current directory), and each script runs in a resource-limited child process (see
  * {@link ./sandbox.ts}): a wall-clock timeout, CPU, heap and data limits, no stdin and no stdout, and
- * (Node 22+) Node's permission model, which confines its file access and denies child processes and
+ * (Node 22.13+) Node's permission model, which confines its file access and denies child processes and
  * (Node 25+) the network. That is not an OS sandbox: for scripts you did not write, also run the
  * server in a container or as a separate low-privilege user.
  *
@@ -772,7 +772,7 @@ export async function serve(root: string, options: ServeOptions = {}): Promise<n
     // stderr only: stdout is the protocol stream.
     process.stderr.write(
       `diagrams-as-code mcp: Node ${process.version} cannot confine scripts' ` +
-        `${confined.files ? "network access" : "file, process and network access"} (needs Node ${confined.files ? "25" : "22"}+); ` +
+        `${confined.files ? "network access" : "file, process and network access"} (needs Node ${confined.files ? "25" : "22.13"}+); ` +
         "run untrusted scripts in a container or as a low-privilege user\n",
     );
   }

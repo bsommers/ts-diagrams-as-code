@@ -6,7 +6,7 @@
   "type": "module",
   "private": true,
   "engines": {
-    "node": ">=20"
+    "node": ">=22.13"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -14,13 +14,31 @@
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
-    }
+    },
+    "./output": {
+      "types": "./dist/output.d.ts",
+      "import": "./dist/output.js"
+    },
+    "./sandbox": {
+      "types": "./dist/sandbox.d.ts",
+      "import": "./dist/sandbox.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp.d.ts",
+      "import": "./dist/mcp.js"
+    },
+    "./cli": {
+      "types": "./dist/cli.d.ts",
+      "import": "./dist/cli.js"
+    },
+    "./package.json": "./package.json"
   },
   "bin": {
     "diagrams-as-code-ts": "./dist/cli.js"
   },
   "files": [
     "dist",
+    "examples",
     "LICENSE",
     "docs/OFL-STIX.txt"
   ],
@@ -31,11 +49,19 @@
     "test:watch": "vitest",
     "conformance": "vitest run tests/conformance",
     "corpus": "bash tools/export_corpus.sh",
-    "verify": "npm run typecheck && npm test"
+    "verify": "npm run typecheck && npm test",
+    "prepack": "npm run build",
+    "prebuild": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "test:package": "DAC_PACKAGE_TEST=1 vitest run tests/package",
+    "site:build": "node tools/site/build.mjs",
+    "site:verify": "node tools/site/verify.mjs",
+    "docs": "typedoc --options typedoc.json"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
     "tsx": "^4.23.16",
+    "typedoc": "^0.28.20",
     "typescript": "^5.9.3",
     "vitest": "^3.2.7"
   },
@@ -46,5 +72,19 @@
     "@resvg/resvg-js": {
       "optional": true
     }
+  },
+  "keywords": [
+    "diagrams",
+    "svg",
+    "diagram-as-code",
+    "architecture",
+    "manhattan-routing",
+    "bezier",
+    "mcp",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bsommers/ts-diagrams-as-code.git"
   }
 }

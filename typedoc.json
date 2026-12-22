@@ -1,0 +1,10 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPoints": ["src/index.ts"],
+  "tsconfig": "tsconfig.build.json",
+  "out": "site/dist/api",
+  "name": "diagrams-as-code (TypeScript)",
+  "readme": "none",
+  "excludePrivate": true,
+  "excludeInternal": true
+}
