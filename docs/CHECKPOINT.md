@@ -43,8 +43,10 @@ Last updated: 2026-12-20
 - First CI run: test on Node 22.13 failed in source mode only (tsx on Node 22 < ~22.24 starts esbuild as a
   child process, which the sandbox's permission model denies). Fixed in CI: source-mode tests run on
   22/24/newest; the package job (compiled, no tsx) runs on 22.13 and 22 (verified 7/7 on 22.13).
-- Pages deploy failed: GitHub Pages is not enabled for the repo (Settings > Pages > Source: GitHub Actions).
-  Needs the user (repo setting); then re-run the pages workflow.
+- Pages: enabled by the user's decision (verbatim: "yes enable pages and re-run the deploy") with
+  build_type=workflow; deploy of 6a78783 succeeded; https://bsommers.github.io/ts-diagrams-as-code/ and
+  /api/ return 200. CI on 6a78783: all 5 jobs green.
+- NEXT: the 6 follow-ups listed above (start with 1: export Plot/Draft, e.g. ./plot and ./draft subpaths).
 - Follow-ups found by the docs agent (not done):
   1. Plot and Draft are not exported (no index re-export, no ./plot or ./draft subpath); `api` lists a
      nonexistent `ts-diagrams-as-code/plot` path. Docs currently say to import from src/plot.js.
