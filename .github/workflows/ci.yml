@@ -17,8 +17,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # 22.13 is the minimum in package.json engines (Node's permission model confines the sandbox); "node" is the newest release.
-        node: ["22.13", 22, 24, node]
+        # Source mode: the sandbox runs .ts through tsx, which on Node 22 before ~22.24 starts esbuild as a
+        # child process, and the sandbox's permission model forbids that. The shipped (compiled) package
+        # needs no tsx; the package job below checks it on the 22.13 minimum. "node" is the newest release.
+        node: [22, 24, node]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,16 +33,21 @@ jobs:
       - run: npm run typecheck
       - run: npm test
   package:
-    name: package (build + install smoke test)
+    name: package (build + install smoke test, node ${{ matrix.node }})
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        # 22.13 is the minimum in package.json engines: the first Node with the permission model.
+        node: ["22.13", 22]
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: ${{ matrix.node }}
           cache: npm
       - run: npm ci
       - run: npm run build

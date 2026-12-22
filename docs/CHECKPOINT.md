@@ -39,7 +39,12 @@ Last updated: 2026-12-20
   newest + package job; tests/package behind DAC_PACKAGE_TEST=1), docs (README, docs/guide.md, llms.txt,
   CHANGELOG.md). Gate on the build host: typecheck, 4,906 tests, 373/373 examples exact, build, package
   test 7/7, site build (typedoc 0 errors, 17 warnings).
-- USER DECISIONS (2026-12-21, verbatim: "yes raise to 22.13 and push").
+- USER DECISIONS (2026-12-21, verbatim: "yes raise to 22.13 and push"). Pushed 00f77b4.
+- First CI run: test on Node 22.13 failed in source mode only (tsx on Node 22 < ~22.24 starts esbuild as a
+  child process, which the sandbox's permission model denies). Fixed in CI: source-mode tests run on
+  22/24/newest; the package job (compiled, no tsx) runs on 22.13 and 22 (verified 7/7 on 22.13).
+- Pages deploy failed: GitHub Pages is not enabled for the repo (Settings > Pages > Source: GitHub Actions).
+  Needs the user (repo setting); then re-run the pages workflow.
 - Follow-ups found by the docs agent (not done):
   1. Plot and Draft are not exported (no index re-export, no ./plot or ./draft subpath); `api` lists a
      nonexistent `ts-diagrams-as-code/plot` path. Docs currently say to import from src/plot.js.
