@@ -33,6 +33,15 @@ Last updated: 2026-12-20
   finance/01 carries a local MT19937 `PyRandom`; physics/05 and engineering/09 use Math.asin/acos and
   chemistry/04 computes erfc as 1 - pyErf (py/math.ts has no asin/acos/erfc). Consider src/py homes for these.
 
+## Wave 6 status (2026-12-21, in progress)
+- Done before it: sandbox confined child process (436c5e2); src/py helpers consolidated, examples use them (406141c).
+  Gate: 4,906 tests pass, 373/373 examples exact. Local main is ahead of origin by 9+ commits; NOT pushed
+  (pushing needs the user's OK).
+- 3 Sonnet agents: (A) README, docs/guide.md, llms.txt, CHANGELOG; (B) package.json, tsconfig.build.json,
+  .github/workflows/ci.yml, a package smoke test (npm pack -> install -> import/cli/mcp); (C) site/ playground
+  + typedoc API reference + .github/workflows/pages.yml (C does not edit package.json: it reports devDeps).
+  Nothing is published or pushed; package stays private until the user decides.
+
 ## Next (start here after /clear)
 1. DONE (uncommitted): the "constraints.ts solver bug" was not in the solver. `ConstraintSolver` and
    `Group` match Python line for line. The test double `FakeDiagram.group` (tests/layout/scene.ts)
