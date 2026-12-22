@@ -21,6 +21,15 @@ Last updated: 2026-12-20
 - Sandbox caveat: a worker thread, not a process; a script can `fs.writeSync(1, ...)` to real stdout.
   Untrusted scripts need a container or separate user (documented in sandbox.ts).
 
+## Wave 5 status (2026-12-21): DONE, committed (not pushed)
+- All 373 examples ported to examples/<domain>/<stem>.ts; exact on all 6 artifacts (0 near, 0 fail, 0 known).
+  Build host: typecheck clean, 37 files, 4,888 tests pass, 2 skipped. Int marker: none needed (PORTING.md).
+- Only failure found was a translation bug (cad/08: Python's `.replace(",", "\\,")` covers the whole string).
+- Follow-ups (cleanup, no output impact): `:g`/thousands formatters are duplicated across examples
+  (calculus_math/_fmt.ts, physics/_fmt.ts, local fmtG; project_management imports calculus_math/_fmt.ts);
+  finance/01 carries a local MT19937 `PyRandom`; physics/05 and engineering/09 use Math.asin/acos and
+  chemistry/04 computes erfc as 1 - pyErf (py/math.ts has no asin/acos/erfc). Consider src/py homes for these.
+
 ## Next (start here after /clear)
 1. DONE (uncommitted): the "constraints.ts solver bug" was not in the solver. `ConstraintSolver` and
    `Group` match Python line for line. The test double `FakeDiagram.group` (tests/layout/scene.ts)
@@ -37,7 +46,7 @@ Last updated: 2026-12-20
    index.ts still lists audit exports by name, which keeps its internals out of the public API.
 5. DONE: Wave 4 (5 Sonnet agents, disjoint files, per docs/PLAN.md): sequence; gantt; plot+draft; pdf+rasterize; cli+cli_spec+mcp+
    agent_api+sandbox.
-6. NEXT: wave 5 (examples: first settle the int marker) and wave 6 (docs/site/pkg).
+6. DONE: wave 5. NEXT: the follow-ups above, then wave 6 (docs/site/pkg). Old note: wave 5 (examples: first settle the int marker) and wave 6 (docs/site/pkg).
 - Tests run on the build host through a helper script kept outside the repo (rsync the tree, then
   ssh and run npx). If the helper is gone, recreate it: rsync with `--exclude node_modules
   --exclude .git`, then `ssh -o BatchMode=yes` (falling back to `-6`), and run in the repo dir.
