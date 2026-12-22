@@ -310,7 +310,7 @@ export function selfLoopPath(edge: Edge, clearance: number, rounded: boolean): R
   return new RoutedPath(PathKind.POLYLINE, pts, rounded ? reach * 0.6 : 0.0);
 }
 
-type NormalizedArgs = [RoutingScene | null, EdgeStyle | null, unknown[] | null, number | null];
+export type NormalizedArgs = [RoutingScene | null, EdgeStyle | null, unknown[] | null, number | null];
 
 /**
  * Sort the loosely typed `route()` arguments into their proper roles.

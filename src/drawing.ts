@@ -18,7 +18,7 @@ export type Command = readonly [string, ...number[]];
 /** Control-point distance that makes a cubic follow a quarter circle. */
 export const KAPPA = 0.5522847498;
 
-type XY = readonly [number, number];
+export type XY = readonly [number, number];
 
 export interface PathItemInit {
   fill?: string | null;

@@ -98,9 +98,21 @@ describe.skipIf(!ENABLED)("installed package", () => {
   });
 
   it("resolves the subpath exports", () => {
-    const code = ["", "/output", "/sandbox", "/mcp", "/cli"].map((s) => `await import(${JSON.stringify(NAME + s)});`).join("\n");
+    const code = ["", "/output", "/sandbox", "/mcp", "/cli", "/plot", "/draft", "/sequence", "/gantt"].map((s) => `await import(${JSON.stringify(NAME + s)});`).join("\n");
     writeFileSync(join(proj, "subpaths.mjs"), code);
     sh("node", ["subpaths.mjs"], proj);
+  });
+
+  it("imports Plot and Draft from their subpaths and ships the capabilities manifest", () => {
+    const code =
+      `import { Diagram } from ${JSON.stringify(NAME)};\n` +
+      `import { Plot } from ${JSON.stringify(NAME + "/plot")};\n` +
+      `import { Draft } from ${JSON.stringify(NAME + "/draft")};\n` +
+      "if (typeof Plot !== 'function' || typeof Draft !== 'function') throw new Error('missing');\n" +
+      "const d = new Diagram('kits'); d.shape('A'); process.stdout.write(d.renderSvg().includes('<svg') ? 'OK' : 'BAD');\n";
+    writeFileSync(join(proj, "kits.mjs"), code);
+    expect(sh("node", ["kits.mjs"], proj).trim()).toBe("OK");
+    expect(existsSync(join(proj, "node_modules", NAME, "docs", "capabilities.json"))).toBe(true);
   });
 
   it("runs the CLI bin on a script", () => {

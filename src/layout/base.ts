@@ -18,7 +18,7 @@ export class LayoutWarning extends Error {
   override name = "LayoutWarning";
 }
 
-type WarningHandler = (warning: LayoutWarning) => void;
+export type WarningHandler = (warning: LayoutWarning) => void;
 let handler: WarningHandler = (w) => console.warn(`${w.name}: ${w.message}`);
 
 /**

@@ -13,3 +13,4 @@ export {
   measure,
   parseMarkup,
 } from "./rich.js";
+export type { Run, Span, ToSvgOptions, TextStyleInit } from "./rich.js";

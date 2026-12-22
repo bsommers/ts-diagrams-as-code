@@ -85,11 +85,11 @@ function fmt(v: number): string {
   return pyFormatG(v).replaceAll("-", "\u2212");
 }
 
-type Fn = (x: number) => number;
-type Fn2 = (x: number, y: number) => number;
-type FnPt = (x: number, y: number) => Pt;
+export type Fn = (x: number) => number;
+export type Fn2 = (x: number, y: number) => number;
+export type FnPt = (x: number, y: number) => Pt;
 type Pts = ReadonlyArray<Pt | null>;
-type LabelMap = Map<number, string> | Record<number, string> | null | undefined;
+export type LabelMap = Map<number, string> | Record<number, string> | null | undefined;
 
 const toMap = (m: LabelMap): Map<number, string> =>
   m instanceof Map ? m : new Map(Object.entries(m ?? {}).map(([k, v]) => [Number(k), v as string]));

@@ -31,6 +31,22 @@
       "types": "./dist/cli.d.ts",
       "import": "./dist/cli.js"
     },
+    "./plot": {
+      "types": "./dist/plot.d.ts",
+      "import": "./dist/plot.js"
+    },
+    "./draft": {
+      "types": "./dist/draft.d.ts",
+      "import": "./dist/draft.js"
+    },
+    "./sequence": {
+      "types": "./dist/sequence.d.ts",
+      "import": "./dist/sequence.js"
+    },
+    "./gantt": {
+      "types": "./dist/gantt.d.ts",
+      "import": "./dist/gantt.js"
+    },
     "./package.json": "./package.json"
   },
   "bin": {
@@ -39,6 +55,7 @@
   "files": [
     "dist",
     "examples",
+    "docs/capabilities.json",
     "LICENSE",
     "docs/OFL-STIX.txt"
   ],

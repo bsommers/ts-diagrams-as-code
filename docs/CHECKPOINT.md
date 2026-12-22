@@ -46,8 +46,13 @@ Last updated: 2026-12-20
 - Pages: enabled by the user's decision (verbatim: "yes enable pages and re-run the deploy") with
   build_type=workflow; deploy of 6a78783 succeeded; https://bsommers.github.io/ts-diagrams-as-code/ and
   /api/ return 200. CI on 6a78783: all 5 jobs green.
-- NEXT: the 6 follow-ups listed above (start with 1: export Plot/Draft, e.g. ./plot and ./draft subpaths).
-- Follow-ups found by the docs agent (not done):
+- Follow-ups 1-6 DONE (commit "fix: kit subpath exports...", local, NOT pushed; pushing needs a fresh OK): ./plot ./draft ./sequence ./gantt
+  subpath exports (api listing tested against exports); `source cad/01` fails in Python too (not a bug);
+  docs/capabilities.json hand-written like Python's, shipped, MCP falls back to it; Shape extra keys = metadata
+  as in Python (docs fixed); layoutEntries empty without output.ts/setDiagramIO (documented + tested; open
+  question: warn instead of silently ignoring?); typedoc 0 warnings. Gate on the build host: 4,911 tests,
+  373 exact, package 8/8, site build clean.
+- Follow-ups found by the docs agent (all handled, see the line above):
   1. Plot and Draft are not exported (no index re-export, no ./plot or ./draft subpath); `api` lists a
      nonexistent `ts-diagrams-as-code/plot` path. Docs currently say to import from src/plot.js.
   2. CLI `source cad/01` fails ("no example '01'") though help says the numeric prefix is optional.

@@ -697,7 +697,9 @@ export class Diagram implements LayoutDiagram, RenderDiagram {
 
   /**
    * The parsed layout file (`null` when none is configured; a missing file or no installed
-   * reader is an empty map). The layout pipeline reads this.
+   * reader is an empty map). The layout pipeline reads this. The core does no file I/O: the
+   * reader is installed by importing `output.ts` (`ts-diagrams-as-code/output`) or by
+   * {@link setDiagramIO}; with the core alone, a configured `layoutFile` is ignored (size 0).
    */
   get layoutEntries(): ReadonlyMap<string, readonly [number, number]> | null {
     if (this.layoutFile === null) return null;

@@ -30,8 +30,10 @@ import { type NormSpec, validateSpec } from "./validate.js";
 export * from "./model.js";
 export { buildDiagram } from "./build.js";
 export { compact, toSpec } from "./export.js";
+export type { Dict as SpecDict } from "./export.js";
 export { parseSpec } from "./parse.js";
 export { specSchema, SCHEMA_ID } from "./schema.js";
+export type { Obj as SpecObject } from "./schema.js";
 export { OverflowError, type NormEdge, type NormGroup, type NormNode, type NormSpec, type SpecHooks, getSpecHooks, setSpecHooks, validateSpec } from "./validate.js";
 export { PyFloat, type PyValue, jsonDumps, pyReprValue, pyfloat } from "./pyvalue.js";
 

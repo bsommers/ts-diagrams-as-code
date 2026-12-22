@@ -1487,7 +1487,7 @@ export class GanttChart {
 
 // ---------------------------------------------------------------------- Timeline
 
-interface EventRec {
+export interface EventRec {
   t: number;
   label: string;
   side: string;
@@ -1497,7 +1497,7 @@ interface EventRec {
   index: number;
 }
 
-interface SpanRec {
+export interface SpanRec {
   a: number;
   b: number;
   label: string;

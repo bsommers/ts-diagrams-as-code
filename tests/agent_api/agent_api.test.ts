@@ -1,6 +1,6 @@
 /** The agent-facing helpers shared by the CLI and the MCP server. */
-import { mkdirSync, symlinkSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { existsSync, mkdirSync, readFileSync, symlinkSync, writeFileSync } from "node:fs";
+import { join, resolve } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
 import {
   ERROR_CODES, LookupError, MAX_API_CHARS, PlainNameError, apiReference, apiSources, capabilitiesSummary, domains, errorDict,
@@ -201,6 +201,32 @@ describe("examples", () => {
     const t = tmp();
     mkdirSync(join(t, "examples"));
     expect(findExamplesDir(t)).toBe(join(t, "examples"));
+  });
+});
+
+describe("shipped capabilities manifest and package paths", () => {
+  const repo = resolve(import.meta.dirname, "..", "..");
+  const manifest = join(repo, "docs", "capabilities.json");
+
+  it("is found from the package root and is consistent with the code and tests", () => {
+    expect(findCapabilities(tmp())).toBe(manifest); // no root manifest: the one beside the checkout
+    const data = JSON.parse(readFileSync(manifest, "utf8")) as { summary: { total_capabilities: number; categories: string[] }; capabilities: { id: string; category: string; ts_module: string; verification: string }[] };
+    expect(data.summary.total_capabilities).toBe(data.capabilities.length);
+    expect(new Set(data.capabilities.map((c) => c.id)).size).toBe(data.capabilities.length);
+    expect(data.summary.categories).toEqual([...new Set(data.capabilities.map((c) => c.category))]);
+    for (const c of data.capabilities) {
+      expect(existsSync(join(repo, c.ts_module + ".ts")) || existsSync(join(repo, c.ts_module)), c.ts_module).toBe(true);
+      expect(existsSync(join(repo, c.verification.replace("npx vitest run ", ""))), c.verification).toBe(true);
+    }
+    expect((capabilitiesSummary(manifest) as { total: number }).total).toBe(data.capabilities.length);
+  });
+
+  it("ships the manifest and lists only module paths that package.json exports", async () => {
+    const pkg = JSON.parse(readFileSync(join(repo, "package.json"), "utf8")) as { files: string[]; exports: Record<string, unknown> };
+    expect(pkg.files).toContain("docs/capabilities.json");
+    const ref = await apiReference();
+    for (const m of ref.modules) expect(pkg.exports, m).toHaveProperty(m === "ts-diagrams-as-code" ? "." : "./" + m.slice("ts-diagrams-as-code/".length));
+    for (const m of ["plot", "draft"]) expect(ref.modules).toContain(`ts-diagrams-as-code/${m}`);
   });
 });
 

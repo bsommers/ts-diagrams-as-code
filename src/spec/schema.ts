@@ -15,7 +15,7 @@ import { PyFloat } from "./pyvalue.js";
 
 export const SCHEMA_ID = "https://bsommers.github.io/diagrams-as-code/diagram-spec.schema.json";
 
-type Obj = Record<string, unknown>;
+export type Obj = Record<string, unknown>;
 
 function text(limit: number, description: string): Obj {
   return { type: "string", maxLength: limit, description };

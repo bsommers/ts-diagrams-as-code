@@ -32,10 +32,12 @@ Requirements:
   SVG, PDF and BOM output need nothing.
 - There are no runtime dependencies.
 
-The package's entry points are `.`, `./output`, `./sandbox`, `./mcp` and `./cli`. Until it is
-published, the samples below import from the source tree (paths relative to the repository root)
-and run with `npx tsx file.ts`. `Plot` and `Draft` are not re-exported from `.`; import them from
-`./src/plot.js` and `./src/draft.js`.
+The package's entry points are `.`, `./output`, `./sandbox`, `./mcp`, `./cli`, `./plot`, `./draft`,
+`./sequence` and `./gantt`. Until it is published, the samples below import from the source tree
+(paths relative to the repository root) and run with `npx tsx file.ts`. `Plot` and `Draft` are not
+re-exported from `.` (their names would collide with the core's); import them from
+`ts-diagrams-as-code/plot` and `ts-diagrams-as-code/draft` once installed, or `./src/plot.js` and
+`./src/draft.js` in a clone.
 
 ## First diagram
 
@@ -130,7 +132,11 @@ npx tsx src/cli.ts layout export script.ts -o script.layout.json
 npx tsx src/cli.ts render script.ts --layout-file script.layout.json
 ```
 
-The `layoutFile` option accepts the same file. `render`, `lint` and the spec commands share
+The `layoutFile` option accepts the same file. The core does no file I/O (it must run in a
+browser), so reading the file needs the reader that `ts-diagrams-as-code/output` installs when it is
+imported (the CLI, the MCP server and the sandbox already import it). In a script that imports only
+the core from `.`, `layoutFile` is silently ignored and `diag.layoutEntries` is an empty map until
+`import "ts-diagrams-as-code/output"` (or `setDiagramIO({ readText })`) has run. `render`, `lint` and the spec commands share
 `--layout {manual,auto}`, `--direction {LR,TB}` and `--layout-file`.
 
 ## Styles, themes and icons
@@ -248,7 +254,7 @@ const diag = Diagram.run("Plan", { theme: "pastel_light" }, (d) => {
 Start dates, durations and `after` dependencies drive the schedule, and the critical path is
 computed. See `examples/project_management/`.
 
-**Plots** (`Plot`, from `./src/plot.js`): a data window drawn with the diagram's own primitives.
+**Plots** (`Plot`, from `ts-diagrams-as-code/plot`; `./src/plot.js` in a clone): a data window drawn with the diagram's own primitives.
 
 ```ts
 import { Diagram } from "./src/index.js";
@@ -265,7 +271,7 @@ const diag = Diagram.run("Parabola", { theme: "paper" }, (d) => {
 Log axes (`xscale: "log"`), lines, dots, labels and orbits are also available; see
 `examples/calculus_math/`, `examples/physics/` and `examples/engineering/`.
 
-**Drafting** (`Draft`, from `./src/draft.js`): helpers for dimensioned technical drawings,
+**Drafting** (`Draft`, from `ts-diagrams-as-code/draft`; `./src/draft.js` in a clone): helpers for dimensioned technical drawings,
 hatching, smooth outlines and section views. See `examples/cad/` and `examples/medical/`.
 
 **Primitives and solids**: `polygon`, `polyline`, `path`, `bracket`, and `cuboid`/`solid` in
@@ -405,7 +411,7 @@ idiom. The full porting rules are in [PORTING.md](PORTING.md).
 | `with Diagram("T", theme="paper") as d:` | `Diagram.run("T", { theme: "paper" }, (d) => { ... })` |
 | `with d.group("G") as g:` | `d.group("G", () => { ... })`, which returns the group |
 | Keyword arguments (`label="x"`) | One trailing options object, camelCase (`{ label: "x" }`) |
-| `Shape("db", "DB", cpu="2 vCPU")` (`**kwargs` metadata) | `{ metadata: { cpu: "2 vCPU" } }` for `d.shape`; the example scripts that construct `Shape` directly pass such keys inline |
+| `Shape("db", "DB", cpu="2 vCPU")` (`**kwargs` metadata) | `{ metadata: { cpu: "2 vCPU" } }`, or, as in Python, extra top-level keys (`{ cpu: "2 vCPU" }`), which `Shape` and `d.shape` store in `metadata` after the `metadata` entries; prefer `metadata` |
 | `a >> d.edge("x") >> b` | `d.edge("x").connect(a, b)`, `a.to(b, { label: "x" })` or `d.connect(a, b, { label: "x" })` |
 | `snake_case` names | `camelCase` (`right_of` is `rightOf`, `corner_radius` is `cornerRadius`) |
 | Enums | `as const` objects with the Python `.value` strings |

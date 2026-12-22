@@ -2,7 +2,7 @@
 
 > TypeScript port of the Python diagrams-as-code package: a declarative vector diagramming engine. Describe a diagram in TypeScript or as JSON; get SVG, PNG, PDF and a Markdown Bill of Materials. Constraint and auto layout, Manhattan and Bezier routing, 14 themes, 92 icons, lint for visual defects. No runtime dependencies; the core runs in Node and browsers. Output matches the Python reference byte for byte. Not yet on npm; install from a clone (Node 22.13 or newer).
 
-Import from the source tree in a clone (`./src/index.js`, `./src/output.js`, `./src/plot.js`, `./src/draft.js`) and run with `npx tsx`. A diagram script is a module that exports `diagram(): Diagram`. Scripts are arbitrary code: run untrusted ones in a container or as a low-privilege user. Prefer JSON specs for untrusted input.
+Package entry points: `ts-diagrams-as-code` plus `/output`, `/sandbox`, `/mcp`, `/cli`, `/plot`, `/draft`, `/sequence`, `/gantt`. In a clone, import from the source tree (`./src/index.js`, `./src/output.js`, `./src/plot.js`, `./src/draft.js`) and run with `npx tsx`. A diagram script is a module that exports `diagram(): Diagram`. Scripts are arbitrary code: run untrusted ones in a container or as a low-privilege user. Prefer JSON specs for untrusted input.
 
 ## Docs
 
@@ -21,7 +21,7 @@ Import from the source tree in a clone (`./src/index.js`, `./src/output.js`, `./
 - Output: `diag.renderSvg()`, `diag.renderPng(path)`, `diag.renderPdf(path?)`, `diag.generateReadme(svgName)`, `renderAll(diag, dir, stem, formats)` from `src/output.ts` (formats: svg, png, pdf, bom)
 - Specs: `spec.loadDiagram(json)`, `spec.loadSpec(json)`, `spec.toSpec(diag)`, `spec.specSchema`; errors list every problem with a JSON pointer
 - Lint: `auditFindings(diag)` returns visual defects (kind, detail, element ids)
-- Kits: `SequenceDiagram`, `gantt.GanttChart`, `gantt.Timeline`, `Plot` (src/plot.ts), `Draft` (src/draft.ts)
+- Kits: `SequenceDiagram`, `gantt.GanttChart`, `gantt.Timeline`, `Plot` (`ts-diagrams-as-code/plot`), `Draft` (`ts-diagrams-as-code/draft`)
 - Themes and icons: `listThemes()`, `createTheme`, `registerTheme`, `Style`, `ShapeLibrary.ICON_CATALOG`
 - Agent helpers (src/agent_api.ts): `apiReference(name?)`, `formatApi`, `errorDict`, `listExamples`, `readExample`
 

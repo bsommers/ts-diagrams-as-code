@@ -45,7 +45,11 @@ repository is a faithful port, held to it by the conformance corpus in
      implicit current diagram is held in `src/context.ts`).
    - Keyword arguments become one trailing options object, with camelCase keys.
      Python `**kwargs` metadata (for example `Shape("db", "DB", cpu="2 vCPU")`)
-     becomes `metadata: {cpu: "2 vCPU"}`, in the same order.
+     can be written either way, as in Python: `{cpu: "2 vCPU"}` as an extra top-level key
+     (what `Element.__init__` does with `**kwargs`: `metadata.update(kwargs)`, after the
+     `metadata` dict), or `metadata: {cpu: "2 vCPU"}`. Both give the same metadata in the same
+     order. A ported example keeps whichever form the Python source used; new code should
+     prefer `metadata: {...}`, which cannot collide with an option name.
    - Dataclasses become classes with the same fields; `dataclasses.replace` becomes
      a `with(...)` method or an object spread.
    - Enums become `as const` objects whose values are the Python `.value` strings.

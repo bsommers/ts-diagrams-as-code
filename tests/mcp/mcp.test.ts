@@ -405,7 +405,7 @@ describe("discovery tools", () => {
 
   it("summarizes capabilities when the manifest exists", async () => {
     const r = root();
-    expect(err(await call(new Server(r), "capabilities")).code).toBe("not_found");
+    expect((await call(new Server(r), "capabilities")).structuredContent.version).toBe("0.0.1"); // falls back to the shipped manifest
     put(join(r, "docs", "capabilities.json"), JSON.stringify({
       version: "1", summary: { categories: ["A", "B"] },
       capabilities: [{ id: "C1", name: "one", category: "A", status: "ok", verification: "npm test" }, { id: "C2", name: "two", category: "B", status: "ok", verification: "npm test" }],
@@ -413,6 +413,14 @@ describe("discovery tools", () => {
     const s = new Server(r);
     expect((await call(s, "capabilities")).structuredContent.total).toBe(2);
     expect((await call(s, "capabilities", { category: "a" })).structuredContent.total).toBe(1);
+  });
+});
+
+describe("capabilities from the repository manifest", () => {
+  it("returns docs/capabilities.json even when the root has none", async () => {
+    const res = (await call(new Server(root()), "capabilities")).structuredContent;
+    expect(res.total).toBeGreaterThan(10);
+    expect(res.capabilities[0].id).toMatch(/^CAP-/);
   });
 });
 

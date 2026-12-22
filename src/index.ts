@@ -24,6 +24,7 @@ export * as context from "./context.js";
 export * from "./connections.js";
 export * from "./primitives.js";
 export * from "./solids.js";
+export type { EdgeEntry } from "./solids_mesh.js";
 export * as router from "./router.js";
 export * as layout from "./layout/index.js";
 export * from "./renderer_svg.js";

@@ -2,7 +2,7 @@ import { mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { Diagram } from "../../src/diagram.js";
+import { Diagram, diagramIO } from "../../src/diagram.js";
 import { renderAll, writeReadme, writeSvg } from "../../src/output.js";
 import { loadSpecFile } from "../../src/spec/index.js";
 
@@ -73,6 +73,12 @@ describe("output", () => {
     expect(spec.version).toBe(1);
   });
 
+  it("extra top-level shape options are stored as metadata, after metadata, as Python **kwargs", () => {
+    const d = new Diagram("T");
+    const s = d.shape("DB", { id: "db", metadata: { a: "1" }, cpu: "2 vCPU" } as any);
+    expect([...s.metadata.entries()]).toEqual([["a", "1"], ["cpu", "2 vCPU"]]);
+  });
+
   describe("layout file", () => {
     const build = (layoutFile: string): Diagram =>
       Diagram.run("T", { layout: "manual", layoutFile }, (d) => {
@@ -98,6 +104,20 @@ describe("output", () => {
       expect([...d.layoutEntries!]).toEqual([]);
       expect(xy(d, "a")).toEqual([0, 0]);
       expect(new Diagram("T").layoutEntries).toBeNull();
+    });
+
+    it("without an installed reader (core only) the file is ignored: empty entries", () => {
+      const f = join(mkdtempSync(join(tmpdir(), "tsdac-")), "t.layout.json");
+      writeFileSync(f, JSON.stringify({ version: 1, positions: { a: { x: 40, y: 50 } } }));
+      const saved = diagramIO.readText;
+      diagramIO.readText = null;
+      try {
+        const d = build(f);
+        expect(d.layoutEntries!.size).toBe(0);
+        expect(xy(d, "a")).toEqual([0, 0]);
+      } finally {
+        diagramIO.readText = saved;
+      }
     });
 
     it("a bad version throws ValueError naming the file", () => {

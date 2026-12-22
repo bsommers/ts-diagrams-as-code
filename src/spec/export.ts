@@ -24,7 +24,7 @@ import { PyFloat } from "./pyvalue.js";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Any = any;
-type Dict = Record<string, any>;
+export type Dict = Record<string, any>;
 
 const GROUP_DEFAULTS = { padding: 25.0, headerHeight: 35.0 };
 

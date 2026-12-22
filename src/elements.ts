@@ -515,7 +515,7 @@ export interface DiagramLike {
   connect(source: unknown, target: unknown, options?: Options): unknown;
 }
 
-type EdgeFactory = (source: unknown, target: unknown, options?: Options) => unknown;
+export type EdgeFactory = (source: unknown, target: unknown, options?: Options) => unknown;
 let edgeFactory: EdgeFactory | null = null;
 
 /**

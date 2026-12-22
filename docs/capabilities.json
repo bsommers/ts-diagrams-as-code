@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "0.0.1",
+  "project_name": "ts-diagrams-as-code",
+  "repository": "bsommers/ts-diagrams-as-code",
+  "summary": {
+    "total_capabilities": 21,
+    "operational": 21,
+    "beta": 0,
+    "planned": 0,
+    "categories": [
+      "Geometry & Layout",
+      "Constraint Resolution",
+      "Containers & Grouping",
+      "Connection Routing",
+      "Vector Theming & Shapes",
+      "Layout Engine",
+      "SVG Vector Rendering",
+      "Diagram-as-Code API",
+      "Living Documentation & BOM",
+      "Command-Line Interface",
+      "Technical Drawing Primitives",
+      "Technical Figures & Visual Regression",
+      "Vector PDF Export",
+      "Model Context Protocol Server",
+      "Sequence Diagrams",
+      "Gantt Charts & Timelines",
+      "Agent Documentation & Typing",
+      "Declarative Diagram Specs",
+      "Conformance"
+    ]
+  },
+  "capabilities": [
+    {
+      "id": "CAP-TS-GEOM",
+      "name": "Core Geometry and Unit-Basis Coordinate Engine",
+      "category": "Geometry & Layout",
+      "status": "OPERATIONAL",
+      "ts_module": "src/geometry",
+      "details": "Core Geometry and Unit-Basis Coordinate Engine.",
+      "verification": "npx vitest run tests/geometry"
+    },
+    {
+      "id": "CAP-TS-CONSTR",
+      "name": "Elements and Iterative DAG Constraint Solver",
+      "category": "Constraint Resolution",
+      "status": "OPERATIONAL",
+      "ts_module": "src/constraints",
+      "details": "Elements and Iterative DAG Constraint Solver.",
+      "verification": "npx vitest run tests/constraints"
+    },
+    {
+      "id": "CAP-TS-GROUP",
+      "name": "Hierarchical Grouping, Auto-Bounding, and Group Flow",
+      "category": "Containers & Grouping",
+      "status": "OPERATIONAL",
+      "ts_module": "src/groups",
+      "details": "Hierarchical Grouping, Auto-Bounding, and Group Flow.",
+      "verification": "npx vitest run tests/elements"
+    },
+    {
+      "id": "CAP-TS-ROUTER",
+      "name": "Manhattan and Bezier Edge Routing with Obstacle Avoidance",
+      "category": "Connection Routing",
+      "status": "OPERATIONAL",
+      "ts_module": "src/router",
+      "details": "Manhattan and Bezier Edge Routing with Obstacle Avoidance.",
+      "verification": "npx vitest run tests/router"
+    },
+    {
+      "id": "CAP-TS-THEME",
+      "name": "Vector Theming Engine and Shape Library",
+      "category": "Vector Theming & Shapes",
+      "status": "OPERATIONAL",
+      "ts_module": "src/theme",
+      "details": "Vector Theming Engine and Shape Library.",
+      "verification": "npx vitest run tests/theme"
+    },
+    {
+      "id": "CAP-TS-LAYOUT",
+      "name": "Auto-Layout Engine and Editable Layout File",
+      "category": "Layout Engine",
+      "status": "OPERATIONAL",
+      "ts_module": "src/layout",
+      "details": "Auto-Layout Engine and Editable Layout File.",
+      "verification": "npx vitest run tests/layout"
+    },
+    {
+      "id": "CAP-TS-SVG",
+      "name": "Zero-Dependency SVG Vector Renderer",
+      "category": "SVG Vector Rendering",
+      "status": "OPERATIONAL",
+      "ts_module": "src/renderer_svg",
+      "details": "Zero-Dependency SVG Vector Renderer.",
+      "verification": "npx vitest run tests/renderer"
+    },
+    {
+      "id": "CAP-TS-INTERACTIVE",
+      "name": "Interactive SVG Pan-Zoom, Search and Collapsible Groups",
+      "category": "SVG Vector Rendering",
+      "status": "OPERATIONAL",
+      "ts_module": "src/renderer_interactive",
+      "details": "Interactive SVG Pan-Zoom, Search and Collapsible Groups.",
+      "verification": "npx vitest run tests/renderer"
+    },
+    {
+      "id": "CAP-TS-API",
+      "name": "Fluent Diagram API",
+      "category": "Diagram-as-Code API",
+      "status": "OPERATIONAL",
+      "ts_module": "src/diagram",
+      "details": "Fluent Diagram API.",
+      "verification": "npx vitest run tests/diagram"
+    },
+    {
+      "id": "CAP-TS-BOM",
+      "name": "Living Documentation and Bill of Materials Engine",
+      "category": "Living Documentation & BOM",
+      "status": "OPERATIONAL",
+      "ts_module": "src/bom",
+      "details": "Living Documentation and Bill of Materials Engine.",
+      "verification": "npx vitest run tests/diagram"
+    },
+    {
+      "id": "CAP-TS-CLI",
+      "name": "The diagrams-as-code-ts Command",
+      "category": "Command-Line Interface",
+      "status": "OPERATIONAL",
+      "ts_module": "src/cli",
+      "details": "The diagrams-as-code-ts Command.",
+      "verification": "npx vitest run tests/cli"
+    },
+    {
+      "id": "CAP-TS-PRIMITIVES",
+      "name": "Technical Drawing Primitives",
+      "category": "Technical Drawing Primitives",
+      "status": "OPERATIONAL",
+      "ts_module": "src/primitives",
+      "details": "Technical Drawing Primitives.",
+      "verification": "npx vitest run tests/primitives"
+    },
+    {
+      "id": "CAP-TS-PLOT",
+      "name": "Plot Kit",
+      "category": "Technical Figures & Visual Regression",
+      "status": "OPERATIONAL",
+      "ts_module": "src/plot",
+      "details": "Plot Kit.",
+      "verification": "npx vitest run tests/plot"
+    },
+    {
+      "id": "CAP-TS-DRAFT",
+      "name": "Drafting Kit",
+      "category": "Technical Figures & Visual Regression",
+      "status": "OPERATIONAL",
+      "ts_module": "src/draft",
+      "details": "Drafting Kit.",
+      "verification": "npx vitest run tests/draft"
+    },
+    {
+      "id": "CAP-TS-PDF",
+      "name": "Vector PDF Export",
+      "category": "Vector PDF Export",
+      "status": "OPERATIONAL",
+      "ts_module": "src/pdf",
+      "details": "Vector PDF Export.",
+      "verification": "npx vitest run tests/pdf"
+    },
+    {
+      "id": "CAP-TS-MCP",
+      "name": "MCP Server",
+      "category": "Model Context Protocol Server",
+      "status": "OPERATIONAL",
+      "ts_module": "src/mcp",
+      "details": "MCP Server.",
+      "verification": "npx vitest run tests/mcp"
+    },
+    {
+      "id": "CAP-TS-SEQUENCE",
+      "name": "UML Sequence Diagram Kit",
+      "category": "Sequence Diagrams",
+      "status": "OPERATIONAL",
+      "ts_module": "src/sequence",
+      "details": "UML Sequence Diagram Kit.",
+      "verification": "npx vitest run tests/sequence"
+    },
+    {
+      "id": "CAP-TS-GANTT",
+      "name": "Gantt Chart and Timeline Kit",
+      "category": "Gantt Charts & Timelines",
+      "status": "OPERATIONAL",
+      "ts_module": "src/gantt",
+      "details": "Gantt Chart and Timeline Kit.",
+      "verification": "npx vitest run tests/gantt"
+    },
+    {
+      "id": "CAP-TS-AGENT",
+      "name": "Agent API: Examples, API Reference and Capabilities",
+      "category": "Agent Documentation & Typing",
+      "status": "OPERATIONAL",
+      "ts_module": "src/agent_api",
+      "details": "Agent API: Examples, API Reference and Capabilities.",
+      "verification": "npx vitest run tests/agent_api"
+    },
+    {
+      "id": "CAP-TS-SPEC",
+      "name": "Declarative JSON Diagram Spec",
+      "category": "Declarative Diagram Specs",
+      "status": "OPERATIONAL",
+      "ts_module": "src/spec",
+      "details": "Declarative JSON Diagram Spec.",
+      "verification": "npx vitest run tests/spec"
+    },
+    {
+      "id": "CAP-TS-CONFORMANCE",
+      "name": "Byte-Exact Conformance with the Python Reference",
+      "category": "Conformance",
+      "status": "OPERATIONAL",
+      "ts_module": "conformance",
+      "details": "Byte-Exact Conformance with the Python Reference.",
+      "verification": "npx vitest run tests/conformance"
+    }
+  ]
+}

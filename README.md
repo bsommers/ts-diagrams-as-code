@@ -11,8 +11,9 @@ The Python package is the reference. This port reproduces its output byte for by
 [Conformance](#conformance).
 
 **Status.** Functionally complete, not yet published to npm (`package.json` is `"private": true`).
-For now, install from a clone. The package entry points are `.`, `./output`, `./sandbox`, `./mcp` and `./cli`;
-`Plot` and `Draft` are imported from `src/plot.js` and `src/draft.js` in a clone.
+For now, install from a clone. The package entry points are `.`, `./output`, `./sandbox`, `./mcp`, `./cli`, `./plot`, `./draft`,
+`./sequence` and `./gantt`; `Plot` and `Draft` are imported from `ts-diagrams-as-code/plot` and
+`ts-diagrams-as-code/draft` (in a clone: `src/plot.js` and `src/draft.js`).
 
 ## Install
 

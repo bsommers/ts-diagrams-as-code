@@ -272,6 +272,12 @@ describe("api, examples, source", () => {
     r = await run(["source", "finance/01_candlestick", "--dir", dir]);
     expect(r.code).toBe(0);
     expect(r.out).toBe(src);
+    // The numeric prefix may be left off (as in Python); a bare prefix such as "01" is not a name.
+    r = await run(["source", "finance/candlestick", "--dir", dir]);
+    expect(r.out).toBe(src);
+    r = await run(["source", "candlestick", "--dir", dir]);
+    expect(r.out).toBe(src);
+    expect((await run(["source", "finance/01", "--dir", dir])).code).toBe(1);
     expect((await run(["source", "finance/nope", "--dir", dir])).code).toBe(1);
     expect((await run(["source", "../../etc/passwd", "--dir", dir])).code).toBe(1);
     expect((await run(["source"])).code).toBe(2);
