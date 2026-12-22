@@ -1,6 +1,23 @@
 # Checkpoint
 
-Last updated: 2026-12-20
+Last updated: 2026-12-22
+
+## Resume here (2026-12-22)
+- Waves 0-6 and all 6 follow-ups are done and pushed. Last code commit: 857ad3a; only this
+  checkpoint was committed after it.
+- Gate on 857ad3a (build host): typecheck clean; 4,911 tests pass, 10 skipped, 0 fail; build clean;
+  package test 8/8; site build ok.
+- CI and Pages on 857ad3a: both passed (Node 22, 24 and latest; package check on 22.13 and 22; Pages deployed).
+- The user approved the 857ad3a push ("push it"). That approval is used up: ask before any new push.
+- No planned work remains. Open items, all for the user to decide:
+  1. `layoutEntries` is silently empty without output.ts/setDiagramIO. Warn instead?
+  2. Whether to use Fable for router/pipeline/parity debugging (asked earlier, no answer).
+  3. Monorepo with the Python package: to be reconsidered at parity, which the examples now meet.
+- Several sessions have shared this tree. Before editing or running the gate, check for other writers
+  (`git status` twice; processes with this directory as cwd). A gate run during another session's
+  edits gave 2 false failures. Do not stop sessions you did not start.
+- The stuck `tests/py/math.test.ts` run on the build host was killed at the user's request.
+  No orphaned Python process belonging to this repo was found.
 
 ## State
 - Wave 0 (contract): done and pushed.
@@ -9,10 +26,10 @@ Last updated: 2026-12-20
   primitives, solids): done and pushed. 1,999 tests were passing.
 - Wave 3 (engine: router, layout, renderers, Diagram/BOM/audit/output/spec build+export): done and pushed.
   3,470 tests pass (run locally; the build host was down). Spec conformance over 25 cases: 20 exact
-  on every artifact, 0 fail, 5 known (see "Next").
+  on every artifact, 0 fail, 5 known (since closed; all examples are exact as of wave 5).
 
 ## Wave 4 status (2026-12-20 23:45)
-- DONE and committed (not pushed): sequence, gantt, plot+draft, pdf+rasterize, cli+cli_spec+mcp+mcp_spec+
+- DONE, committed and pushed: sequence, gantt, plot+draft, pdf+rasterize, cli+cli_spec+mcp+mcp_spec+
   agent_api+sandbox. Build host: typecheck clean, 36 files, 4,515 tests pass, 2 skipped.
 - The first wave 4 run died because tools/corpus/units_gantt.py built minute/hour ticks over 300-year
   ranges (13 GB). It now skips those scales for ranges over 4 days. conformance/units/gantt.json is 7 MB.
@@ -24,11 +41,11 @@ Last updated: 2026-12-20
   Source mode allows workers (tsx needs one; permissions are inherited). Still not an OS sandbox: the MCP
   server warns on stderr when Node cannot confine; docs say to use a container/low-privilege user.
 
-## Wave 5 status (2026-12-21): DONE, committed (not pushed)
+## Wave 5 status (2026-12-21): DONE, committed and pushed
 - All 373 examples ported to examples/<domain>/<stem>.ts; exact on all 6 artifacts (0 near, 0 fail, 0 known).
   Build host: typecheck clean, 37 files, 4,888 tests pass, 2 skipped. Int marker: none needed (PORTING.md).
 - Only failure found was a translation bug (cad/08: Python's `.replace(",", "\\,")` covers the whole string).
-- Follow-ups (cleanup, no output impact): `:g`/thousands formatters are duplicated across examples
+- Follow-ups (DONE in 406141c: shared formatters, asin/acos/erfc, random.Random). They were: `:g`/thousands formatters are duplicated across examples
   (calculus_math/_fmt.ts, physics/_fmt.ts, local fmtG; project_management imports calculus_math/_fmt.ts);
   finance/01 carries a local MT19937 `PyRandom`; physics/05 and engineering/09 use Math.asin/acos and
   chemistry/04 computes erfc as 1 - pyErf (py/math.ts has no asin/acos/erfc). Consider src/py homes for these.
@@ -46,7 +63,7 @@ Last updated: 2026-12-20
 - Pages: enabled by the user's decision (verbatim: "yes enable pages and re-run the deploy") with
   build_type=workflow; deploy of 6a78783 succeeded; https://bsommers.github.io/ts-diagrams-as-code/ and
   /api/ return 200. CI on 6a78783: all 5 jobs green.
-- Follow-ups 1-6 DONE (commit "fix: kit subpath exports...", local, NOT pushed; pushing needs a fresh OK): ./plot ./draft ./sequence ./gantt
+- Follow-ups 1-6 DONE (857ad3a, pushed 2026-12-22): ./plot ./draft ./sequence ./gantt
   subpath exports (api listing tested against exports); `source cad/01` fails in Python too (not a bug);
   docs/capabilities.json hand-written like Python's, shipped, MCP falls back to it; Shape extra keys = metadata
   as in Python (docs fixed); layoutEntries empty without output.ts/setDiagramIO (documented + tested; open
@@ -61,8 +78,8 @@ Last updated: 2026-12-20
   5. `layoutEntries?.size` was 0 after loading a valid layout file via `layoutFile` (uninvestigated).
   6. typedoc warns about 17 referenced-but-unexported types (Box, Pt, Dict, WarningHandler...).
 
-## Next (start here after /clear)
-1. DONE (uncommitted): the "constraints.ts solver bug" was not in the solver. `ConstraintSolver` and
+## Earlier follow-ups after wave 3 (history, all closed)
+1. DONE: the "constraints.ts solver bug" was not in the solver. `ConstraintSolver` and
    `Group` match Python line for line. The test double `FakeDiagram.group` (tests/layout/scene.ts)
    skipped the `calculateBounds()` that Python's group context manager runs on exit, so a nested
    group was solved with stale 120x60 bounds. Fixed there; `random_013` and `random_039` now pass
@@ -77,20 +94,15 @@ Last updated: 2026-12-20
    index.ts still lists audit exports by name, which keeps its internals out of the public API.
 5. DONE: Wave 4 (5 Sonnet agents, disjoint files, per docs/PLAN.md): sequence; gantt; plot+draft; pdf+rasterize; cli+cli_spec+mcp+
    agent_api+sandbox.
-6. DONE: wave 5. NEXT: the follow-ups above, then wave 6 (docs/site/pkg). Old note: wave 5 (examples: first settle the int marker) and wave 6 (docs/site/pkg).
+6. DONE: waves 5 and 6.
 - Tests run on the build host through a helper script kept outside the repo (rsync the tree, then
   ssh and run npx). If the helper is gone, recreate it: rsync with `--exclude node_modules
   --exclude .git`, then `ssh -o BatchMode=yes` (falling back to `-6`), and run in the repo dir.
 
-## Resume notes (written 2026-12-20)
-- HEAD 7044f6c, tree clean, nothing pushed. 3,473 tests pass; typecheck clean (run on the build host).
-- Items 1, 2 and 4 are done. Item 1's cause was the FakeDiagram test double, not the solver.
-- Before starting wave 4, confirm no other session is writing here: two idle `claude` processes had
-  this directory as cwd (ps + readlink /proc/PID/cwd), and "Diagrams-as-code TypeScript rewrite
-  evaluation" is the session that built waves 0-3.
-- Wave 4 agents: pass `model: "sonnet"`. Each owns disjoint files; run typecheck plus the full suite
-  on the build host between agents' work. Python reference: the checkout named by DAC_PY_REPO.
-- Dead end: do not look for the layout bug in constraints.ts or groups.ts; both match Python.
+## Notes that still apply
+- Dead end: do not look for the layout bug in constraints.ts or groups.ts; both match Python. The
+  cause was the FakeDiagram test double.
+- Python reference: the checkout named by DAC_PY_REPO. Pass `model: "sonnet"` to agents.
 
 ## Decisions
 - Separate repo, held to the Python reference by `conformance/`. A monorepo is reconsidered at parity.
