@@ -8,8 +8,14 @@ Last updated: 2026-12-22
 - The user approved that docs commit and push ("yes, commit and push"). Used up: ask before any new push.
 - ade8337: CI and Pages passed. Typecheck clean and 4,911 tests pass, 10 skipped, on the build host.
   The changelog edit is docs only; no tests rerun for it.
-- No planned work remains. Open, for the user to decide:
-  1. npm publish (package is `private`, version 0.0.1).
+- npm release prep (user chose it, 2026-12-22 night), committed and pushed ("yes, commit and push"; used up): version 0.1.0,
+  `private` removed, `bin` path without `./` (npm 11 warned on it), exports `import` -> `default` so
+  CommonJS can `require` (Node >=22.13 has require(esm)), new package test for that, README/guide
+  install via `npm i`, CHANGELOG `## 0.1.0 (2026-12-22)`, capabilities.json + mcp test version.
+  Verified on the build host: gate 4,911 pass / 11 skipped, package tests 9/9, publish dry-run clean,
+  README sample runs from the tarball in CJS and ESM projects. Name `ts-diagrams-as-code` free on npm.
+  Not done, left to the user: `npm login` (this machine is logged out), then `npm publish`.
+- Other open items, for the user to decide:
   2. Monorepo with the Python package: to be reconsidered at parity, which the examples now meet.
   3. Whether to use Fable for router/pipeline/parity debugging (asked earlier, no answer).
 - Several sessions have shared this tree. Before editing or running the gate, check for other writers

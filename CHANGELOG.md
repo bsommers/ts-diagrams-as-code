@@ -1,9 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.0 (2026-12-22)
 
-First version of the TypeScript port of the Python `diagrams-as-code` package. Not yet published
-to npm. The Python package is the reference: every example and spec is compared with its output.
+First version of the TypeScript port of the Python `diagrams-as-code` package, and the first
+published to npm. The Python package is the reference: every example and spec is compared with its output.
 
 Built in waves, each ending with the type check and the full test suite green:
 
@@ -31,6 +31,9 @@ Built in waves, each ending with the type check and the full test suite green:
   `random.Random` moved into `src/py`.
 - **Layout files.** A `layoutFile` set with no file reader installed (core import only) now raises a
   `LayoutWarning` naming the file, where it was silently ignored.
+- **Packaging.** ES modules with nine entry points (`.`, `output`, `sandbox`, `mcp`, `cli`, `plot`,
+  `draft`, `sequence`, `gantt`); CommonJS projects can `require` them too. The
+  `diagrams-as-code-ts` command is the CLI.
 - **Documentation.** README, guide, `llms.txt`, this changelog.
 
 Differences from Python: `with` blocks are `Diagram.run` and `group` callbacks, keyword arguments

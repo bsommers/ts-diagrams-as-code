@@ -10,18 +10,17 @@ core runs in Node and in browsers.
 The Python package is the reference. This port reproduces its output byte for byte; see
 [Conformance](#conformance).
 
-**Status.** Functionally complete, not yet published to npm (`package.json` is `"private": true`).
-For now, install from a clone. The package entry points are `.`, `./output`, `./sandbox`, `./mcp`, `./cli`, `./plot`, `./draft`,
+**Status.** Functionally complete, published to npm as `ts-diagrams-as-code`. The package entry points are `.`, `./output`, `./sandbox`, `./mcp`, `./cli`, `./plot`, `./draft`,
 `./sequence` and `./gantt`; `Plot` and `Draft` are imported from `ts-diagrams-as-code/plot` and
 `ts-diagrams-as-code/draft` (in a clone: `src/plot.js` and `src/draft.js`).
 
 ## Install
 
 ```bash
-git clone <this repository> ts-diagrams-as-code
-cd ts-diagrams-as-code
-npm ci
+npm i ts-diagrams-as-code
 ```
+
+To work on the port itself, clone it and run `npm ci`.
 
 Node 22.13 or newer. PNG output needs one rasterizer: the optional peer
 dependency `@resvg/resvg-js`, or Inkscape, or ImageMagick, found on `PATH`.
@@ -29,8 +28,8 @@ dependency `@resvg/resvg-js`, or Inkscape, or ImageMagick, found on `PATH`.
 ## First diagram
 
 ```ts
-import { Diagram } from "./src/index.js";
-import { renderAll } from "./src/output.js";
+import { Diagram } from "ts-diagrams-as-code";
+import { renderAll } from "ts-diagrams-as-code/output";
 
 const diag = Diagram.run("Request path", { theme: "paper", layout: "auto", direction: "LR" }, (d) => {
   const web = d.shape("Web", { id: "web", icon: "laptop" });

@@ -13,8 +13,11 @@ Contents: [Install](#install) | [First diagram](#first-diagram) | [Diagram API](
 
 ## Install
 
-The package is not on npm yet (`package.json` is `"private": true`; publication is pending).
-Install from a clone:
+```bash
+npm i ts-diagrams-as-code
+```
+
+To work on the port itself, install from a clone:
 
 ```bash
 git clone <this repository> ts-diagrams-as-code
@@ -33,10 +36,11 @@ Requirements:
 - There are no runtime dependencies.
 
 The package's entry points are `.`, `./output`, `./sandbox`, `./mcp`, `./cli`, `./plot`, `./draft`,
-`./sequence` and `./gantt`. Until it is published, the samples below import from the source tree
-(paths relative to the repository root) and run with `npx tsx file.ts`. `Plot` and `Draft` are not
-re-exported from `.` (their names would collide with the core's); import them from
-`ts-diagrams-as-code/plot` and `ts-diagrams-as-code/draft` once installed, or `./src/plot.js` and
+`./sequence` and `./gantt`. The samples below import from the source tree (paths relative to the
+repository root) and run with `npx tsx file.ts`; with the installed package, import
+`./src/index.js` as `ts-diagrams-as-code` and `./src/<name>.js` as `ts-diagrams-as-code/<name>`.
+`Plot` and `Draft` are not re-exported from `.` (their names would collide with the core's); import
+them from `ts-diagrams-as-code/plot` and `ts-diagrams-as-code/draft`, or `./src/plot.js` and
 `./src/draft.js` in a clone.
 
 ## First diagram

@@ -405,7 +405,7 @@ describe("discovery tools", () => {
 
   it("summarizes capabilities when the manifest exists", async () => {
     const r = root();
-    expect((await call(new Server(r), "capabilities")).structuredContent.version).toBe("0.0.1"); // falls back to the shipped manifest
+    expect((await call(new Server(r), "capabilities")).structuredContent.version).toBe("0.1.0"); // falls back to the shipped manifest
     put(join(r, "docs", "capabilities.json"), JSON.stringify({
       version: "1", summary: { categories: ["A", "B"] },
       capabilities: [{ id: "C1", name: "one", category: "A", status: "ok", verification: "npm test" }, { id: "C2", name: "two", category: "B", status: "ok", verification: "npm test" }],

@@ -1,10 +1,9 @@
 {
   "name": "ts-diagrams-as-code",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "TypeScript port of diagrams-as-code: declarative vector diagrams with Manhattan and Bezier routing, zero runtime dependencies",
   "license": "Apache-2.0",
   "type": "module",
-  "private": true,
   "engines": {
     "node": ">=22.13"
   },
@@ -13,44 +12,44 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "default": "./dist/index.js"
     },
     "./output": {
       "types": "./dist/output.d.ts",
-      "import": "./dist/output.js"
+      "default": "./dist/output.js"
     },
     "./sandbox": {
       "types": "./dist/sandbox.d.ts",
-      "import": "./dist/sandbox.js"
+      "default": "./dist/sandbox.js"
     },
     "./mcp": {
       "types": "./dist/mcp.d.ts",
-      "import": "./dist/mcp.js"
+      "default": "./dist/mcp.js"
     },
     "./cli": {
       "types": "./dist/cli.d.ts",
-      "import": "./dist/cli.js"
+      "default": "./dist/cli.js"
     },
     "./plot": {
       "types": "./dist/plot.d.ts",
-      "import": "./dist/plot.js"
+      "default": "./dist/plot.js"
     },
     "./draft": {
       "types": "./dist/draft.d.ts",
-      "import": "./dist/draft.js"
+      "default": "./dist/draft.js"
     },
     "./sequence": {
       "types": "./dist/sequence.d.ts",
-      "import": "./dist/sequence.js"
+      "default": "./dist/sequence.js"
     },
     "./gantt": {
       "types": "./dist/gantt.d.ts",
-      "import": "./dist/gantt.js"
+      "default": "./dist/gantt.js"
     },
     "./package.json": "./package.json"
   },
   "bin": {
-    "diagrams-as-code-ts": "./dist/cli.js"
+    "diagrams-as-code-ts": "dist/cli.js"
   },
   "files": [
     "dist",
