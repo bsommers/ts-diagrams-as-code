@@ -16,8 +16,8 @@
  * parameter list as written in the source. Example scripts are `.ts`, `.mts`, `.js` or `.mjs`
  * files that export `diagram()`.
  */
-import { readFileSync, readdirSync, existsSync, lstatSync, statSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
+import { readFileSync, readdirSync, existsSync, lstatSync, realpathSync, statSync } from "node:fs";
+import { dirname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { PyFloat, jsonDumps } from "./spec/pyvalue.js";
 
@@ -48,7 +48,7 @@ export const MAX_MEMBERS = 80;
 /** The package name that the module column of the API reference uses. */
 export const PACKAGE = "ts-diagrams-as-code";
 /** Kit modules documented beside the names the package exports. */
-export const KIT_MODULES: readonly string[] = ["plot", "draft", "sequence", "gantt"];
+export const KIT_MODULES: readonly string[] = ["output", "plot", "draft", "sequence", "gantt"];
 
 /** File extensions a diagram script may have. */
 export const SCRIPT_EXTENSIONS: readonly string[] = [".ts", ".mts", ".js", ".mjs"];
@@ -358,9 +358,9 @@ function here(): string {
   return dirname(fileURLToPath(import.meta.url));
 }
 
-/** `root/examples` if present, else the examples beside a source checkout. */
+/** `root/examples` if present, else the ones the package ships (`dist/examples`) or a source checkout's. */
 export function findExamplesDir(root: string): string | null {
-  for (const cand of [join(root, "examples"), resolve(here(), "..", "examples")]) {
+  for (const cand of [join(root, "examples"), join(here(), "examples"), resolve(here(), "..", "examples")]) {
     if (existsSync(cand) && statSync(cand).isDirectory()) return cand;
   }
   return null;
@@ -446,6 +446,13 @@ export interface ExampleSource {
   svg_truncated?: boolean;
 }
 
+/** Text of a file under `examples`; a symlink that leads out of it is treated as missing. */
+function readInside(examples: string, path: string): string {
+  const real = realpathSync(join(examples, ...path.split("/")));
+  if (!real.startsWith(realpathSync(examples) + sep)) throw new LookupError(`example file ${pyRepr(path)} is outside the examples directory`);
+  return readFileSync(real, "utf8");
+}
+
 /**
  * An example's source and committed SVG. `LookupError` if there is no match.
  *
@@ -462,7 +469,7 @@ export function readExample(examples: string, domain: string, name: string, limi
   if (hit.length === 0) hit = items.filter((e) => bare(e.name) === name);
   if (hit.length !== 1) throw new LookupError(`${hit.length ? "ambiguous" : "no"} example ${pyRepr(name)} in domain ${pyRepr(domain)}`);
   const ex = hit[0]!;
-  const source = readFileSync(join(examples, ...ex.script.split("/")), "utf8");
+  const source = readInside(examples, ex.script);
   const out: ExampleSource = {
     domain: ex.domain,
     name: ex.name,
@@ -472,7 +479,7 @@ export function readExample(examples: string, domain: string, name: string, limi
     source_truncated: source.length > limit,
   };
   if (ex.svg) {
-    const svg = readFileSync(join(examples, ...ex.svg.split("/")), "utf8");
+    const svg = readInside(examples, ex.svg);
     out.svg = svg.slice(0, limit);
     out.svg_truncated = svg.length > limit;
   }

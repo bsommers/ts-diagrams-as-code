@@ -1,8 +1,8 @@
 # ts-diagrams-as-code
 
-> TypeScript port of the Python diagrams-as-code package: a declarative vector diagramming engine. Describe a diagram in TypeScript or as JSON; get SVG, PNG, PDF and a Markdown Bill of Materials. Constraint and auto layout, Manhattan and Bezier routing, 14 themes, 92 icons, lint for visual defects. No runtime dependencies; the core runs in Node and browsers. Output matches the Python reference byte for byte. Not yet on npm; install from a clone (Node 22.13 or newer).
+> TypeScript port of the Python diagrams-as-code package: a declarative vector diagramming engine. Describe a diagram in TypeScript or as JSON; get SVG, PNG, PDF and a Markdown Bill of Materials. Constraint and auto layout, Manhattan and Bezier routing, 14 themes, 92 icons, lint for visual defects. No runtime dependencies; the core runs in Node and browsers. Output matches the Python reference byte for byte. Install with `npm install ts-diagrams-as-code` (Node 22.13 or newer).
 
-Package entry points: `ts-diagrams-as-code` plus `/output`, `/sandbox`, `/mcp`, `/cli`, `/plot`, `/draft`, `/sequence`, `/gantt`. In a clone, import from the source tree (`./src/index.js`, `./src/output.js`, `./src/plot.js`, `./src/draft.js`) and run with `npx tsx`. A diagram script is a module that exports `diagram(): Diagram`. Scripts are arbitrary code: run untrusted ones in a container or as a low-privilege user. Prefer JSON specs for untrusted input.
+Package entry points: `ts-diagrams-as-code` plus `/output`, `/sandbox`, `/mcp`, `/cli`, `/agent_api`, `/plot`, `/draft`, `/sequence`, `/gantt`. In a clone, run `npx tsx src/cli.ts`. A diagram script is a module that exports `diagram(): Diagram`. Scripts are arbitrary code: run untrusted ones in a container or as a low-privilege user. Prefer JSON specs for untrusted input.
 
 ## Docs
 
@@ -12,20 +12,20 @@ Package entry points: `ts-diagrams-as-code` plus `/output`, `/sandbox`, `/mcp`, 
 - [Plan](docs/PLAN.md): waves and ownership of the port
 - [Changelog](CHANGELOG.md)
 
-## API (see `npx tsx src/cli.ts api [NAME] [--json]` for the full list)
+## API (see `npx diagrams-as-code-ts api [NAME] [--json]` for the full list)
 
 - `Diagram.run(title, options, (d) => {...})`, `new Diagram(title, options)`: build a diagram. Options: theme, layout ("manual"|"auto"), direction ("LR"|"TB"), layoutFile, width, height, interactive, shadow, scale
 - `d.shape(label, {id, kind, icon, metadata, style})`, `d.group(label, () => {...})`, `d.text`, `d.caption`, `d.polygon`, `d.path`, `d.cuboid`
 - Placement: `at`, `rightOf`, `leftOf`, `below`, `above`, `alignWith`, `flow`, `grid`
 - Edges: `d.connect(a, b, {label, style, routing, ...})`, `a.to(b)`, `d.edge(label).connect(a, b)`, `d.fanOut`, `d.fanIn`
-- Output: `diag.renderSvg()`, `diag.renderPng(path)`, `diag.renderPdf(path?)`, `diag.generateReadme(svgName)`, `renderAll(diag, dir, stem, formats)` from `src/output.ts` (formats: svg, png, pdf, bom)
+- Output: `diag.renderSvg()`, `diag.renderPng(path)`, `diag.renderPdf(path?)`, `diag.generateReadme(svgName)`, `renderAll(diag, dir, stem, formats)` from `ts-diagrams-as-code/output` (formats: svg, png, pdf, bom)
 - Specs: `spec.loadDiagram(json)`, `spec.loadSpec(json)`, `spec.toSpec(diag)`, `spec.specSchema`; errors list every problem with a JSON pointer
 - Lint: `auditFindings(diag)` returns visual defects (kind, detail, element ids)
 - Kits: `SequenceDiagram`, `gantt.GanttChart`, `gantt.Timeline`, `Plot` (`ts-diagrams-as-code/plot`), `Draft` (`ts-diagrams-as-code/draft`)
 - Themes and icons: `listThemes()`, `createTheme`, `registerTheme`, `Style`, `ShapeLibrary.ICON_CATALOG`
-- Agent helpers (src/agent_api.ts): `apiReference(name?)`, `formatApi`, `errorDict`, `listExamples`, `readExample`
+- Agent helpers (`ts-diagrams-as-code/agent_api`): `apiReference(name?)`, `formatApi`, `errorDict`, `listExamples`, `readExample`
 
-## CLI (`npx tsx src/cli.ts <command>`)
+## CLI (`npx diagrams-as-code-ts <command>`)
 
 - `render PATH... [--out DIR] [--format svg,png,pdf,bom] [--theme T] [--layout-file F] [--json]`, `lint PATH... [--ignore KIND]`, `layout export SCRIPT -o FILE`
 - `render-spec`, `lint-spec`, `validate-spec`: JSON specs (files, directories or `-`)

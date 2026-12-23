@@ -37,6 +37,7 @@
  * frame method takes an optional trailing body callback, the port of Python's
  * `with` block; without one, call `enter()` and `exit()` on the returned Frame.
  */
+import { assertSync } from "./sync.js";
 import { Diagram } from "./diagram.js";
 import type { DiagramOptions } from "./diagram.js";
 import { RuntimeError } from "./constraints.js";
@@ -215,7 +216,7 @@ export class Frame {
     this.enter();
     let failed = true;
     try {
-      body(this);
+      assertSync(body(this), "the frame callback");
       failed = false;
     } finally {
       this.exit(failed);

@@ -172,6 +172,11 @@ export function setPdfDeflate(fn: Deflate | null): void {
   defaultDeflate = fn;
 }
 
+/** Install `fn` only if no deflate function is installed yet. */
+export function setDefaultPdfDeflate(fn: Deflate): void {
+  defaultDeflate ??= fn;
+}
+
 /** Warnings are reported through this function (default: `console.warn`). */
 let defaultWarn: ((message: string) => void) | null = null;
 export function setPdfWarn(fn: ((message: string) => void) | null): void {

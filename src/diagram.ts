@@ -9,6 +9,7 @@
  *
  * This module has no `node:*` imports: files are written by `output.ts`.
  */
+import { assertSync } from "./sync.js";
 import { Edge, Port, Routing, objectId } from "./connections.js";
 import type { EdgeOptions } from "./connections.js";
 import * as context from "./context.js";
@@ -344,7 +345,7 @@ export class GroupContext {
   run(body: (group: Group) => void): Group {
     const g = this.enter();
     try {
-      body(g);
+      assertSync(body(g), "the group callback");
     } finally {
       this.exit();
     }
@@ -493,6 +494,14 @@ export function setDiagramIO(io: Partial<DiagramIO>): void {
   if (io.readBytes !== undefined) diagramIO.readBytes = io.readBytes;
   if (io.writeBytes !== undefined) diagramIO.writeBytes = io.writeBytes;
   if (io.rasterize !== undefined) diagramIO.rasterize = io.rasterize;
+}
+
+/** Install file access only where none is installed yet, so the Node defaults never replace a caller's own. */
+export function setDefaultDiagramIO(io: DiagramIO): void {
+  diagramIO.readText ??= io.readText;
+  diagramIO.readBytes ??= io.readBytes;
+  diagramIO.writeBytes ??= io.writeBytes;
+  diagramIO.rasterize ??= io.rasterize;
 }
 
 /** Fluent container for directed diagrams. */
@@ -739,7 +748,7 @@ export class Diagram implements LayoutDiagram, RenderDiagram {
     this.enter();
     let failed = true;
     try {
-      fn(this);
+      assertSync(fn(this), "the diagram callback");
       failed = false;
     } finally {
       this.exit(failed);
@@ -973,6 +982,8 @@ export class Diagram implements LayoutDiagram, RenderDiagram {
   }
 
   /** Add pre-instantiated Shape(s), Group(s), or Edge(s) to the diagram. */
+  add<T extends Element | Edge>(element: T): T;
+  add(...elements: Array<Element | Edge | ReadonlyArray<Element | Edge>>): Element | Edge | Array<Element | Edge>;
   add(...elements: Array<Element | Edge | ReadonlyArray<Element | Edge>>): Element | Edge | Array<Element | Edge> {
     const flat: Array<Element | Edge> = [];
     for (const item of elements) {

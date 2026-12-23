@@ -34,7 +34,7 @@ import { DEFECTS } from "./audit.js";
 import { discover } from "./cli.js";
 import { ISSUES, SPEC, SPEC_PATH, type Args, type ToolContext, toolLintSpec, toolRenderSpec, toolValidateSpec } from "./mcp_spec.js";
 import { FORMATS } from "./output.js";
-import { Limits, SandboxError, type SandboxResult, confinement, run as runSandboxed } from "./sandbox.js";
+import { Limits, SandboxError, type SandboxResult, confinement, run as runSandboxed, stopAll } from "./sandbox.js";
 import { ShapeLibrary } from "./shapes.js";
 import { listThemes } from "./theme.js";
 import { ValueError } from "./errors.js";
@@ -358,6 +358,7 @@ async function toolLintSource(root: string, args: Args, ctx: ToolContext): Promi
 function examplesDir(root: string): string {
   const found = findExamplesDir(root);
   if (found === null) throw new ToolError("no examples directory is available", "not_found");
+  if (found === join(root, "examples")) inside(root, "examples", "path"); // may be a link that leaves the root
   return found;
 }
 
@@ -386,6 +387,7 @@ async function toolDescribeApi(_root: string, args: Args): Promise<unknown> {
 async function toolCapabilities(root: string, args: Args): Promise<unknown> {
   const path = findCapabilities(root);
   if (path === null) throw new ToolError("docs/capabilities.json is not available in this installation", "not_found");
+  if (path === join(root, "docs", "capabilities.json")) inside(root, "docs/capabilities.json", "path"); // as above
   return capabilitiesSummary(path, args.category ?? null);
 }
 
@@ -767,6 +769,13 @@ export async function serve(root: string, options: ServeOptions = {}): Promise<n
   const timeout = options.timeout ?? 60;
   const limits = new Limits({ timeout, cpu: Math.max(1, Math.trunc(timeout)), memoryMb: options.memoryMb ?? 2048 });
   const server = new Server(root, { limits });
+  // Ended by a signal, the server must not leave a script running or its scratch directory behind.
+  const onSignal = (_name: string, number: number): void => {
+    stopAll();
+    process.exit(128 + number);
+  };
+  const signals = ["SIGINT", "SIGTERM", "SIGHUP"] as const;
+  for (const name of signals) process.once(name, onSignal);
   const confined = confinement();
   if (!confined.files || !confined.network) {
     // stderr only: stdout is the protocol stream.
@@ -835,5 +844,6 @@ export async function serve(root: string, options: ServeOptions = {}): Promise<n
   await feed(decoder.end());
   if (skipping) send(protocolError(-32600, "message too large"));
   else if (buf) await process1(buf);
+  for (const name of signals) process.removeListener(name, onSignal);
   return 0;
 }

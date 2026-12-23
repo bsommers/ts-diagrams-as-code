@@ -31,8 +31,21 @@ Built in waves, each ending with the type check and the full test suite green:
   `random.Random` moved into `src/py`.
 - **Layout files.** A `layoutFile` set with no file reader installed (core import only) now raises a
   `LayoutWarning` naming the file, where it was silently ignored.
-- **Packaging.** ES modules with nine entry points (`.`, `output`, `sandbox`, `mcp`, `cli`, `plot`,
-  `draft`, `sequence`, `gantt`); CommonJS projects can `require` them too. The
+- **Sandbox hardening.** On Node 22 to 24 a script could signal the MCP server to open its debugger and
+  then run code in the server, outside the sandbox. Scripts can no longer signal processes, and the
+  server ignores that signal. Also: output files are capped at 64 MiB; PNGs are rasterized in a separate
+  process with a time limit, and only from SVGs with no external references; scripts end with the server;
+  `get_example` does not follow links out of the examples; `run` refuses to run unconfined.
+- **Packaged examples.** The package ships the examples as standalone JavaScript that imports
+  `ts-diagrams-as-code`, so what `source` and `get_example` print runs as is. `runIfMain` is exported
+  from `./output`.
+- **Public API.** `./agent_api` is an entry point, and `api` lists `./output`. The package can be loaded
+  with `require()`. Internal wiring (`diagramIO`, `setEdgeFactory`, `objectId`, `linkKey` and others) is
+  no longer exported. `TypeError_` extends `TypeError`. Async callbacks to `Diagram.run`, `group` and the
+  kits throw instead of losing elements. Loading `./output` or `./cli` keeps I/O hooks you installed.
+- **CLI.** Output piped to a reader that stops early (`examples | head`) no longer prints a stack trace.
+- **Packaging.** ES modules with ten entry points (`.`, `output`, `sandbox`, `mcp`, `cli`, `agent_api`,
+  `plot`, `draft`, `sequence`, `gantt`); CommonJS projects can `require` them too. The
   `diagrams-as-code-ts` command is the CLI.
 - **Documentation.** README, guide, `llms.txt`, this changelog.
 

@@ -265,3 +265,11 @@ describe("JSON text", () => {
     expect(toPlain(bytes)).toBe(bytes);
   });
 });
+
+it("readExample does not follow a symlink out of the examples directory", () => {
+  const dir = tmp();
+  const secret = put(join(tmp(), "secret.txt"), "canary");
+  put(join(dir, "dom", "01_x.js"), "export function diagram() {}\n");
+  symlinkSync(secret, join(dir, "dom", "01_x.svg"));
+  expect(() => readExample(dir, "dom", "x")).toThrow(LookupError);
+});

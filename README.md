@@ -10,14 +10,15 @@ core runs in Node and in browsers.
 The Python package is the reference. This port reproduces its output byte for byte; see
 [Conformance](#conformance).
 
-**Status.** Functionally complete, published to npm as `ts-diagrams-as-code`. The package entry points are `.`, `./output`, `./sandbox`, `./mcp`, `./cli`, `./plot`, `./draft`,
-`./sequence` and `./gantt`; `Plot` and `Draft` are imported from `ts-diagrams-as-code/plot` and
-`ts-diagrams-as-code/draft` (in a clone: `src/plot.js` and `src/draft.js`).
+The package entry points are `.`, `./output`, `./sandbox`, `./mcp`, `./cli`, `./agent_api`, `./plot`,
+`./draft`, `./sequence` and `./gantt`. `Plot` and `Draft` are imported from
+`ts-diagrams-as-code/plot` and `ts-diagrams-as-code/draft`. Until 1.0, a minor version may change
+the API; the [changelog](https://github.com/bsommers/ts-diagrams-as-code/blob/main/CHANGELOG.md) says how.
 
 ## Install
 
 ```bash
-npm i ts-diagrams-as-code
+npm install ts-diagrams-as-code
 ```
 
 To work on the port itself, clone it and run `npm ci`.
@@ -42,37 +43,40 @@ const diag = Diagram.run("Request path", { theme: "paper", layout: "auto", direc
 renderAll(diag, "out", "request_path", ["svg", "bom"]); // out/request_path.svg, out/request_path_README.md
 ```
 
-Run it with `npx tsx first.ts`. `diag.renderSvg()` returns the SVG text without touching the
-file system. The [guide](docs/guide.md) covers the API, layout, themes, JSON specs, the kits, the
+Save it as `first.mjs` and run `node first.mjs`. `diag.renderSvg()` returns the SVG text without touching the
+file system. The [guide](https://github.com/bsommers/ts-diagrams-as-code/blob/main/docs/guide.md) covers the API, layout, themes, JSON specs, the kits, the
 CLI, the MCP server and the differences from Python.
 
 ## Command line
 
 ```bash
-npx tsx src/cli.ts render examples/biology/01_central_dogma.ts --out out --format svg,pdf,bom
-npx tsx src/cli.ts lint examples/cloud
-npx tsx src/cli.ts render-spec conformance/specs/01_web_request_path/spec.json --out out
-npx tsx src/cli.ts themes
+npx diagrams-as-code-ts source biology/central_dogma > central_dogma.mjs   # copy an example
+npx diagrams-as-code-ts render central_dogma.mjs --out out --format svg,pdf,bom
+npx diagrams-as-code-ts lint central_dogma.mjs
+npx diagrams-as-code-ts render-spec spec.json --out out                    # a JSON spec
+npx diagrams-as-code-ts themes
 ```
 
 Commands: `render`, `lint`, `layout export`, `mcp`, `themes`, `icons`, `api`, `examples`,
 `source`, `render-spec`, `lint-spec`, `validate-spec`. Every command that reports results takes
-`--json`. `npm run build` compiles to `dist/`, where `node dist/cli.js` (the
-`diagrams-as-code-ts` bin) runs JavaScript scripts; TypeScript scripts need `tsx`.
+`--json`. Scripts are JavaScript modules that export
+`diagram()`. TypeScript scripts work where Node strips types itself (22.18 and newer), or through `tsx`.
 
 ## Examples
 
-`examples/<domain>/<stem>.ts` holds 373 scripts across 35 domains and the top-level `_top` (cloud, network engineering,
+The package ships 373 scripts across 35 domains and the top-level `_top` (cloud, network engineering,
 datacenter, IIoT, ML models, physics, calculus, chemistry, CAD, project management and more).
-Each exports `diagram()`. List them with `npx tsx src/cli.ts examples`, print one with
-`npx tsx src/cli.ts source cad/third_angle_projection`, and run one with `npx tsx examples/cad/01_third_angle_projection.ts out`.
+Each exports `diagram()`. List them with `npx diagrams-as-code-ts examples`, print one with
+`npx diagrams-as-code-ts source cad/third_angle_projection`. A printed example is a complete script: save it as
+`.mjs` in a project that has the package installed, then `render` it or run it with `node example.mjs out`.
+The TypeScript originals are in `examples/<domain>/<stem>.ts` in the repository.
 
 ## MCP server
 
 `diagrams-as-code-ts mcp --root DIR` serves 14 tools over stdio (`render`, `lint`,
 `render_source`, `lint_source`, `render_spec`, `lint_spec`, `validate_spec`, `list_examples`,
 `get_example`, `list_domains`, `describe_api`, `capabilities`, `list_themes`, `list_icons`).
-See the [guide](docs/guide.md#mcp-server).
+See the [guide](https://github.com/bsommers/ts-diagrams-as-code/blob/main/docs/guide.md#mcp-server).
 
 ## Security
 
@@ -81,13 +85,14 @@ in a child process with a wall-clock timeout (default 60 s), CPU and memory limi
 `ulimit`, V8 heap cap), no stdin, discarded stdout, capped stderr and a scrubbed environment.
 The child is also confined by Node's permission model (available on every supported Node): it can read only the
 package directory, the script's directory and a scratch directory, write only the scratch
-directory, and cannot start processes or load native addons. Node 25 and newer also denies
-network access; on 22.13 to 24 the network is not blocked.
+directory, and cannot start processes, signal other processes or load native addons. Node 25 and newer
+also denies network access; on 22.13 to 24 scripts can reach the network, including services on this
+machine, so use Node 25 or newer for scripts you did not write.
 
 **This is not an OS sandbox.** The permission model is a Node feature with its own limits, and
-PNG rasterization happens in the server process. Run scripts you did not write inside a
+PNG rasterization happens in a separate process that has the resource limits only. Run scripts you did not write inside a
 container or as a separate low-privilege user. Declarative JSON specs are data and execute
-nothing; prefer them for untrusted input. Details: [guide](docs/guide.md#security) and the header
+nothing; prefer them for untrusted input. Details: [guide](https://github.com/bsommers/ts-diagrams-as-code/blob/main/docs/guide.md#security) and the header
 of `src/sandbox.ts`.
 
 ## Conformance
@@ -102,8 +107,8 @@ These records are in `conformance/`. The test suite must reproduce them:
   kit.
 
 Never hand-edit `conformance/` or `src/data/`; regenerate them against a Python checkout. The
-rules for porting code are in [docs/PORTING.md](docs/PORTING.md), the work breakdown in
-[docs/PLAN.md](docs/PLAN.md).
+rules for porting code are in [docs/PORTING.md](https://github.com/bsommers/ts-diagrams-as-code/blob/main/docs/PORTING.md), the work breakdown in
+[docs/PLAN.md](https://github.com/bsommers/ts-diagrams-as-code/blob/main/docs/PLAN.md).
 
 ## Develop
 
@@ -119,5 +124,5 @@ DAC_PY_REPO=../diagrams-as-code tools/export_corpus.sh
 ## License
 
 Apache-2.0. The math glyph outlines are derived from STIX Two Math (SIL Open Font
-License 1.1, [docs/OFL-STIX.txt](docs/OFL-STIX.txt)). The text metrics are
+License 1.1, [docs/OFL-STIX.txt](https://github.com/bsommers/ts-diagrams-as-code/blob/main/docs/OFL-STIX.txt)). The text metrics are
 derived from Arimo (Apache-2.0).

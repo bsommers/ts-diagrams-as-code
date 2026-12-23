@@ -46,6 +46,10 @@
       "types": "./dist/gantt.d.ts",
       "default": "./dist/gantt.js"
     },
+    "./agent_api": {
+      "types": "./dist/agent_api.d.ts",
+      "default": "./dist/agent_api.js"
+    },
     "./package.json": "./package.json"
   },
   "bin": {
@@ -53,13 +57,12 @@
   },
   "files": [
     "dist",
-    "examples",
     "docs/capabilities.json",
     "LICENSE",
     "docs/OFL-STIX.txt"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsc -p tsconfig.build.json && node tools/build_examples.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
