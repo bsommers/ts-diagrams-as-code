@@ -103,6 +103,12 @@ describe.skipIf(!ENABLED)("installed package", () => {
     sh("node", ["subpaths.mjs"], proj);
   });
 
+  it("loads every subpath through require", () => {
+    const code = ["", "/output", "/sandbox", "/mcp", "/cli", "/plot", "/draft", "/sequence", "/gantt", "/agent_api"].map((s) => `require(${JSON.stringify(NAME + s)});`).join("\n");
+    writeFileSync(join(proj, "subpaths.cjs"), code);
+    sh("node", ["subpaths.cjs"], proj);
+  });
+
   it("imports Plot and Draft from their subpaths and ships the capabilities manifest", () => {
     const code =
       `import { Diagram } from ${JSON.stringify(NAME)};\n` +
@@ -122,11 +128,6 @@ describe.skipIf(!ENABLED)("installed package", () => {
     const svg = readFileSync(join(out, "diagram.svg"), "utf8");
     expect(svg).toContain("<svg");
     expect(sh(bin, ["themes"], proj).length).toBeGreaterThan(0);
-  });
-
-  it("can be required from CommonJS", () => {
-    const out = sh(process.execPath, ["-e", `console.log(typeof require(${JSON.stringify(NAME)}).Diagram)`, "--input-type=commonjs"], proj);
-    expect(out.trim()).toBe("function");
   });
 
   it("ships examples that render, from the installed package, exactly what the reference does", () => {

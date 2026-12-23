@@ -21,6 +21,8 @@ the API; the [changelog](https://github.com/bsommers/ts-diagrams-as-code/blob/ma
 npm install ts-diagrams-as-code
 ```
 
+To work on the port itself, clone it and run `npm ci`.
+
 Node 22.13 or newer. PNG output needs one rasterizer: the optional peer
 dependency `@resvg/resvg-js`, or Inkscape, or ImageMagick, found on `PATH`.
 

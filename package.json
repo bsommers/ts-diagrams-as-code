@@ -4,7 +4,6 @@
   "description": "TypeScript port of diagrams-as-code: declarative vector diagrams with Manhattan and Bezier routing, zero runtime dependencies",
   "license": "Apache-2.0",
   "type": "module",
-  "private": true,
   "engines": {
     "node": ">=22.13"
   },
@@ -54,7 +53,7 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "diagrams-as-code-ts": "./dist/cli.js"
+    "diagrams-as-code-ts": "dist/cli.js"
   },
   "files": [
     "dist",

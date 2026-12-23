@@ -1,8 +1,9 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-22)
 
-First release of the TypeScript port of the Python `diagrams-as-code` package. The Python package is the reference: every example and spec is compared with its output.
+First version of the TypeScript port of the Python `diagrams-as-code` package, and the first
+published to npm. The Python package is the reference: every example and spec is compared with its output.
 
 Built in waves, each ending with the type check and the full test suite green:
 
@@ -43,6 +44,9 @@ Built in waves, each ending with the type check and the full test suite green:
   no longer exported. `TypeError_` extends `TypeError`. Async callbacks to `Diagram.run`, `group` and the
   kits throw instead of losing elements. Loading `./output` or `./cli` keeps I/O hooks you installed.
 - **CLI.** Output piped to a reader that stops early (`examples | head`) no longer prints a stack trace.
+- **Packaging.** ES modules with ten entry points (`.`, `output`, `sandbox`, `mcp`, `cli`, `agent_api`,
+  `plot`, `draft`, `sequence`, `gantt`); CommonJS projects can `require` them too. The
+  `diagrams-as-code-ts` command is the CLI.
 - **Documentation.** README, guide, `llms.txt`, this changelog.
 
 Differences from Python: `with` blocks are `Diagram.run` and `group` callbacks, keyword arguments

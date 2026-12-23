@@ -2,18 +2,22 @@
 
 Last updated: 2026-12-22
 
-## Resume here (2026-12-22)
-- Waves 0-6 and all 6 follow-ups are done and pushed. Last code commit: 857ad3a; only this
-  checkpoint was committed after it.
-- Gate on 857ad3a (build host): typecheck clean; 4,911 tests pass, 10 skipped, 0 fail; build clean;
-  package test 8/8; site build ok.
-- CI and Pages on 857ad3a: both passed (Node 22, 24 and latest; package check on 22.13 and 22; Pages deployed).
-- The user approved the 857ad3a push ("push it"). That approval is used up: ask before any new push.
-- No planned work remains. Open items, all for the user to decide:
-  1. DONE (user asked): `layoutEntries` without a reader now emits a `LayoutWarning`, once per diagram
-     and file. Full gate passed on the build host (4,911 tests, 373 exact, package 8/8, site ok).
-  2. Whether to use Fable for router/pipeline/parity debugging (asked earlier, no answer).
-  3. Monorepo with the Python package: to be reconsidered at parity, which the examples now meet.
+## Resume here (2026-12-22, evening)
+- Waves 0-6 and all follow-ups are done and pushed. Last code commit: ade8337 (the `layoutFile`
+  warning); only docs (its changelog line and this checkpoint) were committed after it.
+- The user approved that docs commit and push ("yes, commit and push"). Used up: ask before any new push.
+- ade8337: CI and Pages passed. Typecheck clean and 4,911 tests pass, 10 skipped, on the build host.
+  The changelog edit is docs only; no tests rerun for it.
+- npm release prep (user chose it, 2026-12-22 night), committed and pushed ("yes, commit and push"; used up): version 0.1.0,
+  `private` removed, `bin` path without `./` (npm 11 warned on it), exports `import` -> `default` so
+  CommonJS can `require` (Node >=22.13 has require(esm)), new package test for that, README/guide
+  install via `npm i`, CHANGELOG `## 0.1.0 (2026-12-22)`, capabilities.json + mcp test version.
+  Verified on the build host: gate 4,911 pass / 11 skipped, package tests 9/9, publish dry-run clean,
+  README sample runs from the tarball in CJS and ESM projects. Name `ts-diagrams-as-code` free on npm.
+  Not done, left to the user: `npm login` (this machine is logged out), then `npm publish`.
+- Other open items, for the user to decide:
+  2. Monorepo with the Python package: to be reconsidered at parity, which the examples now meet.
+  3. Whether to use Fable for router/pipeline/parity debugging (asked earlier, no answer).
 - Several sessions have shared this tree. Before editing or running the gate, check for other writers
   (`git status` twice; processes with this directory as cwd). A gate run during another session's
   edits gave 2 false failures. Do not stop sessions you did not start.
