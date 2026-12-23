@@ -3,17 +3,19 @@
  *
  * The only module of the diagram layer that touches the file system (`node:fs`).
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { type Diagram, setDiagramIO } from "./diagram.js";
+import { existsSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
+import { basename, dirname, extname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { type Diagram, setDefaultDiagramIO } from "./diagram.js";
 import { ValueError } from "./errors.js";
 import { pyStrRepr } from "./geometry.js";
 import "./pdf_zlib.js";
 import { svgToPng } from "./rasterize.js";
 
 // The core reads layout and font files and writes PDF and PNG files through injectable I/O.
-// Importing this module installs the Node versions (and, through pdf_zlib, node:zlib deflate).
-setDiagramIO({
+// Importing this module installs the Node versions (and, through pdf_zlib, node:zlib deflate)
+// where the caller has not already installed its own.
+setDefaultDiagramIO({
   readText: (path) => (existsSync(path) ? readFileSync(path, "utf8") : null),
   readBytes: (path) => new Uint8Array(readFileSync(path)),
   writeBytes: (path, data) => {
@@ -91,4 +93,22 @@ export function renderAll(
     written.set(fmt, path);
   }
   return written;
+}
+
+/**
+ * Python's `if __name__ == "__main__":` for a diagram script. When the script is the program being
+ * run (`node script.js [outDir]`), write its outputs to `outDir` (default: beside the script);
+ * when it is imported, do nothing.
+ */
+export function runIfMain(moduleUrl: string, diagram: () => Diagram, formats: readonly string[] = ["svg", "bom"]): void {
+  const file = fileURLToPath(moduleUrl);
+  let main = process.argv[1];
+  if (main === undefined) return;
+  try {
+    main = realpathSync(main);
+  } catch {
+    // Unreadable or gone: compare the path as given.
+  }
+  if (main !== file) return;
+  renderAll(diagram(), process.argv[2] ?? dirname(file), basename(file, extname(file)), formats);
 }

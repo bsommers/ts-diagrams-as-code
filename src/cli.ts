@@ -569,6 +569,11 @@ function isEntryPoint(): boolean {
 }
 
 if (isEntryPoint()) {
+  // The reader closed the pipe (`examples | head`): stop quietly, with the status a SIGPIPE death gives.
+  process.stdout.on("error", (exc: NodeJS.ErrnoException) => {
+    if (exc.code === "EPIPE") process.exit(141);
+    throw exc;
+  });
   main().then(
     (code) => {
       process.exitCode = code;

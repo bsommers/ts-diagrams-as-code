@@ -2,7 +2,8 @@
 export class ValueError extends Error {
   override name = "ValueError";
 }
-export class TypeError_ extends Error {
+/** Python `TypeError`. Also a JavaScript `TypeError`, so `instanceof TypeError` works. */
+export class TypeError_ extends TypeError {
   override name = "TypeError";
 }
 export class KeyError extends Error {

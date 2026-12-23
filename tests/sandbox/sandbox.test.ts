@@ -1,8 +1,10 @@
 /** The child-process sandbox (the Python tests exercise it through the MCP server; these go direct). */
+import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
 import { Limits, SandboxError, confinement, run } from "../../src/sandbox.js";
-import { MAX_STDERR } from "../../src/sandbox.js";
+import { externalReference } from "../../src/svg_refs.js";
+import { MAX_OUTPUT_BYTES, MAX_STDERR } from "../../src/sandbox.js";
 import { OVERLAP, SPEC_OK, TINY, TINY_FILE, cleanup, good, put, tmp } from "../mcp/fixtures.js";
 import { loadSpec } from "../../src/spec/index.js";
 
@@ -206,4 +208,68 @@ describe("confinement", () => {
     expect(e.code).toBe("resource_limit");
     expect(e.message).toContain("CPU");
   }, 40_000);
+});
+
+describe("hardening", () => {
+  it("a script cannot signal other processes or start workers, however it asks", async () => {
+    const src =
+      "import * as p from 'node:process';\nimport { Worker } from 'node:worker_threads';\n" +
+      "const { createRequire } = await import('node:module');\nconst req = createRequire(import.meta.url);\n" +
+      "const found = [p.kill, p.default.kill, process.kill, process._kill, process._debugProcess, process.execve,\n" +
+      "  req('node:process').kill, process.getBuiltinModule('process').kill, Worker, req('worker_threads').Worker].map((f) => typeof f);\n" +
+      "if (found.some((t) => t !== 'undefined')) throw new Error('available: ' + found);\n" +
+      "try { Object.defineProperty(process, 'kill', { value: 1 }); throw new Error('redefined'); } catch (e) { if (!(e instanceof TypeError)) throw e; }\n" + TINY;
+    await run({ op: "lint", source: src });
+  });
+
+  it.runIf(process.platform !== "win32")("the calling process no longer opens its inspector on SIGUSR1", async () => {
+    await run({ op: "lint", source: TINY });
+    expect(process.listenerCount("SIGUSR1")).toBeGreaterThan(0);
+  });
+
+  it("script text can import every kit by its package path", async () => {
+    const src = ["output", "plot", "draft", "sequence", "gantt"].map((m, i) => `import * as m${i} from "ts-diagrams-as-code/${m}";`).join("\n");
+    await run({ op: "lint", source: `${src}\nif (!m1.Plot || !m2.Draft) throw new Error("missing");\n${TINY}` });
+  });
+
+  it.runIf(process.platform !== "win32")("stops a script that writes a file far over the size cap", async () => {
+    const src = "import { ftruncateSync, openSync } from 'node:fs';\n" +
+      `ftruncateSync(openSync(process.cwd() + "/big", "w"), ${2 * MAX_OUTPUT_BYTES + 1024 * 1024});\n` + TINY;
+    const e = await fails(run({ op: "lint", source: src }));
+    expect(["script_error", "sandbox_failure"]).toContain(e.code);
+  });
+
+  it("refuses to rasterize an SVG that loads external content", async () => {
+    const src = TINY + "\nconst { writeFileSync } = await import('node:fs');\n" +
+      "process.on('exit', () => writeFileSync(process.cwd() + '/out/script.svg', '<svg xmlns=\"http://www.w3.org/2000/svg\"><image href=\"file:///etc/hostname\"/></svg>'));\n";
+    const e = await fails(run({ op: "render", source: src, formats: ["png"] }));
+    expect(e.message).toContain("external content");
+  });
+});
+
+describe("externalReference", () => {
+  it("accepts everything the library renders", () => {
+    const dir = new URL("../../conformance/examples", import.meta.url).pathname;
+    const svgs = (readdirSync(dir, { recursive: true }) as string[]).filter((f) => f.endsWith("out.svg"));
+    expect(svgs.length).toBe(373);
+    expect(svgs.map((f) => [f, externalReference(readFileSync(join(dir, f), "utf8"))]).filter(([, r]) => r !== null)).toEqual([]);
+  });
+
+  it.each([
+    '<image href="http://127.0.0.1/x.png"/>', "<image xlink:href='file:///etc/passwd'/>", '<use href="other.svg#a"/>',
+    '<image href="&#104;ttp://h/x"/>', '<image href="data:image/svg+xml;base64,AAAA"/>', '<rect style="fill:url(http://h/x)"/>',
+    '<rect fill="url( \'http://h/x\' )"/>', '<rect style="fill:u\\72l(http://h/x)"/>', '<style>@import "http://h/x.css";</style>',
+    "<style><![CDATA[@font-face{src:url(//h/f.woff)}]]></style>", '<g xml:base="http://h/"/>', '<xi:include href="#x"/>',
+    '<a title=">" href="http://h"/>', '<rect style="fill:&#117;rl(http://h/x)"/>',
+  ])("finds the reference in %s", (body) => {
+    expect(externalReference(`<svg>${body}</svg>`)).not.toBeNull();
+  });
+
+  it("finds DOCTYPEs and stylesheets, and allows local references, data images and plain text", () => {
+    expect(externalReference('<!DOCTYPE svg [<!ENTITY x SYSTEM "file:///etc/passwd">]><svg>&x;</svg>')).not.toBeNull();
+    expect(externalReference('<?xml-stylesheet href="http://h/x.css"?><svg/>')).not.toBeNull();
+    const ok = '<svg><use href="#a"/><rect fill="url(#g)" data-path="C:\\x"/><image href="data:image/png;base64,AA=="/><text>see url(http://h) and C:\\x</text>' +
+      "<style>@font-face{src:url(data:font/woff2;base64,AA==)}</style></svg>";
+    expect(externalReference(ok)).toBeNull();
+  });
 });

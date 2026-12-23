@@ -5,7 +5,7 @@
  * `npm pack` runs the `prepack` build itself).
  */
 import { spawn, spawnSync } from "node:child_process";
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
@@ -66,7 +66,7 @@ describe.skipIf(!ENABLED)("installed package", () => {
 
   it("ships the expected files and no source", () => {
     const root = join(proj, "node_modules", NAME);
-    for (const f of ["package.json", "LICENSE", "dist/index.js", "dist/index.d.ts", "dist/cli.js", "dist/sandbox.js", "examples"]) {
+    for (const f of ["package.json", "LICENSE", "dist/index.js", "dist/index.d.ts", "dist/cli.js", "dist/sandbox.js", "dist/examples"]) {
       expect(existsSync(join(root, f)), f).toBe(true);
     }
     expect(existsSync(join(root, "src"))).toBe(false);
@@ -124,6 +124,53 @@ describe.skipIf(!ENABLED)("installed package", () => {
     expect(sh(bin, ["themes"], proj).length).toBeGreaterThan(0);
   });
 
+  it("can be required from CommonJS", () => {
+    const out = sh(process.execPath, ["-e", `console.log(typeof require(${JSON.stringify(NAME)}).Diagram)`, "--input-type=commonjs"], proj);
+    expect(out.trim()).toBe("function");
+  });
+
+  it("ships examples that render, from the installed package, exactly what the reference does", () => {
+    const script = `
+      import { readdirSync, readFileSync } from "node:fs";
+      import { join } from "node:path";
+      import { pathToFileURL } from "node:url";
+      const dir = ${JSON.stringify(join(proj, "node_modules", NAME, "dist", "examples"))};
+      const want = ${JSON.stringify(join(REPO, "conformance", "examples"))};
+      let same = 0; const bad = [];
+      for (const rel of readdirSync(dir, { recursive: true }).filter((f) => f.endsWith(".js"))) {
+        const stem = rel.replace(/\\.js$/, "");
+        try {
+          const svg = (await import(pathToFileURL(join(dir, rel)).href)).diagram().renderSvg();
+          if (readFileSync(join(want, stem, "out.svg"), "utf8") === svg) same += 1; else bad.push(stem + ": differs");
+        } catch (e) { bad.push(stem + ": " + e.message); }
+      }
+      console.log(JSON.stringify({ same, bad }));`;
+    writeFileSync(join(proj, "all-examples.mjs"), script);
+    const r = JSON.parse(sh(process.execPath, ["all-examples.mjs"], proj).trim().split("\n").at(-1)!);
+    expect(r.bad).toEqual([]);
+    expect(r.same).toBe(373);
+  });
+
+  it("prints an example that works when it is copied into a project", () => {
+    const bin = join(proj, "node_modules", ".bin", "diagrams-as-code-ts");
+    for (const ref of ["cad/third_angle_projection", "electronics/mosfet_common_source"]) {
+      const file = `copied-${ref.split("/")[0]}.js`;
+      writeFileSync(join(proj, file), sh(bin, ["source", ref], proj));
+      sh(bin, ["render", file, "--out", "out-copied", "--format", "svg"], proj);
+      sh(process.execPath, [file, "out-direct"], proj);
+      const name = file.replace(".js", ".svg");
+      expect(readFileSync(join(proj, "out-direct", name), "utf8")).toBe(readFileSync(join(proj, "out-copied", name), "utf8"));
+    }
+  });
+
+  it("stops quietly when the reader of its output goes away", () => {
+    const bin = join(proj, "node_modules", ".bin", "diagrams-as-code-ts");
+    const cmd = `"${bin}" source cad/third_angle_projection | true; echo "status \${PIPESTATUS[0]}"`;
+    const r = spawnSync("bash", ["-c", `for i in 1 2 3 4 5; do ${cmd}; done`], { cwd: proj, env: ENV, encoding: "utf8" });
+    expect(r.stderr).toBe("");
+    expect(r.stdout).toContain("status 141");
+  });
+
   it("serves MCP: initialize and render_source (sandboxed)", async () => {
     const replies = await mcp(proj, [
       { jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "t", version: "0" } } },
@@ -155,4 +202,35 @@ describe.skipIf(!ENABLED)("installed package", () => {
       expect(JSON.stringify(res)).not.toContain("TOPSECRET");
     }
   }, 120_000);
+
+  it("runs a printed example, kits and helpers included, through render_source", async () => {
+    const bin = join(proj, "node_modules", ".bin", "diagrams-as-code-ts");
+    const refs = ["cad/third_angle_projection", "electronics/mosfet_common_source"];
+    const replies = await mcp(proj, refs.map((ref, id) => ({
+      jsonrpc: "2.0", id, method: "tools/call", params: { name: "render_source", arguments: { source: sh(bin, ["source", ref], proj) } },
+    })));
+    for (const r of replies) expect(r.result.structuredContent.svg, JSON.stringify(r).slice(0, 300)).toContain("<svg");
+  });
+
+  it.each(["SIGTERM", "SIGKILL"] as const)("leaves no script running after %s", async (signal) => {
+    const tmp = join(work, `tmp-${signal}`);
+    sh("mkdir", ["-p", tmp], work);
+    const cli = join(proj, "node_modules", NAME, "dist", "cli.js");
+    const child = spawn(process.execPath, [cli, "mcp", "--root", proj], { cwd: proj, env: { ...ENV, TMPDIR: tmp }, stdio: ["pipe", "ignore", "ignore"] });
+    const gone = new Promise((ok) => child.once("exit", ok));
+    const source = "import { appendFileSync } from 'node:fs';\nsetInterval(() => appendFileSync('beat', 'x'), 50);\nawait new Promise(() => {});\n";
+    child.stdin.write(JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "lint_source", arguments: { source } } }) + "\n");
+    const beats = (): number => {
+      const dir = readdirSync(tmp).find((n) => n.startsWith("dac-sandbox-"));
+      return dir && existsSync(join(tmp, dir, "beat")) ? statSync(join(tmp, dir, "beat")).size : 0;
+    };
+    await expect.poll(beats, { timeout: 15_000 }).toBeGreaterThan(2);
+    child.kill(signal);
+    await gone;
+    if (signal === "SIGTERM") expect(readdirSync(tmp)).toEqual([]);
+    await new Promise((ok) => setTimeout(ok, 1500));
+    const before = beats();
+    await new Promise((ok) => setTimeout(ok, 500));
+    expect(beats()).toBe(before);
+  }, 30_000);
 });

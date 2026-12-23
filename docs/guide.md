@@ -1,9 +1,8 @@
 # Guide
 
 ts-diagrams-as-code builds vector diagrams from code or from JSON. This guide covers the whole
-public surface in the order you will need it. Every code sample here was run against this
-repository's `src/`. For what is exported and with what signatures, ask the package itself:
-`npx tsx src/cli.ts api [NAME]` (add `--json` for machines).
+public surface in the order you will need it. For what is exported and with what signatures, ask the package itself:
+`npx diagrams-as-code-ts api [NAME]` (add `--json` for machines).
 
 Contents: [Install](#install) | [First diagram](#first-diagram) | [Diagram API](#diagram-api-essentials) |
 [Layout](#layout) | [Styles, themes, icons](#styles-themes-and-icons) | [Spec JSON](#declarative-spec-json) |
@@ -13,14 +12,8 @@ Contents: [Install](#install) | [First diagram](#first-diagram) | [Diagram API](
 
 ## Install
 
-The package is not on npm yet (`package.json` is `"private": true`; publication is pending).
-Install from a clone:
-
 ```bash
-git clone <this repository> ts-diagrams-as-code
-cd ts-diagrams-as-code
-npm ci
-npm run typecheck && npm test
+npm install ts-diagrams-as-code
 ```
 
 Requirements:
@@ -32,18 +25,20 @@ Requirements:
   SVG, PDF and BOM output need nothing.
 - There are no runtime dependencies.
 
-The package's entry points are `.`, `./output`, `./sandbox`, `./mcp`, `./cli`, `./plot`, `./draft`,
-`./sequence` and `./gantt`. Until it is published, the samples below import from the source tree
-(paths relative to the repository root) and run with `npx tsx file.ts`. `Plot` and `Draft` are not
-re-exported from `.` (their names would collide with the core's); import them from
-`ts-diagrams-as-code/plot` and `ts-diagrams-as-code/draft` once installed, or `./src/plot.js` and
-`./src/draft.js` in a clone.
+The package's entry points are `.`, `./output`, `./sandbox`, `./mcp`, `./cli`, `./agent_api`,
+`./plot`, `./draft`, `./sequence` and `./gantt`. The samples below are ES modules: save one as
+`file.mjs` and run `node file.mjs`. `Plot` and `Draft` are not re-exported from `.` (their names
+would collide with the core's); import them from `ts-diagrams-as-code/plot` and
+`ts-diagrams-as-code/draft`.
+
+To work in a clone instead, run `npm ci`, then run TypeScript directly: `npx diagrams-as-code-ts` is the
+command line, and `./src/index.js` is what `ts-diagrams-as-code` resolves to.
 
 ## First diagram
 
 ```ts
-import { Diagram } from "./src/index.js";
-import { renderAll } from "./src/output.js";
+import { Diagram } from "ts-diagrams-as-code";
+import { renderAll } from "ts-diagrams-as-code/output";
 
 const diag = Diagram.run("Request path", { theme: "paper", layout: "auto", direction: "LR" }, (d) => {
   const web = d.shape("Web", { id: "web", icon: "laptop" });
@@ -62,7 +57,7 @@ runs, and returns it. Nothing is solved until you render. `renderAll` writes
 file: `diag.renderSvg()` and `diag.generateReadme("request_path.svg")`.
 
 Example scripts follow one convention: they export `diagram(): Diagram` and end with
-`runIfMain(import.meta.url, diagram)` (from `examples/_run.ts`) so that `npx tsx script.ts [outDir]`
+`runIfMain(import.meta.url, diagram)` (from `ts-diagrams-as-code/output`) so that `node script.mjs [outDir]`
 writes the outputs. The CLI and the MCP server load a script by calling its `diagram()` export;
 an optional `OUTPUT_STEM` export names the output files.
 
@@ -102,13 +97,13 @@ const diag = Diagram.run("Plant to cloud", { theme: "iiot_light" }, (d) => {
   (`"manhattan"` or `"curve"`), `sourcePort`, `targetPort`, `arrowHead`, `arrowTail`, `twoWay`,
   `width`, `via`, `cornerRadius`, `clearance` and `metadata`.
 - **Without the callback**: `new Diagram(title, options)` then `diag.build((d) => { ... })`.
-- **Errors**: invalid input throws `ValueError` (from `./src/errors.js`) with the same message
+- **Errors**: invalid input throws `ValueError` (from `ts-diagrams-as-code`) with the same message
   as the Python reference.
 
 Lint a diagram from code with `auditFindings(diag)`, which returns structured findings:
 
 ```ts
-import { auditFindings } from "./src/index.js";
+import { auditFindings } from "ts-diagrams-as-code";
 auditFindings(diag).map(String); // e.g. ["edge_through_node: 'A' -> 'C' crosses 'B'"]
 ```
 
@@ -128,8 +123,8 @@ Edges are routed as Manhattan (orthogonal) paths with optional rounded corners
 A **layout file** records solved positions so you can nudge them by hand and re-render:
 
 ```bash
-npx tsx src/cli.ts layout export script.ts -o script.layout.json
-npx tsx src/cli.ts render script.ts --layout-file script.layout.json
+npx diagrams-as-code-ts layout export script.ts -o script.layout.json
+npx diagrams-as-code-ts render script.ts --layout-file script.layout.json
 ```
 
 The `layoutFile` option accepts the same file. The core does no file I/O (it must run in a
@@ -144,10 +139,10 @@ the core from `.`, `layoutFile` is ignored with a `LayoutWarning` and `diag.layo
 **Themes.** There are 14 built-in palettes: `blueprint`, `crimson`, `cyber_slate`, `dracula`,
 `emerald`, `high_contrast`, `iiot_dark_gold` (the default), `iiot_light`, `monochrome`, `nord`,
 `paper`, `pastel_light`, `solarized_light` and `synthwave`. List them with `listThemes()` or
-`npx tsx src/cli.ts themes`. Derive and register your own, or override fields for one diagram:
+`npx diagrams-as-code-ts themes`. Derive and register your own, or override fields for one diagram:
 
 ```ts
-import { Diagram, Style, createTheme, registerTheme } from "./src/index.js";
+import { Diagram, Style, createTheme, registerTheme } from "ts-diagrams-as-code";
 
 registerTheme(createTheme("mine", "paper", { accent: "#0A7" }));
 const diag = Diagram.run("T", { theme: "mine", themeOverrides: { nodeFill: "#EEF" } }, (d) => {
@@ -163,7 +158,7 @@ Theme fields: `background`, `groupBg`, `groupStroke`, `nodeFill`, `nodeStroke`, 
 value on one element; groups also take `childStyle` for everything inside them.
 
 **Icons.** 92 vector icons across ten domains, chosen with `icon: "name"` on a shape (or
-`kind: "icon"` for a borderless icon). List them with `npx tsx src/cli.ts icons [--domain iiot]`
+`kind: "icon"` for a borderless icon). List them with `npx diagrams-as-code-ts icons [--domain iiot]`
 or `ShapeLibrary.ICON_CATALOG` (name to `[domain, description]`).
 
 **Labels** support light markup (`**bold**`, newlines) and TeX-like math in `$...$`
@@ -188,7 +183,7 @@ groups and a caption.
 Real specs are in `conformance/specs/*/spec.json`. From code:
 
 ```ts
-import { spec } from "./src/index.js";
+import { spec } from "ts-diagrams-as-code";
 
 const diag = spec.loadDiagram(jsonText);  // parse + validate + build
 const norm = spec.loadSpec(jsonText);     // normalized spec, or throws spec.SpecError
@@ -202,9 +197,9 @@ Schema is `spec.specSchema`. Specs are size-capped.
 From the CLI (each takes files, directories of `*.json`, or `-` for stdin):
 
 ```bash
-npx tsx src/cli.ts validate-spec spec.json   # every problem, with pointers; exit 1 if invalid
-npx tsx src/cli.ts lint-spec spec.json       # visual defects
-npx tsx src/cli.ts render-spec spec.json --out out --format svg,png,pdf,bom
+npx diagrams-as-code-ts validate-spec spec.json   # every problem, with pointers; exit 1 if invalid
+npx diagrams-as-code-ts lint-spec spec.json       # visual defects
+npx diagrams-as-code-ts render-spec spec.json --out out --format svg,png,pdf,bom
 ```
 
 `render-spec` also takes `--theme`, `--name STEM` (one spec only), `--interactive`,
@@ -218,7 +213,7 @@ Each kit draws onto an ordinary `Diagram`, so themes, lint and every output form
 **Sequence diagrams** (`SequenceDiagram`, exported from the package entry):
 
 ```ts
-import { SequenceDiagram } from "./src/index.js";
+import { SequenceDiagram } from "ts-diagrams-as-code";
 
 const seq = new SequenceDiagram("Login", { theme: "paper" });
 const user = seq.participant("User");
@@ -239,7 +234,7 @@ See `examples/sequence/`.
 `schedule`, `date`, `datetime`, `Palette`):
 
 ```ts
-import { Diagram, gantt } from "./src/index.js";
+import { Diagram, gantt } from "ts-diagrams-as-code";
 const { GanttChart, date } = gantt;
 
 const diag = Diagram.run("Plan", { theme: "pastel_light" }, (d) => {
@@ -254,11 +249,11 @@ const diag = Diagram.run("Plan", { theme: "pastel_light" }, (d) => {
 Start dates, durations and `after` dependencies drive the schedule, and the critical path is
 computed. See `examples/project_management/`.
 
-**Plots** (`Plot`, from `ts-diagrams-as-code/plot`; `./src/plot.js` in a clone): a data window drawn with the diagram's own primitives.
+**Plots** (`Plot`, from `ts-diagrams-as-code/plot`): a data window drawn with the diagram's own primitives.
 
 ```ts
-import { Diagram } from "./src/index.js";
-import { Plot } from "./src/plot.js";
+import { Diagram } from "ts-diagrams-as-code";
+import { Plot } from "ts-diagrams-as-code/plot";
 
 const diag = Diagram.run("Parabola", { theme: "paper" }, (d) => {
   const p = new Plot(d, { x: [0, 5], y: [0, 5], origin: [70, 330], size: [400, 280] });
@@ -271,7 +266,7 @@ const diag = Diagram.run("Parabola", { theme: "paper" }, (d) => {
 Log axes (`xscale: "log"`), lines, dots, labels and orbits are also available; see
 `examples/calculus_math/`, `examples/physics/` and `examples/engineering/`.
 
-**Drafting** (`Draft`, from `ts-diagrams-as-code/draft`; `./src/draft.js` in a clone): helpers for dimensioned technical drawings,
+**Drafting** (`Draft`, from `ts-diagrams-as-code/draft`): helpers for dimensioned technical drawings,
 hatching, smooth outlines and section views. See `examples/cad/` and `examples/medical/`.
 
 **Primitives and solids**: `polygon`, `polyline`, `path`, `bracket`, and `cuboid`/`solid` in
@@ -287,15 +282,14 @@ oblique or isometric projection with hidden edges and cutaways. See `examples/pr
 | `pdf` | `diag.renderPdf(path?)` returns the bytes | One-page vector PDF built from the SVG; no external tool. |
 | `bom` | `diag.generateReadme(imageFile)`, `renderAll` | Markdown Bill of Materials: components, metadata and connections. `diag.bom` gives the generator. |
 
-`renderAll(diag, outDir, stem, formats)` (from `./src/output.js`) takes any of `svg`, `png`,
+`renderAll(diag, outDir, stem, formats)` (from `ts-diagrams-as-code/output`) takes any of `svg`, `png`,
 `pdf`, `bom` (default `svg,png,bom`), creates the directory and returns a `Map` from format to
 path. The BOM file is named `<stem>_README.md`. The CLI's default is `svg,bom`.
 
 ## CLI
 
-Run it with `npx tsx src/cli.ts <command>` from a clone. After `npm run build`,
-`node dist/cli.js` (installed as `diagrams-as-code-ts`) runs JavaScript scripts and spec files;
-TypeScript scripts need `tsx`, because the compiled CLI cannot import them.
+Run it with `npx diagrams-as-code-ts <command>`. It runs JavaScript scripts and spec files. TypeScript
+scripts work where Node strips types itself (22.18 and newer), or through `tsx`.
 
 | Command | Purpose |
 | --- | --- |
@@ -331,7 +325,7 @@ revision 2025-06-18) written without an MCP SDK. Scripts and outputs are confine
 | `list_themes`, `list_icons` | Catalogs. |
 
 To register it with an MCP client, use stdio with the command
-`npx tsx /path/to/clone/src/cli.ts mcp --root /path/to/project`. Prefer the spec tools for input
+`npx diagrams-as-code-ts mcp --root /path/to/project`. Prefer the spec tools for input
 you do not control.
 
 ## Security
@@ -348,26 +342,30 @@ The MCP server runs diagram scripts, which are arbitrary code. That includes the
 - The child runs under Node's permission model, present on every supported Node (22.13 and
   newer): it may read only the package directory, the script's directory and its scratch
   directory, may write only the scratch directory, and cannot spawn processes, load native
-  addons or use the inspector. **Node 25 and newer** also denies network access; on 22.13 to 24
-  the network is not blocked.
+  addons or use the inspector. It also cannot signal other processes or start worker threads.
+- **Node 25 and newer** also denies network access. On 22.13 to 24 the network is open to scripts,
+  including services listening on this machine. Use Node 25 or newer to run scripts you did not write.
+- A file a script writes may be at most 64 MiB. Scripts still running when the server ends are killed.
 - All script and output paths are confined to `--root`. Spec tools run no user code.
 
 What it does **not** do: this is not an OS sandbox. The permission model is a Node feature with
 its own limits, and it is weaker than a container or a separate user account. When running from
-TypeScript source (tests, `tsx`), worker threads are allowed in the child because `tsx` needs one;
-they inherit the same permissions. PNG output is rasterized by the server process itself, from
-the SVG the child produced. **Run scripts you did not write inside a container or as a
+TypeScript source (tests, `tsx`), Node lets the child use worker threads because `tsx` needs one;
+scripts still cannot create any. PNG output is rasterized from the
+SVG the child produced in a second process, with the same time, CPU and memory limits but without the
+permission model; an SVG that refers to anything outside itself (files, URLs) is refused. Reads
+follow symlinks, so a link in a script's directory gives the script what it points to. **Run scripts you did not write inside a container or as a
 low-privilege user, in addition to these limits.**
 
 ## Agent API
 
-For tools and agents that want facts as data rather than text, `src/agent_api.ts` has the
+For tools and agents that want facts as data rather than text, `ts-diagrams-as-code/agent_api` has the
 helpers the CLI's `--json` mode and the MCP server share (they call the same functions, so the
 surfaces cannot drift):
 
 ```ts
-import { Diagram, auditFindings } from "./src/index.js";
-import { apiReference, formatApi } from "./src/agent_api.js";
+import { Diagram, auditFindings } from "ts-diagrams-as-code";
+import { apiReference, formatApi } from "ts-diagrams-as-code/agent_api";
 
 const ref = await apiReference("SequenceDiagram"); // { total, returned, truncated, entries, modules }
 console.log(formatApi(ref));                       // one line per name, members for a class
@@ -389,14 +387,14 @@ bundle: `Diagram`, the solver, routers, renderers, `renderSvg()`, the BOM text, 
 embedding a font from a path (`fontFile`).
 
 ```ts
-import { Diagram } from "./src/index.js";
+import { Diagram } from "ts-diagrams-as-code";
 
 const d = Diagram.run("B", (d) => { d.shape("A", { id: "a" }).at(40, 40); });
 d.renderSvg();   // string
 d.renderPdf();   // Uint8Array; streams are stored uncompressed unless you install a deflate
 ```
 
-To compress PDF streams, call `setPdfDeflate(fn)` (from `src/pdf.ts`). To supply your own file
+To compress PDF streams, call `setPdfDeflate(fn)` (from `ts-diagrams-as-code`). To supply your own file
 access, rasterizer or font loader, call `setDiagramIO({ readText, readBytes, writeBytes,
 rasterize })`. Calling `renderPng`, or `renderPdf(path)`, without the matching hook installed
 throws an error that says which to install.
@@ -436,5 +434,5 @@ Things that follow from these differences:
 - **PNG.** Python tries `cairosvg`; this port uses `@resvg/resvg-js`, Inkscape or ImageMagick.
 - **Kits.** `GanttChart`, `Timeline` and friends live in the `gantt` namespace; `Plot` and
   `Draft` are imported from their own modules.
-- **Script loading.** The CLI imports a script and calls `diagram()`. A `.ts` script needs `tsx`;
-  the compiled `dist/cli.js` loads `.js` and `.mjs`.
+- **Script loading.** The CLI imports a script and calls `diagram()`. It loads `.js` and
+  `.mjs`; a `.ts` script needs Node 22.18 or newer, or `tsx`.

@@ -14,27 +14,33 @@
  * confined by Node's permission model: it may read only the library's package directory, the
  * script's own directory and its scratch directory, write only the scratch directory, and may not
  * start child processes, load native addons or use the inspector. Node 25+ also denies network
- * access. {@link confinement} reports what the running Node enforces. Two limits remain:
+ * access. {@link confinement} reports what the running Node enforces. The child also cannot signal other
+ * processes or start worker threads (`lockDown`). These limits remain:
+ * - Before Node 25 a script can reach the network, including services on this machine.
+ * - Reads follow symlinks: a link in the script's directory gives the script what it points to.
  * - The permission model is a Node feature, not an OS sandbox. For scripts from people you do not
  *   trust, run the server in a container or as a separate low-privilege user as well.
- * - PNG output is rasterized by the server from the child's SVG (resvg or Inkscape/ImageMagick
- *   cannot run inside the confinement), as the Python reference rasterizes without file isolation.
- * When running from TypeScript source (tests, `tsx`), worker threads are allowed in the child
- * because tsx runs its loader in one; workers inherit the same permissions. The compiled package
- * does not allow them.
+ * - PNG output is rasterized from the child's SVG in a second process that has the same time, CPU and
+ *   memory limits but no permission model (resvg is a native addon; Inkscape and ImageMagick are
+ *   programs). An SVG that refers to anything outside itself is refused.
+ * When running from TypeScript source (tests, `tsx`), Node's permission for worker threads is given to
+ * the child because tsx runs its loader in one; the script itself still cannot create any.
  *
  * The child is this same module, run as `node sandbox.js <job.json>`.
  */
 import { spawn } from "node:child_process";
-import { mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, statSync, writeFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { createRequire } from "node:module";
+import { createRequire, syncBuiltinESMExports } from "node:module";
 import { scriptLine, scrub } from "./agent_api.js";
+import { externalReference } from "./svg_refs.js";
 
 /** Bytes of a child's stderr kept for the error message. */
 export const MAX_STDERR = 4096;
+/** Largest file accepted from a child, in bytes. The server holds each one in memory. */
+export const MAX_OUTPUT_BYTES = 64 * 1024 * 1024;
 
 /** The script could not be run to completion within its limits. */
 export class SandboxError extends Error {
@@ -91,6 +97,12 @@ export interface SandboxResult {
   warnings?: string[];
 }
 
+interface RasterJob {
+  svg: string;
+  png: string;
+  result: string;
+}
+
 interface WorkerJob extends Omit<Job, "spec" | "source"> {
   spec_file?: string;
   result: string;
@@ -104,8 +116,11 @@ function fromTypeScript(): boolean {
   return import.meta.url.endsWith(".ts");
 }
 
-function libraryUrl(): string {
-  return new URL(fromTypeScript() ? "./index.ts" : "./index.js", import.meta.url).href;
+/** The entry points a script given as text can import (`index` is the package itself). */
+const SCRIPT_MODULES = ["index", "output", "plot", "draft", "sequence", "gantt"] as const;
+
+function libraryUrl(module: string): string {
+  return new URL(`./${module}.${fromTypeScript() ? "ts" : "js"}`, import.meta.url).href;
 }
 
 /** The library's package directory (the parent of `src/` or `dist/`). */
@@ -153,9 +168,9 @@ function invertCase(p: string): string {
 }
 
 /** The node arguments of the child: heap cap, confinement, loader, entry and job file. */
-function nodeArgs(limits: Limits, tmp: string, readable: string[], jobFile: string): string[] {
+function nodeArgs(limits: Limits, tmp: string, readable: string[], jobFile: string, confine = true): string[] {
   const args = [`--max-old-space-size=${Math.max(16, Math.floor(limits.memoryMb))}`];
-  if (confinement().files) {
+  if (confine) {
     args.push("--permission");
     for (const dir of [packageRoot(), tmp, ...readable]) args.push(`--allow-fs-read=${dir}`);
     args.push(`--allow-fs-write=${tmp}`);
@@ -163,7 +178,7 @@ function nodeArgs(limits: Limits, tmp: string, readable: string[], jobFile: stri
   if (fromTypeScript()) {
     const tsx = tsxLoader();
     if (tsx === null) throw new SandboxError("running from TypeScript source needs tsx installed", "sandbox_failure");
-    if (confinement().files) args.push("--allow-worker", `--allow-fs-read=${invertCase(tmp)}`, "--no-warnings");
+    if (confine) args.push("--allow-worker", `--allow-fs-read=${invertCase(tmp)}`, "--no-warnings");
     args.push(`--import=${tsx}`);
   }
   args.push(fileURLToPath(import.meta.url), jobFile);
@@ -175,8 +190,113 @@ function command(limits: Limits, args: string[]): [string, string[]] {
   if (process.platform === "win32") return [process.execPath, args];
   const cpu = Math.max(1, Math.ceil(limits.cpu));
   const dataKb = (Math.floor(limits.memoryMb) + DATA_MARGIN_MB) * 1024;
-  const script = `ulimit -t ${cpu} 2>/dev/null; ulimit -d ${dataKb} 2>/dev/null; exec "$0" "$@"`;
+  // The unit of `ulimit -f` is 512 or 1024 bytes by shell, so this is one to two times the cap; `readOutput` is exact.
+  const fileBlocks = MAX_OUTPUT_BYTES / 512;
+  const script = `ulimit -t ${cpu} 2>/dev/null; ulimit -d ${dataKb} 2>/dev/null; ulimit -f ${fileBlocks} 2>/dev/null; exec "$0" "$@"`;
   return ["/bin/sh", ["-c", script, process.execPath, ...args]];
+}
+
+/** Children still running and their scratch directories, for {@link stopAll}. */
+const live = new Map<() => void, string>();
+let exitHooked = false;
+
+/** Kill every running script (with its process group) and remove its scratch directory. */
+export function stopAll(): void {
+  for (const [kill, tmp] of live) {
+    kill();
+    rmSync(tmp, { recursive: true, force: true });
+  }
+  live.clear();
+}
+
+/**
+ * Prepare the calling process. SIGUSR1 makes a Node process open its inspector, through which anyone who
+ * can reach the port runs code in it. The child cannot send signals (see `lockDown`); this is the second
+ * guard: a listener, once present, replaces Node's handler. It stays, because removing it would leave
+ * the signal's default action, which ends the process.
+ */
+function guardParent(): void {
+  if (process.platform !== "win32" && process.listenerCount("SIGUSR1") === 0) process.on("SIGUSR1", () => {});
+  if (!exitHooked) process.once("exit", stopAll);
+  exitHooked = true;
+}
+
+interface Exit {
+  code: number | null;
+  signal: NodeJS.Signals | null;
+  errText: string;
+  timedOut: boolean;
+}
+
+/** Run node with `args` in `tmp`, within `limits`, and wait for it to end. */
+async function launch(limits: Limits, args: string[], tmp: string): Promise<Exit> {
+  guardParent();
+  const [cmd, argv] = command(limits, args);
+  const posix = process.platform !== "win32";
+  const child = spawn(cmd, argv, { cwd: tmp, env: scrubbedEnv(), stdio: ["ignore", "ignore", "pipe"], detached: posix, windowsHide: true });
+  let stderr = Buffer.alloc(0);
+  child.stderr!.on("data", (chunk: Buffer) => {
+    stderr = Buffer.concat([stderr, chunk]);
+    if (stderr.length > 4 * MAX_STDERR) stderr = stderr.subarray(stderr.length - 4 * MAX_STDERR);
+  });
+  const kill = (): void => {
+    try {
+      if (posix && child.pid !== undefined) process.kill(-child.pid, "SIGKILL");
+      else child.kill("SIGKILL");
+    } catch {
+      // already gone
+    }
+  };
+  live.set(kill, tmp);
+  let timedOut = false;
+  const timer = setTimeout(() => {
+    timedOut = true;
+    kill();
+  }, Math.max(0, limits.timeout * 1000));
+  const [code, signal] = await new Promise<[number | null, NodeJS.Signals | null]>((resolve) => {
+    child.once("error", () => resolve([null, null]));
+    child.once("close", (c, s) => resolve([c, s]));
+  });
+  clearTimeout(timer);
+  kill(); // any grandchildren left in the group
+  live.delete(kill);
+  return { code, signal, errText: stderr.toString("utf8"), timedOut };
+}
+
+/** The bytes of a file the child wrote: a regular file directly in `dir`, no larger than the cap. */
+function readOutput(path: string, dir: string): Uint8Array {
+  const real = realpathSync(path);
+  if (dirname(real) !== realpathSync(dir)) throw new SandboxError("script output escaped the scratch directory", "sandbox_failure");
+  const st = statSync(real);
+  if (!st.isFile()) throw new SandboxError("script output is not a regular file", "sandbox_failure");
+  if (st.size > MAX_OUTPUT_BYTES) {
+    throw new SandboxError(`script output is ${st.size} bytes; the limit is ${MAX_OUTPUT_BYTES}`, "resource_limit");
+  }
+  return new Uint8Array(readFileSync(real));
+}
+
+/**
+ * PNG bytes of a script's SVG. The rasterizer is a native addon or another program, so Node cannot
+ * confine it; it runs in its own process under the same limits, and only on a self-contained SVG.
+ */
+async function rasterize(svg: Uint8Array, limits: Limits, tmp: string): Promise<Uint8Array> {
+  const external = externalReference(new TextDecoder().decode(svg));
+  if (external !== null) throw new SandboxError(`PNG refused: the SVG loads external content (${external})`, "output_error");
+  const dir = join(tmp, "png");
+  mkdirSync(dir);
+  const job: RasterJob = { svg: join(dir, "in.svg"), png: join(dir, "out.png"), result: join(dir, "result.json") };
+  writeFileSync(job.svg, svg);
+  const jobFile = join(dir, "job.json");
+  writeFileSync(jobFile, JSON.stringify({ raster: job }), "utf8");
+  const { errText, timedOut } = await launch(limits, nodeArgs(limits, tmp, [], jobFile, false), tmp);
+  if (timedOut) throw new SandboxError(`PNG rasterization exceeded the ${limits.timeout}s time limit`, "timeout");
+  if (!existsSync(job.result)) {
+    if (process.env.DAC_SANDBOX_DEBUG) process.stderr.write(`sandbox: rasterizer\n${errText}\n`);
+    throw new SandboxError("PNG rasterization did not complete", "output_error");
+  }
+  const result = JSON.parse(readFileSync(job.result, "utf8")) as { error?: string };
+  if (result.error !== undefined) throw new SandboxError(result.error, "output_error");
+  return readOutput(job.png, dir);
 }
 
 /**
@@ -184,6 +304,9 @@ function command(limits: Limits, args: string[]): [string, string[]] {
  * resource limit, a script error, or no result.
  */
 export async function run(job: Job, limits: Limits = new Limits()): Promise<SandboxResult> {
+  if (!confinement().files) {
+    throw new SandboxError(`Node ${process.version} has no permission model to confine scripts; use Node 22.13 or newer`, "sandbox_failure");
+  }
   const tmp = realpathSync(mkdtempSync(join(tmpdir(), "dac-sandbox-")));
   const hide: Record<string, string> = { [tmp]: "<sandbox>" };
   const readable: string[] = [];
@@ -211,8 +334,8 @@ export async function run(job: Job, limits: Limits = new Limits()): Promise<Sand
       // The script imports the library as "ts-diagrams-as-code": give it a resolvable copy.
       const pkg = join(tmp, "node_modules", "ts-diagrams-as-code");
       mkdirSync(pkg, { recursive: true });
-      writeFileSync(join(pkg, "package.json"), JSON.stringify({ name: "ts-diagrams-as-code", type: "module", exports: "./index.mjs" }));
-      writeFileSync(join(pkg, "index.mjs"), `export * from ${JSON.stringify(libraryUrl())};\n`);
+      writeFileSync(join(pkg, "package.json"), JSON.stringify({ name: "ts-diagrams-as-code", type: "module", exports: { ".": "./index.mjs", "./*": "./*.mjs" } }));
+      for (const m of SCRIPT_MODULES) writeFileSync(join(pkg, `${m}.mjs`), `export * from ${JSON.stringify(libraryUrl(m))};\n`);
       const file = join(tmp, "script.mjs");
       writeFileSync(file, job.source, "utf8");
       wjob.script = file;
@@ -227,35 +350,7 @@ export async function run(job: Job, limits: Limits = new Limits()): Promise<Sand
     const jobFile = join(tmp, "job.json");
     writeFileSync(jobFile, JSON.stringify(wjob), "utf8");
 
-    const [cmd, argv] = command(limits, nodeArgs(limits, tmp, readable, jobFile));
-    const posix = process.platform !== "win32";
-    const child = spawn(cmd, argv, { cwd: tmp, env: scrubbedEnv(), stdio: ["ignore", "ignore", "pipe"], detached: posix, windowsHide: true });
-    let stderr = Buffer.alloc(0);
-    child.stderr!.on("data", (chunk: Buffer) => {
-      stderr = Buffer.concat([stderr, chunk]);
-      if (stderr.length > 4 * MAX_STDERR) stderr = stderr.subarray(stderr.length - 4 * MAX_STDERR);
-    });
-    const kill = (): void => {
-      try {
-        if (posix && child.pid !== undefined) process.kill(-child.pid, "SIGKILL");
-        else child.kill("SIGKILL");
-      } catch {
-        // already gone
-      }
-    };
-    let timedOut = false;
-    const timer = setTimeout(() => {
-      timedOut = true;
-      kill();
-    }, Math.max(0, limits.timeout * 1000));
-    const [code, signal] = await new Promise<[number | null, NodeJS.Signals | null]>((resolve) => {
-      child.once("error", () => resolve([null, null]));
-      child.once("close", (c, s) => resolve([c, s]));
-    });
-    clearTimeout(timer);
-    kill(); // any grandchildren left in the group
-
-    const errText = stderr.toString("utf8");
+    const { code, signal, errText, timedOut } = await launch(limits, nodeArgs(limits, tmp, readable, jobFile), tmp);
     if (timedOut) throw new SandboxError(`script exceeded the ${limits.timeout}s time limit`, "timeout");
     if (signal === "SIGXCPU" || (signal === "SIGKILL" && !existsSync(wjob.result))) {
       throw new SandboxError(`script exceeded the ${limits.cpu}s CPU limit`, "resource_limit");
@@ -271,7 +366,7 @@ export async function run(job: Job, limits: Limits = new Limits()): Promise<Sand
       if (!hint) hint = "no output";
       throw new SandboxError(`script did not complete: ${scrub(hint, hide)}`, "sandbox_failure");
     }
-    const result = JSON.parse(readFileSync(wjob.result, "utf8")) as {
+    const result = JSON.parse(new TextDecoder().decode(readOutput(wjob.result, tmp))) as {
       error?: string;
       code?: string;
       line?: number | null;
@@ -286,16 +381,16 @@ export async function run(job: Job, limits: Limits = new Limits()): Promise<Sand
     // Collect output files (name -> bytes) before the scratch directory disappears.
     const files: SandboxResult["files"] = {};
     for (const [fmt, name] of Object.entries(result.files ?? {})) {
-      const real = realpathSync(name);
-      if (dirname(real) !== realpathSync(wjob.outdir)) throw new SandboxError("script output escaped the scratch directory", "sandbox_failure");
-      files[fmt] = [basename(real), new Uint8Array(readFileSync(real))];
+      const data = readOutput(name, wjob.outdir);
+      const expected = `${result.stem ?? ""}${fmt === "bom" ? "_README.md" : `.${fmt}`}`;
+      if (basename(name) !== expected) throw new SandboxError("script output has an unexpected name", "sandbox_failure");
+      files[fmt] = [expected, data];
     }
     if (wantPng) {
       const svg = files.svg;
       if (svg === undefined) throw new SandboxError("script did not produce an SVG to rasterize", "sandbox_failure");
-      const { svgToPng } = await import("./rasterize.js");
       const pngName = svg[0].replace(/\.svg$/, ".png");
-      files.png = [pngName, svgToPng(new TextDecoder().decode(svg[1]), join(tmp, "png", pngName))];
+      files.png = [pngName, await rasterize(svg[1], limits, tmp)];
       if (!formats.includes("svg")) delete files.svg;
       // Keep renderAll's format order.
       const ordered: SandboxResult["files"] = {};
@@ -352,6 +447,40 @@ async function work(job: WorkerJob): Promise<Record<string, unknown>> {
   return { stem, files: Object.fromEntries(written) };
 }
 
+/**
+ * Take away, before user code loads, what the permission model leaves open: signals to other processes
+ * (SIGUSR1 opens a Node process's inspector, and so a way out while the network is open), and worker
+ * threads, whose `process` would have them back. The properties cannot be restored.
+ */
+function lockDown(): void {
+  for (const name of ["kill", "_kill", "_debugProcess", "execve"]) {
+    if (name in process) Object.defineProperty(process, name, { value: undefined, writable: false, configurable: false });
+  }
+  (createRequire(import.meta.url)("node:worker_threads") as { Worker: unknown }).Worker = undefined;
+  syncBuiltinESMExports(); // `import { kill } from "node:process"` reads a copy
+}
+
+/** End this process soon after its parent does, so an idle script cannot outlive a killed server. */
+function followParent(): void {
+  const parent = process.ppid;
+  const exit = process.exit.bind(process);
+  setInterval(() => {
+    if (process.ppid !== parent) exit(1);
+  }, 500).unref();
+}
+
+async function rasterMain(job: RasterJob): Promise<void> {
+  let out: { error?: string } = {};
+  try {
+    const { svgToPng } = await import("./rasterize.js");
+    svgToPng(readFileSync(job.svg, "utf8"), job.png);
+  } catch (exc) {
+    out = { error: exc instanceof Error ? exc.message : String(exc) };
+  }
+  writeFileSync(job.result, JSON.stringify(out), "utf8");
+  process.exit(0);
+}
+
 async function childMain(job: WorkerJob): Promise<void> {
   let out: Record<string, unknown>;
   try {
@@ -379,5 +508,11 @@ async function childMain(job: WorkerJob): Promise<void> {
 // Run as `node sandbox.js <job.json>`: do the job. Imported: nothing happens.
 const argv1 = process.argv[1];
 if (argv1 !== undefined && process.argv.length === 3 && fileURLToPath(import.meta.url) === argv1) {
-  void childMain(JSON.parse(readFileSync(process.argv[2]!, "utf8")) as WorkerJob);
+  const job = JSON.parse(readFileSync(process.argv[2]!, "utf8")) as WorkerJob | { raster: RasterJob };
+  followParent();
+  if ("raster" in job) void rasterMain(job.raster);
+  else {
+    lockDown();
+    void childMain(job);
+  }
 }

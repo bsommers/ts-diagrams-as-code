@@ -38,6 +38,7 @@
  * Python's `with GanttChart(...) as g:` block is `g.run((g) => { ... })`, and
  * `with g.phase("X"):` is `g.phase("X", () => { ... })`.
  */
+import { assertSync } from "./sync.js";
 import { Diagram } from "./diagram.js";
 import { RuntimeError } from "./constraints.js";
 import { TypeError_, ValueError } from "./errors.js";
@@ -912,7 +913,7 @@ export class GanttChart {
 
   /** Python's `with GanttChart(...) as g:`: run `body`, then draw unless it threw or already drew. */
   run(body: (g: this) => void): this {
-    body(this);
+    assertSync(body(this), "the chart callback");
     if (this.drawn === null) this.draw();
     return this;
   }
@@ -927,7 +928,7 @@ export class GanttChart {
     this.rows.push(["phase", idx]);
     this.stack.push(idx);
     try {
-      if (body) body();
+      if (body) assertSync(body(), "the phase callback");
     } finally {
       if (body) this.stack.pop();
     }
@@ -1622,7 +1623,7 @@ export class Timeline {
 
   /** Python's `with Timeline(...) as t:`: run `body`, then draw unless it already drew. */
   run(body: (t: this) => void): this {
-    body(this);
+    assertSync(body(this), "the chart callback");
     if (this.drawn === null) this.draw();
     return this;
   }
