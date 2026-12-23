@@ -29,6 +29,8 @@ Built in waves, each ending with the type check and the full test suite green:
   thread. It is not an OS sandbox; run untrusted scripts in a container or as a low-privilege user.
 - **Shared helpers.** `:g` and thousands formatters, `asin`, `acos`, `erfc` and a Python-compatible
   `random.Random` moved into `src/py`.
+- **Layout files.** A `layoutFile` set with no file reader installed (core import only) now raises a
+  `LayoutWarning` naming the file, where it was silently ignored.
 - **Documentation.** README, guide, `llms.txt`, this changelog.
 
 Differences from Python: `with` blocks are `Diagram.run` and `group` callbacks, keyword arguments
